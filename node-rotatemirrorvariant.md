@@ -1,4 +1,4 @@
-# RotateMirrorVariant (node)
+<h1><img src="images/icons/node-rotatemirrorvariant.png" width="60" alt="RotateMirrorVariant node icon">&nbsp;&nbsp;&nbsp;RotateMirrorVariant (node)</h1>
 
 *The dihedral twin: at each site a mirrored rotational rosette (kaleidoscope) whose every copy is an independent member of a Collection — each rotation slot gets the tile AND its reflection.*
 
