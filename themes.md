@@ -18,25 +18,25 @@ Choose **Themes…** from the **app menu** (the "Locus Studio" menu at the far l
 
 ## Picking a preset
 
-At the top of the dialog is a **Preset** dropdown. Choosing one recolours **every** part of the accent at once. The built-in palettes are:
+At the top of the dialog is a **Preset** dropdown. Choosing one recolours **every** part of the accent at once — the change applies the moment you select it. Each strip below shows that palette's four defining colours, in order: **Node header · Selected header · Ports & wires · Value-curve line**.
 
-- **Blueprint** — cyanotype blue (the default)
-- **Harbor** — the original teal
-- **Graphite** — cool neutral grey
-- **Sage** — muted green
-- **Lavender** — soft violet
-- **Terracotta** — warm clay orange
-- **Sandstone** — golden tan
-- **Merlot** — deep wine red
-- **Royal** — vivid indigo
-- **Magenta** — hot pink
-- **Synthwave** — pink-and-cyan retro
-- **Toxic** — acid green on purple
-- **Fire&Ice** — red chrome with blue graph
-- **Ultraviolet** — purple with magenta accents
-- **Circuit** — green-and-gold on violet
-
-Pick whichever fits the piece you're working on — the change applies the moment you select it.
+| Preset | Colours |
+| --- | --- |
+| **Blueprint**<br><sub>the default</sub> | <img src="images/theme-blueprint.png" width="380" alt="Blueprint theme swatches"> |
+| **Harbor**<br><sub>the original teal</sub> | <img src="images/theme-harbor.png" width="380" alt="Harbor theme swatches"> |
+| **Graphite** | <img src="images/theme-graphite.png" width="380" alt="Graphite theme swatches"> |
+| **Sage** | <img src="images/theme-sage.png" width="380" alt="Sage theme swatches"> |
+| **Lavender** | <img src="images/theme-lavender.png" width="380" alt="Lavender theme swatches"> |
+| **Terracotta** | <img src="images/theme-terracotta.png" width="380" alt="Terracotta theme swatches"> |
+| **Sandstone** | <img src="images/theme-sandstone.png" width="380" alt="Sandstone theme swatches"> |
+| **Merlot** | <img src="images/theme-merlot.png" width="380" alt="Merlot theme swatches"> |
+| **Royal** | <img src="images/theme-royal.png" width="380" alt="Royal theme swatches"> |
+| **Magenta** | <img src="images/theme-magenta.png" width="380" alt="Magenta theme swatches"> |
+| **Synthwave** | <img src="images/theme-synthwave.png" width="380" alt="Synthwave theme swatches"> |
+| **Toxic** | <img src="images/theme-toxic.png" width="380" alt="Toxic theme swatches"> |
+| **Fire&Ice** | <img src="images/theme-fireice.png" width="380" alt="Fire&Ice theme swatches"> |
+| **Ultraviolet** | <img src="images/theme-ultraviolet.png" width="380" alt="Ultraviolet theme swatches"> |
+| **Circuit** | <img src="images/theme-circuit.png" width="380" alt="Circuit theme swatches"> |
 
 ## Editing individual colours
 
