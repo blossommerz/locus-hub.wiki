@@ -61,7 +61,7 @@ Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the
 3. Rotate spins the segment around that center point — by a set **angle**, repeated a set number of times — its **Repeat** value.
 
 > [!NOTE]
-> **Which way is positive?** In Locus a **positive angle rotates clockwise** on screen. Screen coordinates run Y-downward — the left-hand convention — so positive turns go clockwise, the reverse of the counter-clockwise most math classes assume. For a counter-clockwise rotation, use a **negative** angle.
+> **Which way is positive?** A **positive angle rotates clockwise**, and a **negative angle rotates counter-clockwise** — the opposite of the counter-clockwise direction you may be used to from math class.
 
 ### See what a node is doing
 
