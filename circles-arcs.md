@@ -1,0 +1,31 @@
+# Circles & arcs
+
+*Draw circles by center-and-point, by compass radius, or through three points, and sweep exact arcs.*
+
+Circles and arcs in Locus are exact — they stay true circular geometry all the way through, rather than being approximated by many short edges. That precision is what lets booleans, offsets, and export come out clean.
+
+## Circle by center and point
+
+The most direct circle: click a center, then click a second point that sits on the circle. The distance between them is the radius. Because both are live points, dragging either one resizes or moves the circle, and anything built on it follows.
+
+## Circle by center and radius (the compass)
+
+The compass circle sets its radius from a **value** rather than a point on the rim. Click a center, then supply the radius in one of two ways:
+
+- Type a **number**.
+- Pull the radius from an existing object — click a segment (its length becomes the radius) or another circle or arc (its radius becomes the radius).
+
+When you pull the radius from another object, the link stays live: resize that source and every compass circle built from it resizes too. This is the way to keep a family of circles locked to a shared, editable size.
+
+## Circle through three points (circumcircle)
+
+Click three points and Locus draws the one circle that passes through all of them — the circumcircle. Its center and radius are derived from the three points, so it stays live as you drag them. If the three points fall in a straight line there's no circle to draw, and that case is simply skipped.
+
+## The Arc tool
+
+An arc is a partial circle. Click a center, then a start point, then **wind the cursor** to sweep the arc out to its end — the arc previews live as you move, and the click commits it. The radius comes from the center-to-start distance.
+
+Winding is what gives you control over which way the arc goes. Sweep it the short way for the minor arc, or carry the cursor the long way around to commit the major arc. (When an arc is instead built from a fixed set of three points, it takes the short way between them.)
+
+> [!TIP]
+> Because circles and arcs stay exact, a boolean between them round-trips as arcs — not as a polygon approximation — and offsets and SVG export stay exact too. Reach for real arcs rather than many-sided polygons whenever cut quality matters.

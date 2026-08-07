@@ -1,0 +1,32 @@
+# Realize — graph into the model
+
+*The Realize node makes the graph's geometry real in the Modeling window.*
+
+**Realize** is one of the two bridge nodes. It takes whatever geometry a branch of the
+graph produces and **materializes it as real objects** in the Modeling window — a live
+output you can see, style, and export.
+
+## How it works
+
+Wire the geometry you want into a **Realize** node. Its result appears in the model as
+managed objects — "managed" meaning the graph owns them: they update when the graph
+updates, and removing the Realize node removes the objects it created.
+
+Give the node a name (double-click its header); the objects it creates take that name
+in the Objects panel, so a well-named Realize keeps the model side tidy.
+
+## Realize is the usual endpoint
+
+Most graphs end in a Realize node — it's how a parametric network becomes something
+you can actually cut. You can have several, each realizing a different part of a
+design.
+
+## When you want to edit the result by hand
+
+A realized object is driven by the graph, so you can't freely edit it in the model. To
+cut it loose into free, editable geometry, use **[Bake](bake)**.
+
+## The matching direction
+
+Realize's counterpart is **[Reference](reference)** — where Realize makes the
+graph real, Reference points the graph *at* something already real.

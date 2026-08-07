@@ -1,0 +1,43 @@
+# Clusters
+
+*Collapse a recipe into one reusable node you can edit, save, and stamp.*
+
+A **cluster** collapses a whole sub-recipe into a single node. Instead of a tangle of a dozen nodes, you get one tidy node with just the sockets that matter — and you can reuse it across designs.
+
+## Making a cluster
+
+Select the nodes you want to bundle and run **Cluster: Group selection** from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the graph intact. To take it apart again, select the cluster and run **Cluster: Ungroup** — you get the original nodes back, wired exactly as before.
+
+## Editing inside a cluster
+
+**Double-click a cluster's body** to step inside and edit its child graph in place. A breadcrumb trail (Root ▸ Cluster ▸ …) across the top shows how deep you are; click a crumb or press **Esc** to pop back out. Clusters can nest, so you can descend through several levels.
+
+Edits inside a cluster flow back out immediately — your pattern in the model window keeps updating as you work, and saving is always correct even mid-edit.
+
+## Input and Output sockets
+
+A cluster's sockets come from special **Cluster Input** and **Cluster Output** nodes that live inside it. Each Input pulls a value in from the parent; each Output pushes a result back out. Add them from the Cluster category while you're inside a cluster, and their top-to-bottom order sets the order of the sockets on the cluster's face — drag one up or down to reorder.
+
+### Inline-editable inputs
+
+If a cluster input feeds a plain number inside — a count, or the Upright option below — its socket becomes **inline-editable**: double-click it and type a value, no wiring required. Inputs that carry geometry stay wire-only, since there's nothing to type for a shape.
+
+## Reuse across designs
+
+Save a finished cluster once and stamp it into any file. Select it and run **Cluster: Save to Library**, give it a name, and it appears in the node search as **Library: <name>**. Dropped instances are fully self-contained — the recipe travels inside the cluster, so a saved file carries everything it needs with no outside dependency.
+
+## Upright on wallpaper-group clusters
+
+The wallpaper-group clusters whose lattice is slanted — p1, p2, cm, cmm, p3, p6, p3m1, p31m, and p6m — expose an **Upright** input. Turn it on to de-skew the repeat block so it sits square to the page rather than following the oblique or hexagonal lattice angle. The eight always-rectangular groups don't offer it, because their block is already upright.
+
+> [!CAUTION]
+> **Confirm against the build**
+> Which groups expose Upright, and the exact set of wallpaper-group clusters available, may differ in your version — check what's actually on the cluster in front of you.
+
+## Cluster vs. Group vs. Macro
+
+Three things sound similar but do different jobs:
+
+- A **cluster** is functional: it packages real nodes into one reusable node with its own sockets, editable inside and saveable to the library.
+- A **Group** is cosmetic: a coloured backdrop that tidies the canvas without collapsing anything. See [Keeping the graph tidy](organizing).
+- A **Macro** is a construction-side recorded sequence, not a node bundle. See [Macros](macros).

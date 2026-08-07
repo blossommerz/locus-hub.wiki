@@ -1,0 +1,45 @@
+# Preferences
+
+*Set your working units, tune how the command palette sorts, and keep your view settings between sessions.*
+
+Locus keeps a small set of preferences that shape how the app looks and behaves as you work. You reach them from **Settings…** in the app menu, or with **⌘,**.
+
+> [!CAUTION]
+> **Confirm against the build**
+> The preferences system is still being built out. Expect the list of settings to grow, and confirm the exact options against the version you're running.
+
+## Working units
+
+Geometry in Locus is always stored in millimeters, but you choose the units you *see and type*. Pick from:
+
+- Millimeters
+- Inches
+- Feet
+- Meters
+
+Changing the working unit only **relabels** the numbers in the Objects panel's X/Y fields — it never rescales your geometry. A circle that measures 25.4 mm simply reads as 1.0 in when you switch to inches. The change applies live: the panel re-labels in place, with no reload.
+
+The same unit also drives the arrow-key nudge step (see below), so a default step of 0.1 reads as 0.1 mm in millimeters and scales naturally when you switch units.
+
+## Nudge step
+
+When the modeling pane is focused and you're not typing in a field, the arrow keys move selected free points by a small step. Hold **Shift** to move ten times as far. You set the base step in Settings, expressed in your current working unit (default 0.1).
+
+## Command sort cap
+
+The command palette learns which commands you use most and floats them toward the top. Left unchecked, a command you once ran dozens of times could stay pinned at the top forever — even after you switch working modes.
+
+The **command sort cap** limits how much any single command's history can weigh in that sort. Once a command hits the cap, extra uses stop pushing it higher, so the ordering stays responsive to what you're doing now.
+
+- Default cap: 10
+- Minimum: 1
+- Saves live as you change it
+
+If you had a command with a very high historical count from before, the cap applies on read too — so it won't stay stuck at the top after a mode switch.
+
+## Grid and axis display
+
+Locus remembers your view settings — such as whether the grid and axes are shown — so your workspace comes back the way you left it between sessions.
+
+> [!TIP]
+> Most preferences apply the moment you change them. The one exception is language, which reloads the window so every menu and label rebuilds — see [Language & internationalization](internationalization).

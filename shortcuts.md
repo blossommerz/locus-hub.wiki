@@ -1,0 +1,43 @@
+# Keyboard shortcuts
+
+*The keyboard shortcuts for the Modeling and Nodes windows.*
+
+Locus has two windows — Modeling (the drawing canvas) and Nodes (the graph editor) — and many shortcuts are specific to one. Tool letters and delete route to whichever pane you last clicked.
+
+> [!CAUTION]
+> **Confirm against the build**
+> Shortcuts evolve between versions. The app menus always show the current key equivalents next to each command — treat the menus as the source of truth if a shortcut here doesn't match.
+
+## Modeling window
+
+| Shortcut | Action |
+|---|---|
+| `V` / `P` / `L` / `C` | Switch tools (select, point, line, circle) |
+| `Esc` | Cancel the current action, or deselect |
+| `Delete` / `Backspace` | Delete the selection |
+| `⌘A` | Select all |
+| `⌘I` | Select inverse |
+| `⌘G` | Group the selected objects |
+| `⌘⇧G` | Ungroup the selected group |
+| `⌘Z` / `⌘⇧Z` | Undo / Redo |
+| Arrow keys | Nudge selected free points |
+| Shift + arrow | Nudge ten times as far |
+| Shift (while drawing) | Constrain the shape you're drawing |
+
+> [!NOTE]
+> Select-all and select-inverse are suppressed while you're typing in a value field, so they don't fire mid-edit.
+
+## Nodes window
+
+| Shortcut | Action |
+|---|---|
+| `⌘G` / `⌘⇧G` | Create / dissolve a backdrop group |
+| `⌘U` / `⌘⇧U` | Select upstream / downstream along the wires |
+| `⌘L` | Tidy Layout (auto-arrange the graph) |
+| `⌘C` / `⌘V` | Copy / paste nodes |
+| `⌘Z` / `⌘⇧Z` | Undo / Redo (a separate history from Modeling) |
+| `Tab` / `⇧Tab` | Advance / retreat through editable value fields |
+| Alt-click a wire | Add a waypoint to reshape the wire |
+
+> [!TIP]
+> The Nodes window keeps its own undo history, independent of the Modeling window. Undoing in one pane never touches the other.

@@ -1,0 +1,48 @@
+# Getting around the canvas
+
+*Pan, zoom, toggle the grid and axes, snap while drawing, and select objects in the modeling window.*
+
+The modeling window is where you draw and edit geometry. It shows a live drawing surface with a background grid and a pair of axes through the origin. Everything you build stays editable, so learning to move around and select cleanly is the foundation for everything else.
+
+## Panning and zooming
+
+To move the view, drag with the middle mouse button. This pans the canvas without disturbing your drawing or your selection, so you can reach for it at any time — even in the middle of placing a point.
+
+The scroll wheel zooms, and it zooms **toward the cursor**: point at the detail you want to inspect and roll in, and that spot stays under your pointer as the view scales up. Roll the other way to pull back out. Because zoom follows the cursor, you rarely need to pan and zoom as separate steps — aim, then zoom.
+
+The window is split down the middle, with the modeling surface on the left and the node editor on the right. The divider between them is draggable: grab it and slide to give either side more room. Both canvases re-fit their contents live as you drag, which is handy when you want to frame a design for a screenshot.
+
+## The grid and axes
+
+The background shows a world-space grid with light minor lines and emphasized major lines every five units, plus the two axes through the origin — the X axis is a muted red, the Y axis a muted green. One world unit is one millimeter, so the grid doubles as a real-world ruler.
+
+> [!NOTE]
+> The grid and axes are reference guides only. They never appear in exports or affect your geometry.
+
+## Snapping while you draw
+
+While a point-placing tool is active, the canvas watches where your cursor lands and previews the smartest place to drop the point. You'll see one of three cues, in the order the click prefers them:
+
+- An **orange dot** means the point will snap onto an existing point.
+- A **blue crosshair** means the point will land exactly on a crossing of two objects, and it binds to both — so it stays on the intersection as either object moves.
+- A **green ring** means the point will bind to a curve as a slider, free to move only along that curve.
+
+If none of those apply, you get a plain free point. Intersection is always preferred over a slider, so a crossing reliably gives you a two-parent intersection point rather than a point stuck to just one curve.
+
+## Selecting objects
+
+A plain click selects one object. Click empty space to deselect. Selection is **ordered** and supports multiple objects, which matters for tools where the order you pick things in changes the result (booleans, for example).
+
+To build up a selection, hold Shift and click to add more, or hold Command (Control on Windows) to toggle a single item in or out. When several objects overlap under the cursor, a small chooser pops up listing every candidate — points first, then other objects top-most first — so you can pick exactly the one you mean instead of guessing.
+
+### Marquee selection
+
+Drag across empty space to rubber-band a box, and the direction you drag sets the rule:
+
+- **Left to right** is a *window* selection (drawn as a solid blue box) — it grabs only objects that fall entirely inside.
+- **Right to left** is a *crossing* selection (drawn as a green dashed box) — it grabs anything the box touches, even partly.
+
+Hold Shift while you drag to add the marquee's catch to your current selection instead of replacing it.
+
+> [!TIP]
+> Everything you select stays highlighted, and a hidden object that you've selected still shows so you can see what you picked. Selecting the same objects is also the starting point for most construction tools — see [Points](points) and [Lines, rays & segments](lines).
