@@ -47,11 +47,12 @@ Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the
 
 1. Click into the Nodes window, then choose **Transform ▸ Rotate** to drop a Rotate node.
 2. Drag from the **geometry** socket on your segment's node into the **geometry** socket on the Rotate node. Then drag the **center point's** node into the Rotate node's **center** socket.
-3. Rotate spins the segment around that center point — by a set **angle**, repeated a set **count** of times.
+3. Rotate spins the segment around that center point — by a set **angle**, repeated a set number of times — its **Repeat** value.
+4. Double-click the Rotate node and set its **angle** to **10°**. Leave **Repeat** for now — you'll drive that with a slider in Part 3.
 
 ### See what a node is doing
 
-Click the **Rotate** node. Its result lights up in the Modeling window, so you can see the rotated copies. Double-click the node to change the **angle** and **count**, and watch the highlight update as you do.
+Click the **Rotate** node. Its result lights up in the Modeling window, so you can see the rotated copies. Double-click the node to change its **angle** and **Repeat** value, and watch the highlight update as you do.
 
 Click off the node and the highlight disappears. That's the general rule: **select any node at any time to preview its output**, highlighted in the model — it's how you check what each step is producing.
 
@@ -63,3 +64,14 @@ Click off the node and the highlight disappears. That's the general rule: **sele
 ### It's all still live
 
 Go back to the Modeling window and drag one of your points. The circle resizes, the segment and its glider follow, and the rotated copies update right along with them — the whole chain stays connected, from the first point you placed all the way through the node graph.
+
+## Part 3: Making changes interactive with sliders
+
+Right now the Rotate node's **Repeat** value is a fixed number you edit by hand. A **Slider** turns it into a control you can drag — and because the whole chain is live, the pattern responds as you move it.
+
+1. Back in the Nodes window, choose **Input ▸ Slider** to drop a Slider node.
+2. Double-click the slider's number to open its configuration, and set **Value 3, Min 0, Max 10, Step 1** — a slider that runs from 0 to 10 in whole steps, starting at 3.
+3. Drag from the slider's output into the Rotate node's **Repeat** socket.
+4. Now drag the slider. The number of rotated copies changes in real time — watch the copies appear and disappear in the Preview as you move it.
+
+Everything upstream still applies: move a point in the Modeling window and the copies re-rotate around it; slide the value and the count changes with it — the construction, the graph, and the slider are all one connected system.
