@@ -1,0 +1,27 @@
+# Polar Warp (node)
+
+*Wrap a geometry's bounding-box domain onto an annulus (inner/outer radius); its X becomes angle (edges meet on +Y), its Y becomes radius.*
+
+Endpoints move, lines stay straight. Power eases the radial spacing; wire a Graph Mapper into Radial to shape it by hand
+
+**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Polar Warp
+
+
+## Inputs
+
+- **Geometry** (any)
+- **Center** (point)
+- **Inner Radius** (number)
+- **Outer Radius** (number)
+- **Power** (number)
+- **Start Angle°** (number)
+- **Turns** (number)
+- **Repeat** (number)
+- **Clockwise** (on/off)
+- **Weld Seams** (on/off)
+- **Weld Tol** (number)
+- **Radial** (any)
+
+## Outputs
+
+- **Geometry** (any)

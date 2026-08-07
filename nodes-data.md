@@ -1,0 +1,19 @@
+# Data nodes
+
+*The Data category of the node palette.*
+
+Add these from **Data** in the node menu. Each links to its own page.
+
+- **[Math](node-math)** — combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.
+- **[Separate XY](node-separate-xy)** — split a point into its X and Y numbers (two number outputs).
+- **[Distance](node-distance)** — the straight-line distance between two points, as a number; measure a span instead of deriving it (a hexagon's second-vertex-over, say).
+- **[Length](node-length)** — the total length of the input curves: a segment, an arc, or a whole contour's perimeter (line + arc pieces summed).
+- **[Angle](node-angle)** — the interior angle at a vertex between two arms (Vertex→A, Vertex→B), in degrees 0-180; same units as Rotate's Angle.
+- **[Radius](node-radius)** — the radius of a circle or arc (exact), or a segment's length, pulled out as a number.
+- **[Collect](node-collect)** — gather inputs into one list; each item stays separate (grows a socket as you connect).
+- **[Item at Index](node-item-at-index)** — pull one item out of a list by its position (0-based; negative counts from the end).
+- **[List Length](node-list-length)** — how many items a list/collection holds (each region, curve, point, or ray is one item, the same split Item at Index uses); feed it into a Random Max or an Array count.
+- **[Dedupe](node-dedupe)** — remove functionally-identical duplicate shapes (same shape, same place, within a tolerance), keeping the first; e.g.
+- **[Cleanup](node-cleanup)** — remove needle/sliver artifacts: weld coincident vertices, remove spikes (the whiskers a near-tangent boolean clip leaves), and drop contours below a minimum area.
+- **[Select Outer Edges](node-select-outer-edges)** — the perimeter of the input: every edge with only one neighbour (interior/shared edges have two).
+- **[Mark as Seam](node-mark-as-seam)** — flag the given edges (e.g.

@@ -45,9 +45,18 @@
 **Node Library**
 - [Overview](node-library)
 - [Input](nodes-input)
+- [Primitives](nodes-primitives)
+- [Construct](nodes-construct)
+- [Transform](nodes-transform)
+- [Image & Fields](nodes-image-fields)
+- [Combine](nodes-combine)
+- [Data](nodes-data)
+- [Display](nodes-display)
 
 **Clusters**
 - [Working with clusters](clusters)
+- [Input](node-cluster-input)
+- [Output](node-cluster-output)
 
 **Bridging Modeling & Nodes**
 - [Realize](realize)

@@ -1,0 +1,24 @@
+# RotateMirrorVariant (node)
+
+*The dihedral twin: at each site a mirrored rotational rosette (kaleidoscope) whose every copy is an independent member of a Collection — each rotation slot gets the tile AND its reflection.*
+
+Wire a Random Per-Point field into Index for a fresh draw per copy. Repeat 1/2/3/5 gives the D2/D3/D4/D6 groups (pmm…cmm / p3m / p4m / p6m)
+
+**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ RotateMirrorVariant
+
+
+## Inputs
+
+- **Collection** (any)
+- **Points** (point)
+- **Base Point** (point)
+- **Angle\u00b0** (any)
+- **Repeat** (number)
+- **Add OG** (on/off)
+- **Axis A** (point)
+- **Axis B** (point)
+- **Index** (any)
+
+## Outputs
+
+- **Geometry** (any)

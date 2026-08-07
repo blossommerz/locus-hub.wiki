@@ -1,0 +1,21 @@
+# Primitives nodes
+
+*The Primitives category of the node palette.*
+
+Add these from **Primitives** in the node menu. Each links to its own page.
+
+- **[Point](node-point)** — a single point from an X and Y.
+- **[Segment](node-segment)** — a finite edge between two points.
+- **[Line](node-line)** — the infinite line through two points (a long line, not a finite segment).
+- **[Ray](node-ray)** — a half-line from each start point, through a second point, extended infinitely.
+- **[Circle: Center Radius](node-circle-center-radius)** — a circle at each centre; radius from a number, an arc/circle's radius, or a segment's length; or wire a value Field into Radius for per-circle image-driven halftones.
+- **[Circle: Center Point](node-circle-center-point)** — a circle at each centre through a second point on it (radius = the distance between them).
+- **[Circle: 3 Points](node-circle-3-points)** — the circle through three points (circumcircle); pairs point lists index-for-index.
+- **[Arc](node-arc)** — a circular arc from center + start + end points; pairs point lists index-for-index.
+- **[Ellipse](node-ellipse)** — a filled ellipse from center + a major-axis point + a minor-axis point; pairs point lists index-for-index.
+- **[Elliptical Arc](node-elliptical-arc)** — an arc of an ellipse (center + major + minor) from a start point to an end point; pairs point lists index-for-index.
+- **[Rectangle: XY-Aligned](node-rectangle-xy-aligned)** — an axis-aligned rectangle from two opposite corners; pairs point lists index-for-index.
+- **[Rectangle: Directed](node-rectangle-directed)** — a rectangle from two adjacent corners (one edge); width from a Through point (far edge passes through it) or a signed perpendicular Width; pairs point lists index-for-index; or wire a value Field into Width for image-driven bar heights (sampled at each base-edge midpoint).
+- **[Square](node-square)** — a square from two adjacent corners (one side); width = the side length; pairs point lists index-for-index.
+- **[Grid](node-grid)** — points + segments outputs.
+- **[Triangular Grid](node-triangular-grid)** — an equilateral triangular lattice; like Grid but with a single spacing (points + segments outputs).
