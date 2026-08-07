@@ -4,9 +4,7 @@
 
 Add these from **Display** in the node menu. Each links to its own page.
 
-|  |  |
-| :-: | :-- |
-| <img src="images/icons/node-style.png" width="39" alt=""> | **[Style](node-style)** — stamp Fill / Stroke / Stroke width onto geometry; it rides along through transforms and materializes with the shape in the model (Stroke width 0 = no stroke). |
-| <img src="images/icons/node-preview.png" width="39" alt=""> | **[Preview](node-preview)** — show a live ghost of the input in the Modeling window without realizing it (passes through). |
-| <img src="images/icons/node-realize.png" width="39" alt=""> | **[Realize](node-realize)** — make the graph's geometry real in the Modeling window (a live materialization); outputs the created object's name. |
-| <img src="images/icons/node-data-box.png" width="39" alt=""> | **[Data Box](node-data-box)** — show a text read-out of whatever data flows in. |
+<img src="images/icons/node-style.png" width="28" align="middle" alt="">&nbsp;&nbsp;**[Style](node-style)** — stamp Fill / Stroke / Stroke width onto geometry; it rides along through transforms and materializes with the shape in the model (Stroke width 0 = no stroke).  
+<img src="images/icons/node-preview.png" width="28" align="middle" alt="">&nbsp;&nbsp;**[Preview](node-preview)** — show a live ghost of the input in the Modeling window without realizing it (passes through).  
+<img src="images/icons/node-realize.png" width="28" align="middle" alt="">&nbsp;&nbsp;**[Realize](node-realize)** — make the graph's geometry real in the Modeling window (a live materialization); outputs the created object's name.  
+<img src="images/icons/node-data-box.png" width="28" align="middle" alt="">&nbsp;&nbsp;**[Data Box](node-data-box)** — show a text read-out of whatever data flows in.  
