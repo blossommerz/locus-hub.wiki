@@ -1,3 +1,5 @@
+<img src="images/icons/node-polar-warp.svg" width="52" align="right" alt="Polar Warp node icon">
+
 # Polar Warp (node)
 
 *Wrap a geometry's bounding-box domain onto an annulus (inner/outer radius); its X becomes angle (edges meet on +Y), its Y becomes radius.*

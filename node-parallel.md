@@ -1,3 +1,5 @@
+<img src="images/icons/node-parallel.svg" width="52" align="right" alt="Parallel node icon">
+
 # Parallel (node)
 
 *An infinite line through a point, parallel to a line's direction.*

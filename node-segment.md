@@ -1,3 +1,5 @@
+<img src="images/icons/node-segment.svg" width="52" align="right" alt="Segment node icon">
+
 # Segment (node)
 
 *A finite edge between two points.*

@@ -1,3 +1,5 @@
+<img src="images/icons/node-translate-xy.svg" width="52" align="right" alt="Translate XY node icon">
+
 # Translate XY (node)
 
 *Copy geometry stepped by a typed X/Y offset (n copies), each a distinct group; the numeric twin of Move.*

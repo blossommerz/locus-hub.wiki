@@ -1,3 +1,5 @@
+<img src="images/icons/node-angle-bisector.svg" width="52" align="right" alt="Angle Bisector node icon">
+
 # Angle Bisector (node)
 
 *Bisects an angle: vertex + two arms (points, or segments/rays/lines).*

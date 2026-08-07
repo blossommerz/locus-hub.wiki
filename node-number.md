@@ -1,3 +1,5 @@
+<img src="images/icons/node-number.svg" width="52" align="right" alt="Number node icon">
+
 # Number (node)
 
 *A fixed numeric constant — click its value to type a new one.*

@@ -1,3 +1,5 @@
+<img src="images/icons/node-elliptical-arc.svg" width="52" align="right" alt="Elliptical Arc node icon">
+
 # Elliptical Arc (node)
 
 *An arc of an ellipse (center + major + minor) from a start point to an end point; pairs point lists index-for-index.*

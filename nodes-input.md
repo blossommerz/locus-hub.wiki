@@ -1,13 +1,15 @@
+<img src="images/icons/nodes-input.svg" width="40" align="right" alt="">
+
 # Input nodes
 
-*Sources that feed values into the graph — numbers, switches, colours, and randomness.*
+*The Input category of the node palette.*
 
-Input nodes have no geometry inputs of their own; they're the **sources** at the upstream end of the graph. You wire their outputs into the parameters of everything downstream, and because the graph is live, changing a source updates the whole chain.
+Add these from **Input** in the node menu. Each links to its own page.
 
-- **[Slider](node-slider)** — a draggable number you can plug into many inputs at once.
-- **[Number](node-number)** — a fixed numeric constant; click to type a new value.
-- **[Toggle](node-toggle)** — a true/false source for boolean inputs.
-- **[Color](node-color)** — an RGBA colour, output as a vector; tint a Preview's Fill or Stroke.
-- **[Random](node-random)** — a seeded random value, as one number or a per-point field.
-
-See the full [node library](node-library) for the other categories.
+|  |  |
+| :-: | :-- |
+| <img src="images/icons/node-slider.svg" width="26" alt=""> | **[Slider](node-slider)** — a number source you can plug into many inputs. |
+| <img src="images/icons/node-number.svg" width="26" alt=""> | **[Number](node-number)** — a number constant; click its value to type a new one. |
+| <img src="images/icons/node-toggle.svg" width="26" alt=""> | **[Toggle](node-toggle)** — a true/false source; wire it into a boolean input like Add OG. |
+| <img src="images/icons/node-color.svg" width="26" alt=""> | **[Color](node-color)** — an RGBA colour source; outputs the colour as a vector. |
+| <img src="images/icons/node-random.svg" width="26" alt=""> | **[Random](node-random)** — a seeded random number, the random cousin of Slider. |

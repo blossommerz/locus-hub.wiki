@@ -1,3 +1,5 @@
+<img src="images/icons/node-placevariant.svg" width="52" align="right" alt="PlaceVariant node icon">
+
 # PlaceVariant (node)
 
 *Stamp one member of a Collection onto each site, chosen by Index (0-based, wraps).*

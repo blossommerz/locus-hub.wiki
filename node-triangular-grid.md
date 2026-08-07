@@ -1,3 +1,5 @@
+<img src="images/icons/node-triangular-grid.svg" width="52" align="right" alt="Triangular Grid node icon">
+
 # Triangular Grid (node)
 
 *An equilateral triangular lattice; like Grid but with a single spacing (points + segments outputs).*

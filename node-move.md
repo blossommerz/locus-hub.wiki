@@ -1,3 +1,5 @@
+<img src="images/icons/node-move.svg" width="52" align="right" alt="Move node icon">
+
 # Move (node)
 
 *Copy geometry stepped along a from→to vector (n copies); the geometry-vector twin of Translate XY.*

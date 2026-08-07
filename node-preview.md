@@ -1,3 +1,5 @@
+<img src="images/icons/node-preview.svg" width="52" align="right" alt="Preview node icon">
+
 # Preview (node)
 
 *Show a live ghost of the input in the Modeling window without realizing it (passes through).*

@@ -1,3 +1,5 @@
+<img src="images/icons/node-perpendicular.svg" width="52" align="right" alt="Perpendicular node icon">
+
 # Perpendicular (node)
 
 *An infinite line through a point, perpendicular to a line's direction.*

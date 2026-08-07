@@ -1,3 +1,5 @@
+<img src="images/icons/node-random.svg" width="52" align="right" alt="Random node icon">
+
 # Random (node)
 
 *A seeded random number — the random cousin of the Slider.*

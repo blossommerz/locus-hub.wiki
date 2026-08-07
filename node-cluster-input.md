@@ -1,3 +1,5 @@
+<img src="images/icons/node-cluster-input.svg" width="52" align="right" alt="Input node icon">
+
 # Input (node)
 
 *Declare a cluster input socket; add one while editing a cluster.*

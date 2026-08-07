@@ -1,3 +1,5 @@
+<img src="images/icons/node-union.svg" width="52" align="right" alt="Union node icon">
+
 # Union (node)
 
 *Merge two regions A and B into one.*

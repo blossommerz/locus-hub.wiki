@@ -1,3 +1,5 @@
+<img src="images/icons/node-slider.svg" width="52" align="right" alt="Slider node icon">
+
 # Slider (node)
 
 *A draggable number source you can plug into many inputs at once.*

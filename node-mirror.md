@@ -1,3 +1,5 @@
+<img src="images/icons/node-mirror.svg" width="52" align="right" alt="Mirror node icon">
+
 # Mirror (node)
 
 *Reflect geometry across an axis line through Axis Start → Axis End; Add OG keeps the original alongside the mirror.*

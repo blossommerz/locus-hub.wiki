@@ -1,3 +1,5 @@
+<img src="images/icons/node-angle.svg" width="52" align="right" alt="Angle node icon">
+
 # Angle (node)
 
 *The interior angle at a vertex between two arms (Vertex→A, Vertex→B), in degrees 0-180; same units as Rotate's Angle.*

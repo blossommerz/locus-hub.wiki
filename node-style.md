@@ -1,3 +1,5 @@
+<img src="images/icons/node-style.svg" width="52" align="right" alt="Style node icon">
+
 # Style (node)
 
 *Stamp Fill / Stroke / Stroke width onto geometry; it rides along through transforms and materializes with the shape in the model (Stroke width 0 = no stroke).*

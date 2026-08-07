@@ -1,3 +1,5 @@
+<img src="images/icons/node-line.svg" width="52" align="right" alt="Line node icon">
+
 # Line (node)
 
 *The infinite line through two points (a long line, not a finite segment).*

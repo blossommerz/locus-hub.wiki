@@ -1,3 +1,5 @@
+<img src="images/icons/node-color.svg" width="52" align="right" alt="Color node icon">
+
 # Color (node)
 
 *An RGBA colour source that outputs the colour as a vector.*

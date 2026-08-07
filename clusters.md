@@ -1,3 +1,5 @@
+<img src="images/icons/clusters.svg" width="40" align="right" alt="Clusters icon">
+
 # Clusters
 
 *Collapse a recipe into one reusable node you can edit, save, and stamp.*
@@ -41,3 +43,12 @@ Three things sound similar but do different jobs:
 - A **cluster** is functional: it packages real nodes into one reusable node with its own sockets, editable inside and saveable to the library.
 - A **Group** is cosmetic: a coloured backdrop that tidies the canvas without collapsing anything. See [Keeping the graph tidy](organizing).
 - A **Macro** is a construction-side recorded sequence, not a node bundle. See [Macros](macros).
+
+## The cluster Input and Output nodes
+
+Inside a cluster, these two nodes declare its sockets — they're only available while you're editing a cluster.
+
+|  |  |
+| :-: | :-- |
+| <img src="images/icons/node-cluster-input.svg" width="26" alt=""> | **[Input](node-cluster-input)** — declare a cluster input socket. |
+| <img src="images/icons/node-cluster-output.svg" width="26" alt=""> | **[Output](node-cluster-output)** — declare a cluster output socket. |
