@@ -1,4 +1,4 @@
-# <img src="images/icons/nodes-data.svg" width="60" align="middle" alt=""> Data nodes
+<h1><img src="images/icons/nodes-data.svg" width="60" alt=""> Data nodes</h1>
 
 *The Data category of the node palette.*
 

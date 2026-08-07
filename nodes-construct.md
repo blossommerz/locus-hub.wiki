@@ -1,4 +1,4 @@
-# <img src="images/icons/nodes-construct.svg" width="60" align="middle" alt=""> Construct nodes
+<h1><img src="images/icons/nodes-construct.svg" width="60" alt=""> Construct nodes</h1>
 
 *The Construct category of the node palette.*
 

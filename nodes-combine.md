@@ -1,4 +1,4 @@
-# <img src="images/icons/nodes-combine.svg" width="60" align="middle" alt=""> Combine nodes
+<h1><img src="images/icons/nodes-combine.svg" width="60" alt=""> Combine nodes</h1>
 
 *The Combine category of the node palette.*
 

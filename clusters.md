@@ -1,4 +1,4 @@
-# <img src="images/icons/clusters.svg" width="60" align="middle" alt="Clusters icon"> Clusters
+<h1><img src="images/icons/clusters.svg" width="60" alt="Clusters icon"> Clusters</h1>
 
 *Collapse a recipe into one reusable node you can edit, save, and stamp.*
 
