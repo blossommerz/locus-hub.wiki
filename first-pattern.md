@@ -1,54 +1,31 @@
 # Your first pattern
 
-*A short end-to-end walkthrough — draw a motif, drive it from the node graph, and array it.*
+*A short hands-on walkthrough — build a small construction and watch it stay live.*
 
-This walkthrough touches both windows and the bridge between them. It assumes a
-fresh, blank document. Don't worry about precision yet — the goal is to feel how the
-pieces connect.
+This walkthrough builds a tiny construction by hand and shows the two ideas that make Locus tick: geometry stays **associative** — it updates the moment its inputs move — and a point can be **pinned to a curve** so it slides along it. It assumes a fresh, blank document, and precision doesn't matter yet.
 
-> [!CAUTION]
-> **Confirm against the current build**
-> The exact tool names, menu locations, and node names below are drawn from the
-> feature notes and should be checked against the running app while writing the final
-> copy. The *shape* of the workflow is correct; some labels may have moved.
+## Draw two points and a circle
 
-## 1. Draw a motif in the Modeling window
+1. Choose **Draw ▸ Points** and click twice on the canvas to drop two points. Then press **Esc**.
 
-1. Pick the **Circle** tool (center + point) and draw a small circle near the origin.
-2. Pick the **Segment** tool and draw a couple of lines across it.
+> [!IMPORTANT]
+> **Press Escape between commands.** Escape does two things: it finishes the tool you're in, *and* it clears your current selection. That second part matters — most Locus commands will pick up whatever geometry you already have selected and use it as their input if they can, so a leftover selection can quietly feed into your next command and change what it does. Pressing **Esc** first gives each command a clean slate. Build the habit now: **command → Escape → next command.**
 
-You now have a small hand-built motif. Drag any defining point — notice everything
-built from it follows. That's the construction staying live.
+2. Choose **Draw ▸ Circle: Center Point**. Click the first point to set the center, then the second point to set the radius — a circle appears, passing through that second point. Then press **Esc**.
 
-## 2. Send it to the node graph
+## Watch it stay connected
 
-1. Select your motif's objects in the **Layers panel**.
-2. Run **Reference in Nodes** (Edit menu or command palette). A **Reference** node
-   appears in the Nodes window, pointing at your selection — a live handle on that
-   geometry inside the graph.
+Grab either point and move it. The circle follows — drag the center and the whole circle slides; drag the outer point and the circle grows or shrinks. That's **associativity**: the circle remembers it's defined by those two points, so it updates whenever they do.
 
-## 3. Repeat it parametrically
+## Pin a point to the circle
 
-1. In the Nodes window, add a **Grid** node (a field of points) and an **Array** (or
-   **Place**) node.
-2. Wire your **Reference** into the array, and the **Grid** into its point input, so
-   a copy of the motif lands on every grid point.
-3. Add a **Realize** node at the end and wire the array into it. **Realize** makes the
-   graph's result into real geometry back in the Modeling window.
+1. Press **Esc** to clear any selection, then choose **Draw ▸ Segment**.
+2. Click the point that sits **on** the circle, then click **anywhere along the circle itself** for the segment's far end. Because that second click lands on the circle, Locus binds the new point to it — a **glider** — and draws a segment between the two points. Then press **Esc**.
 
-## 4. Adjust and watch it flow
+## Watch the glider stay locked
 
-Add a **Slider** and wire it into the grid's spacing (or the motif's size). Drag the
-slider — the whole field updates live. This is the core loop of Locus: **draw once,
-parameterize in the graph, and let changes ripple through.**
+Grab the new point and move it. Instead of moving freely, it **slides along the circle** — it's locked to that curve, not to a fixed spot in space.
 
-## 5. Export
+Now drag the original outer point again to resize the circle. The glider stays on the circle as it changes size — it's attached to the curve, so it travels wherever the curve goes.
 
-When you're happy, **File ▸ Export SVG** writes exact vector paths — the file you'd
-use for cutting, plotting, or any vector tool. See **[Exporting SVG](export-svg)**.
-
-## Where to go from here
-
-- Learn the drawing tools: **[The Modeling Window](canvas)**.
-- Learn the graph: **[The Nodes Window](overview)**.
-- Understand the bridge: **[Bridging Modeling & Nodes](realize)**.
+That's the whole idea in one small sketch: every object remembers what defines it, and a point can ride a curve wherever that curve leads.
