@@ -1,4 +1,4 @@
-<h1><img src="images/icons/nodes-combine.svg" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine nodes</h1>
+<h1><img src="images/icons/nodes-combine.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine nodes</h1>
 
 *The Combine category of the node palette.*
 
@@ -6,7 +6,7 @@ Add these from **Combine** in the node menu. Each links to its own page.
 
 |  |  |
 | :-: | :-- |
-| <img src="images/icons/node-union.svg" width="39" alt=""> | **[Union](node-union)** — merge two regions A and B into one. |
-| <img src="images/icons/node-intersect.svg" width="39" alt=""> | **[Intersect](node-intersect)** — keep only the area common to regions A and B. |
-| <img src="images/icons/node-difference.svg" width="39" alt=""> | **[Difference](node-difference)** — region A minus region B. |
-| <img src="images/icons/node-intersection-points.svg" width="39" alt=""> | **[Intersection Points](node-intersection-points)** — a point wherever the boundaries of the two inputs cross (lines, circles, arcs, regions). |
+| <img src="images/icons/node-union.png" width="39" alt=""> | **[Union](node-union)** — merge two regions A and B into one. |
+| <img src="images/icons/node-intersect.png" width="39" alt=""> | **[Intersect](node-intersect)** — keep only the area common to regions A and B. |
+| <img src="images/icons/node-difference.png" width="39" alt=""> | **[Difference](node-difference)** — region A minus region B. |
+| <img src="images/icons/node-intersection-points.png" width="39" alt=""> | **[Intersection Points](node-intersection-points)** — a point wherever the boundaries of the two inputs cross (lines, circles, arcs, regions). |

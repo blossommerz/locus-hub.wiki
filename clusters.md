@@ -1,4 +1,4 @@
-<h1><img src="images/icons/clusters.svg" width="60" alt="Clusters icon">&nbsp;&nbsp;&nbsp;Clusters</h1>
+<h1><img src="images/icons/clusters.png" width="60" alt="Clusters icon">&nbsp;&nbsp;&nbsp;Clusters</h1>
 
 *Collapse a recipe into one reusable node you can edit, save, and stamp.*
 
@@ -48,5 +48,5 @@ Inside a cluster, these two nodes declare its sockets — they're only available
 
 |  |  |
 | :-: | :-- |
-| <img src="images/icons/node-cluster-input.svg" width="39" alt=""> | **[Input](node-cluster-input)** — declare a cluster input socket. |
-| <img src="images/icons/node-cluster-output.svg" width="39" alt=""> | **[Output](node-cluster-output)** — declare a cluster output socket. |
+| <img src="images/icons/node-cluster-input.png" width="39" alt=""> | **[Input](node-cluster-input)** — declare a cluster input socket. |
+| <img src="images/icons/node-cluster-output.png" width="39" alt=""> | **[Output](node-cluster-output)** — declare a cluster output socket. |

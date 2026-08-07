@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-dedupe.svg" width="60" alt="Dedupe node icon">&nbsp;&nbsp;&nbsp;Dedupe (node)</h1>
+<h1><img src="images/icons/node-dedupe.png" width="60" alt="Dedupe node icon">&nbsp;&nbsp;&nbsp;Dedupe (node)</h1>
 
 *Remove functionally-identical duplicate shapes (same shape, same place, within a tolerance), keeping the first; e.g.*
 

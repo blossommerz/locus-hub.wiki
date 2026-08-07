@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-mirror.svg" width="60" alt="Mirror node icon">&nbsp;&nbsp;&nbsp;Mirror (node)</h1>
+<h1><img src="images/icons/node-mirror.png" width="60" alt="Mirror node icon">&nbsp;&nbsp;&nbsp;Mirror (node)</h1>
 
 *Reflect geometry across an axis line through Axis Start → Axis End; Add OG keeps the original alongside the mirror.*
 

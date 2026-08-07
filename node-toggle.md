@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-toggle.svg" width="60" alt="Toggle node icon">&nbsp;&nbsp;&nbsp;Toggle (node)</h1>
+<h1><img src="images/icons/node-toggle.png" width="60" alt="Toggle node icon">&nbsp;&nbsp;&nbsp;Toggle (node)</h1>
 
 *A true/false source for the graph's boolean inputs.*
 

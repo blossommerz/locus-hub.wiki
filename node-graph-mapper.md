@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-graph-mapper.svg" width="60" alt="Graph Mapper node icon">&nbsp;&nbsp;&nbsp;Graph Mapper (node)</h1>
+<h1><img src="images/icons/node-graph-mapper.png" width="60" alt="Graph Mapper node icon">&nbsp;&nbsp;&nbsp;Graph Mapper (node)</h1>
 
 *Remap a value (or a field) through an editable Photoshop-Curves-style curve; drag points on the node, scale into Out Min/Max.*
 

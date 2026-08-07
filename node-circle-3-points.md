@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-circle-3-points.svg" width="60" alt="Circle: 3 Points node icon">&nbsp;&nbsp;&nbsp;Circle: 3 Points (node)</h1>
+<h1><img src="images/icons/node-circle-3-points.png" width="60" alt="Circle: 3 Points node icon">&nbsp;&nbsp;&nbsp;Circle: 3 Points (node)</h1>
 
 *The circle through three points (circumcircle); pairs point lists index-for-index.*
 

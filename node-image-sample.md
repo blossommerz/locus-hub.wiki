@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-image-sample.svg" width="60" alt="Image Sample node icon">&nbsp;&nbsp;&nbsp;Image Sample (node)</h1>
+<h1><img src="images/icons/node-image-sample.png" width="60" alt="Image Sample node icon">&nbsp;&nbsp;&nbsp;Image Sample (node)</h1>
 
 *Turn an image into a FIELD of values (brightness/R/G/B/alpha) to drive other nodes; click the pills to set channel and wrap (tile/mirror/stretch).*
 

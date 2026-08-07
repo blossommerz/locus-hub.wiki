@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-triangular-grid.svg" width="60" alt="Triangular Grid node icon">&nbsp;&nbsp;&nbsp;Triangular Grid (node)</h1>
+<h1><img src="images/icons/node-triangular-grid.png" width="60" alt="Triangular Grid node icon">&nbsp;&nbsp;&nbsp;Triangular Grid (node)</h1>
 
 *An equilateral triangular lattice; like Grid but with a single spacing (points + segments outputs).*
 

@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-item-at-index.svg" width="60" alt="Item at Index node icon">&nbsp;&nbsp;&nbsp;Item at Index (node)</h1>
+<h1><img src="images/icons/node-item-at-index.png" width="60" alt="Item at Index node icon">&nbsp;&nbsp;&nbsp;Item at Index (node)</h1>
 
 *Pull one item out of a list by its position (0-based; negative counts from the end).*
 

@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-union.svg" width="60" alt="Union node icon">&nbsp;&nbsp;&nbsp;Union (node)</h1>
+<h1><img src="images/icons/node-union.png" width="60" alt="Union node icon">&nbsp;&nbsp;&nbsp;Union (node)</h1>
 
 *Merge two regions A and B into one.*
 

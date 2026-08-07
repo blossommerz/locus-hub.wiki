@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-intersection-points.svg" width="60" alt="Intersection Points node icon">&nbsp;&nbsp;&nbsp;Intersection Points (node)</h1>
+<h1><img src="images/icons/node-intersection-points.png" width="60" alt="Intersection Points node icon">&nbsp;&nbsp;&nbsp;Intersection Points (node)</h1>
 
 *A point wherever the boundaries of the two inputs cross (lines, circles, arcs, regions).*
 

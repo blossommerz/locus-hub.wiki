@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-mark-as-seam.svg" width="60" alt="Mark as Seam node icon">&nbsp;&nbsp;&nbsp;Mark as Seam (node)</h1>
+<h1><img src="images/icons/node-mark-as-seam.png" width="60" alt="Mark as Seam node icon">&nbsp;&nbsp;&nbsp;Mark as Seam (node)</h1>
 
 *Flag the given edges (e.g.*
 

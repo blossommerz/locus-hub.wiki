@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-angle-bisector.svg" width="60" alt="Angle Bisector node icon">&nbsp;&nbsp;&nbsp;Angle Bisector (node)</h1>
+<h1><img src="images/icons/node-angle-bisector.png" width="60" alt="Angle Bisector node icon">&nbsp;&nbsp;&nbsp;Angle Bisector (node)</h1>
 
 *Bisects an angle: vertex + two arms (points, or segments/rays/lines).*
 

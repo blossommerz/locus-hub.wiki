@@ -1,4 +1,4 @@
-<h1><img src="images/icons/node-ellipse.svg" width="60" alt="Ellipse node icon">&nbsp;&nbsp;&nbsp;Ellipse (node)</h1>
+<h1><img src="images/icons/node-ellipse.png" width="60" alt="Ellipse node icon">&nbsp;&nbsp;&nbsp;Ellipse (node)</h1>
 
 *A filled ellipse from center + a major-axis point + a minor-axis point; pairs point lists index-for-index.*
 
