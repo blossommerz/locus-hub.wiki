@@ -1,6 +1,4 @@
-<img src="images/icons/node-move.svg" width="52" align="right" alt="Move node icon">
-
-# Move (node)
+<h1><img src="images/icons/node-move.svg" width="60" alt="Move node icon">&nbsp;&nbsp;&nbsp;Move (node)</h1>
 
 *Copy geometry stepped along a from→to vector (n copies); the geometry-vector twin of Translate XY.*
 

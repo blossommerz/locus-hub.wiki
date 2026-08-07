@@ -1,6 +1,4 @@
-<img src="images/icons/node-intersect.svg" width="52" align="right" alt="Intersect node icon">
-
-# Intersect (node)
+<h1><img src="images/icons/node-intersect.svg" width="60" alt="Intersect node icon">&nbsp;&nbsp;&nbsp;Intersect (node)</h1>
 
 *Keep only the area common to regions A and B.*
 

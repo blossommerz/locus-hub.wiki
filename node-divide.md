@@ -1,6 +1,4 @@
-<img src="images/icons/node-divide.svg" width="52" align="right" alt="Divide node icon">
-
-# Divide (node)
+<h1><img src="images/icons/node-divide.svg" width="60" alt="Divide node icon">&nbsp;&nbsp;&nbsp;Divide (node)</h1>
 
 *The n−1 points that split each A→B span into n equal pieces (Parts is editable; pairs lists index-for-index).*
 

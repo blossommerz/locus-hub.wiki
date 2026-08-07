@@ -1,6 +1,4 @@
-<img src="images/icons/node-cluster-output.svg" width="52" align="right" alt="Output node icon">
-
-# Output (node)
+<h1><img src="images/icons/node-cluster-output.svg" width="60" alt="Output node icon">&nbsp;&nbsp;&nbsp;Output (node)</h1>
 
 *Declare a cluster output socket; add one while editing a cluster.*
 

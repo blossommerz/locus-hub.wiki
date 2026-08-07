@@ -1,6 +1,4 @@
-<img src="images/icons/node-point.svg" width="52" align="right" alt="Point node icon">
-
-# Point (node)
+<h1><img src="images/icons/node-point.svg" width="60" alt="Point node icon">&nbsp;&nbsp;&nbsp;Point (node)</h1>
 
 *A single point from an X and Y.*
 

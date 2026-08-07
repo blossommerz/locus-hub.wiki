@@ -1,6 +1,4 @@
-<img src="images/icons/node-data-box.svg" width="52" align="right" alt="Data Box node icon">
-
-# Data Box (node)
+<h1><img src="images/icons/node-data-box.svg" width="60" alt="Data Box node icon">&nbsp;&nbsp;&nbsp;Data Box (node)</h1>
 
 *Show a text read-out of whatever data flows in.*
 

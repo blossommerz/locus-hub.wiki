@@ -1,6 +1,4 @@
-<img src="images/icons/node-place.svg" width="52" align="right" alt="Place node icon">
-
-# Place (node)
+<h1><img src="images/icons/node-place.svg" width="60" alt="Place node icon">&nbsp;&nbsp;&nbsp;Place (node)</h1>
 
 *Stamp a copy of a geometry onto every point in a list; its Base Point lands on each point (centroid if unwired).*
 

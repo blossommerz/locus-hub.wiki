@@ -1,6 +1,4 @@
-<img src="images/icons/node-number.svg" width="52" align="right" alt="Number node icon">
-
-# Number (node)
+<h1><img src="images/icons/node-number.svg" width="60" alt="Number node icon">&nbsp;&nbsp;&nbsp;Number (node)</h1>
 
 *A fixed numeric constant — click its value to type a new one.*
 

@@ -1,6 +1,4 @@
-<img src="images/icons/node-parallel.svg" width="52" align="right" alt="Parallel node icon">
-
-# Parallel (node)
+<h1><img src="images/icons/node-parallel.svg" width="60" alt="Parallel node icon">&nbsp;&nbsp;&nbsp;Parallel (node)</h1>
 
 *An infinite line through a point, parallel to a line's direction.*
 

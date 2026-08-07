@@ -1,6 +1,4 @@
-<img src="images/icons/node-cleanup.svg" width="52" align="right" alt="Cleanup node icon">
-
-# Cleanup (node)
+<h1><img src="images/icons/node-cleanup.svg" width="60" alt="Cleanup node icon">&nbsp;&nbsp;&nbsp;Cleanup (node)</h1>
 
 *Remove needle/sliver artifacts: weld coincident vertices, remove spikes (the whiskers a near-tangent boolean clip leaves), and drop contours below a minimum area.*
 

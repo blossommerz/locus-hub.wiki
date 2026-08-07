@@ -1,6 +1,4 @@
-<img src="images/icons/node-array.svg" width="52" align="right" alt="Array node icon">
-
-# Array (node)
+<h1><img src="images/icons/node-array.svg" width="60" alt="Array node icon">&nbsp;&nbsp;&nbsp;Array (node)</h1>
 
 *Copy geometry into a countX × countY grid at Spacing X / Y.*
 

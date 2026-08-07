@@ -1,6 +1,4 @@
-<img src="images/icons/node-arc.svg" width="52" align="right" alt="Arc node icon">
-
-# Arc (node)
+<h1><img src="images/icons/node-arc.svg" width="60" alt="Arc node icon">&nbsp;&nbsp;&nbsp;Arc (node)</h1>
 
 *A circular arc from center + start + end points; pairs point lists index-for-index.*
 

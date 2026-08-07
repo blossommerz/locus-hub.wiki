@@ -1,6 +1,4 @@
-<img src="images/icons/node-placevariant.svg" width="52" align="right" alt="PlaceVariant node icon">
-
-# PlaceVariant (node)
+<h1><img src="images/icons/node-placevariant.svg" width="60" alt="PlaceVariant node icon">&nbsp;&nbsp;&nbsp;PlaceVariant (node)</h1>
 
 *Stamp one member of a Collection onto each site, chosen by Index (0-based, wraps).*
 

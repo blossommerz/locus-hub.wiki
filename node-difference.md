@@ -1,6 +1,4 @@
-<img src="images/icons/node-difference.svg" width="52" align="right" alt="Difference node icon">
-
-# Difference (node)
+<h1><img src="images/icons/node-difference.svg" width="60" alt="Difference node icon">&nbsp;&nbsp;&nbsp;Difference (node)</h1>
 
 *Region A minus region B.*
 

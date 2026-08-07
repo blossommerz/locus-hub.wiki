@@ -1,6 +1,4 @@
-<img src="images/icons/node-perpendicular.svg" width="52" align="right" alt="Perpendicular node icon">
-
-# Perpendicular (node)
+<h1><img src="images/icons/node-perpendicular.svg" width="60" alt="Perpendicular node icon">&nbsp;&nbsp;&nbsp;Perpendicular (node)</h1>
 
 *An infinite line through a point, perpendicular to a line's direction.*
 

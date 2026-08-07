@@ -1,6 +1,4 @@
-<img src="images/icons/node-line.svg" width="52" align="right" alt="Line node icon">
-
-# Line (node)
+<h1><img src="images/icons/node-line.svg" width="60" alt="Line node icon">&nbsp;&nbsp;&nbsp;Line (node)</h1>
 
 *The infinite line through two points (a long line, not a finite segment).*
 

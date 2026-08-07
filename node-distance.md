@@ -1,6 +1,4 @@
-<img src="images/icons/node-distance.svg" width="52" align="right" alt="Distance node icon">
-
-# Distance (node)
+<h1><img src="images/icons/node-distance.svg" width="60" alt="Distance node icon">&nbsp;&nbsp;&nbsp;Distance (node)</h1>
 
 *The straight-line distance between two points, as a number; measure a span instead of deriving it (a hexagon's second-vertex-over, say).*
 

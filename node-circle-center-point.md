@@ -1,6 +1,4 @@
-<img src="images/icons/node-circle-center-point.svg" width="52" align="right" alt="Circle: Center Point node icon">
-
-# Circle: Center Point (node)
+<h1><img src="images/icons/node-circle-center-point.svg" width="60" alt="Circle: Center Point node icon">&nbsp;&nbsp;&nbsp;Circle: Center Point (node)</h1>
 
 *A circle at each centre through a second point on it (radius = the distance between them).*
 

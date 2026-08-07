@@ -1,6 +1,4 @@
-<img src="images/icons/node-collect.svg" width="52" align="right" alt="Collect node icon">
-
-# Collect (node)
+<h1><img src="images/icons/node-collect.svg" width="60" alt="Collect node icon">&nbsp;&nbsp;&nbsp;Collect (node)</h1>
 
 *Gather inputs into one list; each item stays separate (grows a socket as you connect).*
 

@@ -1,6 +1,4 @@
-<img src="images/icons/node-mark-as-seam.svg" width="52" align="right" alt="Mark as Seam node icon">
-
-# Mark as Seam (node)
+<h1><img src="images/icons/node-mark-as-seam.svg" width="60" alt="Mark as Seam node icon">&nbsp;&nbsp;&nbsp;Mark as Seam (node)</h1>
 
 *Flag the given edges (e.g.*
 

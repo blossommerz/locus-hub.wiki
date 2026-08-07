@@ -1,6 +1,4 @@
-<img src="images/icons/node-preview.svg" width="52" align="right" alt="Preview node icon">
-
-# Preview (node)
+<h1><img src="images/icons/node-preview.svg" width="60" alt="Preview node icon">&nbsp;&nbsp;&nbsp;Preview (node)</h1>
 
 *Show a live ghost of the input in the Modeling window without realizing it (passes through).*
 

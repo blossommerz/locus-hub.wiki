@@ -1,6 +1,4 @@
-<img src="images/icons/node-grid.svg" width="52" align="right" alt="Grid node icon">
-
-# Grid (node)
+<h1><img src="images/icons/node-grid.svg" width="60" alt="Grid node icon">&nbsp;&nbsp;&nbsp;Grid (node)</h1>
 
 *Points + segments outputs.*
 
