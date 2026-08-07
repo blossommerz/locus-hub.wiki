@@ -14,8 +14,8 @@ always see where you are and jump anywhere.
 
 ## New here? Start with these
 
-- [Welcome to Locus Studio](welcome) — what it is and how the two windows fit together
 - [Installing & launching](install)
+- [Welcome to Locus Studio](welcome) — what it is and how the two windows fit together
 - [Your first pattern](first-pattern) — a short end-to-end walkthrough
 - [Core concepts](core-concepts) — the ideas the rest of the docs assume
 

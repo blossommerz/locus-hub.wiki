@@ -4,7 +4,7 @@
 
 Locus draws a single **accent colour** through the whole interface: the fill on node headers, the ports and wires in the graph, the default point marker and region outlines in the model, the ruler cursor, and the focus rings and primary buttons in the chrome. The **Themes** dialog lets you change that accent — either by switching to a ready-made palette or by hand-editing individual pieces.
 
-The default theme is **Blueprint**, a cyanotype blue. If you preferred the original teal the app used to ship with, it's still here as the **Harbor** preset.
+The default theme is **Blueprint**, a cyanotype blue. The palette Locus used before is preserved as **Harbor**.
 
 > [!NOTE]
 > **Themes are cosmetic.** Changing a theme only affects colours on screen — it never changes your geometry, your file, or anything that exports. The bright **gold selection highlight** is deliberately *not* part of the theme: selected objects stay gold under every palette so selection always reads clearly.
@@ -22,21 +22,21 @@ At the top of the dialog is a **Preset** dropdown. Choosing one recolours **ever
 
 | Preset | Colours |
 | --- | --- |
-| **Blueprint**<br><sub>the default</sub> | <img src="images/theme-blueprint.png" width="380" alt="Blueprint theme swatches"> |
-| **Harbor**<br><sub>the original teal</sub> | <img src="images/theme-harbor.png" width="380" alt="Harbor theme swatches"> |
-| **Graphite** | <img src="images/theme-graphite.png" width="380" alt="Graphite theme swatches"> |
-| **Sage** | <img src="images/theme-sage.png" width="380" alt="Sage theme swatches"> |
-| **Lavender** | <img src="images/theme-lavender.png" width="380" alt="Lavender theme swatches"> |
-| **Terracotta** | <img src="images/theme-terracotta.png" width="380" alt="Terracotta theme swatches"> |
-| **Sandstone** | <img src="images/theme-sandstone.png" width="380" alt="Sandstone theme swatches"> |
-| **Merlot** | <img src="images/theme-merlot.png" width="380" alt="Merlot theme swatches"> |
-| **Royal** | <img src="images/theme-royal.png" width="380" alt="Royal theme swatches"> |
-| **Magenta** | <img src="images/theme-magenta.png" width="380" alt="Magenta theme swatches"> |
-| **Synthwave** | <img src="images/theme-synthwave.png" width="380" alt="Synthwave theme swatches"> |
-| **Toxic** | <img src="images/theme-toxic.png" width="380" alt="Toxic theme swatches"> |
-| **Fire&Ice** | <img src="images/theme-fireice.png" width="380" alt="Fire&Ice theme swatches"> |
-| **Ultraviolet** | <img src="images/theme-ultraviolet.png" width="380" alt="Ultraviolet theme swatches"> |
-| **Circuit** | <img src="images/theme-circuit.png" width="380" alt="Circuit theme swatches"> |
+| **Blueprint** | <img src="images/themes/blueprint.png" width="380" alt="Blueprint theme swatches"> |
+| **Harbor** | <img src="images/themes/harbor.png" width="380" alt="Harbor theme swatches"> |
+| **Graphite** | <img src="images/themes/graphite.png" width="380" alt="Graphite theme swatches"> |
+| **Sage** | <img src="images/themes/sage.png" width="380" alt="Sage theme swatches"> |
+| **Lavender** | <img src="images/themes/lavender.png" width="380" alt="Lavender theme swatches"> |
+| **Terracotta** | <img src="images/themes/terracotta.png" width="380" alt="Terracotta theme swatches"> |
+| **Sandstone** | <img src="images/themes/sandstone.png" width="380" alt="Sandstone theme swatches"> |
+| **Merlot** | <img src="images/themes/merlot.png" width="380" alt="Merlot theme swatches"> |
+| **Royal** | <img src="images/themes/royal.png" width="380" alt="Royal theme swatches"> |
+| **Magenta** | <img src="images/themes/magenta.png" width="380" alt="Magenta theme swatches"> |
+| **Synthwave** | <img src="images/themes/synthwave.png" width="380" alt="Synthwave theme swatches"> |
+| **Toxic** | <img src="images/themes/toxic.png" width="380" alt="Toxic theme swatches"> |
+| **Fire&Ice** | <img src="images/themes/fireice.png" width="380" alt="Fire&Ice theme swatches"> |
+| **Ultraviolet** | <img src="images/themes/ultraviolet.png" width="380" alt="Ultraviolet theme swatches"> |
+| **Circuit** | <img src="images/themes/circuit.png" width="380" alt="Circuit theme swatches"> |
 
 ## Editing individual colours
 

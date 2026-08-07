@@ -3,8 +3,8 @@
 **[🏠 Home](Home)**
 
 **Getting Started**
-- [Welcome](welcome)
 - [Installing & launching](install)
+- [Welcome](welcome)
 - [Interface tour](interface-tour)
 - [Your first pattern](first-pattern)
 - [Core concepts](core-concepts)
