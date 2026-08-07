@@ -76,6 +76,7 @@
 
 **Preferences & Language**
 - [Preferences](preferences)
+- [Themes](themes)
 - [Language & i18n](internationalization)
 
 **Reference**

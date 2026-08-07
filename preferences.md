@@ -4,6 +4,9 @@
 
 Locus keeps a small set of preferences that shape how the app looks and behaves as you work. You reach them from **Settings…** in the app menu, or with **⌘,**.
 
+> [!TIP]
+> Settings is for *behaviour* — units, nudge step, the command palette. To change the app's **colours**, use the separate **Themes…** dialog (just under Settings… in the app menu). See [Themes](themes).
+
 > [!CAUTION]
 > **Confirm against the build**
 > The preferences system is still being built out. Expect the list of settings to grow, and confirm the exact options against the version you're running.
