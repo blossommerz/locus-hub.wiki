@@ -116,3 +116,26 @@ Now the angle isn't a fixed number — it's *computed* from the same slider that
 For extra fun, go back to the Modeling window and move any of your original points. The whole fan of lines tracks the change — the construction, the arithmetic, and the slider are all one connected system.
 
 **Congratulations — you just wrote a program.** You described a relationship — *the copies should always fill the circle, whatever the count* — wired it up once, and now it holds no matter what you change. That's what building in the node graph is: not drawing a result, but describing how the result should behave.
+
+## Part 5: Completing the circuit
+
+Your fan of lines looks finished — but try to click one of the rotated copies in the Modeling window. You can't. They slide right past your cursor. Those copies are **ghosts**: a live preview of what the Rotate node is producing, not real geometry you can grab, measure, or build on. To bring them into the model for good, you **Realize** them.
+
+<img src="images/first-pattern-realize.png" width="100%" alt="The Rotate node's output wired into a Realize node, with a new group of eight solid segments appearing in the model view">
+
+1. In the Nodes window, **delete the Preview node** — you're about to replace it with something that makes real geometry.
+2. Choose **Display ▸ Realize** to drop a **Realize** node.
+3. Drag the Rotate node's output into the Realize node, and watch the Modeling window: a **new group of geometry** appears — solid this time, not ghostly.
+
+Now go back to the Modeling window and click one of those lines. It selects, and the **highlight trail** lights up to show you where it came from: the group highlights, and back in the Nodes window the Realize node that made it highlights too. Select the **Realize node** and *all* of the realized geometry highlights at once — node and geometry are two ends of the same thing.
+
+### Building on realized geometry
+
+Because the realized lines are real objects, you can construct on them — draw a circle centered on one, pin a point to another — and those new objects stay pinned, tracking the realized geometry as your construction changes upstream.
+
+<img src="images/first-pattern-realize-build.png" width="100%" alt="A new circle built on top of the realized geometry, staying pinned to it">
+
+> [!CAUTION]
+> Don't lean on this just yet. The realized geometry is **remade every time the count changes** — so anything you've built on top of it can be rebuilt out from under you, giving unexpected results when you drag the slider. Think of this as a preview of what's possible once you have more experience, not a foundation to build a finished pattern on today.
+
+You've now gone the whole way around the circuit: a construction in the Modeling window, sent into the graph, rotated, driven by a slider, shaped by a little arithmetic, and brought back into the model as real geometry. That's Locus Studio end to end.
