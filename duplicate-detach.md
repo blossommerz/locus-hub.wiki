@@ -34,7 +34,7 @@ neighbor along. Detaching one tile never disturbs a twin next to it.
 ## Object ownership, in plain terms
 
 Objects in Locus can **own** other objects. An owned object nests under its owner
-in the objects panel, travels with it, and is removed when its owner is removed.
+in the Layers panel, travels with it, and is removed when its owner is removed.
 For example, a region owns its own boundary edges — they belong to it, live under
 it, and disappear with it.
 

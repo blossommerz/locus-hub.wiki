@@ -1,6 +1,6 @@
 # A tour of the interface
 
-*The Modeling window, the Nodes window, the Objects panel, the menu bar, and the command palette.*
+*The Modeling window, the Nodes window, the Layers panel, the menu bar, and the command palette.*
 
 When Locus opens you get a **blank document** — no demo scene — split between the
 two workspaces. Here's what's on screen.
@@ -19,7 +19,7 @@ one side and **output sockets** on the other; you drag a **wire** from an output
 an input to send data along it. The graph evaluates live — change a value upstream
 and everything downstream recomputes.
 
-## The Objects panel
+## The Layers panel
 
 A list of everything in your construction, with hierarchy. From here you can select
 objects, **group** them, **rename** them, restyle them (stroke, fill, opacity),

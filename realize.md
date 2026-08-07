@@ -13,7 +13,7 @@ managed objects — "managed" meaning the graph owns them: they update when the 
 updates, and removing the Realize node removes the objects it created.
 
 Give the node a name (double-click its header); the objects it creates take that name
-in the Objects panel, so a well-named Realize keeps the model side tidy.
+in the Layers panel, so a well-named Realize keeps the model side tidy.
 
 ## Realize is the usual endpoint
 

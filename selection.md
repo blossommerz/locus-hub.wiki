@@ -62,5 +62,5 @@ into a seam command. See [Mark as Seam](weld-seams) for that follow-up step.
 
 > [!NOTE]
 > Selection stays in sync everywhere. Whatever you pick on the canvas is reflected
-> in the objects panel and in the node graph, so you always see the same selection
+> in the Layers panel and in the node graph, so you always see the same selection
 > across the whole app.

@@ -22,7 +22,7 @@ built from it follows. That's the construction staying live.
 
 ## 2. Send it to the node graph
 
-1. Select your motif's objects in the **Objects panel**.
+1. Select your motif's objects in the **Layers panel**.
 2. Run **Reference in Nodes** (Edit menu or command palette). A **Reference** node
    appears in the Nodes window, pointing at your selection — a live handle on that
    geometry inside the graph.

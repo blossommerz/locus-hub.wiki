@@ -10,7 +10,7 @@ the graph can array, transform, and vary it.
 
 Reference has no Add-menu button — you make one from a selection:
 
-1. Select one or more objects in the Modeling window (canvas or Objects panel).
+1. Select one or more objects in the Modeling window (canvas or Layers panel).
 2. Run **Reference in Nodes** (Edit menu or command palette).
 
 A Reference node appears in the graph for your selection, labeled with the object's

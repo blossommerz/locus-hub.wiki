@@ -23,7 +23,7 @@ The bake is fully undoable.
 
 These are two different "cut it loose" operations, and the distinction matters:
 
-- **[Detach](objects-panel)** severs an object from its **construction**
+- **[Detach](duplicate-detach)** severs an object from its **construction**
   lineage. It's construction-only — it deliberately skips node-owned (managed)
   objects.
 - **Bake** severs a node-**made** object from the **graph**.

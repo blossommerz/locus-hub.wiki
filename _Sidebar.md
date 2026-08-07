@@ -36,9 +36,8 @@
 - [Guides](guides)
 - [Reference images](reference-images)
 
-**Objects & Layers**
-- [Objects panel](objects-panel)
-- [Layers panel](layers-panel)
+**Layers**
+- [The Layers panel](layers-panel)
 
 **The Nodes Window**
 - [How the graph works](overview)

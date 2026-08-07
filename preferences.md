@@ -17,7 +17,7 @@ Geometry in Locus is always stored in millimeters, but you choose the units you 
 - Feet
 - Meters
 
-Changing the working unit only **relabels** the numbers in the Objects panel's X/Y fields — it never rescales your geometry. A circle that measures 25.4 mm simply reads as 1.0 in when you switch to inches. The change applies live: the panel re-labels in place, with no reload.
+Changing the working unit only **relabels** the numbers in the Layers panel's X/Y fields — it never rescales your geometry. A circle that measures 25.4 mm simply reads as 1.0 in when you switch to inches. The change applies live: the panel re-labels in place, with no reload.
 
 The same unit also drives the arrow-key nudge step (see below), so a default step of 0.1 reads as 0.1 mm in millimeters and scales naturally when you switch units.
 
