@@ -24,6 +24,8 @@ Everything in Locus lives in one of two workspaces, and they're linked live:
 You'll move between them constantly. A good mental model: **the Modeling window is
 where you draw and decide; the Nodes window is where you parameterize and repeat.**
 
+<img src="images/welcome/finished-pattern.png" width="100%" alt="A finished Locus pattern: an interlocking dogbone/H-tile weave in grey with white outlines on a dark ground, tiled across the plane">
+
 ## What it's for
 
 The end goal is **finished, usable pattern**. Locus knows about the 17 wallpaper
