@@ -1,5 +1,3 @@
-<img src="images/icons/nodes-input.svg" width="40" align="right" alt="">
-
 # The node library
 
 *Every node you can drop into the graph, grouped by the category it lives under in the node menu.*

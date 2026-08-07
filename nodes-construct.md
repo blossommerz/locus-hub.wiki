@@ -1,4 +1,4 @@
-<img src="images/icons/nodes-construct.svg" width="40" align="right" alt="">
+<img src="images/icons/nodes-construct.svg" width="40" align="left" alt="">
 
 # Construct nodes
 
@@ -8,10 +8,10 @@ Add these from **Construct** in the node menu. Each links to its own page.
 
 |  |  |
 | :-: | :-- |
-| <img src="images/icons/node-perpendicular.svg" width="26" alt=""> | **[Perpendicular](node-perpendicular)** — an infinite line through a point, perpendicular to a line's direction. |
-| <img src="images/icons/node-parallel.svg" width="26" alt=""> | **[Parallel](node-parallel)** — an infinite line through a point, parallel to a line's direction. |
-| <img src="images/icons/node-perpendicular-bisector.svg" width="26" alt=""> | **[Perpendicular Bisector](node-perpendicular-bisector)** — the line perpendicular to segment AB through its midpoint. |
-| <img src="images/icons/node-angle-bisector.svg" width="26" alt=""> | **[Angle Bisector](node-angle-bisector)** — bisects an angle: vertex + two arms (points, or segments/rays/lines). |
-| <img src="images/icons/node-tangent.svg" width="26" alt=""> | **[Tangent](node-tangent)** — the tangent line from a point to a circle; the Side toggle picks which of the two. |
-| <img src="images/icons/node-midpoint.svg" width="26" alt=""> | **[Midpoint](node-midpoint)** — the point halfway between two points (pairs lists index-for-index). |
-| <img src="images/icons/node-divide.svg" width="26" alt=""> | **[Divide](node-divide)** — the n−1 points that split each A→B span into n equal pieces (Parts is editable; pairs lists index-for-index). |
+| <img src="images/icons/node-perpendicular.svg" width="39" alt=""> | **[Perpendicular](node-perpendicular)** — an infinite line through a point, perpendicular to a line's direction. |
+| <img src="images/icons/node-parallel.svg" width="39" alt=""> | **[Parallel](node-parallel)** — an infinite line through a point, parallel to a line's direction. |
+| <img src="images/icons/node-perpendicular-bisector.svg" width="39" alt=""> | **[Perpendicular Bisector](node-perpendicular-bisector)** — the line perpendicular to segment AB through its midpoint. |
+| <img src="images/icons/node-angle-bisector.svg" width="39" alt=""> | **[Angle Bisector](node-angle-bisector)** — bisects an angle: vertex + two arms (points, or segments/rays/lines). |
+| <img src="images/icons/node-tangent.svg" width="39" alt=""> | **[Tangent](node-tangent)** — the tangent line from a point to a circle; the Side toggle picks which of the two. |
+| <img src="images/icons/node-midpoint.svg" width="39" alt=""> | **[Midpoint](node-midpoint)** — the point halfway between two points (pairs lists index-for-index). |
+| <img src="images/icons/node-divide.svg" width="39" alt=""> | **[Divide](node-divide)** — the n−1 points that split each A→B span into n equal pieces (Parts is editable; pairs lists index-for-index). |

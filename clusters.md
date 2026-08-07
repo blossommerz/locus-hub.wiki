@@ -1,4 +1,4 @@
-<img src="images/icons/clusters.svg" width="40" align="right" alt="Clusters icon">
+<img src="images/icons/clusters.svg" width="40" align="left" alt="Clusters icon">
 
 # Clusters
 
@@ -50,5 +50,5 @@ Inside a cluster, these two nodes declare its sockets — they're only available
 
 |  |  |
 | :-: | :-- |
-| <img src="images/icons/node-cluster-input.svg" width="26" alt=""> | **[Input](node-cluster-input)** — declare a cluster input socket. |
-| <img src="images/icons/node-cluster-output.svg" width="26" alt=""> | **[Output](node-cluster-output)** — declare a cluster output socket. |
+| <img src="images/icons/node-cluster-input.svg" width="39" alt=""> | **[Input](node-cluster-input)** — declare a cluster input socket. |
+| <img src="images/icons/node-cluster-output.svg" width="39" alt=""> | **[Output](node-cluster-output)** — declare a cluster output socket. |
