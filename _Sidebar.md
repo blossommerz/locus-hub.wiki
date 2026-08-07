@@ -22,7 +22,6 @@
 - [Selecting objects](selection)
 - [Transform tools](transform-tools)
 - [Duplicate, detach & ownership](duplicate-detach)
-- [Fillet & chamfer](fillet-chamfer)
 - [Regions & booleans](regions-booleans)
 - [Cleanup](cleanup)
 - [Weld & seams](weld-seams)
@@ -40,10 +39,15 @@
 - [How the graph works](overview)
 - [Adding & connecting nodes](adding-nodes)
 - [Sliders & number inputs](sliders)
-- [The node library](node-library)
 - [Keeping the graph tidy](organizing)
-- [Clusters](clusters)
 - [Lists & collections](lists-collections)
+
+**Node Library**
+- [Overview](node-library)
+- [Input](nodes-input)
+
+**Clusters**
+- [Working with clusters](clusters)
 
 **Bridging Modeling & Nodes**
 - [Realize](realize)

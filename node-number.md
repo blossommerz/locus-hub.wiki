@@ -1,0 +1,18 @@
+# Number (node)
+
+*A fixed numeric constant — click its value to type a new one.*
+
+The **Number** node is the simplest source in the graph: a single constant you type. Unlike a [Slider](node-slider), it has no range or step — it's just the one value, held until you change it. Reach for it when a value is fixed and you'd rather not have a draggable control taking up space in the graph.
+
+**Category:** Input · **Add menu:** Input ▸ Number
+
+## Outputs
+
+- **Value** (number) — the constant you typed.
+
+## Using it
+
+Click the node's value to edit it and type a new number. Wire the output into any numeric input — a radius, a count, one side of a [Math](nodes-data) node.
+
+> [!TIP]
+> If you find yourself editing a Number often, swap it for a [Slider](node-slider) so you can drag it and watch the result update live.

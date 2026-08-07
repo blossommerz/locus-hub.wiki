@@ -1,0 +1,24 @@
+# Slider (node)
+
+*A draggable number source you can plug into many inputs at once.*
+
+The **Slider** is the workhorse input of the node graph: a number you set by dragging, wired into as many downstream inputs as you like. Because the whole graph is live, dragging the slider updates everything it feeds in real time — a repeat count, an angle, a radius, a spacing.
+
+A slider only ever lands on values in its own series — starting at its **Min** and stepping up by **Step** (Min, Min + Step, Min + 2·Step, …) up to **Max**. Whether you drag it, type a value, or set it in the config dialog, the result snaps to a real member of that series.
+
+**Category:** Input · **Add menu:** Input ▸ Slider
+
+## Outputs
+
+- **Value** (number) — the current value of the slider.
+
+## Configuration
+
+Double-click the slider's number to open its config and set:
+
+- **Value** — the current value (snapped to the series).
+- **Min** / **Max** — the ends of the range.
+- **Step** — the increment between allowed values.
+
+> [!TIP]
+> Reach for a **Number** node instead when you want a fixed constant you rarely change, and a **Random** node when you want a value picked from a series for you. See [Input nodes](nodes-input).

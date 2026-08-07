@@ -1,0 +1,16 @@
+# Color (node)
+
+*An RGBA colour source that outputs the colour as a vector.*
+
+The **Color** node holds a colour and hands it to the graph. Its most common job is tinting a live preview: wire it into a [Preview](nodes-display) node's **Fill** or **Stroke** input and the ghost geometry in the Modeling window takes that colour.
+
+Double-click the node's swatch to open the full colour picker — a hue-and-saturation wheel, lightness, RGB, HSL, an alpha channel, and a hex field, all linked so a change in one updates the rest.
+
+**Category:** Input · **Add menu:** Input ▸ Color
+
+## Outputs
+
+- **Color** — the chosen colour, carried as a vector (RGBA) other nodes can read.
+
+> [!TIP]
+> Colour set here rides along a Preview only. To bake colour onto geometry that becomes real in the model, use a [Style](nodes-display) node before you Realize.
