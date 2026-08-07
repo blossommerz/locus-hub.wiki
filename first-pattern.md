@@ -44,6 +44,8 @@ Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the
 
 ### Send the geometry into the graph
 
+<img src="images/first-pattern-reference.png" width="100%" alt="The s1 segment and point A referenced into the Nodes window as two Reference nodes (notched on the left)">
+
 1. Press **Esc** to clear your selection. Then **Shift-click** the circle's **center point** and the **segment** you drew, so both are selected.
 2. Choose **Edit ▸ Reference in Nodes**. Two nodes appear in the Nodes window, one for each object. Each carries a small **notch on its left edge** — the mark that it came from the Modeling window. (These are **[Reference](reference)** nodes: live pointers back to your construction.)
 
@@ -52,7 +54,7 @@ Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the
 
 ### Rotate it in the graph
 
-![The Rotate node wired to the s1 segment (Geometry) and point A (Center), Angle 45 — the model shows the original segment and one rotated copy](images/first-pattern-rotate.png)
+<img src="images/first-pattern-rotate.png" width="100%" alt="The Rotate node wired to the s1 segment (Geometry) and point A (Center), Angle 45 — the model shows the original segment and one rotated copy">
 
 1. Click into the Nodes window, then choose **Transform ▸ Rotate** to drop a Rotate node.
 2. Drag from the **geometry** socket on your segment's node into the **geometry** socket on the Rotate node. Then drag the **center point's** node into the Rotate node's **center** socket.
@@ -69,7 +71,7 @@ Click off the node and the highlight disappears. That's the general rule: **sele
 
 ### Keep the preview on screen
 
-![The Rotate node's Geometry output wired into a Preview node, keeping the result on screen](images/first-pattern-preview.png)
+<img src="images/first-pattern-preview.png" width="100%" alt="The Rotate node's Geometry output wired into a Preview node, keeping the result on screen">
 
 1. To keep a result visible even when nothing is selected, choose **Display ▸ Preview** to add a Preview node.
 2. Plug the geometry flowing out of **Rotate** into the **Preview** node. The rotated copies now stay shown in the Modeling window on their own.
@@ -80,7 +82,7 @@ Go back to the Modeling window and drag one of your points. The circle resizes, 
 
 ## Part 3: Making changes interactive with sliders
 
-![The Slider set to Value 3, Min 1, Max 10, Step 1, wired into the Rotate node's Repeat socket — the model shows three lines fanning out from C](images/first-pattern-slider.png)
+<img src="images/first-pattern-slider.png" width="100%" alt="The Slider set to Value 3, Min 1, Max 10, Step 1, wired into the Rotate node's Repeat socket — the model shows three lines fanning out from C">
 
 Right now the Rotate node's **Repeat** value is a fixed number you edit by hand. A **Slider** turns it into a control you can drag — and because the whole chain is live, the pattern responds as you move it.
 
@@ -94,7 +96,7 @@ Everything upstream still applies: move a point in the Modeling window and the c
 
 ## Part 4: Real programming in the node system
 
-![The Slider (8) feeding a Math node that computes 360 ÷ 8 = 45° into the Rotate angle, with eight lines forming an even star in the model](images/first-pattern-program.png)
+<img src="images/first-pattern-program.png" width="100%" alt="The Slider (8) feeding a Math node that computes 360 ÷ 8 = 45° into the Rotate angle, with eight lines forming an even star in the model">
 
 The slider sets how many copies you get — but at most values those copies don't evenly fill the circle. Let's fix that with a little arithmetic, and turn the whole thing into a small program.
 
