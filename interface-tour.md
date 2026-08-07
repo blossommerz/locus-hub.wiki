@@ -41,16 +41,20 @@ Every icon, chip, and style option is broken down on the full **[Layers panel](l
 
 ## The Nodes window
 
+<img src="images/interface-tour/nodes-window.png" width="100%" alt="The Nodes window: a Tile node and an Offset Distance slider feeding an Offset node, with V1, V2 and a Repeat slider wiring into a p1 Cluster node, whose Pattern output runs into a Preview node fed by two Color nodes — wires colour-coded green for geometry, grey for numbers, and pink for colour">
+
 The dataflow graph, usually on the right. Nodes are boxes with **input sockets** on
 one side and **output sockets** on the other; you drag a **wire** from an output to
 an input to send data along it. The graph evaluates live — change a value upstream
 and everything downstream recomputes.
 
+Sockets and their wires are **colour-coded by data type** — geometry, numbers, colour — so you can read what each connection carries at a glance.
+
 ## The command palette
 
-A searchable list of every command and node, with descriptions. It **learns the
-order you use things**, floating your frequent commands to the top. When you can't
-remember which menu something is under, the palette is the fastest way in.
+<img src="images/interface-tour/command-palette.png" width="480" alt="The command palette with 'ci' typed, fuzzy-matching commands: Circle: Center Point (highlighted), Circle: Center Radius, Circle: Through 3 Points, Line: Tangent to Circle, Clean Up: Merge Coincident Points, Center in View, and more">
+
+A searchable list of every command and node, each with a short description. It also **learns your workflow**, floating the commands you use most toward the top. Once you've learned a few commands and the palette has learned how you work, you can issue them almost instantly — just type a few letters and press Enter. And when you can't remember which menu something lives under, the palette is the fastest way in.
 
 ## Next
 
