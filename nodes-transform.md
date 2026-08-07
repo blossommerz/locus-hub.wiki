@@ -27,7 +27,11 @@ Add these from **Transform** in the node menu. Each links to its own page.
 <img src="images/icons/node-place.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Place](node-place)** — stamp a copy of a geometry onto every point in a list; its Base Point lands on each point (centroid if unwired).
 
 <img src="images/icons/node-placevariant.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[PlaceVariant](node-placevariant)** — stamp one member of a Collection onto each site, chosen by Index (0-based, wraps).
+
 <img src="images/icons/node-rotatevariant.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[RotateVariant](node-rotatevariant)** — the rotational twin of PlaceVariant: at each site it stamps a rotational rosette whose every copy is an independent member of a Collection, rotated about Base.
+
 <img src="images/icons/node-mirrorvariant.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[MirrorVariant](node-mirrorvariant)** — the reflection twin of PlaceVariant: at each site a mirrored pair whose original and reflection are each an independent member of a Collection, across an Axis (Axis A→Axis B).
+
 <img src="images/icons/node-rotatemirrorvariant.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[RotateMirrorVariant](node-rotatemirrorvariant)** — the dihedral twin: at each site a mirrored rotational rosette (kaleidoscope) whose every copy is an independent member of a Collection — each rotation slot gets the tile AND its reflection.
+
 <img src="images/icons/node-polar-warp.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Polar Warp](node-polar-warp)** — wrap a geometry's bounding-box domain onto an annulus (inner/outer radius); its X becomes angle (edges meet on +Y), its Y becomes radius.
