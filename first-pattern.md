@@ -10,6 +10,8 @@ Part 1 shows the two ideas that make Locus tick: geometry stays **associative** 
 
 ### Draw two points and a circle
 
+<img src="images/first-pattern-two-points.png" width="49%" alt="Two free points, A and B, on the canvas"> <img src="images/first-pattern-circle.png" width="49%" alt="A circle built from the two points — A at the center, B on the edge">
+
 1. Choose **Draw ▸ Points** and click twice on the canvas to drop two points. Then press **Esc**.
 
 > [!IMPORTANT]
@@ -22,6 +24,8 @@ Part 1 shows the two ideas that make Locus tick: geometry stays **associative** 
 Grab either point and move it. The circle follows — drag the center and the whole circle slides; drag the outer point and the circle grows or shrinks. That's **associativity**: the circle remembers it's defined by those two points, so it updates whenever they do.
 
 ### Pin a point to the circle
+
+<img src="images/first-pattern-glider.png" width="49%" alt="A segment from glider C on the circle to point B">
 
 1. Press **Esc** to clear any selection, then choose **Draw ▸ Segment**.
 2. Click the point that sits **on** the circle, then click **anywhere along the circle itself** for the segment's far end. Because that second click lands on the circle, Locus binds the new point to it — a **glider** — and draws a segment between the two points. Then press **Esc**.
