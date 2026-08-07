@@ -19,7 +19,7 @@ A **Number** is the simplest source: a fixed numeric constant with one output an
 
 ## Range shorthand: min, default, max
 
-Instead of placing a slider and opening its config, type three comma-separated numbers into the node search — for example `0,0.05,1`. Locus reads them as **min, default, max** and creates a slider already set to that range. This mirrors the shorthand from Grasshopper and is the quickest way to spin up a ready-to-use slider.
+Instead of placing a slider and opening its config, type three comma-separated numbers into the node search — for example `0,0.05,1`. Locus reads them as **min, default, max** and creates a slider already set to that range. It's the quickest way to spin up a ready-to-use slider.
 
 The number of decimal places you type in the **default** sets the step:
 

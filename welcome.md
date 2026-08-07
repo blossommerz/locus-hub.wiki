@@ -3,24 +3,22 @@
 *What Locus Studio is, who it's for, and how its two windows fit together.*
 
 Locus Studio is an application for designing **geometric patterns** parametrically.
-It was built from scratch to replace a Rhino + Grasshopper + Orbi workflow with a
-single tool that speaks the language of pattern directly — symmetry groups, exact
-construction, and clean vector output for cutting.
+It was built from scratch to replace a patchwork of general-purpose design tools with
+a single application that speaks the language of pattern directly — symmetry groups,
+exact construction, and clean vector output for cutting.
 
 ## The two-window idea
 
 Everything in Locus lives in one of two workspaces, and they're linked live:
 
-- **The Modeling window** is a dynamic-geometry canvas in the spirit of *Zirkel und
-  Lineal* (Z.u.L.) and *Compass and Ruler* (C.a.R.). You place points and build with
+- **The Modeling window** is a dynamic-geometry canvas. You place points and build with
   segments, lines, rays, circles, arcs, bisectors, tangents, and booleans — each one
   a real construction that stays editable. Drag a defining point and everything built
   from it updates.
 
-- **The Nodes window** is a dataflow graph in the spirit of Grasshopper, hand-built
-  on canvas. Typed sockets carry data along wires from node to node — a slider into a
-  circle radius, a grid into an array — and the result materializes back into the
-  Modeling window.
+- **The Nodes window** is a visual dataflow graph, hand-built on canvas. Typed sockets
+  carry data along wires from node to node — a slider into a circle radius, a grid into
+  an array — and the result materializes back into the Modeling window.
 
 You'll move between them constantly. A good mental model: **the Modeling window is
 where you draw and decide; the Nodes window is where you parameterize and repeat.**
@@ -44,5 +42,4 @@ zoom — which matters when the output is a cut path.
 - **[Installing & launching](install)** — get the app running.
 - **[A tour of the interface](interface-tour)** — what's on screen.
 - **[Your first pattern](first-pattern)** — a full walkthrough.
-- **[Core concepts](core-concepts)** — the ideas the rest of the
-  manual assumes.
+- **[Core concepts](core-concepts)** — the ideas the rest of the manual assumes.
