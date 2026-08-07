@@ -15,9 +15,7 @@
 - [Lines, rays & segments](lines)
 - [Circles & arcs](circles-arcs)
 - [Ellipses](ellipses)
-- [Bézier curves & paths](curves)
-- [Rectangles & polygons](rectangles-polygons)
-- [Regular polygons](regular-polygons)
+- [Rectangles & squares](rectangles)
 - [Constraining with Shift](constrain)
 
 **Modeling — Editing**
@@ -29,8 +27,7 @@
 - [Cleanup](cleanup)
 - [Weld & seams](weld-seams)
 
-**Measuring & Annotation**
-- [Measuring](measure)
+**Annotation**
 - [Dimensions](dimensions)
 - [Rulers](rulers)
 - [Guides](guides)

@@ -40,7 +40,6 @@ Nodes that draw the actual lines, curves, and shapes.
 - **Rectangle: XY-Aligned** — an axis-aligned rectangle from two opposite corners.
 - **Rectangle: Directed** — a rectangle from two adjacent corners plus a width perpendicular to that edge. The width comes from a "through" point or a typed value, and it can read a value **field** so each rectangle's width follows an image ([/fields/field-nodes/](field-nodes)) — good for bar-height fields.
 - **Square** — a square from two adjacent corners; the far side is the base edge turned 90°, so it's always square.
-- **Polygon** — a regular polygon (equal sides). _(Note: Not detailed in the source spec — placement and exact inputs are a best guess; confirm against the build.)_
 - **Grid** — a rectangular lattice centered on the origin. Set counts and spacing in X and Y; it hands back both the grid points and the connecting segments.
 - **Triangular Grid** — a triangular (rather than square) lattice of points. _(Note: Not detailed in the source spec — treat its inputs as a best guess and confirm against the build.)_
 

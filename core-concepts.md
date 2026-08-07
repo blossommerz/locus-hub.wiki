@@ -39,8 +39,6 @@ The Modeling canvas follows one design law:
 
 No typing in an angle, no protractor, no numerically-placed vertices. This is a
 deliberate constraint that keeps constructions honest and, for pattern work, exact.
-It has real consequences — for example, **most regular polygons can't be built this
-way at all** (see [Regular polygons & the C&R principle](regular-polygons)).
 
 > [!NOTE]
 > **The graph is a parametric layer**
