@@ -6,6 +6,22 @@ The Layers panel is the running list of everything you've drawn — points, segm
 
 Any row that contains other things shows a disclosure chevron — expand a region to see its boundary edges, a circle to see its defining points, or a group to see its contents.
 
+## Reading a row
+
+<img src="images/layers-panel/anatomy.png" width="440" alt="A Layers panel with L2 (a perpendicular line) expanded to show its BASE line L1 and the point it passes THROUGH; L1 expanded to its two points; circle c1 with its CENTER and RADIUS points; and the free points A and B — with the STYLE strip along the bottom">
+
+Each row packs a lot onto one line. From left to right: a **disclosure chevron** (only when the object is built from others), a **type icon**, the object's **name**, and — toward the right — a **type label** in words: *point*, *line*, *circle*, *perpendicular*, and so on. Between the label and the right edge sit the object's **lock** and **eye** controls. A glance down the list tells you what each object is and how it relates to the rest. Free points you placed yourself sit at the top level under a plain name like **A** or **B**.
+
+Expand an object and its rows reveal the **objects it depends on** — its sources — each tagged with a gold **role chip** naming the part it plays. A circle lists its **CENTER** and **RADIUS** points; a line its two points; a perpendicular its **BASE** line and the point it passes **THROUGH**. This is also where you rewire a definition (see [Redefining an object's source](#redefining-an-objects-source), below).
+
+### Linked references — the arrow and the italic name
+
+When one of those child rows is a **link to an object that lives elsewhere** in the list — a pointer, not a separate copy — it's drawn with a small **elbow arrow** and its name set in *italics*. In the picture, the circle's **RADIUS** is the very point **B** that also sits on its own near the bottom of the list; the italic **B** under RADIUS points at that same object. Change the shared object once and every italic reference to it follows. By contrast, an object's own **home row** — where it's actually defined — shows its name upright.
+
+### Changing a line's form
+
+A line-type object carries a **LINE** chip near its type label. Click it to switch the line's form — for example from a full **Line** to a **Ray** — and back. The change is live, so anything built on that line updates to match.
+
 ## Finding objects by name
 
 A search field sits at the top of the panel. Type into it and the list filters live to objects whose name contains what you typed — case doesn't matter. Matches are highlighted and their parent groups stay visible for context, so you can see where each result sits in the tree. Buried matches surface even if their group was collapsed, and the tree restores itself when you clear the search. A count shows how many objects matched, and an × button clears the field.

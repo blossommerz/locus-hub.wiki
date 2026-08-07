@@ -19,6 +19,8 @@ menus when the model window is focused and the Nodes menus when the node window 
 
 ## The Modeling window
 
+<img src="images/interface-tour/modeling-and-layers.png" width="100%" alt="The Modeling window on the left — a circle through points A and B on the origin axes — beside the Layers panel on the right, which lists the construction hierarchy: a perpendicular line L2, the circle c1 (selected) with its CENTER A and RADIUS B, line L1, and the points B and A">
+
 The construction canvas, usually on the left. You draw here with tools: pick a tool
 (from a toolbar, a menu, or the command palette), then click on the canvas to place
 points and build objects. The canvas has an optional **grid** and **origin axes**
@@ -32,7 +34,7 @@ them (stroke, fill, opacity), **hide/show** them, and — for objects defined by
 objects — **redefine their sources**. Selection is two-way: selecting in the panel
 highlights on the canvas, and vice versa.
 
-<img src="images/interface-tour/modeling-and-layers.png" width="100%" alt="The Modeling window on the left — a circle through points A and B on the origin axes — beside the Layers panel on the right, which lists the construction hierarchy: a perpendicular line L2, the circle c1 (selected) with its CENTER A and RADIUS B, line L1, and the points B and A">
+Every icon, chip, and style option is broken down on the full **[Layers panel](layers-panel)** page.
 
 > [!TIP]
 > The canvas and the Layers panel are two views of the same construction. The circle **c1** on the canvas is the highlighted **c1** row in the panel, and the **CENTER** and **RADIUS** beneath it are the points **A** and **B** it was built from — select in one place and it lights up in the other.
