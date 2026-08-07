@@ -1,6 +1,4 @@
-<img src="images/icons/nodes-transform.svg" width="40" align="left" alt="">
-
-# Transform nodes
+# <img src="images/icons/nodes-transform.svg" width="60" align="middle" alt=""> Transform nodes
 
 *The Transform category of the node palette.*
 

@@ -1,6 +1,4 @@
-<img src="images/icons/nodes-primitives.svg" width="40" align="left" alt="">
-
-# Primitives nodes
+# <img src="images/icons/nodes-primitives.svg" width="60" align="middle" alt=""> Primitives nodes
 
 *The Primitives category of the node palette.*
 

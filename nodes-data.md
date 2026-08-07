@@ -1,6 +1,4 @@
-<img src="images/icons/nodes-data.svg" width="40" align="left" alt="">
-
-# Data nodes
+# <img src="images/icons/nodes-data.svg" width="60" align="middle" alt=""> Data nodes
 
 *The Data category of the node palette.*
 

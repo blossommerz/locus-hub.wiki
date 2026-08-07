@@ -1,6 +1,4 @@
-<img src="images/icons/nodes-display.svg" width="40" align="left" alt="">
-
-# Display nodes
+# <img src="images/icons/nodes-display.svg" width="60" align="middle" alt=""> Display nodes
 
 *The Display category of the node palette.*
 

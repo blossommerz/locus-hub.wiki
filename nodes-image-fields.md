@@ -1,6 +1,4 @@
-<img src="images/icons/nodes-image-fields.svg" width="40" align="left" alt="">
-
-# Image & Fields nodes
+# <img src="images/icons/nodes-image-fields.svg" width="60" align="middle" alt=""> Image & Fields nodes
 
 *The Image & Fields category of the node palette.*
 

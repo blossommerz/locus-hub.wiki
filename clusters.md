@@ -1,6 +1,4 @@
-<img src="images/icons/clusters.svg" width="40" align="left" alt="Clusters icon">
-
-# Clusters
+# <img src="images/icons/clusters.svg" width="60" align="middle" alt="Clusters icon"> Clusters
 
 *Collapse a recipe into one reusable node you can edit, save, and stamp.*
 
