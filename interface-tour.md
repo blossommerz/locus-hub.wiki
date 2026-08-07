@@ -28,6 +28,8 @@ points and build objects. The canvas has an optional **grid** and **origin axes*
 
 ## The Layers panel
 
+<img src="images/interface-tour/layers-panel.png" width="360" alt="The Layers panel listing a construction: a perpendicular line and its sources, a circle with its CENTER and RADIUS points, and free points A and B, with the style strip at the bottom">
+
 Alongside the canvas, the Layers panel lists everything in your construction, with
 hierarchy. From here you can select objects, **group** them, **rename** them, restyle
 them (stroke, fill, opacity), **hide/show** them, and — for objects defined by other

@@ -58,8 +58,8 @@ Where measurements surface, they're at that real-world scale.
 
 The two windows exchange geometry through two nodes:
 
-- **Realize** takes the graph's geometry and makes it *real* in the model.
 - **Reference** takes a model object and feeds it *into* the graph.
+- **Realize** takes the graph's geometry and makes it *real* in the model.
 
 Everything you build ultimately flows across this bridge. See
 **[Bridging Modeling & Nodes](realize)**.

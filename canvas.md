@@ -25,9 +25,9 @@ While a point-placing tool is active, the canvas watches where your cursor lands
 
 - An **orange dot** means the point will snap onto an existing point.
 - A **blue crosshair** means the point will land exactly on a crossing of two objects, and it binds to both — so it stays on the intersection as either object moves.
-- A **green ring** means the point will bind to a curve as a slider, free to move only along that curve.
+- A **green ring** means the point will bind to the object under it as a slider, free to move only along that object.
 
-If none of those apply, you get a plain free point. Intersection is always preferred over a slider, so a crossing reliably gives you a two-parent intersection point rather than a point stuck to just one curve.
+If none of those apply, you get a plain free point. Intersection is always preferred over a slider, so a crossing reliably gives you a two-parent intersection point rather than a point stuck to just one object.
 
 ## Selecting objects
 
