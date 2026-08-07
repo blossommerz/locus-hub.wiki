@@ -18,7 +18,7 @@ in the Objects panel, so a well-named Realize keeps the model side tidy.
 ## Realize is the usual endpoint
 
 Most graphs end in a Realize node — it's how a parametric network becomes something
-you can actually cut. You can have several, each realizing a different part of a
+you can actually export and use. You can have several, each realizing a different part of a
 design.
 
 ## When you want to edit the result by hand

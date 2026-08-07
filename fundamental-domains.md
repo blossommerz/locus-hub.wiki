@@ -30,7 +30,7 @@ A hand-drawn domain is almost never perfectly square. A domain tilted by even a 
 The fix is **domain squaring**: nudge the domain's corners to a clean, axis-aligned rectangle that spans an exact number of repeats. It's a small move — often a fraction of a unit per corner — but it's what makes copy boundaries truly coincide so they merge cleanly. When a pattern won't close up or weld the way you expect, square the domain first.
 
 > [!TIP]
-> If you're building for laser cutting or any output where edges must meet exactly, square the domain before you start refining the motif. It's much easier than chasing gaps later.
+> If your final output needs edges to meet exactly, square the domain before you start refining the motif. It's much easier than chasing gaps later.
 
 ## Related
 

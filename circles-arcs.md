@@ -28,4 +28,4 @@ An arc is a partial circle. Click a center, then a start point, then **wind the 
 Winding is what gives you control over which way the arc goes. Sweep it the short way for the minor arc, or carry the cursor the long way around to commit the major arc. (When an arc is instead built from a fixed set of three points, it takes the short way between them.)
 
 > [!TIP]
-> Because circles and arcs stay exact, a boolean between them round-trips as arcs — not as a polygon approximation — and offsets and SVG export stay exact too. Reach for real arcs rather than many-sided polygons whenever cut quality matters.
+> Because circles and arcs stay exact, a boolean between them round-trips as arcs — not as a polygon approximation — and offsets and SVG export stay exact too. Reach for real arcs rather than many-sided polygons whenever precision matters.

@@ -1,8 +1,8 @@
 # Exporting DXF
 
-*Export your design as DXF for CAD, CAM, and laser interchange.*
+*Export your design as DXF for CAD, CAM, and machine interchange.*
 
-DXF is the common exchange format for CAD and CAM tools and many laser controllers. Locus can export your selection as DXF in two flavors, so you can match whatever software or machine is on the other end.
+DXF is the common exchange format for CAD and CAM tools and many machine controllers. Locus can export your selection as DXF in two flavors, so you can match whatever software or machine is on the other end.
 
 ## How to export
 
@@ -10,7 +10,7 @@ Select what you want, then choose **File ▸ Export ▸ DXF** and pick a flavor.
 
 ## The two flavors
 
-- **R12** — the older, most widely compatible flavor. Choose this for maximum compatibility with laser controllers and older software. Curved paths (ellipses and Bézier curves) come across as fine multi-point outlines rather than true curves.
+- **R12** — the older, most widely compatible flavor. Choose this for maximum compatibility with older CAD/CAM software and machine controllers. Curved paths (ellipses and Bézier curves) come across as fine multi-point outlines rather than true curves.
 - **R2000** — a newer flavor that keeps curves **exact**: ellipses stay ellipses and Bézier curves stay true splines. Choose this when your downstream tool understands modern DXF and you want the smoothest possible geometry.
 
 > [!TIP]
@@ -23,10 +23,10 @@ Each object's top-level group name becomes its **layer** in the DXF file. Organi
 ## When to choose DXF over SVG
 
 - Your CAD or CAM software expects DXF (many do).
-- Your laser controller reads DXF but not SVG.
+- Your machine or CAD tool reads DXF but not SVG.
 - You want the geometry organized onto named layers for a downstream toolchain.
 
-For plain laser cutting and for handing art to illustration tools, [SVG](export-svg) is usually simpler. Both come out exact and in millimetres — the choice is about what the other program prefers.
+For most uses and for handing art to illustration tools, [SVG](export-svg) is usually simpler. Both come out exact and in millimetres — the choice is about what the other program prefers.
 
 > [!NOTE]
 > You can also export a single node's geometry directly: right-click a node and choose **Export as… ▸ DXF (polyline)** or **DXF (spline)**, without realizing it onto the drawing first.

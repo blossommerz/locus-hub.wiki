@@ -1,9 +1,8 @@
 # Locus Studio Documentation
 
-Welcome to the documentation for **Locus Studio**, a from-scratch app for
+Welcome to the documentation for **Locus Studio**, a new kind of CAD software for
 **parametric geometric pattern design**: a compass-and-straightedge construction
-canvas and a node-based dataflow graph, bridged live, with exact line-and-arc
-geometry all the way to SVG for the laser.
+canvas and a node-based dataflow graph, bridged live, with geometry that stays accurate until you export the vectors.
 
 **Use the sidebar on the right to navigate** — it's on every page, so you can
 always see where you are and jump anywhere.
@@ -26,7 +25,7 @@ always see where you are and jump anywhere.
 - **[The Nodes window](overview)** — the parametric dataflow graph and its [node library](node-library)
 - **[Bridging the two](realize)** — Realize, Reference, and Bake
 - **[Patterns & symmetry](wallpaper-groups)** — the 17 wallpaper groups and the random-tiler system
-- **[Files & export](save-open)** — saving, and SVG/DXF for the laser
+- **[Files & export](save-open)** — saving, and SVG/DXF export
 
 ## Found a bug or have feedback?
 

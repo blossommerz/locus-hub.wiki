@@ -2,7 +2,7 @@
 
 *Remove the needles, spikes, and slivers that offsets and boolean clips leave along a boundary.*
 
-When you build a dense pattern by offsetting a motif and then clipping it to a border, the boundary can pick up tiny defects — hair-thin whiskers, needle-like spikes, and slivers of near-zero area. Cleanup scrubs them away so the shape fills solidly and cuts cleanly.
+When you build a dense pattern by offsetting a motif and then clipping it to a border, the boundary can pick up tiny defects — hair-thin whiskers, needle-like spikes, and slivers of near-zero area. Cleanup scrubs them away so the shape fills solidly and exports cleanly.
 
 ## Where these artifacts come from
 
@@ -12,7 +12,7 @@ They aren't in your original drawing — they're born where operations meet at a
 - A join where two edges almost meet but not quite leaves a **whisker** — a vertex poking a hair's width off the line it should sit on.
 - A clip that shaves a shape down to a splinter leaves a **sliver** — a contour with real outline but almost no area.
 
-Left in place these cause visible barbs, and worse, they can leave a boundary that isn't quite closed — which makes a fill drop the shape entirely instead of filling it. On a cut file that shows up as scales or bands that simply don't fill, so it's worth clearing before you export.
+Left in place these cause visible barbs, and worse, they can leave a boundary that isn't quite closed — which makes a fill drop the shape entirely instead of filling it. In the output that shows up as scales or bands that simply don't fill, so it's worth clearing before you export.
 
 ## What Cleanup does
 

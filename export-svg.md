@@ -1,8 +1,8 @@
 # Exporting SVG
 
-*Export exact vector paths from a selection for cutting on the laser.*
+*Export exact vector paths from a selection.*
 
-Locus exports your geometry as clean, exact SVG — the kind of vector file a laser cutter wants. Curves stay curves; nothing is chopped into little straight segments behind your back.
+Locus exports your geometry as clean, exact SVG — the kind of clean vector file other tools want. Curves stay curves; nothing is chopped into little straight segments behind your back.
 
 ## How to export
 
@@ -19,21 +19,21 @@ Each shape is written as its true vector form:
 - **Arcs** export as real arcs.
 - **Regions and booleans** export as exact outline paths (a full-circle outline collapses back to a plain circle).
 
-The result is measured in **millimetres**, so it drops into your laser workflow at real size. Because the paths are exact rather than faceted, cut edges come out smooth — this is what keeps cut quality high.
+The result is measured in **millimetres**, so it drops into any workflow at real size. Because the paths are exact rather than faceted, edges come out smooth — this is what keeps output quality high.
 
 > [!NOTE]
 > A couple of object types can't be exported and are simply skipped: **points**, **infinite lines**, and **rays**. A count of what was skipped comes back with the export, so you'll know if anything was left out. Elliptical arcs are the one exception to "exact" — they come across as a fine multi-point curve.
 
 ## Reference images don't export
 
-Any reference image you've placed as a backdrop is a tracing aid only — it never appears in the exported SVG. You get just the vector geometry, ready to cut. See [reference images](reference-images).
+Any reference image you've placed as a backdrop is a tracing aid only — it never appears in the exported SVG. You get just the vector geometry, ready to use. See [reference images](reference-images).
 
 ## Exporting a single node's output
 
-You don't have to realize a node onto the drawing first to export it. Right-click a node and choose **Export as… ▸ SVG** to export that node's own geometry directly from the graph — handy for pulling one generated piece straight out to the laser.
+You don't have to realize a node onto the drawing first to export it. Right-click a node and choose **Export as… ▸ SVG** to export that node's own geometry directly from the graph — handy for pulling one generated piece straight out.
 
 > [!TIP]
-> Choose SVG for laser cutting and for handing art to design tools. If you're feeding CAD or CAM software, [DXF](export-dxf) is usually the better fit.
+> Choose SVG for most uses — design tools, plotting, cutting — and for handing art to other apps. If you're feeding CAD or CAM software, [DXF](export-dxf) is usually the better fit.
 
 ## Related
 

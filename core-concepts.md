@@ -29,7 +29,7 @@ you edit the **definitions**, and the geometry follows.
 
 All geometry is **analytic** — real lines and arcs with exact math behind them, not
 polylines pretending to be curves. The boolean kernel (union / intersect / difference)
-returns **true arcs**, so cut paths stay smooth and corners meet cleanly at any zoom.
+returns **true arcs**, so paths stay smooth and corners meet cleanly at any zoom.
 
 ## The compass-and-straightedge law
 
@@ -51,8 +51,8 @@ way at all** (see [Regular polygons & the C&R principle](regular-polygons)).
 
 ## Units
 
-Locus works internally in millimeters — the scale of the physical pieces it's built
-to cut. Where measurements surface, they're in that fabrication-minded scale.
+Locus works internally in millimeters — the real-world size of the finished piece.
+Where measurements surface, they're at that real-world scale.
 
 ## The bridge
 

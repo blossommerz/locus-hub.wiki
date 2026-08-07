@@ -45,7 +45,7 @@ parameterize in the graph, and let changes ripple through.**
 ## 5. Export
 
 When you're happy, **File ▸ Export SVG** writes exact vector paths — the file you'd
-send to the laser. See **[Exporting SVG for the laser](export-svg)**.
+use for cutting, plotting, or any vector tool. See **[Exporting SVG](export-svg)**.
 
 ## Where to go from here
 

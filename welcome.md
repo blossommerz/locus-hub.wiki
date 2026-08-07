@@ -4,8 +4,7 @@
 
 Locus Studio is an application for designing **geometric patterns** parametrically.
 It was built from scratch to replace a patchwork of general-purpose design tools with
-a single application that speaks the language of pattern directly — symmetry groups,
-exact construction, and clean vector output for cutting.
+a single application that speaks the language of geometry directly - exact construction, symmetry and clean vector output.
 
 ## The two-window idea
 
@@ -25,17 +24,17 @@ where you draw and decide; the Nodes window is where you parameterize and repeat
 
 ## What it's for
 
-The end goal is **pattern for fabrication**. Locus knows about the 17 wallpaper
+The end goal is **finished, usable pattern**. Locus knows about the 17 wallpaper
 symmetry groups, can scatter tiles under controlled randomness, and can drive
 geometry from an image to make halftone-style fields. Finished designs export as
-**SVG** — clean, exact vector paths ready for a fiber laser.
+**SVG** — clean, exact vector paths ready to use — whether you're cutting, printing, plotting, or handing them to another design tool.
 
 ## What geometry looks like here
 
 Locus keeps geometry as **exact lines and arcs**, not polylines approximating
 curves. Its boolean kernel returns true arcs from union, intersect, and difference.
 In practice that means corners meet where they should and curves stay smooth at any
-zoom — which matters when the output is a cut path.
+zoom — which matters for any precise output.
 
 ## Where to go next
 
