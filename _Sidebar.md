@@ -3,11 +3,11 @@
 **[🏠 Home](Home)**
 
 **Getting Started**
-- [Installing & launching](install)
 - [Welcome](welcome)
+- [Installing & launching](install)
+- [Core concepts](core-concepts)
 - [Interface tour](interface-tour)
 - [Your first pattern](first-pattern)
-- [Core concepts](core-concepts)
 
 **Modeling — Drawing**
 - [Canvas basics](canvas)

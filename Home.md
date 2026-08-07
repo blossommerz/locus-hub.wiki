@@ -14,10 +14,11 @@ always see where you are and jump anywhere.
 
 ## New here? Start with these
 
-- [Installing & launching](install)
 - [Welcome to Locus Studio](welcome) — what it is and how the two windows fit together
-- [Your first pattern](first-pattern) — a short end-to-end walkthrough
+- [Installing & launching](install)
 - [Core concepts](core-concepts) — the ideas the rest of the docs assume
+- [Interface tour](interface-tour) — where everything is on screen
+- [Your first pattern](first-pattern) — a short end-to-end walkthrough
 
 ## The main areas
 
