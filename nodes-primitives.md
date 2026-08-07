@@ -1,4 +1,4 @@
-<h1><img src="images/icons/nodes-primitives.svg" width="60" alt=""> Primitives nodes</h1>
+<h1><img src="images/icons/nodes-primitives.svg" width="60" alt="">&nbsp;&nbsp;&nbsp;Primitives nodes</h1>
 
 *The Primitives category of the node palette.*
 

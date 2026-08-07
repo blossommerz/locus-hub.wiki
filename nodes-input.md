@@ -1,4 +1,4 @@
-<h1><img src="images/icons/nodes-input.svg" width="60" alt=""> Input nodes</h1>
+<h1><img src="images/icons/nodes-input.svg" width="60" alt="">&nbsp;&nbsp;&nbsp;Input nodes</h1>
 
 *The Input category of the node palette.*
 

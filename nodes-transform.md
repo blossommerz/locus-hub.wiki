@@ -1,4 +1,4 @@
-<h1><img src="images/icons/nodes-transform.svg" width="60" alt=""> Transform nodes</h1>
+<h1><img src="images/icons/nodes-transform.svg" width="60" alt="">&nbsp;&nbsp;&nbsp;Transform nodes</h1>
 
 *The Transform category of the node palette.*
 

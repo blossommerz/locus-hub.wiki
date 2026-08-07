@@ -1,4 +1,4 @@
-<h1><img src="images/icons/nodes-display.svg" width="60" alt=""> Display nodes</h1>
+<h1><img src="images/icons/nodes-display.svg" width="60" alt="">&nbsp;&nbsp;&nbsp;Display nodes</h1>
 
 *The Display category of the node palette.*
 

@@ -1,4 +1,4 @@
-<h1><img src="images/icons/nodes-image-fields.svg" width="60" alt=""> Image & Fields nodes</h1>
+<h1><img src="images/icons/nodes-image-fields.svg" width="60" alt="">&nbsp;&nbsp;&nbsp;Image & Fields nodes</h1>
 
 *The Image & Fields category of the node palette.*
 
