@@ -30,7 +30,7 @@ New designs save with the **`.locus`** extension.
 Older designs saved as **`.locus.json`** still open normally — you don't need to convert them. When you save such a file again, keep whichever name you prefer; both are recognized.
 
 > [!TIP]
-> Treat the `.locus` file as the master. Exports like SVG or DXF are one-way, flattened snapshots for output — cutting, printing, CAD, or another tool — they don't carry your construction or node graph back. Keep the `.locus` if you'll want to edit the design later. See [Exporting SVG](export-svg) and [Exporting DXF](export-dxf).
+> Treat the `.locus` file as the master. Exports like SVG or DXF are one-way, flattened snapshots for output — they don't carry your construction or node graph back. Keep the `.locus` if you'll want to edit the design later. See [Exporting SVG](export-svg) and [Exporting DXF](export-dxf).
 
 ## Related
 

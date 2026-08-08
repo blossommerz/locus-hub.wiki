@@ -31,7 +31,7 @@ where you draw and decide; the Nodes window is where you parameterize and repeat
 The end goal is **finished, usable pattern**. Locus knows about the 17 wallpaper
 symmetry groups, can scatter tiles under controlled randomness, and can drive
 geometry from an image to make halftone-style fields. Finished designs export as
-**SVG** — clean, exact vector paths ready to use — whether you're cutting, printing, plotting, or handing them to another design tool.
+**SVG** — clean, exact vector paths, ready to use in any tool that reads vectors.
 
 ## What geometry looks like here
 

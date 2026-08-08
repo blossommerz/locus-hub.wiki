@@ -2,7 +2,7 @@
 
 *Bring SVG vector art into a design as Locus geometry you can build on.*
 
-You can pull existing vector artwork into a design and treat it as real Locus geometry — something to build on, snap to, and cut alongside your own construction.
+You can pull existing vector artwork into a design and treat it as real Locus geometry — something to build on, snap to, and build alongside your own construction.
 
 ## Importing SVG
 

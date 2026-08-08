@@ -33,7 +33,7 @@ Any reference image you've placed as a backdrop is a tracing aid only — it nev
 You don't have to realize a node onto the drawing first to export it. Right-click a node and choose **Export as… ▸ SVG** to export that node's own geometry directly from the graph — handy for pulling one generated piece straight out.
 
 > [!TIP]
-> Choose SVG for most uses — design tools, plotting, cutting — and for handing art to other apps. If you're feeding CAD or CAM software, [DXF](export-dxf) is usually the better fit.
+> Choose SVG for most uses and for handing art to other apps. If you're feeding CAD or CAM software, [DXF](export-dxf) is usually the better fit.
 
 ## Related
 
