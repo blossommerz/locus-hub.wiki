@@ -37,3 +37,9 @@ A menu item greys out when there's nothing left to undo or redo on that side, so
 
 > [!TIP]
 > The keyboard shortcuts shown next to each menu command are the current, authoritative ones for your version — a handy way to learn or double-check a shortcut.
+
+## Per-menu reference
+
+Each Modeling menu has its own page listing every command with its icon and a link into the guide that covers it:
+
+[File](menu-file) · [Edit](menu-edit) · [View](menu-view) · [Draw](menu-draw) · [Construct](menu-construct) · [Combine](menu-combine) · [Transform](menu-transform) · [Select](menu-select) · [Window](menu-window)

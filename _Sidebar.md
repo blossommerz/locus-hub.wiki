@@ -35,6 +35,17 @@
 **Layers**
 - [The Layers panel](layers-panel)
 
+**Modeling Menus**
+- [File](menu-file)
+- [Edit](menu-edit)
+- [View](menu-view)
+- [Draw](menu-draw)
+- [Construct](menu-construct)
+- [Combine](menu-combine)
+- [Transform](menu-transform)
+- [Select](menu-select)
+- [Window](menu-window)
+
 **The Nodes Window**
 - [How the graph works](overview)
 - [Adding & connecting nodes](adding-nodes)
