@@ -30,5 +30,5 @@ always see where you are and jump anywhere.
 
 ## Found a bug or have feedback?
 
-Head to the repository's [**Issues**](https://github.com/blossommerz/locus-studio/issues/new/choose)
+Head to the repository's [**Issues**](https://github.com/blossommerz/locus-hub/issues/new/choose)
 — there's a short bug-report form to fill in.
