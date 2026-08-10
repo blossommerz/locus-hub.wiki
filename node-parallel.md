@@ -12,3 +12,7 @@ _Inputs grow as you wire them in — this node adds sockets as you connect._
 ## Outputs
 
 _See the description above._
+
+## The Line input
+
+**Line** takes only its *direction* from the first **segment, line, or ray** in the geometry you wire in. The node emits a line along that same direction through each **Through** point. The input line's position doesn't matter — just its direction.

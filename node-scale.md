@@ -14,3 +14,8 @@
 ## Outputs
 
 - **Geometry** (any)
+
+## The Scale input — number vs field
+
+- **A number** — the whole geometry is scaled by that factor about the **Center** point, or about its own centroid when Center is unwired.
+- **A value field** — each item is scaled **in place** about its own centroid by the field's value there (Center is ignored). This is the canonical image-driven halftone: shapes grow and shrink by tone.

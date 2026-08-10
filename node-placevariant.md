@@ -19,3 +19,13 @@ Wire a Random Per-Point field into Index for a different variant per site (a til
 ## Outputs
 
 - **Geometry** (any)
+
+## The Index input — one member or a per-site draw
+
+**Index** (typed *any*) chooses which member of the wired **Collection** each site receives:
+
+- **A number** — every site stamps that one member (0-based; it wraps, and negatives count from the end).
+- **A Random "Per-Point" field** — each site draws its own index independently, so every lattice cell gets a different variant.
+- **Any other value field** — sampled per site, so a spatial pattern picks the member.
+
+**Rotation°** and **Scale** behave like [Place](node-place)'s: a number applies uniformly, a value field samples where each copy lands.

@@ -13,3 +13,13 @@
 ## Outputs
 
 - **Geometry** (region)
+
+## The Radius input
+
+The **Radius** socket is typed *any* — it adapts to whatever you wire in:
+
+- **A number** — every circle uses that radius.
+- **A circle or arc** — its exact radius is reused (read directly, not sampled).
+- **A segment, or two points** — the distance between the ends becomes the radius.
+- **Three or more points** — their average distance from the centroid, a mean radius.
+- **A value field** (Image Sample → Graph Mapper) — each circle's radius is sampled at its own centre, so a grid of centres becomes a halftone of dots sized by tone.

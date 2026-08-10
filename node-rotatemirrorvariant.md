@@ -22,3 +22,10 @@ Wire a Random Per-Point field into Index for a fresh draw per copy. Repeat 1/2/3
 ## Outputs
 
 - **Geometry** (any)
+
+## The Index input — one member or a per-copy draw
+
+**Index** (typed *any*) picks which member of the **Collection** is used at each copy of the kaleidoscopic rosette:
+
+- **A number** — every copy uses that one member (0-based, wraps).
+- **A Random "Per-Point" field** — each copy draws its own member independently.

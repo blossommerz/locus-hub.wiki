@@ -18,3 +18,10 @@ Rotation/Scale apply about the base point and each take a number or a value Fiel
 ## Outputs
 
 - **Geometry** (any)
+
+## Rotation° and Scale — number vs field
+
+Both **Rotation°** and **Scale** are typed *any* and apply about the copy's base point before it is moved onto its target:
+
+- **A number** — the same rotation / scale for every copy.
+- **A value field** — sampled at each **target point**, so each copy is turned or resized by the image where it lands.

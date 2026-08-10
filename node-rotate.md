@@ -16,3 +16,10 @@
 ## Outputs
 
 - **Geometry** (any)
+
+## The Angle° input — number vs field
+
+**Angle°** is typed *any*, and the whole node changes behaviour with it:
+
+- **A number** — the rotational array: **Repeat** copies of the geometry, each turned a further Angle° about the **Center** point (**Add OG** keeps the original alongside them).
+- **A value field** — each item is instead rotated **in place**, about its own centroid, by the field's value there. **Repeat**, **Center**, and **Add OG** are ignored — this is a flow/orientation field off an image. (A rotationally symmetric item like a circle shows no change.)

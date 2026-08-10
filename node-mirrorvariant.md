@@ -20,3 +20,10 @@ Wire a Random Per-Point field into Index for a fresh draw per copy; Add OG keeps
 ## Outputs
 
 - **Geometry** (any)
+
+## The Index input — one member or a per-copy draw
+
+**Index** (typed *any*) picks which member of the **Collection** is used for each of the mirrored pair:
+
+- **A number** — both use that one member (0-based, wraps).
+- **A Random "Per-Point" field** — each copy draws its own member independently.

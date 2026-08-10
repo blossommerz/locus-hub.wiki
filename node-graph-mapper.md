@@ -15,3 +15,10 @@
 ## Outputs
 
 - **Out** (any)
+
+## The In input — a value or a field
+
+**In** is typed *any*:
+
+- **A single number** — remapped through the curve and returned as one number (scaled into Out Min / Out Max).
+- **A value field** — the curve is composed into the field, so a whole image-driven field comes out remapped, ready for a field-aware input like a Circle's Radius or Rotate's Angle°.

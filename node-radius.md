@@ -12,3 +12,11 @@
 ## Outputs
 
 - **Radius** (number)
+
+## What Radius reads
+
+**Radius** pulls a length out of whatever geometry you feed it, using the same rule as a Circle's Radius input:
+
+- **A circle or arc** — its exact radius.
+- **A segment, or two points** — the distance between the ends.
+- **Three or more points** — their average distance from the centroid.

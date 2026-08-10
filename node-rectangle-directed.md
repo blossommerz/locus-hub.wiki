@@ -15,3 +15,11 @@
 ## Outputs
 
 - **Geometry** (region)
+
+## Setting the width — Through point, number, or field
+
+The far edge's distance from the a→b baseline can come from three places, in priority order:
+
+- **A Through point** (wired) — the width is the signed perpendicular distance from the baseline to that point, so the far edge's line passes exactly through it. This always wins when present.
+- **A number Width** — that width, perpendicular to the baseline.
+- **A value field into Width** — each rectangle's width is sampled at the **midpoint of its base edge**, turning a row of baselines into bars whose height reads off an image.

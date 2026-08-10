@@ -14,3 +14,8 @@
 ## Outputs
 
 - **Geometry** (any)
+
+## The Distance input — number vs field
+
+- **A number** — one offset distance for the whole geometry.
+- **A value field** — each item is offset by the field's value at its own centroid, so different places in space get different offsets (image-driven).

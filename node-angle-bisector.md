@@ -17,3 +17,13 @@ Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray 
 ## Outputs
 
 - **Line** (curve)
+
+## Two ways to give the arms
+
+**Arm 1** and **Arm 2** are typed *any*, and the node has two forms depending on what they are:
+
+- **Two points + a Vertex** — the bisector sits at the Vertex, splitting the angle between the Vertex→Arm 1 and Vertex→Arm 2 directions. (Point lists pair index-for-index.)
+- **Two lines / rays / segments, with no Vertex** — the bisector runs through the two lines' crossing; the Vertex input is ignored. (Parallel lines bisect to the line midway between them.)
+- **Mixed** — one line arm and one point arm, with a Vertex — each arm contributes a direction outward from the Vertex, and the bisector sits at the Vertex.
+
+Turn on **Only Ray** to emit a ray from the anchor instead of a full line.

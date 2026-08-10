@@ -12,3 +12,13 @@
 ## Outputs
 
 - **Length** (number)
+
+## What Length measures
+
+**Length** sums the length of every curve piece in the geometry, so it adapts to what you feed it:
+
+- **A segment** — the straight distance between its ends.
+- **An arc** — its true arc length (radius × swept angle).
+- **A whole contour** — the summed perimeter of all its line and arc pieces (the closing edge included on a closed contour).
+
+Loose points contribute nothing.

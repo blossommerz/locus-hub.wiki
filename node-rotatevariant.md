@@ -20,3 +20,10 @@ Wire a Random Per-Point field into Index and every petal at every site is a fres
 ## Outputs
 
 - **Geometry** (any)
+
+## The Index input — one member or a per-copy draw
+
+**Index** (typed *any*) picks which member of the **Collection** is used at each rosette copy:
+
+- **A number** — every copy uses that one member (0-based, wraps).
+- **A Random "Per-Point" field** — each copy draws its own member independently, a fresh variant per site.

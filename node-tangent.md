@@ -14,3 +14,7 @@
 ## Outputs
 
 - **Tangent** (curve)
+
+## The Circle input
+
+**Circle** reads the first **circle or arc** it finds in the geometry you wire in — a full circle or any arc contributes its centre and radius. A **From** point that sits inside or on that circle has no tangent and is skipped.
