@@ -2,6 +2,8 @@
 
 *A single point from an X and Y.*
 
+<p align="center"><img src="images/diagrams/node-point.png" width="334" alt="Point node diagram"></p>
+
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Point
 
 

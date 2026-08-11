@@ -2,6 +2,8 @@
 
 *A finite edge between two points.*
 
+<p align="center"><img src="images/diagrams/node-segment.png" width="334" alt="Segment node diagram"></p>
+
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Segment
 
 
