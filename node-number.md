@@ -2,6 +2,8 @@
 
 *A fixed numeric constant — click its value to type a new one.*
 
+<p align="center"><img src="images/diagrams/node-number.png" width="560" alt="Number node diagram"></p>
+
 The **Number** node is the simplest source in the graph: a single constant you type. Unlike a [Slider](node-slider), it has no range or step — it's just the one value, held until you change it. Reach for it when a value is fixed and you'd rather not have a draggable control taking up space in the graph.
 
 **Category:** Input · **Add menu:** Input ▸ Number

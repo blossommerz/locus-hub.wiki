@@ -2,6 +2,8 @@
 
 *A true/false source for the graph's boolean inputs.*
 
+<p align="center"><img src="images/diagrams/node-toggle.png" width="282" alt="Toggle node diagram"></p>
+
 The **Toggle** outputs a single on/off value. Wire it into any boolean input — for example a **Add OG** ("add original") input on a transform node — to switch that behaviour on or off without rebuilding the graph.
 
 **Category:** Input · **Add menu:** Input ▸ Toggle

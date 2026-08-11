@@ -2,6 +2,8 @@
 
 *A draggable number source you can plug into many inputs at once.*
 
+<p align="center"><img src="images/diagrams/node-slider.png" width="282" alt="Slider node diagram"></p>
+
 The **Slider** is the workhorse input of the node graph: a number you set by dragging, wired into as many downstream inputs as you like. Because the whole graph is live, dragging the slider updates everything it feeds in real time — a repeat count, an angle, a radius, a spacing.
 
 A slider only ever lands on values in its own series — starting at its **Min** and stepping up by **Step** (Min, Min + Step, Min + 2·Step, …) up to **Max**. Whether you drag it, type a value, or set it in the config dialog, the result snaps to a real member of that series.

@@ -10,23 +10,24 @@ Every node has **input sockets** on its left and **output sockets** on its right
 
 Connections can't loop back on themselves. The graph always flows forward, from sources toward results.
 
-## Typed sockets
+## Typed sockets and wire colours
 
-Sockets are **typed** so that only compatible things connect. Each type has its own colour and shape, which makes the flow easy to read at a glance:
+Sockets are **typed** so that only compatible things connect. Each type carries its own colour *and* shape, and a **wire is drawn in the colour of the type it carries** — so both ends and the line between them are colour-coded, and you can read the flow at a glance:
 
-- **Number** — a plain value
-- **Boolean** — an on/off value
-- **String** — text
-- **Point** — a position
-- **Curve** — a line or contour
-- **Region** — a filled area
-- **Any** — a flexible socket that accepts whatever you give it
+- **Number** — a plain value · cool grey `#9aa6b8`, a small filled dot
+- **Boolean** — an on/off value · red `#e06c75`, a rounded square
+- **String** — text · purple `#c792ea`, a rounded capsule
+- **Point** — a position · blue `#6aa6ff`, a filled square
+- **Curve** — a line or contour · amber `#f0a24e`, a hollow ring
+- **Region** — a filled area · green `#5fd08a`, a diamond
+- **Color** — an RGBA colour · pink `#ff8fd0`, a triangle
+- **Any** — a flexible socket that accepts whatever you give it · muted grey `#8c98ad`, a hollow circle
 
-An **any** socket adopts the type of whatever flows through it. If a region passes through, that socket reads as a region (green); if a list of points passes through, it reads as points (blue). The colour you see is the *live* type, so you can trace what a wire is actually carrying just by looking at it.
+An **any** socket adopts the type of whatever flows through it. If a region passes through, that socket and its wire read as a region (green); if a list of points passes through, they read as points (blue). The colour you see is the *live* type, so you can trace what a wire is actually carrying just by looking at it — no need to click anything.
 
-## Wires that carry lists
+## Wire thickness: single values vs. lists
 
-When a wire carries more than one thing — several points, several tiles — it's drawn **thick**, with a translucent casing around a solid core. A fat wire is your cue that a whole list is moving down that connection, not a single item. This matters because one operation placed on a list applies across every item in it.
+Colour tells you *what type* a wire carries; thickness tells you *how many*. A wire carrying a single value is drawn as a thin line. When a wire carries more than one thing — several points, several tiles — it's drawn **thick**, with a translucent casing around a solid core. A fat wire is your cue that a whole list is moving down that connection, not a single item. This matters because one operation placed on a list applies across every item in it.
 
 > [!TIP]
 > If a wire looks heavier than its neighbours, it's carrying a list. Fat wires downstream of a node like Collect or Rotate tell you the list survived the operation.

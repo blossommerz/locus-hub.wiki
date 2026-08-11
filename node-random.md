@@ -2,6 +2,8 @@
 
 *A seeded random number — the random cousin of the Slider.*
 
+<p align="center"><img src="images/diagrams/node-random.png" width="334" alt="Random node diagram"></p>
+
 **Random** produces a value drawn from the same kind of series a [Slider](node-slider) uses: it snaps to **Min + k·Step** within **[Min, Max]**. The **Seed** chooses *which* value comes out — change the seed to reroll — so the result is stable until one of its inputs changes rather than flickering on every recompute.
 
 It has two outputs, and the difference is the key to random patterns:
