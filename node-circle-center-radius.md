@@ -16,26 +16,36 @@
 
 - **Geometry** (region)
 
-## What you wire into Radius
+## The Radius input
 
-The **Radius** socket is typed *any*, so it takes on the colour and shape of whatever you connect. Each accepted input is shown below; the section that follows explains how each one sets the circle.
+The **Radius** socket is typed *any*, so it takes on the colour and shape of whatever you connect — and the node reads a radius from each type in its own way.
+
+### A number
 
 <p align="center"><img src="images/diagrams/node-circle-radius-number.png" width="380" alt="Radius from a number"></p>
 
+Wire in a number — typed into the Radius value, or fed from a [Slider](node-slider), [Number](node-number), or [Math](node-math) node. Every centre gets a circle of exactly that radius.
+
+### A circle
+
 <p align="center"><img src="images/diagrams/node-circle-radius-circle.png" width="380" alt="Radius from a circle"></p>
+
+Wire in another circle (a *region*). The node reads that circle's exact radius and reuses it — read directly, never measured or sampled — so many circles can all match one master.
+
+### An arc or a segment
 
 <p align="center"><img src="images/diagrams/node-circle-radius-curve.png" width="380" alt="Radius from an arc or segment"></p>
 
+Wire in a *curve*. From an **arc** the node takes the arc's radius; from a straight **segment** it takes the segment's length. Either way, that distance becomes the radius.
+
+### Two or more points
+
 <p align="center"><img src="images/diagrams/node-circle-radius-points.png" width="380" alt="Radius from two or more points"></p>
+
+Wire in a list of *points*. With two points the node uses the distance between them; with three or more it uses their average distance from the centroid — a mean radius.
+
+### A value field
 
 <p align="center"><img src="images/diagrams/node-circle-radius-field.png" width="380" alt="Radius from a value field"></p>
 
-## The Radius input
-
-What each connected type does:
-
-- **A number** — every circle uses that radius.
-- **A circle or arc** — its exact radius is reused (read directly, not sampled).
-- **A segment, or two points** — the distance between the ends becomes the radius.
-- **Three or more points** — their average distance from the centroid, a mean radius.
-- **A value field** (Image Sample → Graph Mapper) — each circle's radius is sampled at its own centre, so a grid of centres becomes a halftone of dots sized by tone.
+Wire in a value *field* (for example [Image Sample](node-image-sample) → [Graph Mapper](node-graph-mapper)). Each circle's radius is sampled from the field at its own centre, so a grid of centres becomes a halftone — dots sized by local tone.
