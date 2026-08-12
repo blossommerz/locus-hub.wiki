@@ -1,18 +1,21 @@
 <h1><img src="images/icons/node-grid.png" width="60" alt="Grid node icon">&nbsp;&nbsp;&nbsp;Grid (node)</h1>
 
-*Points + segments outputs.*
+*A parametric rectangular lattice of points.*
+
+<p align="center"><img src="images/diagrams/node-grid.png" width="360" alt="Grid node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Grid
 
+Four numbers — two counts and two spacings — define a rectangular lattice. Each is an input **port**: it shows an editable value when nothing is wired, or it can be driven by a [Slider](node-slider) so the grid resizes live. It has **two outputs**: **Points**, the bare lattice (feed it into a [Circle: Center Radius](node-circle-center-radius) as centres, into a rectangle's corners, or on to Realize), and **Segments**, the same lattice drawn with its row and column lines.
 
 ## Inputs
 
-- **Count X** (number)
-- **Count Y** (number)
-- **Spacing X** (number)
-- **Spacing Y** (number)
+- **Count X** (number) — how many columns.
+- **Count Y** (number) — how many rows.
+- **Spacing X** (number) — horizontal gap between points.
+- **Spacing Y** (number) — vertical gap between points.
 
 ## Outputs
 
-- **Points** (point)
-- **Segments** (curve)
+- **Points** (point) — the bare lattice of points.
+- **Segments** (curve) — the row and column lines through the lattice.
