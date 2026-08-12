@@ -1,15 +1,18 @@
 <h1><img src="images/icons/node-square.png" width="60" alt="Square node icon">&nbsp;&nbsp;&nbsp;Square (node)</h1>
 
-*A square from two adjacent corners (one side); width = the side length; pairs point lists index-for-index.*
+*A square from one side — two adjacent corners.*
+
+<p align="center"><img src="images/diagrams/node-square.png" width="334" alt="Square node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Square
 
+Give it two adjacent corners — one side of the square — and it builds the full square on that edge. The side length is the distance between the two corners, and the square's orientation follows the edge, so tilting the corners tilts the square. It pairs the two corner lists index-for-index, one square per pair.
 
 ## Inputs
 
-- **Corner 1** (point)
-- **Corner 2** (point)
+- **Corner 1** (point) — one end of a side.
+- **Corner 2** (point) — the adjacent corner; the distance between the two is the side length.
 
 ## Outputs
 
-- **Geometry** (region)
+- **Geometry** (region) — one square per pair of corners.

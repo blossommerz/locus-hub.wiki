@@ -1,15 +1,18 @@
 <h1><img src="images/icons/node-circle-center-point.png" width="60" alt="Circle: Center Point node icon">&nbsp;&nbsp;&nbsp;Circle: Center Point (node)</h1>
 
-*A circle at each centre through a second point on it (radius = the distance between them).*
+*A circle at each centre, through a second point on it — the radius is the distance between them.*
+
+<p align="center"><img src="images/diagrams/node-circle-center-point.png" width="334" alt="Circle: Center Point node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Circle: Center Point
 
+Give it a centre and a point that lies on the circle, and it draws the circle that passes through that point — so the radius follows the two points as they move, no number needed. Wire in lists of centres and on-circle points and it pairs them index-for-index, one circle per pair. For a radius set by a number, an arc, or a value field instead, use [Circle: Center Radius](node-circle-center-radius).
 
 ## Inputs
 
-- **Center** (point)
-- **On Circle** (point)
+- **Center** (point) — the centre of the circle.
+- **On Circle** (point) — a point the circle passes through; its distance from the centre is the radius.
 
 ## Outputs
 
-- **Geometry** (region)
+- **Geometry** (region) — a circle per centre/point pair.

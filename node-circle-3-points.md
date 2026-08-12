@@ -1,9 +1,12 @@
 <h1><img src="images/icons/node-circle-3-points.png" width="60" alt="Circle: 3 Points node icon">&nbsp;&nbsp;&nbsp;Circle: 3 Points (node)</h1>
 
-*The circle through three points (circumcircle); pairs point lists index-for-index.*
+*The circle through three points — the circumcircle.*
+
+<p align="center"><img src="images/diagrams/node-circle-3-points.png" width="334" alt="Circle: 3 Points node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Circle: 3 Points
 
+Feed it three points and it finds the one circle that passes through all three — the circumcircle of the triangle they form. It pairs the three point lists index-for-index, so a triple of point lists yields one circle per index. Three points on a straight line have no circle through them, so a collinear triple produces nothing at that index.
 
 ## Inputs
 
@@ -13,4 +16,4 @@
 
 ## Outputs
 
-- **Geometry** (region)
+- **Geometry** (region) — the circle through each triple of points.
