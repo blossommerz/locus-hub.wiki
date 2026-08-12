@@ -1,15 +1,18 @@
 <h1><img src="images/icons/node-rectangle-xy-aligned.png" width="60" alt="Rectangle: XY-Aligned node icon">&nbsp;&nbsp;&nbsp;Rectangle: XY-Aligned (node)</h1>
 
-*An axis-aligned rectangle from two opposite corners; pairs point lists index-for-index.*
+*An axis-aligned rectangle from two opposite corners.*
+
+<p align="center"><img src="images/diagrams/node-rectangle-xy-aligned.png" width="334" alt="Rectangle: XY-Aligned node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Rectangle: XY-Aligned
 
+Two diagonally opposite corners define an upright rectangle whose sides run along X and Y — the corners set its width and height, and it never tilts. It pairs the two corner lists index-for-index, one rectangle per pair. For a rectangle that can sit at any angle, use [Rectangle: Directed](node-rectangle-directed).
 
 ## Inputs
 
-- **Corner** (point)
-- **Opposite** (point)
+- **Corner** (point) — one corner.
+- **Opposite** (point) — the diagonally opposite corner.
 
 ## Outputs
 
-- **Geometry** (region)
+- **Geometry** (region) — one rectangle per pair of corners.

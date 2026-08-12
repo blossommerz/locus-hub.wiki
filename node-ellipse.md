@@ -1,16 +1,19 @@
 <h1><img src="images/icons/node-ellipse.png" width="60" alt="Ellipse node icon">&nbsp;&nbsp;&nbsp;Ellipse (node)</h1>
 
-*A filled ellipse from center + a major-axis point + a minor-axis point; pairs point lists index-for-index.*
+*A filled ellipse from a centre and two axis points.*
+
+<p align="center"><img src="images/diagrams/node-ellipse.png" width="334" alt="Ellipse node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Ellipse
 
+A centre plus a point on the long axis and a point on the short axis define the ellipse — the two axis points give its two radii, and the direction of the major-axis point sets the tilt, so an ellipse can lean at any angle. It pairs the three point lists index-for-index, one ellipse per triple. For an open piece of an ellipse rather than the whole closed shape, use [Elliptical Arc](node-elliptical-arc).
 
 ## Inputs
 
-- **Center** (point)
-- **Major Axis** (point)
-- **Minor Axis** (point)
+- **Center** (point) — the centre of the ellipse.
+- **Major Axis** (point) — a point on the long axis; its distance from the centre is the major radius, and its direction sets the tilt.
+- **Minor Axis** (point) — a point on the short axis; its distance from the centre is the minor radius.
 
 ## Outputs
 
-- **Geometry** (region)
+- **Geometry** (region) — one ellipse per triple of points.
