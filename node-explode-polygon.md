@@ -3,10 +3,15 @@
 
 *A closed shape's corner points and edge segments.*
 
+<p align="center"><img src="images/diagrams/node-explode-polygon.png" width="334" alt="Explode Rectangle / Polygon node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Rectangle / Polygon
 
 
 Breaks a rectangle, square, or other straight-edged closed shape into its parts: every corner as a point, and every edge as its own segment.
+
+> [!NOTE]
+> The input socket is typed `any` (grey wildcard), not shape-specific — see [Explode Segment](node-explode-segment) for why the whole Explode family works this way.
 
 ## Inputs
 

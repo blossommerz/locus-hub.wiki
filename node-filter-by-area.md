@@ -3,6 +3,8 @@
 
 *Keep or reject closed regions by area. Points and open curves always pass through to Kept.*
 
+<p align="center"><img src="images/diagrams/node-filter-by-area.png" width="334" alt="Filter by Area node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Filter by Area
 
 

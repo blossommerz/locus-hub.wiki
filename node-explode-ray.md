@@ -3,10 +3,15 @@
 
 *A ray's origin and a point along it (Origin, Through).*
 
+<p align="center"><img src="images/diagrams/node-explode-ray.png" width="334" alt="Explode Ray node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Ray
 
 
 A ray remembers the real second point it was drawn through, so Explode Ray returns that actual point — not a synthetic step one unit out along the ray's direction.
+
+> [!NOTE]
+> The input socket is typed `any` (grey wildcard), not ray-specific — see [Explode Segment](node-explode-segment) for why the whole Explode family works this way.
 
 ## Inputs
 

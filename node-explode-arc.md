@@ -3,7 +3,12 @@
 
 *An arc's center, endpoints, and radius.*
 
+<p align="center"><img src="images/diagrams/node-explode-arc.png" width="334" alt="Explode Arc node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Arc
+
+> [!NOTE]
+> The input socket is typed `any` (grey wildcard), not arc-specific — see [Explode Segment](node-explode-segment) for why the whole Explode family works this way.
 
 
 ## Inputs

@@ -3,7 +3,12 @@
 
 *A circle's center and radius.*
 
+<p align="center"><img src="images/diagrams/node-explode-circle.png" width="334" alt="Explode Circle node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Circle
+
+> [!NOTE]
+> The input socket is typed `any` (grey wildcard), not circle-specific — see [Explode Segment](node-explode-segment) for why the whole Explode family works this way.
 
 
 ## Inputs
