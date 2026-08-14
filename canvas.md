@@ -8,13 +8,13 @@ The modeling window is where you draw and edit geometry. It shows a live drawing
 
 To move the view, drag with the middle mouse button. This pans the canvas without disturbing your drawing or your selection, so you can reach for it at any time — even in the middle of placing a point.
 
-The scroll wheel zooms, and it zooms **toward the cursor**: point at the detail you want to inspect and roll in, and that spot stays under your pointer as the view scales up. Roll the other way to pull back out. Because zoom follows the cursor, you rarely need to pan and zoom as separate steps — aim, then zoom.
+The scroll wheel zooms, and it zooms **toward the cursor**: point at the detail you want to inspect and roll in, and that spot stays under your pointer as the view scales up. Roll the other way to pull back out. Because zoom follows the cursor, you rarely need to pan and zoom as separate steps — aim, then zoom. Zoom goes deep — up to 800× — so you can work at fine detail without the geometry losing precision.
 
 The window is split down the middle, with the modeling surface on the left and the node editor on the right. The divider between them is draggable: grab it and slide to give either side more room. Both canvases re-fit their contents live as you drag, which is handy when you want to frame a design for a screenshot.
 
 ## The grid and axes
 
-The background shows a world-space grid with light minor lines and emphasized major lines every five units, plus the two axes through the origin — the X axis is a muted red, the Y axis a muted green. One world unit is one millimeter, so the grid doubles as a real-world ruler.
+The background shows a world-space grid with light minor lines and emphasized major lines, plus the two axes through the origin — the X axis is a muted red, the Y axis a muted green. The grid is **adaptive and unit-aware**: its spacing follows the same tidy 1 / 2 / 5 steps as the rulers, in your current display unit (mm, in, ft, or m), so a grid line always lands on a round number. As you zoom in it subdivides to a finer step and as you zoom out it coarsens, and the grid lines line up exactly with the ruler ticks — so the grid doubles as a real-world ruler at any zoom.
 
 > [!NOTE]
 > The grid and axes are reference guides only. They never appear in exports or affect your geometry.

@@ -4,6 +4,24 @@
 
 Add these from **Data** in the node menu. Each links to its own page.
 
+<!-- icons pending for the Explode / Separate / Filter family below — Blossom to design + upload images/icons/node-explode-*.png, node-separate-by-type.png, node-filter-by-area.png -->
+
+**[Explode Segment](node-explode-segment)** — a segment's two endpoints (Start, End).
+
+**[Explode Line](node-explode-line)** — an infinite line's two defining points.
+
+**[Explode Ray](node-explode-ray)** — a ray's origin and a point along it.
+
+**[Explode Arc](node-explode-arc)** — an arc's center, endpoints, and radius.
+
+**[Explode Circle](node-explode-circle)** — a circle's center and radius.
+
+**[Explode Rectangle / Polygon](node-explode-polygon)** — a closed shape's corner points and edge segments.
+
+**[Separate by Type](node-separate-by-type)** — split geometry into its loose points, open curves, and closed regions.
+
+**[Filter by Area](node-filter-by-area)** — keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Kept.
+
 <img src="images/icons/node-math.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Math](node-math)** — combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.
 
 <img src="images/icons/node-separate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate XY](node-separate-xy)** — split a point into its X and Y numbers (two number outputs).

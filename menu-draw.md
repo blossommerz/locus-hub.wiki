@@ -22,6 +22,14 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-tool-arc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Arc](circles-arcs)** — a circular arc from center, start, and end points.
 
+<!-- icons pending: cmd-tool-straightedge.png, cmd-tool-compass.png, cmd-tool-compassRadius.png — Blossom to design + upload -->
+
+**[Straightedge](straightedge-compass)** — draw a construction line, tick the crossings you want, then hide the line.
+
+**[Compass](straightedge-compass)** — draw a construction circle from a center and a point, tick its crossings, then hide the circle.
+
+**[Compass: Radius](straightedge-compass)** — a construction circle whose radius is taken from an existing circle, arc, or segment.
+
 <img src="images/icons/cmd-tool-ellipse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ellipse](ellipses)** — an ellipse from center, a major-axis point, and a minor-axis point.
 
 <img src="images/icons/cmd-tool-ellipseArc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Elliptical Arc](ellipses)** — an arc of an ellipse.

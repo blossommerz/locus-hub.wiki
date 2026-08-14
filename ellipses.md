@@ -14,6 +14,10 @@ All three points remain editable and retargetable, so the ellipse is never "bake
 
 An elliptical arc is an open slice of an ellipse. It starts from the same three shape points — center, major, minor — and then takes a **start** point and an **end** point on the ellipse. Click the three shape points, then a start point, then wind the cursor to sweep the arc the short or long way around, and click to commit. It mirrors the circular Arc tool exactly.
 
+## Filling an ellipse
+
+A closed ellipse is a first-class **fillable** object, just like a circle: select it and use the **Region** tool, or click inside it with the **Fill** tool, and Locus fills the curve in place — no region loop required. The fill shows in the Layers style strip and exports to SVG. See [Filling a circle or ellipse](circles-arcs#filling-a-circle-or-ellipse).
+
 ## Exact rendering and intersections
 
 Ellipses draw as true ellipses on screen, not as chains of tiny straight edges. Crossings are exact too: where a **line, ray, or segment** meets an ellipse or elliptical arc, Locus computes the precise intersection points, and the arc's sweep is respected — a crossing outside the drawn arc correctly doesn't bind.

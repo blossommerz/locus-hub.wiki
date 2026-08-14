@@ -28,6 +28,10 @@ The same unit also drives the arrow-key nudge step (see below), so a default ste
 
 When the modeling pane is focused and you're not typing in a field, the arrow keys move selected free points by a small step. Hold **Shift** to move ten times as far. You set the base step in Settings, expressed in your current working unit (default 0.1).
 
+## Tick length
+
+Two settings, in millimeters, set the default length of the marks the [straightedge & compass](straightedge-compass) tools drop — one for **straightedge** (line) ticks and one for **compass** (arc) ticks. This is only the starting length; you can resize any tick afterward with the Up/Down arrows.
+
 ## Command sort cap
 
 The command palette learns which commands you use most and floats them toward the top. Left unchecked, a command you once ran dozens of times could stay pinned at the top forever — even after you switch working modes.

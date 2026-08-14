@@ -24,6 +24,13 @@ The result is measured in **millimetres**, so it drops into any workflow at real
 > [!NOTE]
 > A couple of object types can't be exported and are simply skipped: **points**, **infinite lines**, and **rays**. A count of what was skipped comes back with the export, so you'll know if anything was left out. Elliptical arcs are the one exception to "exact" — they come across as a fine multi-point curve.
 
+## Fills export too
+
+Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or region exports with its fill colour, and its opacity comes along as an `fill-opacity` attribute (written only when it's below full). Open shapes have nothing to fill and export as strokes only.
+
+> [!NOTE]
+> Each region contour exports as its own path, so a **boolean-difference hole** would fill solid rather than punching through. For a single filled circle or a simple region — the common case — the fill comes out exactly as you see it.
+
 ## Reference images don't export
 
 Any reference image you've placed as a backdrop is a tracing aid only — it never appears in the exported SVG. You get just the vector geometry, ready to use. See [reference images](reference-images).

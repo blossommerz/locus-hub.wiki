@@ -58,6 +58,14 @@ Sockets and their wires are **colour-coded by data type** — geometry, numbers,
 
 A searchable list of every command and node, each with a short description. It also **learns your workflow**, floating the commands you use most toward the top. Once you've learned a few commands and the palette has learned how you work, you can issue them almost instantly — just type a few letters and press Enter. And when you can't remember which menu something lives under, the palette is the fastest way in.
 
+## The status bar
+
+Pinned along the bottom of the Modeling viewport is a **status bar** with three zones:
+
+- **Left — the active command.** When a tool or command is live, this fills with your theme accent and shows the command and its next-input prompt ("click a center", "click the second point"). Idle, it reads a muted **Ready**. It's the at-a-glance answer to "is a command running, and what does it want next?"
+- **Middle — messages.** Transient notices — saved, exported, warnings — appear here and fade.
+- **Right — the version.** The Locus Studio version you're running.
+
 ## Next
 
 Ready to build something? Head to **[Your first pattern](first-pattern)**.

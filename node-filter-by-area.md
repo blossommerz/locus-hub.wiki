@@ -1,0 +1,22 @@
+<h1>Filter by Area (node)</h1>
+<!-- icon pending: images/icons/node-filter-by-area.png — Blossom to design + upload -->
+
+*Keep or reject closed regions by area. Points and open curves always pass through to Kept.*
+
+**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Filter by Area
+
+
+Routes each closed region to **Kept** or **Rejected** by its area. Set a **Min** to drop slivers, a **Max** to drop the big pieces, or both to keep a band. **Max Area 0** means no upper bound. Loose points and open curves aren't areas, so they always fall through to Kept.
+
+Min and Max are inline-editable on the node face — double-click and type, no wiring needed.
+
+## Inputs
+
+- **Geometry** (any)
+- **Min Area** (number, editable — default 0)
+- **Max Area** (number, editable — default 0; 0 = no upper bound)
+
+## Outputs
+
+- **Kept** (any) — regions in range, plus all points and open curves
+- **Rejected** (region) — regions out of range

@@ -10,6 +10,9 @@ A free point is one you place anywhere and drag at will. It's the most basic bui
 
 Expand a free point's row in the Layers panel and you'll find editable **X** and **Y** fields. Type a number to set a coordinate exactly. These fields also accept simple `+` and `−` expressions, so you can type something like `12 + 5` to add, or lead with a minus to subtract — handy for nudging a coordinate by a known amount without doing the arithmetic yourself. Edits commit on Enter and are a single undo step.
 
+> [!TIP]
+> To **place** a point at exact coordinates in one move — rather than dropping one and then editing it — type the coordinates straight into the command palette. See [Typing coordinates](coordinate-entry).
+
 > [!NOTE]
 > Only hand-made free points are editable this way. Points that a node created, or that are derived (sliders, intersections, midpoints), show their coordinates read-only — they're driven by their parents, so you change them by changing what defines them.
 

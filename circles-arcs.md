@@ -27,5 +27,14 @@ An arc is a partial circle. Click a center, then a start point, then **wind the 
 
 Winding is what gives you control over which way the arc goes. Sweep it the short way for the minor arc, or carry the cursor the long way around to commit the major arc. (When an arc is instead built from a fixed set of three points, it takes the short way between them.)
 
+## Filling a circle or ellipse
+
+A whole circle (or [ellipse](ellipses)) is a first-class **fillable** object — you don't have to wrap it in a region loop to give it a fill. Two ways to do it:
+
+- Select the circle and use the **Region** tool, or
+- Pick the **Fill** tool and click **inside** the circle.
+
+Either way Locus fills the closed curve in place. Its Fill swatch then shows in the Layers style strip, its interior becomes click-selectable, and the fill **exports to SVG** (see [Exporting SVG](export-svg)). When circles nest, clicking with the Fill tool fills the **smallest** one enclosing the click.
+
 > [!TIP]
 > Because circles and arcs stay exact, a boolean between them round-trips as arcs — not as a polygon approximation — and offsets and SVG export stay exact too. Reach for real arcs rather than many-sided polygons whenever precision matters.

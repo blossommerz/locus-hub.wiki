@@ -5,6 +5,7 @@
 **Getting Started**
 - [Welcome](welcome)
 - [Installing & launching](install)
+- [Licensing & activation](licensing)
 - [Core concepts](core-concepts)
 - [Interface tour](interface-tour)
 - [Your first pattern](first-pattern)
@@ -12,9 +13,11 @@
 **Modeling — Drawing**
 - [Canvas basics](canvas)
 - [Points](points)
+- [Typing coordinates](coordinate-entry)
 - [Lines, rays & segments](lines)
 - [Circles & arcs](circles-arcs)
 - [Ellipses](ellipses)
+- [Straightedge & compass](straightedge-compass)
 - [Rectangles & squares](rectangles)
 - [Constraining with Shift](constrain)
 
@@ -43,6 +46,7 @@
 - [Construct](menu-construct)
 - [Combine](menu-combine)
 - [Transform](menu-transform)
+- [Macro](menu-macro)
 - [Select](menu-select)
 - [Window](menu-window)
 

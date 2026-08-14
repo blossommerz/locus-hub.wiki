@@ -17,7 +17,7 @@ Locus captures just the steps between your inputs and your targets — nothing u
 
 ## Replaying a macro
 
-Run a saved macro from the Edit menu. Locus walks you through the inputs one at a time — one **click per parameter**, in order, showing the prompt you wrote:
+Run a saved macro from the top-level **Macro** menu: **Macro ▸ Library** lists every macro you've saved — pick one to replay it. Locus then walks you through the inputs one at a time — one **click per parameter**, in order, showing the prompt you wrote:
 
 - **Click an existing point** to anchor the stamp there, or
 - **Click empty space** to drop a fresh point on the spot.
@@ -35,10 +35,9 @@ Crucially, **each stamp is its own undo step**. Place nine copies and undo takes
 
 ## The macro library
 
-Your macros live in two places:
+Saved macros live in a **global, persistent library** on your machine — build a recipe once and it's available in **every** document from the **Macro ▸ Library** menu, not just the file you made it in. On the desktop app the library persists between sessions, so your macros are still there next time you open Locus.
 
-- **Embedded in the file** — a macro you define is saved inside that document, so it travels with the file and is there when you reopen it.
-- **Across files** — macros can also be carried between documents, so a recipe you build in one design is available to reuse in another.
+A macro you define is also **embedded in the document** you made it in, so it travels with that file if you share it.
 
 ## Macro or cluster?
 

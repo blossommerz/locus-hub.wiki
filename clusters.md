@@ -6,7 +6,7 @@ A **cluster** collapses a whole sub-recipe into a single node. Instead of a tang
 
 ## Making a cluster
 
-Select the nodes you want to bundle and run **Cluster: Group selection** from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the graph intact. To take it apart again, select the cluster and run **Cluster: Ungroup** — you get the original nodes back, wired exactly as before.
+Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native macOS bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
 
 ## Editing inside a cluster
 
@@ -24,7 +24,9 @@ If a cluster input feeds a plain number inside — a count, or the Upright optio
 
 ## Reuse across designs
 
-Save a finished cluster once and stamp it into any file. Select it and run **Cluster: Save to Library**, give it a name, and it appears in the node search as **Library: <name>**. Dropped instances are fully self-contained — the recipe travels inside the cluster, so a saved file carries everything it needs with no outside dependency.
+Save a finished cluster once and stamp it into any file. **Right-click a cluster** to save it — **Save to Library** (keep it in Locus for reuse) or **Save to File** (write it out to share). A library cluster appears both in the node search as **Library: &lt;name&gt;** and under the **Cluster menu's Library flyout**, which lists every saved cluster ready to drop in. On the desktop app the library **persists between sessions**, so your saved clusters are there next time you open Locus.
+
+Dropped instances are fully self-contained — the recipe travels inside the cluster, so a saved file carries everything it needs with no outside dependency.
 
 ## Upright on wallpaper-group clusters
 

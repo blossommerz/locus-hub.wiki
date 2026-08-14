@@ -18,6 +18,20 @@ The result is a clean top level and simple, predictable deletion.
 > object and its copy. If you want the two to stay in step, transform the original
 > instead — see [Transform tools](transform-tools).
 
+### A bare object vs a group
+
+Duplicate handles the two cases a little differently:
+
+- **A bare object** (a single circle, region, segment — not a group) is copied
+  **fully independent.** Its defining points are deep-copied too and the whole copy
+  is nudged a small, screen-constant step off the original, so it's a free-standing
+  translation you can move anywhere without touching the source.
+- **A group** copies onto the **same underlying points** as the original — it lands
+  on the same lattice — so the two stay registered to the shared point grid.
+
+Both are read-only toward the geometry they copy, so duplicating never disturbs an
+existing cluster or lattice.
+
 ## Detach
 
 **Detach** cuts an object free from its **construction lineage** — the chain of
