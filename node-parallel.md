@@ -2,6 +2,8 @@
 
 *An infinite line through a point, parallel to a line's direction.*
 
+<p align="center"><img src="images/diagrams/node-parallel.png" width="334" alt="Parallel node diagram"></p>
+
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Parallel
 
 

@@ -2,6 +2,8 @@
 
 *Keep only the area common to regions A and B.*
 
+<p align="center"><img src="images/diagrams/node-intersect.png" width="334" alt="Intersect node diagram"></p>
+
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Intersect
 
 

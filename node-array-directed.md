@@ -2,6 +2,8 @@
 
 *Lattice array along two basis vectors; Vector 1/2 as a segment (a→b) or a point tip + Base point (tip − base); for sheared / oblique / hex lattices; Upright (0/1/2) keeps it from leaning.*
 
+<p align="center"><img src="images/diagrams/node-array-directed.png" width="334" alt="Array: Directed node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Array: Directed
 
 

@@ -2,6 +2,8 @@
 
 *The n−1 points that split each A→B span into n equal pieces (Parts is editable; pairs lists index-for-index).*
 
+<p align="center"><img src="images/diagrams/node-divide.png" width="334" alt="Divide node diagram"></p>
+
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Divide
 
 

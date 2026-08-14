@@ -2,6 +2,8 @@
 
 *Show a live ghost of the input in the Modeling window without realizing it (passes through).*
 
+<p align="center"><img src="images/diagrams/node-preview.png" width="334" alt="Preview node diagram"></p>
+
 **Category:** [Display](nodes-display) · **Add menu:** Display ▸ Preview
 
 

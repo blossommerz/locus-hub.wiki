@@ -2,6 +2,8 @@
 
 *Copy geometry stepped along a from→to vector (n copies); the geometry-vector twin of Translate XY.*
 
+<p align="center"><img src="images/diagrams/node-move.png" width="334" alt="Move node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Move
 
 

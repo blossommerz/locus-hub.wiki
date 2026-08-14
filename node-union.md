@@ -2,6 +2,8 @@
 
 *Merge two regions A and B into one.*
 
+<p align="center"><img src="images/diagrams/node-union.png" width="334" alt="Union node diagram"></p>
+
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Union
 
 

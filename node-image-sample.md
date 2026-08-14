@@ -2,6 +2,8 @@
 
 *Turn an image into a FIELD of values (brightness/R/G/B/alpha) to drive other nodes; click the pills to set channel and wrap (tile/mirror/stretch).*
 
+<p align="center"><img src="images/diagrams/node-image-sample.png" width="334" alt="Image Sample node diagram"></p>
+
 **Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Image Sample
 
 

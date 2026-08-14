@@ -2,6 +2,8 @@
 
 *How many items a list/collection holds (each region, curve, point, or ray is one item, the same split Item at Index uses); feed it into a Random Max or an Array count.*
 
+<p align="center"><img src="images/diagrams/node-list-length.png" width="334" alt="List Length node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ List Length
 
 

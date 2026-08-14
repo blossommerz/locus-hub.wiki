@@ -2,6 +2,8 @@
 
 *Remove functionally-identical duplicate shapes (same shape, same place, within a tolerance), keeping the first; e.g.*
 
+<p align="center"><img src="images/diagrams/node-dedupe.png" width="334" alt="Dedupe node diagram"></p>
+
 the coincident copies a Rotate leaves at a pattern's symmetry
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Dedupe

@@ -2,6 +2,8 @@
 
 *Stamp one member of a Collection onto each site, chosen by Index (0-based, wraps).*
 
+<p align="center"><img src="images/diagrams/node-placevariant.png" width="334" alt="PlaceVariant node diagram"></p>
+
 Wire a Random Per-Point field into Index for a different variant per site (a tile per lattice cell); a plain number gives every site the same member. Rotation/Scale each take a number or a value field sampled where the copy lands
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ PlaceVariant

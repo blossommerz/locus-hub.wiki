@@ -2,6 +2,8 @@
 
 *Offset geometry by a signed distance; corner 0 Sharp/1 Round/2 Chamfer/3 None.*
 
+<p align="center"><img src="images/diagrams/node-offset.png" width="334" alt="Offset node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Offset
 
 

@@ -2,6 +2,8 @@
 
 *Bevel corners with straight edges (the straight cousin of Fillet); Edges = bevel segments per corner (1 = a flat bevel, higher = a faceted round).*
 
+<p align="center"><img src="images/diagrams/node-chamfer.png" width="334" alt="Chamfer node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Chamfer
 
 

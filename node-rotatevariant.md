@@ -2,6 +2,8 @@
 
 *The rotational twin of PlaceVariant: at each site it stamps a rotational rosette whose every copy is an independent member of a Collection, rotated about Base.*
 
+<p align="center"><img src="images/diagrams/node-rotatevariant.png" width="334" alt="RotateVariant node diagram"></p>
+
 Wire a Random Per-Point field into Index and every petal at every site is a fresh draw (e.g. a p6 sheet where every tile is random). Angle/Repeat/Add OG shape the rosette
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ RotateVariant

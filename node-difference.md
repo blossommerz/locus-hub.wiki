@@ -2,6 +2,8 @@
 
 *Region A minus region B.*
 
+<p align="center"><img src="images/diagrams/node-difference.png" width="334" alt="Difference node diagram"></p>
+
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Difference
 
 

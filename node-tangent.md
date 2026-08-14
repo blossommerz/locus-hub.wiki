@@ -2,6 +2,8 @@
 
 *The tangent line from a point to a circle; the Side toggle picks which of the two.*
 
+<p align="center"><img src="images/diagrams/node-tangent.png" width="334" alt="Tangent node diagram"></p>
+
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Tangent
 
 

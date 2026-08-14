@@ -2,6 +2,8 @@
 
 *Copy geometry into a countX × countY grid at Spacing X / Y.*
 
+<p align="center"><img src="images/diagrams/node-array.png" width="334" alt="Array node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Array
 
 

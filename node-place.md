@@ -2,6 +2,8 @@
 
 *Stamp a copy of a geometry onto every point in a list; its Base Point lands on each point (centroid if unwired).*
 
+<p align="center"><img src="images/diagrams/node-place.png" width="334" alt="Place node diagram"></p>
+
 Rotation/Scale apply about the base point and each take a number or a value Field (sampled where the copy lands)
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Place

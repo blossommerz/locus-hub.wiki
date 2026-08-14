@@ -2,6 +2,8 @@
 
 *Reflect geometry across an axis line through Axis Start → Axis End; Add OG keeps the original alongside the mirror.*
 
+<p align="center"><img src="images/diagrams/node-mirror.png" width="334" alt="Mirror node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Mirror
 
 

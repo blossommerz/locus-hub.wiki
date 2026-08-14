@@ -2,6 +2,8 @@
 
 *The radius of a circle or arc (exact), or a segment's length, pulled out as a number.*
 
+<p align="center"><img src="images/diagrams/node-radius.png" width="334" alt="Radius node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Radius
 
 

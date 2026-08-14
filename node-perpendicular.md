@@ -2,6 +2,8 @@
 
 *An infinite line through a point, perpendicular to a line's direction.*
 
+<p align="center"><img src="images/diagrams/node-perpendicular.png" width="334" alt="Perpendicular node diagram"></p>
+
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Perpendicular
 
 

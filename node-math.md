@@ -2,6 +2,8 @@
 
 *Combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.*
 
+<p align="center"><img src="images/diagrams/node-math.png" width="334" alt="Math node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Math
 
 

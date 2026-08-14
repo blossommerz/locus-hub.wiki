@@ -2,6 +2,8 @@
 
 *Remap a value (or a field) through an editable Photoshop-Curves-style curve; drag points on the node, scale into Out Min/Max.*
 
+<p align="center"><img src="images/diagrams/node-graph-mapper.png" width="334" alt="Graph Mapper node diagram"></p>
+
 **Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Graph Mapper
 
 

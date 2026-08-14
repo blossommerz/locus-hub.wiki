@@ -2,6 +2,8 @@
 
 *Copy geometry stepped by a typed X/Y offset (n copies), each a distinct group; the numeric twin of Move.*
 
+<p align="center"><img src="images/diagrams/node-translate-xy.png" width="334" alt="Translate XY node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Translate XY
 
 

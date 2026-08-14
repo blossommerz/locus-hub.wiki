@@ -2,6 +2,8 @@
 
 *The interior angle at a vertex between two arms (Vertex→A, Vertex→B), in degrees 0-180; same units as Rotate's Angle.*
 
+<p align="center"><img src="images/diagrams/node-angle.png" width="334" alt="Angle node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Angle
 
 

@@ -2,6 +2,8 @@
 
 *Split a point into its X and Y numbers (two number outputs).*
 
+<p align="center"><img src="images/diagrams/node-separate-xy.png" width="334" alt="Separate XY node diagram"></p>
+
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Separate XY
 
 

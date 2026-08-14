@@ -2,6 +2,8 @@
 
 *Wrap a geometry's bounding-box domain onto an annulus (inner/outer radius); its X becomes angle (edges meet on +Y), its Y becomes radius.*
 
+<p align="center"><img src="images/diagrams/node-polar-warp.png" width="334" alt="Polar Warp node diagram"></p>
+
 Endpoints move, lines stay straight. Power eases the radial spacing; wire a Graph Mapper into Radial to shape it by hand
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Polar Warp

@@ -2,6 +2,8 @@
 
 *A reference image pinned by two point inputs (lower-left / lower-right) with an Alpha; double-click the node to load a picture, then wire it to Realize.*
 
+<p align="center"><img src="images/diagrams/node-image.png" width="334" alt="Image node diagram"></p>
+
 **Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Image
 
 

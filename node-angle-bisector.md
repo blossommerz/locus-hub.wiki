@@ -2,6 +2,8 @@
 
 *Bisects an angle: vertex + two arms (points, or segments/rays/lines).*
 
+<p align="center"><img src="images/diagrams/node-angle-bisector.png" width="334" alt="Angle Bisector node diagram"></p>
+
 Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray from the vertex instead of a full line.
 
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Angle Bisector

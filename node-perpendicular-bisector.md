@@ -2,6 +2,8 @@
 
 *The line perpendicular to segment AB through its midpoint.*
 
+<p align="center"><img src="images/diagrams/node-perpendicular-bisector.png" width="334" alt="Perpendicular Bisector node diagram"></p>
+
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Perpendicular Bisector
 
 

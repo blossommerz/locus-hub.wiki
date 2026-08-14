@@ -2,6 +2,8 @@
 
 *Remove needle/sliver artifacts: weld coincident vertices, remove spikes (the whiskers a near-tangent boolean clip leaves), and drop contours below a minimum area.*
 
+<p align="center"><img src="images/diagrams/node-cleanup.png" width="334" alt="Cleanup node diagram"></p>
+
 Each pass toggles on/off.
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Cleanup

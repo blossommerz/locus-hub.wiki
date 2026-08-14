@@ -2,6 +2,8 @@
 
 *Resize geometry by a uniform factor about a centre (its own centroid if no Center is wired); wire a value Field into Scale for per-item image-driven halftones.*
 
+<p align="center"><img src="images/diagrams/node-scale.png" width="334" alt="Scale node diagram"></p>
+
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Scale
 
 

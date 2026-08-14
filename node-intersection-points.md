@@ -4,6 +4,8 @@
 
 Distinct from the boolean Intersect (which keeps the shared area).
 
+<p align="center"><img src="images/diagrams/node-intersection-points.png" width="334" alt="Intersection Points node diagram"></p>
+
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Intersection Points
 
 

@@ -2,6 +2,8 @@
 
 *Flag the given edges (e.g.*
 
+<p align="center"><img src="images/diagrams/node-mark-as-seam.png" width="334" alt="Mark as Seam node diagram"></p>
+
 from Select Outer Edges) as seams so Weld can dissolve tile/copy boundaries. Only straight lines can be seams.
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Mark as Seam

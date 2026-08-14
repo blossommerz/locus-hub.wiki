@@ -2,6 +2,8 @@
 
 *Make the graph's geometry real in the Modeling window (a live materialization); outputs the created object's name.*
 
+<p align="center"><img src="images/diagrams/node-realize.png" width="334" alt="Realize node diagram"></p>
+
 **Category:** [Display](nodes-display) · **Add menu:** Display ▸ Realize
 
 
