@@ -51,7 +51,9 @@
 - [Window](menu-window)
 
 **The Nodes Window**
+- [Basics of visual programming](visual-programming)
 - [How the graph works](overview)
+- [Sockets & wires](sockets-and-wires)
 - [Adding & connecting nodes](adding-nodes)
 - [Sliders & number inputs](sliders)
 - [Keeping the graph tidy](organizing)
