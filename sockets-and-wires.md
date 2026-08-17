@@ -8,7 +8,7 @@ Every connection in the node graph carries **typed** data, and Locus encodes tha
 
 Each data type has its own **colour** and its own **shape**, so you can tell types apart even at a glance (and even if colour is hard to distinguish). A **wire is drawn in the colour of the type it carries**, so both ends and the line between them match.
 
-<p align="center"><img src="images/diagrams/socket-types-legend.png" width="300" alt="The eight socket types, each shown with its wire colour, socket shape, and hex value"></p>
+<p align="center"><img src="images/diagrams/socket-types-legend.png" width="640" alt="The nine socket types, each shown with its shape and colour"></p>
 
 | Type | Colour | Shape | What it carries |
 |---|---|---|---|
