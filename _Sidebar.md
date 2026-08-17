@@ -28,6 +28,7 @@
 - [Regions & booleans](regions-booleans)
 - [Cleanup](cleanup)
 - [Weld & seams](weld-seams)
+- [Style palettes & Re-ink](style-palettes)
 
 **Annotation**
 - [Dimensions](dimensions)
