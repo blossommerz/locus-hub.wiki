@@ -43,3 +43,9 @@ Right-click a node and choose **Disable** to bypass it without deleting it. A di
 
 > [!TIP]
 > Nodes that take several inputs — like the boolean operations — pass all of them through when disabled, so bypassing one never silently drops part of your geometry.
+
+## Unwire a node
+
+**Unwire** pulls a node out of a wire without deleting it: whatever feeds the node's first input is joined straight to its first output's destinations, so the flow closes up as if the node had stepped aside. It's the exact inverse of dropping a node onto a wire. You'll find it on a node's right-click menu, next to Disable.
+
+Unwire keeps the node — it only detaches it from the pass-through path, leaving it on the canvas to drag onto another wire rather than rebuild. A source wired into one of its *other* inputs (a Slider on an Offset's Distance, say) travels with it. And the rejoin is type-checked like a hand-drawn wire: if the node's input and output are different types — Length takes geometry and gives a number — its neighbours are left unconnected rather than mis-wired.

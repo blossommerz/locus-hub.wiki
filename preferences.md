@@ -44,9 +44,19 @@ The **command sort cap** limits how much any single command's history can weigh 
 
 If you had a command with a very high historical count from before, the cap applies on read too — so it won't stay stuck at the top after a mode switch.
 
+## Auto-hide points
+
+Off by default. When on, the points an operation *creates as a by-product* — the extra points that pile up as you draw curves — are hidden the moment the operation finishes, to keep a busy construction legible. They aren't moved or grouped: they stay exactly where they are, keep resolving and snapping, keep their Layers row, and come back from their own eye toggle.
+
+Three rules keep it from hiding anything you meant to keep:
+
+- Points that were already there before the operation are never touched.
+- A created point that something *outside* the operation depends on stays visible — it's part of the drawing now, not scaffolding.
+- An operation whose whole purpose is points — Point, Midpoint, Intersection — leaves them alone.
+
 ## Grid and axis display
 
-Locus remembers your view settings — such as whether the grid and axes are shown — so your workspace comes back the way you left it between sessions.
+Locus remembers your view settings — such as whether the grid and axes are shownsuch as whether the grid, axes, and point labels are shown — so your workspace comes back the way you left it between sessions.
 
 > [!TIP]
 > Most preferences apply the moment you change them. The one exception is language, which reloads the window so every menu and label rebuilds — see [Language & internationalization](internationalization).

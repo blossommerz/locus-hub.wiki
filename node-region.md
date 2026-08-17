@@ -1,0 +1,23 @@
+<!-- assets pending: images/icons/node-region.png, images/diagrams/node-region.png -->
+<h1><img src="images/icons/node-region.png" width="60" alt="Region node icon">&nbsp;&nbsp;&nbsp;Region (node)</h1>
+
+*Close a set of curves into a filled region — the node twin of the model's Region tool.*
+
+<p align="center"><img src="images/diagrams/node-region.png" width="334" alt="Region node diagram"></p>
+
+**Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Region
+
+Region takes loose **curves** you built in the graph — segments and arcs — and closes the ones that meet end to end into a filled **region**, so they can feed the boolean nodes. Curves must join end to end; open runs that don't close are dropped, and **arcs stay arcs** (no sampling). It's the node form of the model's [Region](regions-booleans) tool.
+
+## Inputs
+
+- **Geometry** (any) — the curves to close.
+
+## Outputs
+
+- **Region** (region) — the filled region(s).
+
+## Related
+
+- [Union](node-union) · [Intersect](node-intersect) · [Difference](node-difference) — feed this into the booleans.
+- [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)

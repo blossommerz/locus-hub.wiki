@@ -16,6 +16,7 @@ Every connection in the Nodes window carries a specific **kind** of data. Socket
 | **region** | green diamond | A filled, enclosed area |
 | **color** | pink triangle | A color, used for fills and strokes |
 | **any** | takes on the live type | A flexible socket that accepts whatever flows in |
+| **trigger** | yellow pulse | A one-shot pulse — press a [Button](node-button), or wire one in, to fire a node's Calculate |
 
 ## About `any` sockets
 

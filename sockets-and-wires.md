@@ -20,6 +20,7 @@ Each data type has its own **colour** and its own **shape**, so you can tell typ
 | **Region** | `#5fd08a` green | diamond | a filled area |
 | **Color** | `#ff8fd0` pink | triangle | an RGBA colour |
 | **Any** | `#8c98ad` muted grey | hollow circle | a flexible socket that takes whatever you give it |
+| **Trigger** | `#e8c547` yellow | button pad | a pulse that fires a node (a [Weave](node-weave)'s Calculate) |
 
 ## Wire colour follows the value
 

@@ -17,6 +17,10 @@ A **Number** is the simplest source: a fixed numeric constant with one output an
 > [!NOTE]
 > Many node inputs accept a number typed straight into the socket, no separate node needed. Reach for a Slider or Number node when you want to *reuse* a value across the graph or drag it live.
 
+## A source names itself
+
+Wire a Slider, Number, or Color into an input and it renames itself after what it drives — a bare "Slider" feeding a Grid's **Count X** relabels itself **Grid Count X**, so a graph full of sources reads as what they *do* rather than a row of identical "Slider" boxes. Drive several inputs of one node and it takes their shared name: Count X and Count Y together read **Grid Count**. Rename it yourself and Locus leaves your name alone; disconnecting never renames it. (Sources whose output is geometry are left as they are.)
+
 ## Range shorthand: min, default, max
 
 Instead of placing a slider and opening its config, type three comma-separated numbers into the node search — for example `0,0.05,1`. Locus reads them as **min, default, max** and creates a slider already set to that range. It's the quickest way to spin up a ready-to-use slider.

@@ -18,7 +18,19 @@ All three live in the **[Draw menu](menu-draw)** (and the command palette):
 
 1. **Draw the host.** Pick a tool and place its points — the host previews dashed, the same look as a shape mid-draw.
 2. **Tick the crossings.** Click where the host crosses other geometry. Each click drops a short **tick** mark centered on that crossing.
-3. **Finish** with **Esc** or **Enter.** The host — its line/circle, its defining points, and every crossing you ticked — retires into a standing hidden helper group ("Hidden Lines" / "Hidden Circles"). Only the ticks stay visible.
+3. **Finish** with **Esc** or **Enter.** The host — its line/circle, its defining points, and every crossing you ticked — retires into a standing hidden helper group ("Hidden Lines" / "Hidden Circles"). Only the ticks stay visible. Points that were already in your drawing before you started are left where they are — only the scaffolding the construction itself created is tucked away.
+
+## Striking arcs and segments
+
+Ticking marks a crossing; **striking** lays down the actual arc or segment you're constructing. In tick mode a **click** drops a tick — but a **drag** strikes a real object locked to the host: a **struck arc** along a compass circle, a **struck segment** along a straightedge line. It's the productive half of the classical compass-and-straightedge move.
+
+1. **Drag along the host** instead of clicking. The preview rides the host — an arc bowing along the compass circle, a segment lying on the straightedge — with a dot at each end marking where it will anchor.
+2. **Ends snap to what's already there.** Each end prefers, in order: a point already on the host, then a crossing of the host with other geometry, then a fresh point that slides along it. So a struck arc can run from one intersection to another and stay pinned there as the construction moves.
+3. **The compass keeps its radius.** A struck arc takes the host circle's own center, so its radius *is* the compass radius — nothing to set, nothing to keep in sync. It winds the way you drag, not always the short way around.
+
+An end you **create** by dragging is hidden, like a tick's own endpoints; an end you **reuse** — an existing point or crossing — stays visible. A struck object is ordinary geometry: it styles, layers (reading as **struck arc** / **struck seg**), and exports like any arc or segment, it can itself be ticked, and selecting it lights up its whole host system just as a tick does.
+
+A click and a drag are told apart on release, so a small wobble still counts as a click — and a plain click still just ticks.
 
 ## Ticks are real geometry
 
