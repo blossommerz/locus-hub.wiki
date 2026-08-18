@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Reference › Keyboard shortcuts
+[Home](Home) › Keyboard shortcuts
+
+# Reference
+
+<!-- /breadcrumb -->
 
 # Keyboard shortcuts
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Oblique lattice
+[Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Oblique lattice
+
+# Patterns & Symmetry
+
+<!-- /breadcrumb -->
 
 # Oblique lattice
 
