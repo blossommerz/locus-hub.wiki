@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Primitives](nodes-primitives) › Elliptical Arc
+
 <h1><img src="images/icons/node-elliptical-arc.png" width="60" alt="Elliptical Arc node icon">&nbsp;&nbsp;&nbsp;Elliptical Arc (node)</h1>
 
 *An arc running along an ellipse.*

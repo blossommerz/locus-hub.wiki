@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Separate by Type
+
 <h1>Separate by Type (node)</h1>
 <!-- icon pending: images/icons/node-separate-by-type.png — Blossom to design + upload -->
 

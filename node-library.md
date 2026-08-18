@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › Overview
+
 # The node library
 
 *Every node you can drop into the node graph, grouped by the category it lives under in the node menu.*

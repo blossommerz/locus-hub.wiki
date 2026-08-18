@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling Menus › File
+
 <h1><img src="images/icons/menu-file.png" width="60" alt="">&nbsp;&nbsp;&nbsp;File menu</h1>
 
 *The File menu — start, open, save, import, and export your designs.*

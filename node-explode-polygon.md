@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Explode Rectangle / Polygon
+
 <h1>Explode Rectangle / Polygon (node)</h1>
 <!-- icon pending: images/icons/node-explode-polygon.png — Blossom to design + upload -->
 

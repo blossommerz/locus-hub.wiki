@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Square lattice
+
 # Square lattice
 
 *The square cell — 4-fold rotations, with or without mirrors.*

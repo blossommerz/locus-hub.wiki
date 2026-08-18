@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Annotation › Guides
+
 # Guides
 
 *Drag reference lines onto the canvas to align and snap your construction against.*

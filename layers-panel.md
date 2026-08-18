@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Layers › The Layers panel
+
 # The Layers panel
 
 *The running list of everything in your construction — browse, select, group, style, rename, reorder, lock, hide, and redefine.*

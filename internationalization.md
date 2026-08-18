@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Preferences & Language › Language & i18n
+
 # Language & internationalization
 
 *How to switch the language of Locus's interface, and what to expect from its translation coverage.*

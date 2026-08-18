@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Primitives](nodes-primitives) › Triangular Grid
+
 <h1><img src="images/icons/node-triangular-grid.png" width="60" alt="Triangular Grid node icon">&nbsp;&nbsp;&nbsp;Triangular Grid (node)</h1>
 
 *An equilateral triangular lattice of points. (Shown as **Tri Grid** on the canvas.)*

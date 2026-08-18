@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Input](nodes-input) › Toggle
+
 <h1><img src="images/icons/node-toggle.png" width="60" alt="Toggle node icon">&nbsp;&nbsp;&nbsp;Toggle (node)</h1>
 
 *A true/false source for the node graph's boolean inputs.*

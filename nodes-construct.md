@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › Construct
+
 <h1><img src="images/icons/nodes-construct.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Construct nodes</h1>
 
 *The Construct category of the node palette.*

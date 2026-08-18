@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling Menus › Transform
+
 <h1><img src="images/icons/menu-transform.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Transform menu</h1>
 
 *The Transform menu — move, scale, and rotate selected geometry.*

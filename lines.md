@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Lines, rays & segments
+
 # Lines, rays & segments
 
 *Finite segments, infinite lines, and half-line rays, plus the constructions built on them — parallels, perpendiculars, bisectors, and tangents.*

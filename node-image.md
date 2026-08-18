@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Image & Fields](nodes-image-fields) › Image
+
 <h1><img src="images/icons/node-image.png" width="60" alt="Image node icon">&nbsp;&nbsp;&nbsp;Image (node)</h1>
 
 *A reference image pinned by two point inputs (lower-left / lower-right) with an Alpha; double-click the node to load a picture, then wire it to Realize.*

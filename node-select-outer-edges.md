@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Select Outer Edges
+
 <h1><img src="images/icons/node-select-outer-edges.png" width="60" alt="Select Outer Edges node icon">&nbsp;&nbsp;&nbsp;Select Outer Edges (node)</h1>
 
 *The perimeter of the input: every edge with only one neighbour (interior/shared edges have two).*

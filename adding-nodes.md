@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › The Nodes Window › Adding & connecting nodes
+
 # Adding & connecting nodes
 
 *Add nodes from the menu or command palette and wire them together fast.*

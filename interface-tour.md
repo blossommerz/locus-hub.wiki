@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Getting Started › Interface tour
+
 # A tour of the interface
 
 *The menu bar, the Modeling window, the Layers panel, the Nodes window, and the command palette.*

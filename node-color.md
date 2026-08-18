@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Input](nodes-input) › Color
+
 <h1><img src="images/icons/node-color.png" width="60" alt="Color node icon">&nbsp;&nbsp;&nbsp;Color (node)</h1>
 
 *An RGBA colour source that outputs the colour as a vector.*

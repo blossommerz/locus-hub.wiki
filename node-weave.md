@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Combine](nodes-combine) › Weave
+
 <!-- assets pending: images/icons/node-weave.png, images/diagrams/node-weave.png -->
 <h1><img src="images/icons/node-weave.png" width="60" alt="Weave node icon">&nbsp;&nbsp;&nbsp;Weave (node)</h1>
 

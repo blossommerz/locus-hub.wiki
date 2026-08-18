@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Display](nodes-display) › Data Box
+
 <h1><img src="images/icons/node-data-box.png" width="60" alt="Data Box node icon">&nbsp;&nbsp;&nbsp;Data Box (node)</h1>
 
 *Show a text read-out of whatever data flows in.*

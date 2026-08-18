@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Editing › Style palettes & Re-ink
+
 # Style palettes & Re-ink
 
 *Eight ready-made strokes per palette — pencil grades, technical-pen nibs, drafting standards — picked from the Layers panel and applied across a whole drawing in one step.*

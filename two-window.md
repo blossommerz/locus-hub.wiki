@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Bridging Modeling & Nodes › Two-window mode
+
 # Two-window mode
 
 *Open the Modeling and Nodes windows as separate windows that stay in sync.*

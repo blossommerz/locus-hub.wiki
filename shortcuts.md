@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Reference › Keyboard shortcuts
+
 # Keyboard shortcuts
 
 *The keyboard shortcuts for the Modeling and Nodes windows.*

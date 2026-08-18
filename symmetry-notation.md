@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Patterns & Symmetry › Reading the symmetry notation
+
 # Reading the symmetry notation
 
 Every one of the [17 wallpaper groups](wallpaper-groups) carries a short code — `p1`, `cmm`, `p4m`, `p6m` — and those codes aren't arbitrary. They're **international (Hermann–Mauguin) notation**, the standard shorthand that crystallographers use for the two-dimensional symmetry groups, and they're the same labels Locus puts on its cluster presets and on the notation half of each group's diagram. Once you can read the code, the name alone tells you what mirrors, glides, and rotations a pattern has.

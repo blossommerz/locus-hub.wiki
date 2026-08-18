@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Hexagonal lattice
+
 # Hexagonal lattice
 
 *The 120° rhombic cell — 3- and 6-fold rotations, with mirrors in the two mirror groups.*

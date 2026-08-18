@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Explode Segment
+
 <h1>Explode Segment (node)</h1>
 <!-- icon pending: images/icons/node-explode-segment.png — Blossom to design + upload -->
 

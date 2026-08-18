@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Angle
+
 <h1><img src="images/icons/node-angle.png" width="60" alt="Angle node icon">&nbsp;&nbsp;&nbsp;Angle (node)</h1>
 
 *The interior angle at a vertex between two arms (Vertex→A, Vertex→B), in degrees 0-180; same units as Rotate's Angle.*

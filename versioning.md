@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Saving, Exporting & Files › Versioning
+
 # Versioning
 
 *How to read the app's version number and when to quote it.*

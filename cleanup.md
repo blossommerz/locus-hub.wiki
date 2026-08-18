@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Editing › Cleanup
+
 # Cleanup
 
 *Remove the needles, spikes, and slivers that offsets and boolean clips leave along a boundary.*

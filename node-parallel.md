@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Construct](nodes-construct) › Parallel
+
 <h1><img src="images/icons/node-parallel.png" width="60" alt="Parallel node icon">&nbsp;&nbsp;&nbsp;Parallel (node)</h1>
 
 *An infinite line through a point, parallel to a line's direction.*

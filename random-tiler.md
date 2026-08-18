@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Patterns & Symmetry › The random-tiler system
+
 # The random-tiler system
 
 *Controlled randomness inside a wallpaper group — scatter a mix of tiles per cell while keeping strict symmetry.*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Rectangular lattice
+
 # Rectangular lattice
 
 *Rectangular and rhombic cells — mirror and glide lines running along the edges.*

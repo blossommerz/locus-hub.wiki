@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Transform](nodes-transform) › RotateVariant
+
 <h1><img src="images/icons/node-rotatevariant.png" width="60" alt="RotateVariant node icon">&nbsp;&nbsp;&nbsp;RotateVariant (node)</h1>
 
 *The rotational twin of PlaceVariant: at each site it stamps a rotational rosette whose every copy is an independent member of a Collection, rotated about Base.*

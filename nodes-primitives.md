@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › Primitives
+
 <h1><img src="images/icons/nodes-primitives.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Primitives nodes</h1>
 
 *The Primitives category of the node palette.*

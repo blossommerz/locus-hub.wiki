@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Rectangles & squares
+
 # Rectangles & squares
 
 *Building rectangles and squares in Locus, and how each tool places its points.*

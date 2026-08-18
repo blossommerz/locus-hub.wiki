@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Transform](nodes-transform) › MirrorVariant
+
 <h1><img src="images/icons/node-mirrorvariant.png" width="60" alt="MirrorVariant node icon">&nbsp;&nbsp;&nbsp;MirrorVariant (node)</h1>
 
 *The reflection twin of PlaceVariant: at each site a mirrored pair whose original and reflection are each an independent member of a Collection, across an Axis (Axis A→Axis B).*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Transform](nodes-transform) › Translate XY
+
 <h1><img src="images/icons/node-translate-xy.png" width="60" alt="Translate XY node icon">&nbsp;&nbsp;&nbsp;Translate XY (node)</h1>
 
 *Copy geometry stepped by a typed X/Y offset (n copies), each a distinct group; the numeric twin of Move.*

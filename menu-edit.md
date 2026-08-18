@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling Menus › Edit
+
 <h1><img src="images/icons/menu-edit.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Edit menu</h1>
 
 *The Edit menu — group, duplicate, hide, detach, bake, clean up, and set snapping.*

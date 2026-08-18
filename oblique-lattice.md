@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Oblique lattice
+
 # Oblique lattice
 
 *The parallelogram cell — only translations and half-turns, no mirrors or glides.*

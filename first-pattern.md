@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Getting Started › Your first pattern
+
 # Your first pattern
 
 *A short hands-on walkthrough — build a small construction, then drive it from the node graph.*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Display](nodes-display) › Preview
+
 <h1><img src="images/icons/node-preview.png" width="60" alt="Preview node icon">&nbsp;&nbsp;&nbsp;Preview (node)</h1>
 
 *Show a live ghost of the input in the Modeling window without realizing it (passes through).*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Input](nodes-input) › Button
+
 <!-- assets pending: images/icons/node-button.png, images/diagrams/node-button.png -->
 <h1><img src="images/icons/node-button.png" width="60" alt="Button node icon">&nbsp;&nbsp;&nbsp;Button (node)</h1>
 

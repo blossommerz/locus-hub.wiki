@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Construct](nodes-construct) › Midpoint
+
 <h1><img src="images/icons/node-midpoint.png" width="60" alt="Midpoint node icon">&nbsp;&nbsp;&nbsp;Midpoint (node)</h1>
 
 *The point halfway between two points (pairs lists index-for-index).*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Editing › Transform tools
+
 # Transform tools
 
 *Move, rotate, scale, and mirror whole objects as live constructions — so editing the source updates the result.*

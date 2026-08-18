@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling Menus › Combine
+
 <h1><img src="images/icons/menu-combine.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine menu</h1>
 
 *The Combine menu — regions, fills, and the boolean operations.*

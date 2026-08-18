@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling Menus › Draw
+
 <h1><img src="images/icons/menu-draw.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Draw menu</h1>
 
 *The Draw menu — the drawing tools — points, lines, circles, arcs, ellipses, rectangles.*

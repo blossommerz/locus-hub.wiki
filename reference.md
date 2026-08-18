@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Bridging Modeling & Nodes › Reference
+
 # Reference — model into the node graph
 
 *The Reference node feeds a model object into the node graph as a live pointer.*

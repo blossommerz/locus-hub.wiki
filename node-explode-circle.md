@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Explode Circle
+
 <h1>Explode Circle (node)</h1>
 <!-- icon pending: images/icons/node-explode-circle.png — Blossom to design + upload -->
 

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Primitives](nodes-primitives) › Rectangle: Directed
+
 <h1><img src="images/icons/node-rectangle-directed.png" width="60" alt="Rectangle: Directed node icon">&nbsp;&nbsp;&nbsp;Rectangle: Directed (node)</h1>
 
 *A rectangle from one edge and a perpendicular width — at any angle.*

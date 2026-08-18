@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Getting Started › Installing & launching
+
 # Installing & launching
 
 *How to get the Locus Studio desktop app running on macOS.*

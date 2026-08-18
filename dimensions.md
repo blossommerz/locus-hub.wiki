@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Annotation › Dimensions
+
 # Dimensions
 
 *Place aligned linear dimension annotations on your drawing, and restyle how they look.*

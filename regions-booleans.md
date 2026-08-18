@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Editing › Regions & booleans
+
 # Regions & booleans
 
 *Turn curves into filled regions and combine them with exact union, intersect, and difference.*

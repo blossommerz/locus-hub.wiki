@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Filter by Area
+
 <h1>Filter by Area (node)</h1>
 <!-- icon pending: images/icons/node-filter-by-area.png — Blossom to design + upload -->
 

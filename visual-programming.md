@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › The Nodes Window › Basics of visual programming
+
 # Basics of visual programming
 
 *New to node graphs? Start here — what visual programming is, and why Locus uses it for pattern design.*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Stability Sweep
+
 <!-- assets pending: images/icons/node-stability-sweep.png, images/diagrams/node-stability-sweep.png -->
 <h1><img src="images/icons/node-stability-sweep.png" width="60" alt="Stability Sweep node icon">&nbsp;&nbsp;&nbsp;Stability Sweep (node)</h1>
 

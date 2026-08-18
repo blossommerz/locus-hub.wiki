@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › Transform
+
 <h1><img src="images/icons/nodes-transform.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Transform nodes</h1>
 
 *The Transform category of the node palette.*

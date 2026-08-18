@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Transform](nodes-transform) › Array: Directed
+
 <h1><img src="images/icons/node-array-directed.png" width="60" alt="Array: Directed node icon">&nbsp;&nbsp;&nbsp;Array: Directed (node)</h1>
 
 *Lattice array along two basis vectors; Vector 1/2 as a segment (a→b) or a point tip + Base point (tip − base); for sheared / oblique / hex lattices; Upright (0/1/2) keeps it from leaning.*

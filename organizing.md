@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › The Nodes Window › Keeping the node graph tidy
+
 # Keeping the node graph tidy
 
 *Groups, relays, auto-layout, and other tools for a legible node graph.*

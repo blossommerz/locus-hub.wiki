@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Typing coordinates
+
 # Typing coordinates
 
 *Drop a point at exact coordinates by typing them into the command palette — in your own units, absolute or relative.*

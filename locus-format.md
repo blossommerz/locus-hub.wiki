@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Saving, Exporting & Files › The .locus file
+
 # The .locus file
 
 *What Locus Studio stores in a saved design, and why it reopens exactly as you left it.*

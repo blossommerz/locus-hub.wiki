@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Editing › Weld & seams
+
 # Weld & seams
 
 *Merge tiled copies into one continuous shape by marking the boundary edges that should dissolve.*

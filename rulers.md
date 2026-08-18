@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Annotation › Rulers
+
 # Rulers
 
 *Turn on measurement rulers along the top and left of the canvas to read positions and sizes at a glance.*

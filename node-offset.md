@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Transform](nodes-transform) › Offset
+
 <h1><img src="images/icons/node-offset.png" width="60" alt="Offset node icon">&nbsp;&nbsp;&nbsp;Offset (node)</h1>
 
 *Offset geometry by a signed distance; corner 0 Sharp/1 Round/2 Chamfer/3 None.*

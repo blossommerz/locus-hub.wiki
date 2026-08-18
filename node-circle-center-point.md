@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Primitives](nodes-primitives) › Circle: Center Point
+
 <h1><img src="images/icons/node-circle-center-point.png" width="60" alt="Circle: Center Point node icon">&nbsp;&nbsp;&nbsp;Circle: Center Point (node)</h1>
 
 *A circle at each centre, through a second point on it — the radius is the distance between them.*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › The Nodes Window › Lists & collections
+
 # Lists & collections
 
 *How the node graph carries lists, and the nodes that gather, count, and index them.*

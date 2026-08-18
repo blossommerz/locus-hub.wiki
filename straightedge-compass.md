@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Straightedge & compass
+
 # Straightedge & compass construction
 
 *The paper-geometry move: draw a full line or circle, tick only the crossings you care about, and let the rest disappear.*

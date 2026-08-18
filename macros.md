@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Macros › Construction macros
+
 # Construction macros
 
 *Capture a construction as a reusable recipe, then stamp it anywhere with a few clicks.*

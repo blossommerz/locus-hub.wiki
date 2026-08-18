@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Combine](nodes-combine) › Intersect
+
 <h1><img src="images/icons/node-intersect.png" width="60" alt="Intersect node icon">&nbsp;&nbsp;&nbsp;Intersect (node)</h1>
 
 *Keep only the area common to regions A and B.*

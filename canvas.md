@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Canvas basics
+
 # Getting around the canvas
 
 *Pan, zoom, toggle the grid and axes, snap while drawing, and select objects in the modeling window.*

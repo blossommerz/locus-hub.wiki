@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Display](nodes-display) › Realize
+
 <h1><img src="images/icons/node-realize.png" width="60" alt="Realize node icon">&nbsp;&nbsp;&nbsp;Realize (node)</h1>
 
 *Make the node graph's geometry real in the Modeling window (a live materialization); outputs the created object's name.*

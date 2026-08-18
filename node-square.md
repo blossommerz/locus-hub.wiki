@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Primitives](nodes-primitives) › Square
+
 <h1><img src="images/icons/node-square.png" width="60" alt="Square node icon">&nbsp;&nbsp;&nbsp;Square (node)</h1>
 
 *A square from one side — two adjacent corners.*

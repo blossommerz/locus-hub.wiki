@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Image-Driven Fields › The halftone pipeline
+
 # The halftone pipeline
 
 *Driving geometry from an image — Image → Image Sample → Graph Mapper → a field-aware node → Realize.*

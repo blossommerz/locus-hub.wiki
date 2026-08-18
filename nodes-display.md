@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › Display
+
 <h1><img src="images/icons/nodes-display.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Display nodes</h1>
 
 *The Display category of the node palette.*

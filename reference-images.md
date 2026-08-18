@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Annotation › Reference images
+
 # Reference images
 
 *Drop a raster image behind your work as a backdrop to trace or align against.*

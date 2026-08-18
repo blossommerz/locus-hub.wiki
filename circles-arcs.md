@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Circles & arcs
+
 # Circles & arcs
 
 *Draw circles by center-and-point, by compass radius, or through three points, and sweep exact arcs.*

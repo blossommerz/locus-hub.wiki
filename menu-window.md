@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling Menus › Window
+
 <h1><img src="images/icons/menu-window.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Window menu</h1>
 
 *The Window menu — reach the Nodes window.*

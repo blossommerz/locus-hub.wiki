@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Saving, Exporting & Files › Exporting SVG
+
 # Exporting SVG
 
 *Export exact vector paths from a selection.*

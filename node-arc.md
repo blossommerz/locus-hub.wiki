@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Primitives](nodes-primitives) › Arc
+
 <h1><img src="images/icons/node-arc.png" width="60" alt="Arc node icon">&nbsp;&nbsp;&nbsp;Arc (node)</h1>
 
 *A circular arc from a center, a start point, and an end point.*

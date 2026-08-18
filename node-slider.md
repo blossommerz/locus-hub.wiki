@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Input](nodes-input) › Slider
+
 <h1><img src="images/icons/node-slider.png" width="60" alt="Slider node icon">&nbsp;&nbsp;&nbsp;Slider (node)</h1>
 
 *A draggable number source you can plug into many inputs at once.*

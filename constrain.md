@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Constraining with Shift
+
 # Constraining creation with Shift
 
 *Holding Shift while placing a point locks it to an axis or forces a true square, with a dotted guide showing the lock.*

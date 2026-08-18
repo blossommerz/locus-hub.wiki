@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Bridging Modeling & Nodes › Bake
+
 # Bake — free the geometry
 
 *Turn a node-made object into free, editable construction geometry.*

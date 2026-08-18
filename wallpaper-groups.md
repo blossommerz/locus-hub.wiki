@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Patterns & Symmetry › The 17 wallpaper groups
+
 # The 17 wallpaper groups
 
 *How Locus ships the 17 repeating-pattern symmetry types as drop-in cluster presets you feed a motif.*

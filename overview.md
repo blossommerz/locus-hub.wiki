@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › The Nodes Window › How the node graph works
+
 # How the node graph works
 
 *Understand nodes, sockets, wires, and live evaluation in Locus Studio.*

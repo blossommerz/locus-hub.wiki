@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Saving, Exporting & Files › Importing artwork
+
 # Importing artwork
 
 *Bring SVG vector art into a design as Locus geometry you can build on.*

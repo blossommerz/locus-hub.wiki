@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Primitives](nodes-primitives) › Point
+
 <h1><img src="images/icons/node-point.png" width="60" alt="Point node icon">&nbsp;&nbsp;&nbsp;Point (node)</h1>
 
 *A single point from an X and Y.*

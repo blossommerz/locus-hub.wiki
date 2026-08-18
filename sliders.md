@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › The Nodes Window › Sliders & number inputs
+
 # Sliders & number inputs
 
 *Feed numbers into the node graph with sliders, constants, and range shorthand.*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Getting Started › Core concepts
+
 # Core concepts
 
 *The ideas the rest of the manual assumes — construction vs. node graph, exact geometry, associativity, and the compass-and-straightedge law.*

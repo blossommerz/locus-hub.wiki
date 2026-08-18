@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Editing › Selecting objects
+
 # Selecting objects
 
 *Click, shift-click, and marquee-drag to select geometry, plus smart commands that pick free points, roots, and outer edges for you.*

@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Saving, Exporting & Files › Saving & opening
+
 # Saving & opening
 
 *Create, open, save, and merge Locus designs from the File menu.*

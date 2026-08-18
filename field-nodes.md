@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Image-Driven Fields › Field-aware nodes
+
 # Field-aware nodes
 
 *Which node inputs accept a value field, so an image can drive them per item.*

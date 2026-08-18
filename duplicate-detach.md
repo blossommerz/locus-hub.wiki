@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Editing › Duplicate, detach & ownership
+
 # Duplicate, detach & ownership
 
 *Make an independent copy, cut an object free from its construction, and understand which objects own which.*

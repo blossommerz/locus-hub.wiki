@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Construct](nodes-construct) › Divide
+
 <h1><img src="images/icons/node-divide.png" width="60" alt="Divide node icon">&nbsp;&nbsp;&nbsp;Divide (node)</h1>
 
 *The n−1 points that split each A→B span into n equal pieces (Parts is editable; pairs lists index-for-index).*

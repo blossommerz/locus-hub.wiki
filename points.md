@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Modeling — Drawing › Points
+
 # Points
 
 *Free points, sliders on objects, intersections, midpoints, dividing spans, and nudging with the arrow keys.*

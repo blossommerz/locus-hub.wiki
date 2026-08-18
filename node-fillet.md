@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Transform](nodes-transform) › Fillet
+
 <h1><img src="images/icons/node-fillet.png" width="60" alt="Fillet node icon">&nbsp;&nbsp;&nbsp;Fillet (node)</h1>
 
 *Round corners with tangent arcs of a set radius (corners where two straight edges meet; radius auto-clamped to fit each corner).*

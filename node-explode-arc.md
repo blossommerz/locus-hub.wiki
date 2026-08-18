@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Node Library › [Data](nodes-data) › Explode Arc
+
 <h1>Explode Arc (node)</h1>
 <!-- icon pending: images/icons/node-explode-arc.png — Blossom to design + upload -->
 

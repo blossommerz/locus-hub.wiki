@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Reference › Menu reference
+
 # Menu reference
 
 *A guide to the macOS menu bar, which changes depending on whether the Modeling or Nodes window is focused.*

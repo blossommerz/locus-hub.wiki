@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Clusters › Working with clusters
+
 <h1><img src="images/icons/clusters.png" width="60" alt="Clusters icon">&nbsp;&nbsp;&nbsp;Clusters</h1>
 
 *Collapse a recipe into one reusable node you can edit, save, and stamp.*

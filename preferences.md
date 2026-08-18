@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Preferences & Language › Preferences
+
 # Preferences
 
 *Set your working units, tune how the command palette sorts, and keep your view settings between sessions.*

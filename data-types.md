@@ -1,3 +1,6 @@
+<!-- breadcrumb -->
+[Home](Home) › Reference › Data-type reference
+
 # Data-type reference
 
 *The kinds of data that flow between nodes in the node graph, and what each one carries.*
