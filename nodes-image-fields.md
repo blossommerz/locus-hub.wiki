@@ -11,6 +11,10 @@
 
 Add these from **Image & Fields** in the node menu. Each links to its own page.
 
+<p align="center"><img src="images/diagrams/image-fields-chain.png" width="100%" alt="The three Image and Fields nodes wired in sequence: an Image node showing a gradient thumbnail feeds Image Sample, whose Field output feeds Graph Mapper's In; Graph Mapper remaps it with Out Min, Out Max and Preview"></p>
+
+*The three nodes in sequence: **Image** holds the picture, **Image Sample** turns it into a value **field**, and **Graph Mapper** remaps that field. The field output then drives any field-aware node downstream.*
+
 <img src="images/icons/node-image.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Image](node-image)** — a reference image pinned by two point inputs (lower-left / lower-right) with an Alpha; double-click the node to load a picture, then wire it to Realize.
 
 <img src="images/icons/node-image-sample.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Image Sample](node-image-sample)** — turn an image into a FIELD of values (brightness/R/G/B/alpha) to drive other nodes; click the pills to set channel and wrap (tile/mirror/stretch).
