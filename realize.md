@@ -6,6 +6,8 @@
 graph produces and **materializes it as real objects** in the Modeling window — a live
 output you can see, style, and export.
 
+<p align="center"><img src="images/diagrams/realize-reference-bridge.png" width="100%" alt="Dataflow across the Modeling | Nodes divide: a drawn object in the Modeling window is pulled into the node graph by a Reference node (a live pointer, model → node graph), flows through node operations, and reaches a Realize node whose output is sent back into the model as realized geometry the node graph manages (node graph → model). Reference and Realize are the two opposite-direction bridges between the windows."></p>
+
 ## How it works
 
 Wire the geometry you want into a **Realize** node. Its result appears in the model as
