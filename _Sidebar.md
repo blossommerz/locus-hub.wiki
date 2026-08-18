@@ -84,8 +84,11 @@
 
 **Patterns & Symmetry**
 - [The 17 wallpaper groups](wallpaper-groups)
+  - [Oblique lattice](oblique-lattice)
+  - [Rectangular lattice](rectangular-lattice)
+  - [Square lattice](square-lattice)
+  - [Hexagonal lattice](hexagonal-lattice)
 - [Reading the symmetry notation](symmetry-notation)
-- [Fundamental domains](fundamental-domains)
 - [The random-tiler system](random-tiler)
 
 **Image-Driven Fields**

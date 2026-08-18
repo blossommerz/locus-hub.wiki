@@ -67,4 +67,3 @@ Every group's **Guides** output — the notation view on the [wallpaper groups](
 ## Related
 
 - [The 17 wallpaper groups](wallpaper-groups) — every group as a cluster preset, with its tiling, cluster node, and notation diagram.
-- [Fundamental domains](fundamental-domains) — the region each group repeats from.
