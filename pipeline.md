@@ -14,6 +14,10 @@ varying dots, lines, or tiles — a halftone. It's a small, composable pipeline 
 
 ## The chain
 
+<p align="center"><img src="images/diagrams/pipeline.png" width="100%" alt="The halftone pipeline as a wired node graph: Image feeds Image Sample, into Graph Mapper, into Scale, into Realize, arranged left to right with typed wires"></p>
+
+*The five nodes wired left to right — flow runs forward, each node feeding the next.*
+
 1. **Image** — load a raster image into the node graph.
 2. **Image Sample** — read the image's brightness (or a specific channel) into a
    **value field**: a function that returns a number for any point in space, based on
