@@ -27,6 +27,10 @@ Three words cover almost everything:
 
 Because the flow only ever goes forward — nothing loops back on itself — you can always follow a design by reading it from its sources toward its result.
 
+<p align="center"><img src="images/diagrams/visual-programming-graph.png" width="100%" alt="A small node graph read left to right: a Repeat slider set to 5 feeds the Count X and Count Y inputs of an Array node; a Square feeds the Array's Geometry input; the Array outputs to a Pattern preview"></p>
+
+*A whole design in four boxes, read left to right: the **Repeat** slider sets how many copies, the **Square** is the motif, **Array** repeats it into a grid, and **Pattern** shows the result. Change the slider and the grid redraws.*
+
 ## It updates live
 
 The node graph is **always running**. There's no "run" button and no waiting: change a value anywhere and everything that depends on it recomputes instantly. Drag a slider and the pattern it drives redraws as you watch.
