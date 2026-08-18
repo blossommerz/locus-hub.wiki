@@ -128,9 +128,9 @@ Alternating mirror and glide lines on a rhombic cell.
 
 <img src="images/wallpaper-groups/p3m1_clean.png" width="100%" alt="p3m1 tiling — every 3-fold on a mirror line: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
-<img src="images/wallpaper-groups/p3m1_notation.png" width="100%" alt="p3m1 symmetry elements — every 3-fold on a mirror line: mirror lines, glide lines and rotation centres in international notation">
-
 <p align="center"><img src="images/wallpaper-groups/p3m1_node.png" width="325" alt="p3m1 cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
+
+<img src="images/wallpaper-groups/p3m1_notation.png" width="100%" alt="p3m1 symmetry elements — every 3-fold on a mirror line: mirror lines, glide lines and rotation centres in international notation">
 
 **`p31m`** — mirrors along the cell edges; some 3-folds off them
 
