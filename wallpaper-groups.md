@@ -22,7 +22,7 @@ Each cluster gives you three outputs:
 
 ## The 17 groups
 
-Each group below is shown as two full-width figures, one above the other. The first is the **tiling** view — the same motif repeated under that group, with the fundamental-domain tile tinted, the `V1`/`V2` cell vectors marked, and the cluster's node card and legend. Below it is the **symmetry-elements** view — the same cell in standard international notation, showing mirror lines (double lines), glide lines (dashed), and rotation centres (hexagon = 6-fold, square = 4-fold, triangle = 3-fold, diamond = 2-fold). Together the pair maps the **Pattern**/**Domain** outputs (tiling, first) to the **Guides** output (notation, second).
+Each group below is shown as three figures, top to bottom. First, the **tiling** view (full width) — the motif repeated under that group, with the fundamental-domain tile tinted, the `V1`/`V2` cell vectors marked, and a legend for what the cluster makes. Next, the group's **cluster node** — the preset you drop into your node graph, with its `Motif` and `V1` inputs and its **Pattern**, **Domain**, and **Guides** outputs. Last, the **symmetry-elements** view (full width) — the same cell in standard international notation, showing mirror lines (double lines), glide lines (dashed), and rotation centres (hexagon = 6-fold, square = 4-fold, triangle = 3-fold, diamond = 2-fold). The tiling and its tinted domain are the **Pattern**/**Domain** outputs; the notation is the **Guides** output.
 
 The 17 groups are organised by their underlying lattice.
 
@@ -34,11 +34,15 @@ Only translations and, for `p2`, half-turns — no mirrors or glides.
 
 <img src="images/wallpaper-groups/p1_clean.png" width="100%" alt="p1 tiling — translations only: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/p1_node.png" width="325" alt="p1 cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/p1_notation.png" width="100%" alt="p1 symmetry elements — translations only: mirror lines, glide lines and rotation centres in international notation">
 
 **`p2`** — 2-fold rotations
 
 <img src="images/wallpaper-groups/p2_clean.png" width="100%" alt="p2 tiling — 2-fold rotations: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
+
+<p align="center"><img src="images/wallpaper-groups/p2_node.png" width="325" alt="p2 cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
 
 <img src="images/wallpaper-groups/p2_notation.png" width="100%" alt="p2 symmetry elements — 2-fold rotations: mirror lines, glide lines and rotation centres in international notation">
 
@@ -50,11 +54,15 @@ Mirrors and/or glides running along the cell edges, with `pmg`/`pgg` adding half
 
 <img src="images/wallpaper-groups/pm_clean.png" width="100%" alt="pm tiling — parallel mirror lines: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/pm_node.png" width="325" alt="pm cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/pm_notation.png" width="100%" alt="pm symmetry elements — parallel mirror lines: mirror lines, glide lines and rotation centres in international notation">
 
 **`pg`** — parallel glide lines
 
 <img src="images/wallpaper-groups/pg_clean.png" width="100%" alt="pg tiling — parallel glide lines: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
+
+<p align="center"><img src="images/wallpaper-groups/pg_node.png" width="325" alt="pg cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
 
 <img src="images/wallpaper-groups/pg_notation.png" width="100%" alt="pg symmetry elements — parallel glide lines: mirror lines, glide lines and rotation centres in international notation">
 
@@ -62,17 +70,23 @@ Mirrors and/or glides running along the cell edges, with `pmg`/`pgg` adding half
 
 <img src="images/wallpaper-groups/pmm_clean.png" width="100%" alt="pmm tiling — two perpendicular mirror families: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/pmm_node.png" width="325" alt="pmm cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/pmm_notation.png" width="100%" alt="pmm symmetry elements — two perpendicular mirror families: mirror lines, glide lines and rotation centres in international notation">
 
 **`pmg`** — mirrors one way, glides + 2-folds the other
 
 <img src="images/wallpaper-groups/pmg_clean.png" width="100%" alt="pmg tiling — mirrors one way, glides + 2-folds the other: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/pmg_node.png" width="325" alt="pmg cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/pmg_notation.png" width="100%" alt="pmg symmetry elements — mirrors one way, glides + 2-folds the other: mirror lines, glide lines and rotation centres in international notation">
 
 **`pgg`** — perpendicular glides + 2-folds, no mirrors
 
 <img src="images/wallpaper-groups/pgg_clean.png" width="100%" alt="pgg tiling — perpendicular glides + 2-folds, no mirrors: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
+
+<p align="center"><img src="images/wallpaper-groups/pgg_node.png" width="325" alt="pgg cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
 
 <img src="images/wallpaper-groups/pgg_notation.png" width="100%" alt="pgg symmetry elements — perpendicular glides + 2-folds, no mirrors: mirror lines, glide lines and rotation centres in international notation">
 
@@ -84,11 +98,15 @@ Alternating mirror and glide lines on a rhombic cell.
 
 <img src="images/wallpaper-groups/cm_clean.png" width="100%" alt="cm tiling — alternating mirror and glide lines: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/cm_node.png" width="325" alt="cm cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/cm_notation.png" width="100%" alt="cm symmetry elements — alternating mirror and glide lines: mirror lines, glide lines and rotation centres in international notation">
 
 **`cmm`** — perpendicular mirrors + 2-folds off the mirrors
 
 <img src="images/wallpaper-groups/cmm_clean.png" width="100%" alt="cmm tiling — perpendicular mirrors + 2-folds off the mirrors: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
+
+<p align="center"><img src="images/wallpaper-groups/cmm_node.png" width="325" alt="cmm cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
 
 <img src="images/wallpaper-groups/cmm_notation.png" width="100%" alt="cmm symmetry elements — perpendicular mirrors + 2-folds off the mirrors: mirror lines, glide lines and rotation centres in international notation">
 
@@ -100,17 +118,23 @@ Alternating mirror and glide lines on a rhombic cell.
 
 <img src="images/wallpaper-groups/p4_clean.png" width="100%" alt="p4 tiling — 4-fold and 2-fold rotations, no mirrors: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/p4_node.png" width="325" alt="p4 cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/p4_notation.png" width="100%" alt="p4 symmetry elements — 4-fold and 2-fold rotations, no mirrors: mirror lines, glide lines and rotation centres in international notation">
 
 **`p4m`** — 4-folds sitting on mirror lines
 
 <img src="images/wallpaper-groups/p4m_clean.png" width="100%" alt="p4m tiling — 4-folds sitting on mirror lines: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/p4m_node.png" width="325" alt="p4m cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/p4m_notation.png" width="100%" alt="p4m symmetry elements — 4-folds sitting on mirror lines: mirror lines, glide lines and rotation centres in international notation">
 
 **`p4g`** — 4-folds off the mirrors; diagonal mirrors, axial glides
 
 <img src="images/wallpaper-groups/p4g_clean.png" width="100%" alt="p4g tiling — 4-folds off the mirrors; diagonal mirrors, axial glides: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
+
+<p align="center"><img src="images/wallpaper-groups/p4g_node.png" width="325" alt="p4g cluster node — Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain / Guides outputs"></p>
 
 <img src="images/wallpaper-groups/p4g_notation.png" width="100%" alt="p4g symmetry elements — 4-folds off the mirrors; diagonal mirrors, axial glides: mirror lines, glide lines and rotation centres in international notation">
 
@@ -121,6 +145,8 @@ Alternating mirror and glide lines on a rhombic cell.
 **`p3`** — 3-fold rotations only
 
 <img src="images/wallpaper-groups/p3_clean.png" width="100%" alt="p3 tiling — 3-fold rotations only: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
+
+<p align="center"><img src="images/wallpaper-groups/p3_node.png" width="325" alt="p3 cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
 
 <img src="images/wallpaper-groups/p3_notation.png" width="100%" alt="p3 symmetry elements — 3-fold rotations only: mirror lines, glide lines and rotation centres in international notation">
 
@@ -136,17 +162,23 @@ Alternating mirror and glide lines on a rhombic cell.
 
 <img src="images/wallpaper-groups/p31m_clean.png" width="100%" alt="p31m tiling — mirrors along the cell edges; some 3-folds off them: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/p31m_node.png" width="325" alt="p31m cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/p31m_notation.png" width="100%" alt="p31m symmetry elements — mirrors along the cell edges; some 3-folds off them: mirror lines, glide lines and rotation centres in international notation">
 
 **`p6`** — 6-, 3-, and 2-fold rotations, no mirrors
 
 <img src="images/wallpaper-groups/p6_clean.png" width="100%" alt="p6 tiling — 6-, 3-, and 2-fold rotations, no mirrors: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
 
+<p align="center"><img src="images/wallpaper-groups/p6_node.png" width="325" alt="p6 cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
+
 <img src="images/wallpaper-groups/p6_notation.png" width="100%" alt="p6 symmetry elements — 6-, 3-, and 2-fold rotations, no mirrors: mirror lines, glide lines and rotation centres in international notation">
 
 **`p6m`** — full 6-fold symmetry, mirrors in all six directions
 
 <img src="images/wallpaper-groups/p6m_clean.png" width="100%" alt="p6m tiling — full 6-fold symmetry, mirrors in all six directions: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked">
+
+<p align="center"><img src="images/wallpaper-groups/p6m_node.png" width="325" alt="p6m cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></p>
 
 <img src="images/wallpaper-groups/p6m_notation.png" width="100%" alt="p6m symmetry elements — full 6-fold symmetry, mirrors in all six directions: mirror lines, glide lines and rotation centres in international notation">
 
