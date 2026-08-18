@@ -14,6 +14,10 @@ A **value field** is a number that varies across space (see
 place of a single number — when they do, the node samples the field **once per item**,
 so every shape in a list gets its own value based on its position.
 
+<p align="center"><img src="images/diagrams/field-nodes-effects.png" width="100%" alt="Six panels, the same radial image field driving a different field-aware node in each: Scale (squares sized by brightness), Circle radius (circles), Rotate (squares turned), Rectangle width (widening bars), Offset (nested outlines), and Rotate and Scale (marks that both grow and turn) — larger toward the bright center, shrinking to nothing at the dark edges"></p>
+
+*One image, six outcomes — the same field wired into a different node in each panel. Every shape samples the field at its own position, so the effect swells toward the bright centre and fades at the dark edges.*
+
 ## Inputs that read a field
 
 - **Scale** — factor per item (about each item's centroid). The canonical halftone
