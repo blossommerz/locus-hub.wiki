@@ -26,13 +26,23 @@ A **Relay** is a small pass-through capsule that reroutes and labels a wire with
 
 Press **⌘L** to auto-arrange the whole node graph. Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
 
+Here's what that's worth on a real recipe. The node graph below builds an *asanoha* (hemp-leaf) pattern — one triangle, offset into a thin rib, rotated into a six-fold rosette, then tiled across the plane:
+
+<p align="center"><img src="images/diagrams/asanoha-recipe.png" width="100%" alt="Five stages, left to right: a compass-circle construction holding a small triangle A–E–C; that triangle offset inward to a thin rib; the triangle rotated into a three-fold unit; rotated again into a six-fold rosette; and the rosette tiled into a continuous asanoha field."></p>
+
+*Construction → offset → rotate ×3 → rotate ×6 → array — a dozen or so nodes.*
+
+No single step is hard to wire. But nodes dropped onto the canvas as the idea takes shape — a slider here, a reference there, wherever there's room — pile up fast. Built in a hurry and left where it grew, that same recipe looks like this:
+
 <p align="center"><img src="images/diagrams/organizing-before.png" width="100%" alt="A tangled node graph: cards overlapping and stacked on top of one another, short wires doubling back on themselves, no clear direction of flow."></p>
 
-*Before — a working node graph left where it grew: cards piled up, wires crossing back over each other.*
+*Before — the recipe wired in a hurry: cards overlapping, wires doubling back on each other.*
+
+One **⌘L**, and the same nodes and the same wires fall into clean left-to-right layers:
 
 <p align="center"><img src="images/diagrams/organizing-after.png" width="100%" alt="The same node graph after Tidy: the same cards and wires arranged in clean left-to-right layers, source nodes on the left flowing through Offset, Rotate, Segment and Array: Directed to a Preview on the right, with the wires routing cleanly between layers."></p>
 
-*After **⌘L** — the same nodes and the same wires, arranged into clean left-to-right layers.*
+*After **⌘L** — the same nodes and the same wires, in clean left-to-right layers.*
 
 ## Wire waypoints
 
