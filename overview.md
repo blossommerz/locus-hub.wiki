@@ -23,10 +23,6 @@ Sockets are **typed** so that only compatible things connect, and Locus encodes 
 
 The full legend — every socket colour and shape, and the thin-vs-fat wire — is on the **[Sockets & wires](sockets-and-wires)** page.
 
-## Live evaluation
-
-The node graph recomputes as you work. Behind the scenes it's a one-way flow — nothing feeds back into itself — and Locus only recalculates the parts that changed. Edit a value and just that node and everything **downstream** of it refresh; the rest is left untouched, so even a large node graph stays responsive.
-
 ## Getting geometry in and out
 
 Nodes work with abstract values, so your drawn geometry has to cross into the node graph and back. A **Reference** node pulls a shape from your model into the node graph as something the nodes can operate on, and a **Realize** step sends the node graph's result back out into your model as finished geometry. See [Realize and Reference](realize) for how that hand-off works.
