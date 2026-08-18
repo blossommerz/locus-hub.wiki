@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Collect
+[Home](Home) › [Data](nodes-data) › Collect
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-collect.png" width="60" alt="Collect node icon">&nbsp;&nbsp;&nbsp;Collect (node)</h1>
 

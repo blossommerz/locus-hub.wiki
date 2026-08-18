@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Hexagonal lattice
+[Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Hexagonal lattice
+
+# Patterns & Symmetry
+
+<!-- /breadcrumb -->
 
 # Hexagonal lattice
 

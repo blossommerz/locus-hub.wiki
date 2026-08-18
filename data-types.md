@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Reference › Data-type reference
+[Home](Home) › Data-type reference
+
+# Reference
+
+<!-- /breadcrumb -->
 
 # Data-type reference
 

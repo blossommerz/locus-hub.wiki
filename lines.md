@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Lines, rays & segments
+[Home](Home) › Lines, rays & segments
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Lines, rays & segments
 

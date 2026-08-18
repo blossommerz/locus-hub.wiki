@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Square
+[Home](Home) › [Primitives](nodes-primitives) › Square
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-square.png" width="60" alt="Square node icon">&nbsp;&nbsp;&nbsp;Square (node)</h1>
 

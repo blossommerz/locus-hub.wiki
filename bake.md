@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Bridging Modeling & Nodes › Bake
+[Home](Home) › Bake
+
+# Bridging Modeling & Nodes
+
+<!-- /breadcrumb -->
 
 # Bake — free the geometry
 

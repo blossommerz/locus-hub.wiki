@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Rectangle: XY-Aligned
+[Home](Home) › [Primitives](nodes-primitives) › Rectangle: XY-Aligned
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-rectangle-xy-aligned.png" width="60" alt="Rectangle: XY-Aligned node icon">&nbsp;&nbsp;&nbsp;Rectangle: XY-Aligned (node)</h1>
 

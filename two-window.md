@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Bridging Modeling & Nodes › Two-window mode
+[Home](Home) › Two-window mode
+
+# Bridging Modeling & Nodes
+
+<!-- /breadcrumb -->
 
 # Two-window mode
 

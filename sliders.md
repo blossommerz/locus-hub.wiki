@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › The Nodes Window › Sliders & number inputs
+[Home](Home) › Sliders & number inputs
+
+# The Nodes Window
+
+<!-- /breadcrumb -->
 
 # Sliders & number inputs
 

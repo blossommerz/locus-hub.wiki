@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Construct](nodes-construct) › Divide
+[Home](Home) › [Construct](nodes-construct) › Divide
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-divide.png" width="60" alt="Divide node icon">&nbsp;&nbsp;&nbsp;Divide (node)</h1>
 

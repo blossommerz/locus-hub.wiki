@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › The Nodes Window › How the node graph works
+[Home](Home) › How the node graph works
+
+# The Nodes Window
+
+<!-- /breadcrumb -->
 
 # How the node graph works
 

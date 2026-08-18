@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › RotateMirrorVariant
+[Home](Home) › [Transform](nodes-transform) › RotateMirrorVariant
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-rotatemirrorvariant.png" width="60" alt="RotateMirrorVariant node icon">&nbsp;&nbsp;&nbsp;RotateMirrorVariant (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling Menus › Select
+[Home](Home) › Select
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/menu-select.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Select menu</h1>
 

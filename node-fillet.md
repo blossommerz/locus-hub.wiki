@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Fillet
+[Home](Home) › [Transform](nodes-transform) › Fillet
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-fillet.png" width="60" alt="Fillet node icon">&nbsp;&nbsp;&nbsp;Fillet (node)</h1>
 

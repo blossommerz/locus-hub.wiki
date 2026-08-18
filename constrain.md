@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Constraining with Shift
+[Home](Home) › Constraining with Shift
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Constraining creation with Shift
 

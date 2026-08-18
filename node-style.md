@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Display](nodes-display) › Style
+[Home](Home) › [Display](nodes-display) › Style
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-style.png" width="60" alt="Style node icon">&nbsp;&nbsp;&nbsp;Style (node)</h1>
 

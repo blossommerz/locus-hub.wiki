@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Display](nodes-display) › Realize
+[Home](Home) › [Display](nodes-display) › Realize
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-realize.png" width="60" alt="Realize node icon">&nbsp;&nbsp;&nbsp;Realize (node)</h1>
 

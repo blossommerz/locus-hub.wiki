@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Combine](nodes-combine) › Region
+[Home](Home) › [Combine](nodes-combine) › Region
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <!-- assets pending: images/icons/node-region.png, images/diagrams/node-region.png -->
 <h1><img src="images/icons/node-region.png" width="60" alt="Region node icon">&nbsp;&nbsp;&nbsp;Region (node)</h1>

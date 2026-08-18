@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling Menus › Combine
+[Home](Home) › Combine
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/menu-combine.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine menu</h1>
 

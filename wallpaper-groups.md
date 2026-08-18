@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Patterns & Symmetry › The 17 wallpaper groups
+[Home](Home) › The 17 wallpaper groups
+
+# Patterns & Symmetry
+
+<!-- /breadcrumb -->
 
 # The 17 wallpaper groups
 

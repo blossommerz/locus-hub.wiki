@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Preferences & Language › Language & i18n
+[Home](Home) › Language & i18n
+
+# Preferences & Language
+
+<!-- /breadcrumb -->
 
 # Language & internationalization
 

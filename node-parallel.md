@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Construct](nodes-construct) › Parallel
+[Home](Home) › [Construct](nodes-construct) › Parallel
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-parallel.png" width="60" alt="Parallel node icon">&nbsp;&nbsp;&nbsp;Parallel (node)</h1>
 

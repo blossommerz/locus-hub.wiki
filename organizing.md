@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › The Nodes Window › Keeping the node graph tidy
+[Home](Home) › Keeping the node graph tidy
+
+# The Nodes Window
+
+<!-- /breadcrumb -->
 
 # Keeping the node graph tidy
 

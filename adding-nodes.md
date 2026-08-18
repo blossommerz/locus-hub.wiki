@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › The Nodes Window › Adding & connecting nodes
+[Home](Home) › Adding & connecting nodes
+
+# The Nodes Window
+
+<!-- /breadcrumb -->
 
 # Adding & connecting nodes
 

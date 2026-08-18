@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Distance
+[Home](Home) › [Data](nodes-data) › Distance
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-distance.png" width="60" alt="Distance node icon">&nbsp;&nbsp;&nbsp;Distance (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Translate XY
+[Home](Home) › [Transform](nodes-transform) › Translate XY
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-translate-xy.png" width="60" alt="Translate XY node icon">&nbsp;&nbsp;&nbsp;Translate XY (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Rectangles & squares
+[Home](Home) › Rectangles & squares
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Rectangles & squares
 

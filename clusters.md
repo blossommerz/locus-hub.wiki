@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Clusters › Working with clusters
+[Home](Home) › Working with clusters
+
+# Clusters
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/clusters.png" width="60" alt="Clusters icon">&nbsp;&nbsp;&nbsp;Clusters</h1>
 

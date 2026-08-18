@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › The Nodes Window › Basics of visual programming
+[Home](Home) › Basics of visual programming
+
+# The Nodes Window
+
+<!-- /breadcrumb -->
 
 # Basics of visual programming
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Getting Started › Interface tour
+[Home](Home) › Interface tour
+
+# Getting Started
+
+<!-- /breadcrumb -->
 
 # A tour of the interface
 

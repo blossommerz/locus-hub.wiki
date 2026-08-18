@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Length
+[Home](Home) › [Data](nodes-data) › Length
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-length.png" width="60" alt="Length node icon">&nbsp;&nbsp;&nbsp;Length (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Radius
+[Home](Home) › [Data](nodes-data) › Radius
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-radius.png" width="60" alt="Radius node icon">&nbsp;&nbsp;&nbsp;Radius (node)</h1>
 

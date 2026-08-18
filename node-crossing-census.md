@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Crossing Census
+[Home](Home) › [Data](nodes-data) › Crossing Census
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <!-- assets pending: images/icons/node-crossing-census.png, images/diagrams/node-crossing-census.png -->
 <h1><img src="images/icons/node-crossing-census.png" width="60" alt="Crossing Census node icon">&nbsp;&nbsp;&nbsp;Crossing Census (node)</h1>

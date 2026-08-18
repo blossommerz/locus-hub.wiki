@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Ray
+[Home](Home) › [Primitives](nodes-primitives) › Ray
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-ray.png" width="60" alt="Ray node icon">&nbsp;&nbsp;&nbsp;Ray (node)</h1>
 

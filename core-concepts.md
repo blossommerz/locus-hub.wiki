@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Getting Started › Core concepts
+[Home](Home) › Core concepts
+
+# Getting Started
+
+<!-- /breadcrumb -->
 
 # Core concepts
 

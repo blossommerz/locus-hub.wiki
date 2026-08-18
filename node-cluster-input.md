@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Clusters › Input
+[Home](Home) › Input
+
+# Clusters
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-cluster-input.png" width="60" alt="Input node icon">&nbsp;&nbsp;&nbsp;Input (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Point
+[Home](Home) › [Primitives](nodes-primitives) › Point
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-point.png" width="60" alt="Point node icon">&nbsp;&nbsp;&nbsp;Point (node)</h1>
 

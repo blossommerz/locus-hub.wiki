@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Editing › Regions & booleans
+[Home](Home) › Regions & booleans
+
+# Modeling — Editing
+
+<!-- /breadcrumb -->
 
 # Regions & booleans
 

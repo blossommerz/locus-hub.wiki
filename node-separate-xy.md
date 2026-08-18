@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Separate XY
+[Home](Home) › [Data](nodes-data) › Separate XY
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-separate-xy.png" width="60" alt="Separate XY node icon">&nbsp;&nbsp;&nbsp;Separate XY (node)</h1>
 

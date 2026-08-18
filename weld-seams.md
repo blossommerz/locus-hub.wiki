@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Editing › Weld & seams
+[Home](Home) › Weld & seams
+
+# Modeling — Editing
+
+<!-- /breadcrumb -->
 
 # Weld & seams
 

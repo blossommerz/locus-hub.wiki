@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Patterns & Symmetry › The random-tiler system
+[Home](Home) › The random-tiler system
+
+# Patterns & Symmetry
+
+<!-- /breadcrumb -->
 
 # The random-tiler system
 

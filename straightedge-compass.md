@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Straightedge & compass
+[Home](Home) › Straightedge & compass
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Straightedge & compass construction
 

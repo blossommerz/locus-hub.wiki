@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Segment
+[Home](Home) › [Primitives](nodes-primitives) › Segment
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-segment.png" width="60" alt="Segment node icon">&nbsp;&nbsp;&nbsp;Segment (node)</h1>
 

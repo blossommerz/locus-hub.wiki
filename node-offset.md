@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Offset
+[Home](Home) › [Transform](nodes-transform) › Offset
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-offset.png" width="60" alt="Offset node icon">&nbsp;&nbsp;&nbsp;Offset (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Combine](nodes-combine) › Intersect
+[Home](Home) › [Combine](nodes-combine) › Intersect
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-intersect.png" width="60" alt="Intersect node icon">&nbsp;&nbsp;&nbsp;Intersect (node)</h1>
 

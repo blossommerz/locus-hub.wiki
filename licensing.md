@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Getting Started › Licensing & activation
+[Home](Home) › Licensing & activation
+
+# Getting Started
+
+<!-- /breadcrumb -->
 
 # Licensing & activation
 

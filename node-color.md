@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Input](nodes-input) › Color
+[Home](Home) › [Input](nodes-input) › Color
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-color.png" width="60" alt="Color node icon">&nbsp;&nbsp;&nbsp;Color (node)</h1>
 

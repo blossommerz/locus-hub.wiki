@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Canvas basics
+[Home](Home) › Canvas basics
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Getting around the canvas
 

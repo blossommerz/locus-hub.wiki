@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Image & Fields](nodes-image-fields) › Graph Mapper
+[Home](Home) › [Image & Fields](nodes-image-fields) › Graph Mapper
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-graph-mapper.png" width="60" alt="Graph Mapper node icon">&nbsp;&nbsp;&nbsp;Graph Mapper (node)</h1>
 

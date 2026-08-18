@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Construct](nodes-construct) › Tangent
+[Home](Home) › [Construct](nodes-construct) › Tangent
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-tangent.png" width="60" alt="Tangent node icon">&nbsp;&nbsp;&nbsp;Tangent (node)</h1>
 

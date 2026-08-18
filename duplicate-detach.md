@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Editing › Duplicate, detach & ownership
+[Home](Home) › Duplicate, detach & ownership
+
+# Modeling — Editing
+
+<!-- /breadcrumb -->
 
 # Duplicate, detach & ownership
 

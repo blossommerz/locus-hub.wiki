@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › Display
+[Home](Home) › Display
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/nodes-display.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Display nodes</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Construct](nodes-construct) › Midpoint
+[Home](Home) › [Construct](nodes-construct) › Midpoint
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-midpoint.png" width="60" alt="Midpoint node icon">&nbsp;&nbsp;&nbsp;Midpoint (node)</h1>
 

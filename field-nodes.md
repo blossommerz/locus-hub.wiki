@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Image-Driven Fields › Field-aware nodes
+[Home](Home) › Field-aware nodes
+
+# Image-Driven Fields
+
+<!-- /breadcrumb -->
 
 # Field-aware nodes
 

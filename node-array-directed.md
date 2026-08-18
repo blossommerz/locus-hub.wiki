@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Array: Directed
+[Home](Home) › [Transform](nodes-transform) › Array: Directed
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-array-directed.png" width="60" alt="Array: Directed node icon">&nbsp;&nbsp;&nbsp;Array: Directed (node)</h1>
 

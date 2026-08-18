@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Points
+[Home](Home) › Points
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Points
 

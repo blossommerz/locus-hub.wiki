@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Square lattice
+[Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Square lattice
+
+# Patterns & Symmetry
+
+<!-- /breadcrumb -->
 
 # Square lattice
 

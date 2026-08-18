@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling Menus › Draw
+[Home](Home) › Draw
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/menu-draw.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Draw menu</h1>
 

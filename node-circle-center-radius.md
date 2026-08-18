@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Circle: Center Radius
+[Home](Home) › [Primitives](nodes-primitives) › Circle: Center Radius
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-circle-center-radius.png" width="60" alt="Circle: Center Radius node icon">&nbsp;&nbsp;&nbsp;Circle: Center Radius (node)</h1>
 

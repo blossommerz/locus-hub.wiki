@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Array
+[Home](Home) › [Transform](nodes-transform) › Array
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-array.png" width="60" alt="Array node icon">&nbsp;&nbsp;&nbsp;Array (node)</h1>
 

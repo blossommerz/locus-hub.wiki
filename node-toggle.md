@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Input](nodes-input) › Toggle
+[Home](Home) › [Input](nodes-input) › Toggle
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-toggle.png" width="60" alt="Toggle node icon">&nbsp;&nbsp;&nbsp;Toggle (node)</h1>
 

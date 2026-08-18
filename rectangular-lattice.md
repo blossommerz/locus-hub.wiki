@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Patterns & Symmetry › [The 17 wallpaper groups](wallpaper-groups) › Rectangular lattice
+[Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Rectangular lattice
+
+# Patterns & Symmetry
+
+<!-- /breadcrumb -->
 
 # Rectangular lattice
 

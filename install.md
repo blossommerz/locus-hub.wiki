@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Getting Started › Installing & launching
+[Home](Home) › Installing & launching
+
+# Getting Started
+
+<!-- /breadcrumb -->
 
 # Installing & launching
 

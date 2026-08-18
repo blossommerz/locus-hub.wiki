@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › Combine
+[Home](Home) › Combine
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/nodes-combine.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine nodes</h1>
 

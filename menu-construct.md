@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling Menus › Construct
+[Home](Home) › Construct
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/menu-construct.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Construct menu</h1>
 

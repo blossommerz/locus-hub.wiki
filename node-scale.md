@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Scale
+[Home](Home) › [Transform](nodes-transform) › Scale
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-scale.png" width="60" alt="Scale node icon">&nbsp;&nbsp;&nbsp;Scale (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Image-Driven Fields › The halftone pipeline
+[Home](Home) › The halftone pipeline
+
+# Image-Driven Fields
+
+<!-- /breadcrumb -->
 
 # The halftone pipeline
 

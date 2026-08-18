@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › PlaceVariant
+[Home](Home) › [Transform](nodes-transform) › PlaceVariant
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-placevariant.png" width="60" alt="PlaceVariant node icon">&nbsp;&nbsp;&nbsp;PlaceVariant (node)</h1>
 

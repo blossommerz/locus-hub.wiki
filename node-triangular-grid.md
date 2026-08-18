@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Triangular Grid
+[Home](Home) › [Primitives](nodes-primitives) › Triangular Grid
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-triangular-grid.png" width="60" alt="Triangular Grid node icon">&nbsp;&nbsp;&nbsp;Triangular Grid (node)</h1>
 

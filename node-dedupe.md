@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Dedupe
+[Home](Home) › [Data](nodes-data) › Dedupe
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-dedupe.png" width="60" alt="Dedupe node icon">&nbsp;&nbsp;&nbsp;Dedupe (node)</h1>
 

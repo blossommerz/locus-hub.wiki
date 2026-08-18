@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Item at Index
+[Home](Home) › [Data](nodes-data) › Item at Index
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-item-at-index.png" width="60" alt="Item at Index node icon">&nbsp;&nbsp;&nbsp;Item at Index (node)</h1>
 

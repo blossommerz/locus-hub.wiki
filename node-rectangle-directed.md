@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Rectangle: Directed
+[Home](Home) › [Primitives](nodes-primitives) › Rectangle: Directed
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-rectangle-directed.png" width="60" alt="Rectangle: Directed node icon">&nbsp;&nbsp;&nbsp;Rectangle: Directed (node)</h1>
 

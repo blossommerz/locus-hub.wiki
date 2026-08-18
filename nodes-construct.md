@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › Construct
+[Home](Home) › Construct
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/nodes-construct.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Construct nodes</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Reference › Glossary
+[Home](Home) › Glossary
+
+# Reference
+
+<!-- /breadcrumb -->
 
 # Glossary
 

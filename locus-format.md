@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Saving, Exporting & Files › The .locus file
+[Home](Home) › The .locus file
+
+# Saving, Exporting & Files
+
+<!-- /breadcrumb -->
 
 # The .locus file
 

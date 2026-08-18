@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Image & Fields](nodes-image-fields) › Image
+[Home](Home) › [Image & Fields](nodes-image-fields) › Image
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-image.png" width="60" alt="Image node icon">&nbsp;&nbsp;&nbsp;Image (node)</h1>
 

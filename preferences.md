@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Preferences & Language › Preferences
+[Home](Home) › Preferences
+
+# Preferences & Language
+
+<!-- /breadcrumb -->
 
 # Preferences
 

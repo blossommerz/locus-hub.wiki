@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Annotation › Rulers
+[Home](Home) › Rulers
+
+# Annotation
+
+<!-- /breadcrumb -->
 
 # Rulers
 

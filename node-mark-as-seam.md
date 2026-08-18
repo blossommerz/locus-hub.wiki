@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Mark as Seam
+[Home](Home) › [Data](nodes-data) › Mark as Seam
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-mark-as-seam.png" width="60" alt="Mark as Seam node icon">&nbsp;&nbsp;&nbsp;Mark as Seam (node)</h1>
 

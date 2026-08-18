@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Move
+[Home](Home) › [Transform](nodes-transform) › Move
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-move.png" width="60" alt="Move node icon">&nbsp;&nbsp;&nbsp;Move (node)</h1>
 

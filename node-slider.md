@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Input](nodes-input) › Slider
+[Home](Home) › [Input](nodes-input) › Slider
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-slider.png" width="60" alt="Slider node icon">&nbsp;&nbsp;&nbsp;Slider (node)</h1>
 

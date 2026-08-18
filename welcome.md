@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Getting Started › Welcome
+[Home](Home) › Welcome
+
+# Getting Started
+
+<!-- /breadcrumb -->
 
 # Welcome to Locus Studio
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Combine](nodes-combine) › Union
+[Home](Home) › [Combine](nodes-combine) › Union
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-union.png" width="60" alt="Union node icon">&nbsp;&nbsp;&nbsp;Union (node)</h1>
 

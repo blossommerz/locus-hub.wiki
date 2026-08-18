@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Clusters › Output
+[Home](Home) › Output
+
+# Clusters
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-cluster-output.png" width="60" alt="Output node icon">&nbsp;&nbsp;&nbsp;Output (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Bridging Modeling & Nodes › Reference
+[Home](Home) › Reference
+
+# Bridging Modeling & Nodes
+
+<!-- /breadcrumb -->
 
 # Reference — model into the node graph
 

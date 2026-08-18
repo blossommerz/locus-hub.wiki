@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Getting Started › Your first pattern
+[Home](Home) › Your first pattern
+
+# Getting Started
+
+<!-- /breadcrumb -->
 
 # Your first pattern
 

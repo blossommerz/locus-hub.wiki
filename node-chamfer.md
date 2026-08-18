@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Chamfer
+[Home](Home) › [Transform](nodes-transform) › Chamfer
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-chamfer.png" width="60" alt="Chamfer node icon">&nbsp;&nbsp;&nbsp;Chamfer (node)</h1>
 

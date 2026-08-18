@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Math
+[Home](Home) › [Data](nodes-data) › Math
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-math.png" width="60" alt="Math node icon">&nbsp;&nbsp;&nbsp;Math (node)</h1>
 

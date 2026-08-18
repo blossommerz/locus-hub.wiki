@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Combine](nodes-combine) › Difference
+[Home](Home) › [Combine](nodes-combine) › Difference
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-difference.png" width="60" alt="Difference node icon">&nbsp;&nbsp;&nbsp;Difference (node)</h1>
 

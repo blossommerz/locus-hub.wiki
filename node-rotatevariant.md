@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › RotateVariant
+[Home](Home) › [Transform](nodes-transform) › RotateVariant
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-rotatevariant.png" width="60" alt="RotateVariant node icon">&nbsp;&nbsp;&nbsp;RotateVariant (node)</h1>
 

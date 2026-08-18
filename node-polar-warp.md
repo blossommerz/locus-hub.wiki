@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Transform](nodes-transform) › Polar Warp
+[Home](Home) › [Transform](nodes-transform) › Polar Warp
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-polar-warp.png" width="60" alt="Polar Warp node icon">&nbsp;&nbsp;&nbsp;Polar Warp (node)</h1>
 

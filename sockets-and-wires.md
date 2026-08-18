@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › The Nodes Window › Sockets & wires
+[Home](Home) › Sockets & wires
+
+# The Nodes Window
+
+<!-- /breadcrumb -->
 
 # Sockets & wires
 

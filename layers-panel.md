@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Layers › The Layers panel
+[Home](Home) › The Layers panel
+
+# Layers
+
+<!-- /breadcrumb -->
 
 # The Layers panel
 

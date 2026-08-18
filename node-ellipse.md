@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Ellipse
+[Home](Home) › [Primitives](nodes-primitives) › Ellipse
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-ellipse.png" width="60" alt="Ellipse node icon">&nbsp;&nbsp;&nbsp;Ellipse (node)</h1>
 

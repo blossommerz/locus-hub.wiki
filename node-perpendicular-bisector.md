@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Construct](nodes-construct) › Perpendicular Bisector
+[Home](Home) › [Construct](nodes-construct) › Perpendicular Bisector
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-perpendicular-bisector.png" width="60" alt="Perpendicular Bisector node icon">&nbsp;&nbsp;&nbsp;Perpendicular Bisector (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Editing › Style palettes & Re-ink
+[Home](Home) › Style palettes & Re-ink
+
+# Modeling — Editing
+
+<!-- /breadcrumb -->
 
 # Style palettes & Re-ink
 

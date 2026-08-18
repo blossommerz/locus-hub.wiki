@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Reference › Menu reference
+[Home](Home) › Menu reference
+
+# Reference
+
+<!-- /breadcrumb -->
 
 # Menu reference
 

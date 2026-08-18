@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Patterns & Symmetry › Reading the symmetry notation
+[Home](Home) › Reading the symmetry notation
+
+# Patterns & Symmetry
+
+<!-- /breadcrumb -->
 
 # Reading the symmetry notation
 

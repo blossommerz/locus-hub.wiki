@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Annotation › Reference images
+[Home](Home) › Reference images
+
+# Annotation
+
+<!-- /breadcrumb -->
 
 # Reference images
 

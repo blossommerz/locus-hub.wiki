@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Construct](nodes-construct) › Perpendicular
+[Home](Home) › [Construct](nodes-construct) › Perpendicular
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-perpendicular.png" width="60" alt="Perpendicular node icon">&nbsp;&nbsp;&nbsp;Perpendicular (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Cleanup
+[Home](Home) › [Data](nodes-data) › Cleanup
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-cleanup.png" width="60" alt="Cleanup node icon">&nbsp;&nbsp;&nbsp;Cleanup (node)</h1>
 

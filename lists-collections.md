@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › The Nodes Window › Lists & collections
+[Home](Home) › Lists & collections
+
+# The Nodes Window
+
+<!-- /breadcrumb -->
 
 # Lists & collections
 

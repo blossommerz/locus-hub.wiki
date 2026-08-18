@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Explode Line
+[Home](Home) › [Data](nodes-data) › Explode Line
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1>Explode Line (node)</h1>
 <!-- icon pending: images/icons/node-explode-line.png — Blossom to design + upload -->

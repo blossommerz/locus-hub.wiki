@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Typing coordinates
+[Home](Home) › Typing coordinates
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Typing coordinates
 

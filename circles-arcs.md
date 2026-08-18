@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Drawing › Circles & arcs
+[Home](Home) › Circles & arcs
+
+# Modeling — Drawing
+
+<!-- /breadcrumb -->
 
 # Circles & arcs
 

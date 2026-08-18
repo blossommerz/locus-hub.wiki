@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling Menus › Transform
+[Home](Home) › Transform
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/menu-transform.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Transform menu</h1>
 

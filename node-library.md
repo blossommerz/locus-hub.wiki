@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › Overview
+[Home](Home) › Overview
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 # The node library
 

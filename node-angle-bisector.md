@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Construct](nodes-construct) › Angle Bisector
+[Home](Home) › [Construct](nodes-construct) › Angle Bisector
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-angle-bisector.png" width="60" alt="Angle Bisector node icon">&nbsp;&nbsp;&nbsp;Angle Bisector (node)</h1>
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Polygon
+[Home](Home) › [Primitives](nodes-primitives) › Polygon
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <!-- assets pending: images/icons/node-polygon.png, images/diagrams/node-polygon.png -->
 <h1><img src="images/icons/node-polygon.png" width="60" alt="Polygon node icon">&nbsp;&nbsp;&nbsp;Polygon (node)</h1>

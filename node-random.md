@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Input](nodes-input) › Random
+[Home](Home) › [Input](nodes-input) › Random
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-random.png" width="60" alt="Random node icon">&nbsp;&nbsp;&nbsp;Random (node)</h1>
 

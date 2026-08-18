@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Editing › Transform tools
+[Home](Home) › Transform tools
+
+# Modeling — Editing
+
+<!-- /breadcrumb -->
 
 # Transform tools
 

@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling — Editing › Selecting objects
+[Home](Home) › Selecting objects
+
+# Modeling — Editing
+
+<!-- /breadcrumb -->
 
 # Selecting objects
 

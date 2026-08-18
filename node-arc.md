@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Primitives](nodes-primitives) › Arc
+[Home](Home) › [Primitives](nodes-primitives) › Arc
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-arc.png" width="60" alt="Arc node icon">&nbsp;&nbsp;&nbsp;Arc (node)</h1>
 

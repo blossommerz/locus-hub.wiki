@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Node Library › [Data](nodes-data) › Angle
+[Home](Home) › [Data](nodes-data) › Angle
+
+# Node Library
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/node-angle.png" width="60" alt="Angle node icon">&nbsp;&nbsp;&nbsp;Angle (node)</h1>
 

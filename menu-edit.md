@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling Menus › Edit
+[Home](Home) › Edit
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
 
 <h1><img src="images/icons/menu-edit.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Edit menu</h1>
 

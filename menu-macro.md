@@ -1,5 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Modeling Menus › Macro
+[Home](Home) › Macro
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
 
 <h1>Macro menu</h1>
 <!-- icon pending: images/icons/menu-macro.png — Blossom to design + upload -->
