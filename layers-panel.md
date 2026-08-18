@@ -8,7 +8,7 @@ Any row that contains other things shows a disclosure chevron — expand a regio
 
 ## Reading a row
 
-<img src="images/layers-panel/anatomy.png" width="440" alt="A Layers panel with L2 (a perpendicular line) expanded to show its BASE line L1 and the point it passes THROUGH; L1 expanded to its two points; circle c1 with its CENTER and RADIUS points; and the free points A and B — with the STYLE strip along the bottom">
+<img src="images/layers-panel/anatomy.png" width="100%" alt="Anatomy of the Layers panel: a NODES section listing previewed node-graph outputs (visibility toggle only — no type, lock, or style), then the MODEL tree — Group 1 containing circle c1 expanded to its linked CENTER→A and RADIUS→B defining points (gold role chips, elbow arrow, italic linked name), the free points A and B, and a locked Group 2 with c2 and Segment 1; a STYLE strip along the bottom. Numbered callouts 1–13 key to a legend covering the search field, the NODES and MODEL section headers, disclosure chevrons, type icon / name / label, the reassignable role chip, lock, visibility, the style strip, the selection trail, and linked co-selection.">
 
 Each row packs a lot onto one line. From left to right: a **disclosure chevron** (only when the object is built from others), a **type icon**, the object's **name**, and — toward the right — a **type label** in words: *point*, *line*, *circle*, *perpendicular*, and so on. Between the label and the right edge sit the object's **lock** and **eye** controls. A glance down the list tells you what each object is and how it relates to the rest. Free points you placed yourself sit at the top level under a plain name like **A** or **B**.
 
