@@ -84,6 +84,7 @@
 
 **Patterns & Symmetry**
 - [The 17 wallpaper groups](wallpaper-groups)
+- [Reading the symmetry notation](symmetry-notation)
 - [Fundamental domains](fundamental-domains)
 - [The random-tiler system](random-tiler)
 
