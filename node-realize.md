@@ -1,6 +1,6 @@
 <h1><img src="images/icons/node-realize.png" width="60" alt="Realize node icon">&nbsp;&nbsp;&nbsp;Realize (node)</h1>
 
-*Make the graph's geometry real in the Modeling window (a live materialization); outputs the created object's name.*
+*Make the node graph's geometry real in the Modeling window (a live materialization); outputs the created object's name.*
 
 <p align="center"><img src="images/diagrams/node-realize.png" width="334" alt="Realize node diagram"></p>
 

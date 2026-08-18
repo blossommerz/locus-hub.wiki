@@ -79,7 +79,7 @@ Hiding a group hides everything inside it on the canvas — but without changing
 Each object has a padlock, just to the left of its eye. Click it to lock the object: a locked object can't be moved, nudged with the arrow keys, edited, or deleted directly. It stays selectable, though, so you can always click it and unlock it again. An open shackle means unlocked; a closed shackle means locked. Locking is handy for a background frame or a reference shape you want to build against without nudging by accident. If you've selected several objects, clicking one padlock locks or unlocks the whole selection.
 
 > [!NOTE]
-> Objects owned by the node graph don't have a padlock — the graph controls them.
+> Objects owned by the node graph don't have a padlock — the node graph controls them.
 
 ## Expanding and collapsing groups
 

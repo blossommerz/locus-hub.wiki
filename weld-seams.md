@@ -20,9 +20,9 @@ Once marked, a seam **survives the whole pipeline**. It carries through:
 There are a few ways to mark, depending on where your geometry lives.
 
 - **On hand-drawn geometry** — select a straight segment (or a region, to mark its straight boundary edges) and flip the **Seam** toggle in the style palette. You can also type **Mark as Seam** or **Remove Seam** from the command palette.
-- **On node-graph geometry** — geometry realized from nodes can't be marked by hand, so mark it upstream in the graph. **Select Outer Edges** pulls the perimeter of a tiled field (every edge that borders only one tile), and the **Mark as Seam** node stamps those edges as seams. Feed one into the other and you've marked the whole outline in one move.
+- **On node-graph geometry** — geometry realized from nodes can't be marked by hand, so mark it upstream in the node graph. **Select Outer Edges** pulls the perimeter of a tiled field (every edge that borders only one tile), and the **Mark as Seam** node stamps those edges as seams. Feed one into the other and you've marked the whole outline in one move.
 
-To check your work, turn on **View ▸ View Seams** — every seam-marked edge traces in bright neon green, on both your model and the live graph preview.
+To check your work, turn on **View ▸ View Seams** — every seam-marked edge traces in bright neon green, on both your model and the live node graph preview.
 
 ## How seams guide the weld
 

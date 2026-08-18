@@ -2,7 +2,7 @@
 
 *Add nodes from the menu or command palette and wire them together fast.*
 
-There are two ways to place a node, and a handful of small moves that make wiring quick once the graph gets busy.
+There are two ways to place a node, and a handful of small moves that make wiring quick once the node graph gets busy.
 
 ## The Add menu
 
@@ -15,7 +15,7 @@ The Add menu groups nodes into eight categories so related building blocks sit t
 - **Region** — filled areas
 - **Transform** — move, rotate, scale, mirror
 - **Cluster** — the input and output nodes for building reusable clusters
-- **Bridge** — the nodes that move geometry into and out of the graph
+- **Bridge** — the nodes that move geometry into and out of the node graph
 
 Browse a category when you know roughly what kind of thing you want but not its exact name.
 

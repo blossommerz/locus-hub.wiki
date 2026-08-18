@@ -8,7 +8,7 @@
 
 It has two outputs, and the difference is the key to random patterns:
 
-- **Value** is a single number — one draw for the whole graph.
+- **Value** is a single number — one draw for the whole node graph.
 - **Per-Point** is a *spatial field*: a fresh draw at every position it's sampled, one pick per lattice site. This is how a `_rand` scatter gives every cell of a pattern its own random tile.
 
 **Category:** Input · **Add menu:** Input ▸ Random

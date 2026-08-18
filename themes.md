@@ -2,7 +2,7 @@
 
 *Recolour the app's accent — node headers, ports and wires, points, region outlines and the interface highlights — from a preset palette or one swatch at a time.*
 
-Locus draws a single **accent colour** through the whole interface: the fill on node headers, the ports and wires in the graph, the default point marker and region outlines in the model, the ruler cursor, and the focus rings and primary buttons in the chrome. The **Themes** dialog lets you change that accent — either by switching to a ready-made palette or by hand-editing individual pieces.
+Locus draws a single **accent colour** through the whole interface: the fill on node headers, the ports and wires in the node graph, the default point marker and region outlines in the model, the ruler cursor, and the focus rings and primary buttons in the chrome. The **Themes** dialog lets you change that accent — either by switching to a ready-made palette or by hand-editing individual pieces.
 
 The default theme is **Blueprint**, a cyanotype blue. The palette Locus used before is preserved as **Harbor**.
 

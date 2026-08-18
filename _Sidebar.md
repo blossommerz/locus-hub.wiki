@@ -53,11 +53,11 @@
 
 **The Nodes Window**
 - [Basics of visual programming](visual-programming)
-- [How the graph works](overview)
+- [How the node graph works](overview)
 - [Sockets & wires](sockets-and-wires)
 - [Adding & connecting nodes](adding-nodes)
 - [Sliders & number inputs](sliders)
-- [Keeping the graph tidy](organizing)
+- [Keeping the node graph tidy](organizing)
 - [Lists & collections](lists-collections)
 
 **Node Library**

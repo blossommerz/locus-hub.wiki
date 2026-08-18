@@ -2,8 +2,8 @@
 
 *Turn a node-made object into free, editable construction geometry.*
 
-**Bake** takes an object the graph created (via [Realize](realize)) and turns
-it into **free, editable construction geometry** — detached from the graph that made
+**Bake** takes an object the node graph created (via [Realize](realize)) and turns
+it into **free, editable construction geometry** — detached from the node graph that made
 it. It's the answer to "I like this node output; now let me edit it by hand."
 
 ## How it works
@@ -15,7 +15,7 @@ or the model toolbar, next to Detach). Locus:
 - tucks the defining points into a nested **"Scaffold"** sub-group so nothing is left
   loose (dragging the outer group carries the whole assembly),
 - wraps it in a group named **"&lt;output&gt; (baked)"**, and
-- **hides** the original node output (it reappears if you change the graph inputs).
+- **hides** the original node output (it reappears if you change the node graph inputs).
 
 The bake is fully undoable.
 
@@ -26,6 +26,6 @@ These are two different "cut it loose" operations, and the distinction matters:
 - **[Detach](duplicate-detach)** severs an object from its **construction**
   lineage. It's construction-only — it deliberately skips node-owned (managed)
   objects.
-- **Bake** severs a node-**made** object from the **graph**.
+- **Bake** severs a node-**made** object from the **node graph**.
 
-The rule of thumb: **Detach cuts from the construction; Bake cuts from the graph.**
+The rule of thumb: **Detach cuts from the construction; Bake cuts from the node graph.**

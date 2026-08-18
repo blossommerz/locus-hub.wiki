@@ -6,11 +6,11 @@ A **cluster** collapses a whole sub-recipe into a single node. Instead of a tang
 
 ## Making a cluster
 
-Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native macOS bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
+Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native macOS bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
 
 ## Editing inside a cluster
 
-**Double-click a cluster's body** to step inside and edit its child graph in place. A breadcrumb trail (Root ▸ Cluster ▸ …) across the top shows how deep you are; click a crumb or press **Esc** to pop back out. Clusters can nest, so you can descend through several levels.
+**Double-click a cluster's body** to step inside and edit its child nodes in place. A breadcrumb trail (Root ▸ Cluster ▸ …) across the top shows how deep you are; click a crumb or press **Esc** to pop back out. Clusters can nest, so you can descend through several levels.
 
 Edits inside a cluster flow back out immediately — your pattern in the model window keeps updating as you work, and saving is always correct even mid-edit.
 
@@ -41,7 +41,7 @@ The wallpaper-group clusters whose lattice is slanted — p1, p2, cm, cmm, p3, p
 Three things sound similar but do different jobs:
 
 - A **cluster** is functional: it packages real nodes into one reusable node with its own sockets, editable inside and saveable to the library.
-- A **Group** is cosmetic: a coloured backdrop that tidies the canvas without collapsing anything. See [Keeping the graph tidy](organizing).
+- A **Group** is cosmetic: a coloured backdrop that tidies the canvas without collapsing anything. See [Keeping the node graph tidy](organizing).
 - A **Macro** is a construction-side recorded sequence, not a node bundle. See [Macros](macros).
 
 ## The cluster Input and Output nodes

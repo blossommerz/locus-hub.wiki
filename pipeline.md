@@ -7,7 +7,7 @@ varying dots, lines, or tiles — a halftone. It's a small, composable pipeline 
 
 ## The chain
 
-1. **Image** — load a raster image into the graph.
+1. **Image** — load a raster image into the node graph.
 2. **Image Sample** — read the image's brightness (or a specific channel) into a
    **value field**: a function that returns a number for any point in space, based on
    the pixel there. It handles how the image wraps or stretches across your design.

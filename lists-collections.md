@@ -1,8 +1,8 @@
 # Lists & collections
 
-*How the graph carries lists, and the nodes that gather, count, and index them.*
+*How the node graph carries lists, and the nodes that gather, count, and index them.*
 
-Wires don't only carry single things — they carry **lists**. A list might be a set of points, a batch of curves, or a group of tiles. Understanding how lists move through the graph is what lets one small recipe generate a whole pattern.
+Wires don't only carry single things — they carry **lists**. A list might be a set of points, a batch of curves, or a group of tiles. Understanding how lists move through the node graph is what lets one small recipe generate a whole pattern.
 
 ## One operation, a whole list
 
@@ -35,4 +35,4 @@ This matters when your members are compound shapes. With nesting, List Length co
 
 > [!CAUTION]
 > **Confirm against the build**
-> Nesting currently goes one level deep — a list of groups. Deeper trees, and paths on points and rays, may not be present in your version; confirm against what your graph reports.
+> Nesting currently goes one level deep — a list of groups. Deeper trees, and paths on points and rays, may not be present in your version; confirm against what your node graph reports.

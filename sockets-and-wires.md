@@ -1,6 +1,6 @@
 # Sockets & wires
 
-*How the graph encodes data types — the socket colours and shapes, and what a wire's colour and thickness tell you.*
+*How the node graph encodes data types — the socket colours and shapes, and what a wire's colour and thickness tell you.*
 
 Every connection in the node graph carries **typed** data, and Locus encodes that type into how the socket and its wire *look*. Once you can read the colours and shapes, you can trace what any wire is carrying without clicking anything.
 

@@ -22,9 +22,9 @@ generated geometry (like a halftone field) is regenerated locally in each window
 sent over the wire.
 
 Ownership is split so edits never clobber each other: the **node window owns the
-graph**, the **model window owns the construction**, and each only broadcasts its own
+node graph**, the **model window owns the construction**, and each only broadcasts its own
 side. Add a slider in the node window and watch the model react; draw a point in the
-model window and the graph sees it.
+model window and the node graph sees it.
 
 ## Good to know
 

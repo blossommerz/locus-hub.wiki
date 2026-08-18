@@ -1,6 +1,6 @@
 # The node library
 
-*Every node you can drop into the graph, grouped by the category it lives under in the node menu.*
+*Every node you can drop into the node graph, grouped by the category it lives under in the node menu.*
 
 The node graph is built from **nodes** — boxes with typed input and output sockets you wire together. Categories below each have their own page; every node has its own page with inputs, outputs, and parameters.
 
@@ -24,7 +24,7 @@ The node graph is built from **nodes** — boxes with typed input and output soc
 
 ## Clusters
 
-<img src="images/icons/clusters.png" width="44" align="middle" alt="">&nbsp;&nbsp;Clusters bundle a sub-graph behind one node. See the **[Clusters](clusters)** section, including the cluster **[Input](node-cluster-input)** and **[Output](node-cluster-output)** nodes.
+<img src="images/icons/clusters.png" width="44" align="middle" alt="">&nbsp;&nbsp;Clusters bundle a sub-node graph behind one node. See the **[Clusters](clusters)** section, including the cluster **[Input](node-cluster-input)** and **[Output](node-cluster-output)** nodes.
 
 > [!NOTE]
-> Socket types are colour-coded in the graph. See [How the graph works](overview) and the [Data-type reference](data-types).
+> Socket types are colour-coded in the node graph. See [How the node graph works](overview) and the [Data-type reference](data-types).

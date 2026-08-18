@@ -2,7 +2,7 @@
 
 *The keyboard shortcuts for the Modeling and Nodes windows.*
 
-Locus has two windows — Modeling (the drawing canvas) and Nodes (the graph editor) — and many shortcuts are specific to one. Tool letters and delete route to whichever pane you last clicked.
+Locus has two windows — Modeling (the drawing canvas) and Nodes (the node graph editor) — and many shortcuts are specific to one. Tool letters and delete route to whichever pane you last clicked.
 
 > [!CAUTION]
 > **Confirm against the build**
@@ -33,7 +33,7 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the graph edi
 |---|---|
 | `⌘G` / `⌘⇧G` | Create / dissolve a backdrop group |
 | `⌘U` / `⌘⇧U` | Select upstream / downstream along the wires |
-| `⌘L` | Tidy Layout (auto-arrange the graph) |
+| `⌘L` | Tidy Layout (auto-arrange the node graph) |
 | `⌘C` / `⌘V` | Copy / paste nodes |
 | `⌘Z` / `⌘⇧Z` | Undo / Redo (a separate history from Modeling) |
 | `Tab` / `⇧Tab` | Advance / retreat through editable value fields |

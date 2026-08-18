@@ -1,6 +1,6 @@
 # Data-type reference
 
-*The kinds of data that flow between nodes in the graph, and what each one carries.*
+*The kinds of data that flow between nodes in the node graph, and what each one carries.*
 
 Every connection in the Nodes window carries a specific **kind** of data. Sockets are colored and shaped by type, so you can tell at a glance what a node expects and what it produces — and whether two sockets can be wired together.
 
@@ -41,4 +41,4 @@ You can connect an output to an input whenever their types are compatible. In pr
 If a wire won't attach, check that the two sockets' shapes and colors are compatible — the visual cue is telling you the types don't line up.
 
 > [!TIP]
-> When you're unsure what a socket carries, hover to read its name and watch its color. An any socket that's already wired shows you the live type flowing through it, which is often the fastest way to understand a graph you didn't build.
+> When you're unsure what a socket carries, hover to read its name and watch its color. An any socket that's already wired shows you the live type flowing through it, which is often the fastest way to understand a node graph you didn't build.

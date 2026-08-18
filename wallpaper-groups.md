@@ -193,7 +193,7 @@ Nine of the groups sit on a slanted or hexagonal grid, which means the finished 
 
 ## Refreshing a dropped cluster
 
-When you drop a cluster into your graph, it brings its own **embedded copy** of the recipe. That makes your file self-contained — but it also means a dropped cluster is a snapshot. If the preset is later improved, an already-placed cluster won't change on its own. To pick up an updated version, **re-drop** a fresh copy from the palette.
+When you drop a cluster into your node graph, it brings its own **embedded copy** of the recipe. That makes your file self-contained — but it also means a dropped cluster is a snapshot. If the preset is later improved, an already-placed cluster won't change on its own. To pick up an updated version, **re-drop** a fresh copy from the palette.
 
 > [!CAUTION]
 > **Confirm against the build**
@@ -201,5 +201,5 @@ When you drop a cluster into your graph, it brings its own **embedded copy** of 
 
 ## Related
 
-- [Clusters](clusters) — how cluster presets behave in the graph.
+- [Clusters](clusters) — how cluster presets behave in the node graph.
 - [Fundamental domains](fundamental-domains) — the region each group repeats from.

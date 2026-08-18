@@ -8,7 +8,7 @@ In Locus Studio you build a pattern by wiring together small building blocks cal
 
 Every node has **input sockets** on its left and **output sockets** on its right. Wires carry a value out of one node's output and into another node's input. An input holds a single wire — connecting a new one replaces whatever was there before. When an input has no wire, it falls back to the value you type into it directly, so many nodes are usable without wiring anything in.
 
-Connections can't loop back on themselves. The graph always flows forward, from sources toward results.
+Connections can't loop back on themselves. The node graph always flows forward, from sources toward results.
 
 ## Typed sockets and wires
 
@@ -18,8 +18,8 @@ The full legend — every socket colour and shape, and the thin-vs-fat wire — 
 
 ## Live evaluation
 
-The graph recomputes as you work. Behind the scenes it's a one-way flow — nothing feeds back into itself — and Locus only recalculates the parts that changed. Edit a value and just that node and everything **downstream** of it refresh; the rest is left untouched, so even a large graph stays responsive.
+The node graph recomputes as you work. Behind the scenes it's a one-way flow — nothing feeds back into itself — and Locus only recalculates the parts that changed. Edit a value and just that node and everything **downstream** of it refresh; the rest is left untouched, so even a large node graph stays responsive.
 
 ## Getting geometry in and out
 
-Nodes work with abstract values, so your drawn geometry has to cross into the graph and back. A **Reference** node pulls a shape from your model into the graph as something the nodes can operate on, and a **Realize** step sends the graph's result back out into your model as finished geometry. See [Realize and Reference](realize) for how that hand-off works.
+Nodes work with abstract values, so your drawn geometry has to cross into the node graph and back. A **Reference** node pulls a shape from your model into the node graph as something the nodes can operate on, and a **Realize** step sends the node graph's result back out into your model as finished geometry. See [Realize and Reference](realize) for how that hand-off works.

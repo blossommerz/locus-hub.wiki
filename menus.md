@@ -21,15 +21,15 @@ A few things worth knowing:
 
 ## Nodes menus
 
-When the Nodes window is focused, the bar is shorter. It leads with the **View** menu, followed by eight **Add** menus that group the available nodes by category — the palette of building blocks you drop into the graph. Each Add menu gathers a related family of nodes, so you can browse by what a node does rather than hunting through one long list.
+When the Nodes window is focused, the bar is shorter. It leads with the **View** menu, followed by eight **Add** menus that group the available nodes by category — the palette of building blocks you drop into the node graph. Each Add menu gathers a related family of nodes, so you can browse by what a node does rather than hunting through one long list.
 
-Because there's no File menu on this side, saving and exporting stay with the Modeling window even while you're building a graph — just click back into Modeling when you need them.
+Because there's no File menu on this side, saving and exporting stay with the Modeling window even while you're building a node graph — just click back into Modeling when you need them.
 
 ## Undo and Redo
 
 The **Edit menu** on both windows shows Undo and Redo, and each item names the exact step it will affect — for example **Undo Group**, **Undo Move**, or **Redo Add Node**. The name updates as you work, so you always know what's about to be undone before you commit.
 
-Because the two windows keep separate histories, the Edit menu reflects whichever window is focused. Undo something on the canvas and it undoes canvas work; undo in the graph and it undoes graph work — the two never cross.
+Because the two windows keep separate histories, the Edit menu reflects whichever window is focused. Undo something on the canvas and it undoes canvas work; undo in the node graph and it undoes node graph work — the two never cross.
 
 A menu item greys out when there's nothing left to undo or redo on that side, so an unavailable command is a signal, not a bug.
 

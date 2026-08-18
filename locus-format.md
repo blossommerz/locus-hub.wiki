@@ -19,9 +19,9 @@ Because all three travel together, a saved design is complete on its own. You ca
 
 ## Re-evaluation on open
 
-Anything your nodes generate is recomputed when you open the file. The stored result is what you see immediately, but the graph re-evaluates so the design is live again the moment it loads — ready to adjust, not frozen.
+Anything your nodes generate is recomputed when you open the file. The stored result is what you see immediately, but the node graph re-evaluates so the design is live again the moment it loads — ready to adjust, not frozen.
 
-This is why a generated pattern comes back correct even after edits elsewhere in the graph: the file remembers the recipe, not just the picture.
+This is why a generated pattern comes back correct even after edits elsewhere in the node graph: the file remembers the recipe, not just the picture.
 
 ## The file extension
 

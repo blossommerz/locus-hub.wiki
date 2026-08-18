@@ -6,7 +6,7 @@
 
 <p align="center"><em>Left: the node at rest, showing its value. Right: the same node with its value clicked — an inline field where you type a new one.</em></p>
 
-The **Number** node is the simplest source in the graph: a single constant you type. Unlike a [Slider](node-slider), it has no range or step — it's just the one value, held until you change it. Reach for it when a value is fixed and you'd rather not have a draggable control taking up space in the graph.
+The **Number** node is the simplest source in the node graph: a single constant you type. Unlike a [Slider](node-slider), it has no range or step — it's just the one value, held until you change it. Reach for it when a value is fixed and you'd rather not have a draggable control taking up space in the node graph.
 
 **Category:** Input · **Add menu:** Input ▸ Number
 

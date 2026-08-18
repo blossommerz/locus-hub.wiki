@@ -1,8 +1,8 @@
-# Keeping the graph tidy
+# Keeping the node graph tidy
 
 *Groups, relays, auto-layout, and other tools for a legible node graph.*
 
-A pattern recipe grows quickly. These tools keep a dense graph readable — all of them are cosmetic, so none of them changes what your pattern evaluates to.
+A pattern recipe grows quickly. These tools keep a dense node graph readable — all of them are cosmetic, so none of them changes what your pattern evaluates to.
 
 ## Groups
 
@@ -17,7 +17,7 @@ A **Relay** is a small pass-through capsule that reroutes and labels a wire with
 
 ## Tidy Layout
 
-Press **⌘L** to auto-arrange the whole graph. Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
+Press **⌘L** to auto-arrange the whole node graph. Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
 
 ## Wire waypoints
 

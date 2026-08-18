@@ -42,7 +42,7 @@ That's the whole idea in one small sketch: every object remembers what defines i
 
 Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the Nodes window, where you can repeat and transform it — and it all stays connected to the construction you drew.
 
-### Send the geometry into the graph
+### Send the geometry into the node graph
 
 <img src="images/first-pattern/reference.png" width="100%" alt="The s1 segment and point A referenced into the Nodes window as two Reference nodes (notched on the left)">
 
@@ -52,7 +52,7 @@ Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the
 > [!TIP]
 > Click a Reference node in the Nodes window and its object lights up in the Modeling window — a quick way to be sure which construction object an input node points to.
 
-### Rotate it in the graph
+### Rotate it in the node graph
 
 <img src="images/first-pattern/rotate.png" width="100%" alt="The Rotate node wired to the s1 segment (Geometry) and point A (Center), Angle 45 — the model shows the original segment and one rotated copy">
 
@@ -92,7 +92,7 @@ Right now the Rotate node's **Repeat** value is a fixed number you edit by hand.
 4. Drag from the slider's output into the Rotate node's **Repeat** socket.
 5. Now drag the slider. The number of rotated copies changes in real time — watch the copies appear and disappear in the Preview as you move it.
 
-Everything upstream still applies: move a point in the Modeling window and the copies re-rotate around it; slide the value and the count changes with it — the construction, the graph, and the slider are all one connected system.
+Everything upstream still applies: move a point in the Modeling window and the copies re-rotate around it; slide the value and the count changes with it — the construction, the node graph, and the slider are all one connected system.
 
 ## Part 4: Real programming in the node system
 
@@ -100,11 +100,11 @@ Everything upstream still applies: move a point in the Modeling window and the c
 
 The slider sets how many copies you get — but at most values those copies don't evenly fill the circle. Let's fix that with a little arithmetic, and turn the whole thing into a small program.
 
-The idea: a circle is **360°**. Divide 360 by the number of lines you have and you get the exact angle each line should rotate to land evenly all the way around. Eight lines → 45° each; twelve lines → 30° each. The graph can do that math for you, live.
+The idea: a circle is **360°**. Divide 360 by the number of lines you have and you get the exact angle each line should rotate to land evenly all the way around. Eight lines → 45° each; twelve lines → 30° each. The node graph can do that math for you, live.
 
 1. In the Nodes window, choose **Data ▸ Math** to drop a Math node.
 2. Set its **top number to 360**, and set its operation to **Divide**.
-3. Drag your **Slider** into the Math node's **second number** — the graph is now computing 360 ÷ (slider).
+3. Drag your **Slider** into the Math node's **second number** — the node graph is now computing 360 ÷ (slider).
 4. Set the slider to **8**, then hover over the Math node's output to check it: dividing the circle into 8 parts gives **45°** each.
 5. Drag the Math node's output into the Rotate node's **angle** socket.
 
@@ -138,4 +138,4 @@ Because the realized lines are real objects, you can construct on them — draw 
 > [!CAUTION]
 > Don't lean on this just yet. The realized geometry is **remade every time the count changes** — so anything you've built on top of it can be rebuilt out from under you, giving unexpected results when you drag the slider. Think of this as a preview of what's possible once you have more experience, not a foundation to build a finished pattern on today.
 
-You've now gone the whole way around the circuit: a construction in the Modeling window, sent into the graph, rotated, driven by a slider, shaped by a little arithmetic, and brought back into the model as real geometry. That's Locus Studio end to end.
+You've now gone the whole way around the circuit: a construction in the Modeling window, sent into the node graph, rotated, driven by a slider, shaped by a little arithmetic, and brought back into the model as real geometry. That's Locus Studio end to end.

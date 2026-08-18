@@ -7,7 +7,7 @@
 
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Region
 
-Region takes loose **curves** you built in the graph — segments and arcs — and closes the ones that meet end to end into a filled **region**, so they can feed the boolean nodes. Curves must join end to end; open runs that don't close are dropped, and **arcs stay arcs** (no sampling). It's the node form of the model's [Region](regions-booleans) tool.
+Region takes loose **curves** you built in the node graph — segments and arcs — and closes the ones that meet end to end into a filled **region**, so they can feed the boolean nodes. Curves must join end to end; open runs that don't close are dropped, and **arcs stay arcs** (no sampling). It's the node form of the model's [Region](regions-booleans) tool.
 
 ## Inputs
 

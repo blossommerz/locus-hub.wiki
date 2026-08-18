@@ -1,6 +1,6 @@
 # Sliders & number inputs
 
-*Feed numbers into the graph with sliders, constants, and range shorthand.*
+*Feed numbers into the node graph with sliders, constants, and range shorthand.*
 
 Most patterns are driven by numbers — counts, angles, offsets. Locus gives you two ways to supply them, plus shortcuts for setting a slider's range fast.
 
@@ -15,11 +15,11 @@ Double-click the slider's value to open a small panel where you set the exact **
 A **Number** is the simplest source: a fixed numeric constant with one output and no range or stepping. Double-click its field and type the value. Use it when you want a set figure that won't move, rather than something to drag.
 
 > [!NOTE]
-> Many node inputs accept a number typed straight into the socket, no separate node needed. Reach for a Slider or Number node when you want to *reuse* a value across the graph or drag it live.
+> Many node inputs accept a number typed straight into the socket, no separate node needed. Reach for a Slider or Number node when you want to *reuse* a value across the node graph or drag it live.
 
 ## A source names itself
 
-Wire a Slider, Number, or Color into an input and it renames itself after what it drives — a bare "Slider" feeding a Grid's **Count X** relabels itself **Grid Count X**, so a graph full of sources reads as what they *do* rather than a row of identical "Slider" boxes. Drive several inputs of one node and it takes their shared name: Count X and Count Y together read **Grid Count**. Rename it yourself and Locus leaves your name alone; disconnecting never renames it. (Sources whose output is geometry are left as they are.)
+Wire a Slider, Number, or Color into an input and it renames itself after what it drives — a bare "Slider" feeding a Grid's **Count X** relabels itself **Grid Count X**, so a node graph full of sources reads as what they *do* rather than a row of identical "Slider" boxes. Drive several inputs of one node and it takes their shared name: Count X and Count Y together read **Grid Count**. Rename it yourself and Locus leaves your name alone; disconnecting never renames it. (Sources whose output is geometry are left as they are.)
 
 ## Range shorthand: min, default, max
 

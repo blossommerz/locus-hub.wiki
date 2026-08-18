@@ -14,9 +14,9 @@ The terms you'll run into most often across the modeling canvas, the node graph,
 
 - **Bake** — turn live, associative geometry into plain, standalone shapes that no longer update when their sources change. Useful when you want to freeze a result.
 
-- **Bridge** — the link between the Modeling window and the Nodes window. It carries objects from the canvas into the graph and materialized results back out.
+- **Bridge** — the link between the Modeling window and the Nodes window. It carries objects from the canvas into the node graph and materialized results back out.
 
-- **Cluster** — a node that packages a whole sub-graph inside a single node, drawn with a "stack of papers" look so it stands out. A way to tidy and reuse part of a graph.
+- **Cluster** — a node that packages a whole sub-node graph inside a single node, drawn with a "stack of papers" look so it stands out. A way to tidy and reuse part of a node graph.
 
 - **Construction** — your design as a living web of related geometry: the points, curves, and regions on the canvas together with the relationships that tie them.
 
@@ -32,7 +32,7 @@ The terms you'll run into most often across the modeling canvas, the node graph,
 
 - **Managed geometry** — shapes created for you by the bridge from the node graph. They're locked on the canvas and styled by their node, not edited by hand.
 
-- **Node** — a single block in the Nodes graph. Each node takes inputs, does one job, and passes results on through its sockets. See the [data-type reference](data-types) for what flows between them.
+- **Node** — a single block in the Nodes node graph. Each node takes inputs, does one job, and passes results on through its sockets. See the [data-type reference](data-types) for what flows between them.
 
 - **Realize** — materialize a node result into actual geometry on the modeling canvas.
 

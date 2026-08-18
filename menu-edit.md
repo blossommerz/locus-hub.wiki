@@ -18,7 +18,7 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-edit-cleanup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Clean Up](cleanup)** — merge points sitting on top of each other so shared vertices join.
 
-<img src="images/icons/cmd-edit-reference-nodes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reference in Nodes](reference)** — add a Reference node in the graph for each selected object.
+<img src="images/icons/cmd-edit-reference-nodes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reference in Nodes](reference)** — add a Reference node in the node graph for each selected object.
 
 <img src="images/icons/cmd-edit-snap-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Points](canvas)** — while dragging, snap a point onto existing points.
 
