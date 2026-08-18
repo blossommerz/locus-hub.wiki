@@ -17,6 +17,10 @@ When a list flows into a node, the node applies to **every item in it**. Rotate 
 
 The visual cue is the **fat wire**: whenever a connection carries more than one item it's drawn thick, so you can see at a glance where a list is moving. See [How the node graph works](overview) for the socket and wire basics.
 
+<p align="center"><img src="images/diagrams/lists-collect-trio.png" width="100%" alt="Three shapes wired into a Collect node's Item, Item 2 and Item 3 inputs; Collect's List output feeds an Item at Index node (Index 1, returning one Item) and a List Length node (returning a Count)"></p>
+
+*The three list nodes together: **Collect** bundles separate feeds into one list, then **Item at Index** pulls one item back out and **List Length** counts them.*
+
 ## Collect
 
 **Collect** gathers several inputs into one list. It starts with a single item socket and grows a fresh one each time you fill the last, so you can keep adding as many feeds as you need. Collect keeps each input's items separate — it doesn't fuse or weld them together — it just bundles them into one list to carry downstream.
