@@ -54,6 +54,8 @@ Where measurements surface, they're at that real-world scale.
 
 ## The bridge
 
+<p align="center"><img src="images/diagrams/realize-reference-bridge.png" width="100%" alt="Dataflow across the Modeling | Nodes divide: a drawn object in the Modeling window is pulled into the node graph by a Reference node (a live pointer, model → node graph), flows through node operations, and reaches a Realize node whose output is sent back into the model as realized geometry the node graph manages (node graph → model). Reference and Realize are the two opposite-direction bridges between the windows."></p>
+
 The two windows exchange geometry through two nodes:
 
 - **Reference** takes a model object and feeds it *into* the graph.
