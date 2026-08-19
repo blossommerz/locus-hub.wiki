@@ -11,6 +11,8 @@
 
 *Remove functionally-identical duplicate shapes (same shape, same place, within a tolerance), keeping the first; e.g.*
 
+<p align="center"><img src="images/diagrams/node-dedupe-effect.png" width="440" alt="An L-shape with a ghosted duplicate on top being removed, plus a distinct kept shape — identical copies are dropped, the first kept."></p>
+
 <p align="center"><img src="images/diagrams/node-dedupe.png" width="334" alt="Dedupe node diagram"></p>
 
 the coincident copies a Rotate leaves at a pattern's symmetry

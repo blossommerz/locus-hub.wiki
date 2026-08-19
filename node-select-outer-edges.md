@@ -11,6 +11,8 @@
 
 *The perimeter of the input: every edge with only one neighbour (interior/shared edges have two).*
 
+<p align="center"><img src="images/diagrams/node-select-outer-edges-effect.png" width="420" alt="A rectangle split into four cells; the outer perimeter edges are accent, the shared interior edges greyed."></p>
+
 <p align="center"><img src="images/diagrams/node-select-outer-edges.png" width="334" alt="Select Outer Edges node diagram"></p>
 
 Outputs the boundary edges; feed into Mark as Seam.
