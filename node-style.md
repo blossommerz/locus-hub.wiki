@@ -11,6 +11,8 @@
 
 *Stamp Fill / Stroke / Stroke width onto geometry; it rides along through transforms and materializes with the shape in the model (Stroke width 0 = no stroke).*
 
+<p align="center"><img src="images/diagrams/node-style-effect.png" width="560" alt="Style effect: a plain white-filled polygon becomes a gold-filled, terracotta-outlined shape, with the Fill, Stroke, and Stroke W inputs called out on the styled result."></p>
+
 <p align="center"><img src="images/diagrams/node-style.png" width="334" alt="Style node diagram"></p>
 
 **Category:** [Display](nodes-display) · **Add menu:** Display ▸ Style
