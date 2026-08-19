@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Combine
 
-‹ Previous: [Image & Fields](nodes-image-fields) | Next: [Data](nodes-data) ›
+‹ Previous: [Graph Mapper](node-graph-mapper) | Next: [Region](node-region) ›
 
 # Node Library
 

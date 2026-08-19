@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Ellipse
 
+‹ Previous: [Arc](node-arc) | Next: [Elliptical Arc](node-elliptical-arc) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

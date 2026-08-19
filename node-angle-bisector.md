@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Construct](nodes-construct) › Angle Bisector
 
+‹ Previous: [Perpendicular Bisector](node-perpendicular-bisector) | Next: [Tangent](node-tangent) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

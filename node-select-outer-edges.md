@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Select Outer Edges
 
+‹ Previous: [Cleanup](node-cleanup) | Next: [Mark as Seam](node-mark-as-seam) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

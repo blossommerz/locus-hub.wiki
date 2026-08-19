@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](nodes-transform) › Fillet
 
+‹ Previous: [Offset](node-offset) | Next: [Chamfer](node-chamfer) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

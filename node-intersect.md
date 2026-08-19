@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Combine](nodes-combine) › Intersect
 
+‹ Previous: [Union](node-union) | Next: [Difference](node-difference) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

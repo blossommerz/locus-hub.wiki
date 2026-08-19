@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Polygon
 
+‹ Previous: [Square](node-square) | Next: [Grid](node-grid) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

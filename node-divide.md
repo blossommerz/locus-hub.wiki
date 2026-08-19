@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Construct](nodes-construct) › Divide
 
+‹ Previous: [Midpoint](node-midpoint) | Next: [Transform](nodes-transform) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

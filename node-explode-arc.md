@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Explode Arc
 
+‹ Previous: [Explode Ray](node-explode-ray) | Next: [Explode Circle](node-explode-circle) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

@@ -1,0 +1,18 @@
+<!-- breadcrumb -->
+[Home](Home) › [Edit](menu-edit) › Reference in Nodes
+
+‹ Previous: [Clean Up](edit-cleanup) | Next: [Snap to Points](edit-snap-points) ›
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-edit-reference-nodes.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Reference in Nodes (command)</h1>
+
+*Add a Reference node in the node graph for each selected object.*
+
+<p align="center"><img src="images/diagrams/realize-reference-bridge.png" width="460" alt="A bridge schematic from the Modeling window into the Nodes window, carrying a selected object in as a Reference."></p>
+
+**Menu:** Edit ▸ Reference in Nodes  ·  **In depth:** [Reference](reference)
+
+Reference in Nodes drops a Reference node into the node graph for each selected object, so the node side can build on your hand-drawn geometry.

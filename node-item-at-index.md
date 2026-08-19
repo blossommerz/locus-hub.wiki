@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Item at Index
 
+‹ Previous: [Collect](node-collect) | Next: [List Length](node-list-length) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

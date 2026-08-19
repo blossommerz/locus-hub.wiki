@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Primitives
 
-‹ Previous: [Input](nodes-input) | Next: [Construct](nodes-construct) ›
+‹ Previous: [Button](node-button) | Next: [Point](node-point) ›
 
 # Node Library
 

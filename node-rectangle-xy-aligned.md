@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Rectangle: XY-Aligned
 
+‹ Previous: [Elliptical Arc](node-elliptical-arc) | Next: [Rectangle: Directed](node-rectangle-directed) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

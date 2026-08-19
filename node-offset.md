@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](nodes-transform) › Offset
 
+‹ Previous: [Mirror](node-mirror) | Next: [Fillet](node-fillet) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

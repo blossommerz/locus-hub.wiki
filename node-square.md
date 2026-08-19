@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Square
 
+‹ Previous: [Rectangle: Directed](node-rectangle-directed) | Next: [Polygon](node-polygon) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

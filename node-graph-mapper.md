@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Image & Fields](nodes-image-fields) › Graph Mapper
 
+‹ Previous: [Image Sample](node-image-sample) | Next: [Combine](nodes-combine) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Working with clusters
 
-‹ Previous: [Display](nodes-display) | Next: [Input](node-cluster-input) ›
+‹ Previous: [Data Box](node-data-box) | Next: [Input](node-cluster-input) ›
 
 # Clusters
 

@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Combine](nodes-combine) › Union
 
+‹ Previous: [Region](node-region) | Next: [Intersect](node-intersect) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

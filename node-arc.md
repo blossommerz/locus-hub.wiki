@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Arc
 
+‹ Previous: [Circle: 3 Points](node-circle-3-points) | Next: [Ellipse](node-ellipse) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

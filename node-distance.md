@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Distance
 
+‹ Previous: [Separate XY](node-separate-xy) | Next: [Length](node-length) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

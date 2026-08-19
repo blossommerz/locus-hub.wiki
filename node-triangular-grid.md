@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Triangular Grid
 
+‹ Previous: [Grid](node-grid) | Next: [Construct](nodes-construct) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

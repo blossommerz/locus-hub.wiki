@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Display
 
-‹ Previous: [Data](nodes-data) | Next: [Working with clusters](clusters) ›
+‹ Previous: [Mark as Seam](node-mark-as-seam) | Next: [Style](node-style) ›
 
 # Node Library
 

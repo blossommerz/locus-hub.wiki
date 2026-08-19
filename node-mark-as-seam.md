@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Mark as Seam
 
+‹ Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Display](nodes-display) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

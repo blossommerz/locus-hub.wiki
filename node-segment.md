@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Segment
 
+‹ Previous: [Point](node-point) | Next: [Line](node-line) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

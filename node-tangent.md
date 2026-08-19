@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Construct](nodes-construct) › Tangent
 
+‹ Previous: [Angle Bisector](node-angle-bisector) | Next: [Midpoint](node-midpoint) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

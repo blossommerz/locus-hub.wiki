@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Input](nodes-input) › Color
 
+‹ Previous: [Toggle](node-toggle) | Next: [Random](node-random) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

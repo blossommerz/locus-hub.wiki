@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Elliptical Arc
 
+‹ Previous: [Ellipse](node-ellipse) | Next: [Rectangle: XY-Aligned](node-rectangle-xy-aligned) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

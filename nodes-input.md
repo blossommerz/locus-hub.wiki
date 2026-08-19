@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Input
 
-‹ Previous: [Overview](node-library) | Next: [Primitives](nodes-primitives) ›
+‹ Previous: [Overview](node-library) | Next: [Slider](node-slider) ›
 
 # Node Library
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Image & Fields
 
-‹ Previous: [Transform](nodes-transform) | Next: [Combine](nodes-combine) ›
+‹ Previous: [Polar Warp](node-polar-warp) | Next: [Image](node-image) ›
 
 # Node Library
 

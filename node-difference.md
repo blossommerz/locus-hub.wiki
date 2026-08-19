@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Combine](nodes-combine) › Difference
 
+‹ Previous: [Intersect](node-intersect) | Next: [Intersection Points](node-intersection-points) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

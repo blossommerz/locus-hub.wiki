@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Length
 
+‹ Previous: [Distance](node-distance) | Next: [Angle](node-angle) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

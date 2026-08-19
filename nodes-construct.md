@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Construct
 
-‹ Previous: [Primitives](nodes-primitives) | Next: [Transform](nodes-transform) ›
+‹ Previous: [Triangular Grid](node-triangular-grid) | Next: [Perpendicular](node-perpendicular) ›
 
 # Node Library
 

@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Separate XY
 
+‹ Previous: [Math](node-math) | Next: [Distance](node-distance) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › View
 
-‹ Previous: [Edit](menu-edit) | Next: [Draw](menu-draw) ›
+‹ Previous: [Snap to Guides](edit-snap-guides) | Next: [Draw](menu-draw) ›
 
 # Modeling Menus
 

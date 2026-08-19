@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Data
 
-‹ Previous: [Combine](nodes-combine) | Next: [Display](nodes-display) ›
+‹ Previous: [Intersection Points](node-intersection-points) | Next: [Explode Segment](node-explode-segment) ›
 
 # Node Library
 

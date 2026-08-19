@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Rectangle: Directed
 
+‹ Previous: [Rectangle: XY-Aligned](node-rectangle-xy-aligned) | Next: [Square](node-square) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

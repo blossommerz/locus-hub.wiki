@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Construct](nodes-construct) › Midpoint
 
+‹ Previous: [Tangent](node-tangent) | Next: [Divide](node-divide) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

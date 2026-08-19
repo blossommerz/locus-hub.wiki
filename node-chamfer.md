@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](nodes-transform) › Chamfer
 
+‹ Previous: [Fillet](node-fillet) | Next: [Array](node-array) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

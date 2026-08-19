@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Display](nodes-display) › Preview
 
+‹ Previous: [Style](node-style) | Next: [Realize](node-realize) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

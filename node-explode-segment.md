@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Explode Segment
 
+‹ Previous: [Data](nodes-data) | Next: [Explode Line](node-explode-line) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

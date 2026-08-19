@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](nodes-transform) › Translate XY
 
+‹ Previous: [Move](node-move) | Next: [Rotate](node-rotate) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

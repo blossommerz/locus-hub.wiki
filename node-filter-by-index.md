@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Filter by Index
 
+‹ Previous: [Filter by Area](node-filter-by-area) | Next: [Math](node-math) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

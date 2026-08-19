@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](nodes-transform) › Array: Directed
 
+‹ Previous: [Array](node-array) | Next: [Place](node-place) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

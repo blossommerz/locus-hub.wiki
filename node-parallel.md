@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Construct](nodes-construct) › Parallel
 
+‹ Previous: [Perpendicular](node-perpendicular) | Next: [Perpendicular Bisector](node-perpendicular-bisector) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

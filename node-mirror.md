@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](nodes-transform) › Mirror
 
+‹ Previous: [Scale](node-scale) | Next: [Offset](node-offset) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

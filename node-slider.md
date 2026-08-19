@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Input](nodes-input) › Slider
 
+‹ Previous: [Input](nodes-input) | Next: [Number](node-number) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

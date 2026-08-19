@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Construct](nodes-construct) › Perpendicular Bisector
 
+‹ Previous: [Parallel](node-parallel) | Next: [Angle Bisector](node-angle-bisector) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

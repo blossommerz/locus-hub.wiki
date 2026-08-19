@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Display](nodes-display) › Data Box
 
+‹ Previous: [Realize](node-realize) | Next: [Working with clusters](clusters) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

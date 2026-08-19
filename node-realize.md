@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Display](nodes-display) › Realize
 
+‹ Previous: [Preview](node-preview) | Next: [Data Box](node-data-box) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

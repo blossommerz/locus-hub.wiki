@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Circle: Center Radius
 
+‹ Previous: [Ray](node-ray) | Next: [Circle: Center Point](node-circle-center-point) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

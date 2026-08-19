@@ -1,0 +1,19 @@
+<!-- breadcrumb -->
+[Home](Home) › [Edit](menu-edit) › Snap to Objects
+
+‹ Previous: [Snap to Points](edit-snap-points) | Next: [Snap to Intersections](edit-snap-intersections) ›
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1>Snap to Objects (command)</h1>
+<!-- icon pending (Vera): edit/snap-objects.svg -->
+
+*While dragging, snap a point onto a curve to bind it as a glider.*
+
+<p align="center"><img src="images/diagrams/node-edit-snap-objects-effect.png" width="420" alt="A point snapping onto a curve, marked with a green ring and centre dot — it binds as a glider that slides along the curve."></p>
+
+**Menu:** Edit ▸ Snap to Objects  ·  **In depth:** [Canvas basics](canvas)
+
+With Snap to Objects on, a dragged point lands **on** a segment, line, arc, or circle and binds to it as a **glider** — a point that then slides along that curve. The cue is a **green ring with a centre dot**. See [Point on Object](construct-point-on-object) for the glider tool itself.

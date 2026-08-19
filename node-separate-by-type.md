@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Separate by Type
 
+‹ Previous: [Explode Rectangle / Polygon](node-explode-polygon) | Next: [Filter by Area](node-filter-by-area) ›
+
 # Node Library
 
 <!-- /breadcrumb -->

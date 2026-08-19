@@ -19,9 +19,13 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-select-inverse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Inverse](selection)** — select everything not currently selected.
 
+<p align="center"><img src="images/diagrams/node-select-free-points-effect.png" width="360" alt="A triangle construction with its three hand-placed free points highlighted in accent and the derived centroid point greyed out."></p>
+
 <img src="images/icons/cmd-select-free-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Free Points](selection)** — select the construction's hand-placed control points.
 
 <img src="images/icons/cmd-select-roots.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Roots](selection)** — work back from the selection to its root free points and objects.
+
+<p align="center"><img src="images/diagrams/node-select-same-radius-effect.png" width="380" alt="Six circles; the three sharing one radius are highlighted in accent as selected, the other three greyed out — an example of a Same-property selector."></p>
 
 <img src="images/icons/cmd-select-same-type.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Type](selection)** — select all objects of the same type as the selection.
 
