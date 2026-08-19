@@ -14,7 +14,7 @@
 
 **Category:** [Input](nodes-input) · **Add menu:** Input ▸ Button
 
-A Button emits a **pulse** — a one-shot signal on the *trigger* wire type. Wire its Pulse output into any **Calculate** (trigger) input, like [Weave](node-weave)'s, and pressing the button runs that node once. One Button can drive several trigger inputs at once, so a single press recalculates a whole group of nodes together.
+A Button emits a **pulse** — a one-shot signal on the *trigger* wire type. Wire its Pulse output into any **Calculate** (trigger) input, and pressing the button runs that node once. One Button can drive several trigger inputs at once, so a single press recalculates a whole group of nodes together.
 
 ## Inputs
 
@@ -26,5 +26,4 @@ _None._
 
 ## Related
 
-- [Weave](node-weave) — the main node driven by a trigger.
 - [Input nodes](nodes-input)

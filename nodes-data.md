@@ -32,11 +32,6 @@ Add these from **Data** in the node menu. Each links to its own page.
 **[Filter by Area](node-filter-by-area)** — keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Kept.
 
 **[Filter by Index](node-filter-by-index)** — keep every Nth item and reject the rest (Every sets the step, Offset the phase); both outputs live.
-
-**[Crossing Census](node-crossing-census)** — diagnostic for the [Weave](node-weave) node: find the valence-4 crossings and report their opposite-pair angles.
-
-**[Stability Sweep](node-stability-sweep)** — diagnostic for [Weave](node-weave): sweep the clustering tolerance and count nodes; a flat plateau is the tol to use.
-
 <img src="images/icons/node-math.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Math](node-math)** — combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.
 
 <img src="images/icons/node-separate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate XY](node-separate-xy)** — split a point into its X and Y numbers (two number outputs).

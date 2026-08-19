@@ -22,5 +22,3 @@ Add these from **Combine** in the node menu. Each links to its own page.
 <img src="images/icons/node-difference.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Difference](node-difference)** — region A minus region B.
 
 <img src="images/icons/node-intersection-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Points](node-intersection-points)** — a point wherever the boundaries of the two inputs cross (lines, circles, arcs, regions).
-
-<img src="images/icons/node-weave.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Weave](node-weave)** — solve an over/under weave across seam contours and draw the shadow shapes (press Calculate).
