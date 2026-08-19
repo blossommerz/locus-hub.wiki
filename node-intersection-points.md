@@ -11,6 +11,8 @@
 
 Distinct from the boolean Intersect (which keeps the shared area).
 
+<p align="center"><img src="images/diagrams/node-intersection-points-effect.png" width="440" alt="Two overlapping circles with accent dots at the two points where their boundaries cross, labeled intersection points — the node outputs the crossing points, not the shared area"></p>
+
 <p align="center"><img src="images/diagrams/node-intersection-points.png" width="334" alt="Intersection Points node diagram"></p>
 
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Intersection Points
