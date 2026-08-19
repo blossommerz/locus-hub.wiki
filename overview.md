@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Basics of visual programming](visual-programming) | Next: [Sockets & wires](sockets-and-wires) ›
+<!-- /nav -->
+
 # How the node graph works
 
 *Understand nodes, sockets, wires, and live evaluation in Locus Studio.*

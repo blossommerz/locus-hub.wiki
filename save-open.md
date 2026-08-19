@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [The .locus file](locus-format) | Next: [Exporting SVG](export-svg) ›
+<!-- /nav -->
+
 # Saving & opening
 
 *Create, open, save, and merge Locus designs from the File menu.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Transform](nodes-transform) | Next: [Combine](nodes-combine) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/nodes-image-fields.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Image & Fields nodes</h1>
 
 *The Image & Fields category of the node palette.*

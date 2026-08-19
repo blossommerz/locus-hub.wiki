@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Straightedge & compass](straightedge-compass) | Next: [Constraining with Shift](constrain) ›
+<!-- /nav -->
+
 # Rectangles & squares
 
 *Building rectangles and squares in Locus, and how each tool places its points.*

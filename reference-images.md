@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Guides](guides) | Next: [The Layers panel](layers-panel) ›
+<!-- /nav -->
+
 # Reference images
 
 *Drop a raster image behind your work as a backdrop to trace or align against.*

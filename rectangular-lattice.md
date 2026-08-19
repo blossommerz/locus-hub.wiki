@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Oblique lattice](oblique-lattice) | Next: [Square lattice](square-lattice) ›
+<!-- /nav -->
+
 # Rectangular lattice
 
 *Rectangular and rhombic cells — mirror and glide lines running along the edges.*

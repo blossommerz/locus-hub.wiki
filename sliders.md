@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Adding & connecting nodes](adding-nodes) | Next: [Keeping the node graph tidy](organizing) ›
+<!-- /nav -->
+
 # Sliders & number inputs
 
 *Feed numbers into the node graph with sliders, constants, and range shorthand.*

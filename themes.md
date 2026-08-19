@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Preferences](preferences) | Next: [Language & i18n](internationalization) ›
+<!-- /nav -->
+
 # Themes
 
 *Recolour the app's accent — node headers, ports and wires, points, region outlines and the interface highlights — from a preset palette or one swatch at a time.*

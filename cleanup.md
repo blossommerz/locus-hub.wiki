@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Regions & booleans](regions-booleans) | Next: [Weld & seams](weld-seams) ›
+<!-- /nav -->
+
 # Cleanup
 
 *Remove the needles, spikes, and slivers that offsets and boolean clips leave along a boundary.*

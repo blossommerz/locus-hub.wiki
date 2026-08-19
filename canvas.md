@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Your first pattern](first-pattern) | Next: [Points](points) ›
+<!-- /nav -->
+
 # Getting around the canvas
 
 *Pan, zoom, toggle the grid and axes, snap while drawing, and select objects in the modeling window.*

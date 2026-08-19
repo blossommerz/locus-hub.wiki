@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Keeping the node graph tidy](organizing) | Next: [Overview](node-library) ›
+<!-- /nav -->
+
 # Lists & collections
 
 *How the node graph carries lists, and the nodes that gather, count, and index them.*

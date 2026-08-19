@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Cleanup](cleanup) | Next: [Style palettes & Re-ink](style-palettes) ›
+<!-- /nav -->
+
 # Weld & seams
 
 *Merge tiled copies into one continuous shape by marking the boundary edges that should dissolve.*

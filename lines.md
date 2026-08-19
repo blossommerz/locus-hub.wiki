@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Typing coordinates](coordinate-entry) | Next: [Circles & arcs](circles-arcs) ›
+<!-- /nav -->
+
 # Lines, rays & segments
 
 *Finite segments, infinite lines, and half-line rays, plus the constructions built on them — parallels, perpendiculars, bisectors, and tangents.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Image & Fields](nodes-image-fields) | Next: [Data](nodes-data) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/nodes-combine.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine nodes</h1>
 
 *The Combine category of the node palette.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Realize](realize) | Next: [Bake](bake) ›
+<!-- /nav -->
+
 # Reference — model into the node graph
 
 *The Reference node feeds a model object into the node graph as a live pointer.*

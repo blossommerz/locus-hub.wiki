@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Draw](menu-draw) | Next: [Combine](menu-combine) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/menu-construct.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Construct menu</h1>
 
 *The Construct menu — derived geometry — perpendiculars, bisectors, midpoints, tangents, intersections.*

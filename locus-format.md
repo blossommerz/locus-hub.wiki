@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Construction macros](macros) | Next: [Saving & opening](save-open) ›
+<!-- /nav -->
+
 # The .locus file
 
 *What Locus Studio stores in a saved design, and why it reopens exactly as you left it.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Welcome](welcome) | Next: [Licensing & activation](licensing) ›
+<!-- /nav -->
+
 # Installing & launching
 
 *How to get the Locus Studio desktop app running on macOS.*

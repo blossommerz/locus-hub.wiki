@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) ›
+<!-- /nav -->
+
 # Regions & booleans
 
 *Turn curves into filled regions and combine them with exact union, intersect, and difference.*

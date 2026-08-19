@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Rectangles & squares](rectangles) | Next: [Selecting objects](selection) ›
+<!-- /nav -->
+
 # Constraining creation with Shift
 
 *Holding Shift while placing a point locks it to an axis or forces a true square, with a dotted guide showing the lock.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Macro](menu-macro) | Next: [Window](menu-window) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/menu-select.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Select menu</h1>
 
 *The Select menu — selection commands, including the Same-property selectors.*

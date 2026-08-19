@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Input](node-cluster-input) | Next: [Realize](realize) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/node-cluster-output.png" width="60" alt="Output node icon">&nbsp;&nbsp;&nbsp;Output (node)</h1>
 
 *Declare a cluster output socket; add one while editing a cluster.*

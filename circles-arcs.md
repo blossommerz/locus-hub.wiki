@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Lines, rays & segments](lines) | Next: [Ellipses](ellipses) ›
+<!-- /nav -->
+
 # Circles & arcs
 
 *Draw circles by center-and-point, by compass radius, or through three points, and sweep exact arcs.*

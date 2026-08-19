@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Keyboard shortcuts](shortcuts) | Next: [Data-type reference](data-types) ›
+<!-- /nav -->
+
 # Menu reference
 
 *A guide to the macOS menu bar, which changes depending on whether the Modeling or Nodes window is focused.*

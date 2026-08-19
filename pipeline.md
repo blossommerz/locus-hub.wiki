@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [The random-tiler system](random-tiler) | Next: [Field-aware nodes](field-nodes) ›
+<!-- /nav -->
+
 # The halftone pipeline
 
 *Driving geometry from an image — Image → Image Sample → Graph Mapper → a field-aware node → Realize.*

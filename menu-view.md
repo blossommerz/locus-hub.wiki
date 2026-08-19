@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Edit](menu-edit) | Next: [Draw](menu-draw) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/menu-view.png" width="60" alt="">&nbsp;&nbsp;&nbsp;View menu</h1>
 
 *The View menu — fit the view and toggle what's drawn on screen.*

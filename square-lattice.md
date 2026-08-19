@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Rectangular lattice](rectangular-lattice) | Next: [Hexagonal lattice](hexagonal-lattice) ›
+<!-- /nav -->
+
 # Square lattice
 
 *The square cell — 4-fold rotations, with or without mirrors.*

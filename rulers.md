@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Dimensions](dimensions) | Next: [Guides](guides) ›
+<!-- /nav -->
+
 # Rulers
 
 *Turn on measurement rulers along the top and left of the canvas to read positions and sizes at a glance.*

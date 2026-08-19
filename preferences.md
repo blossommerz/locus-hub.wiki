@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Versioning](versioning) | Next: [Themes](themes) ›
+<!-- /nav -->
+
 # Preferences
 
 *Set your working units, tune how the command palette sorts, and keep your view settings between sessions.*

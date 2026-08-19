@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Sockets & wires](sockets-and-wires) | Next: [Sliders & number inputs](sliders) ›
+<!-- /nav -->
+
 # Adding & connecting nodes
 
 *Add nodes from the menu or command palette and wire them together fast.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [The 17 wallpaper groups](wallpaper-groups) | Next: [Rectangular lattice](rectangular-lattice) ›
+<!-- /nav -->
+
 # Oblique lattice
 
 *The parallelogram cell — only translations and half-turns, no mirrors or glides.*

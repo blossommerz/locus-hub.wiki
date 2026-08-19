@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Importing artwork](import) | Next: [Preferences](preferences) ›
+<!-- /nav -->
+
 # Versioning
 
 *How to read the app's version number and when to quote it.*

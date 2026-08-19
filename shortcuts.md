@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) ›
+<!-- /nav -->
+
 # Keyboard shortcuts
 
 *The keyboard shortcuts for the Modeling and Nodes windows.*

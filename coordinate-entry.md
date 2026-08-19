@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Points](points) | Next: [Lines, rays & segments](lines) ›
+<!-- /nav -->
+
 # Typing coordinates
 
 *Drop a point at exact coordinates by typing them into the command palette — in your own units, absolute or relative.*

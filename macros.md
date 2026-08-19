@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Field-aware nodes](field-nodes) | Next: [The .locus file](locus-format) ›
+<!-- /nav -->
+
 # Construction macros
 
 *Capture a construction as a reusable recipe, then stamp it anywhere with a few clicks.*

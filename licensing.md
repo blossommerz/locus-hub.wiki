@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Installing & launching](install) | Next: [Core concepts](core-concepts) ›
+<!-- /nav -->
+
 # Licensing & activation
 
 *Drawing and building are always unlocked; saving and exporting need a license. Here's how activation works.*

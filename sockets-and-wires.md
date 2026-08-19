@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [How the node graph works](overview) | Next: [Adding & connecting nodes](adding-nodes) ›
+<!-- /nav -->
+
 # Sockets & wires
 
 *How the node graph encodes data types — the socket colours and shapes, and what a wire's colour and thickness tell you.*

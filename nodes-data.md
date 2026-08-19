@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Combine](nodes-combine) | Next: [Display](nodes-display) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/nodes-data.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Data nodes</h1>
 
 *The Data category of the node palette.*

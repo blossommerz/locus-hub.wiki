@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [View](menu-view) | Next: [Construct](menu-construct) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/menu-draw.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Draw menu</h1>
 
 *The Draw menu — the drawing tools — points, lines, circles, arcs, ellipses, rectangles.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+Next: [Installing & launching](install) ›
+<!-- /nav -->
+
 # Welcome to Locus Studio
 
 *What Locus Studio is, who it's for, and how its two windows fit together.*

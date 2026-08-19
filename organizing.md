@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Sliders & number inputs](sliders) | Next: [Lists & collections](lists-collections) ›
+<!-- /nav -->
+
 # Keeping the node graph tidy
 
 *Groups, relays, auto-layout, and other tools for a legible node graph.*

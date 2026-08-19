@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Menu reference](menus) | Next: [Glossary](glossary) ›
+<!-- /nav -->
+
 # Data-type reference
 
 *The kinds of data that flow between nodes in the node graph, and what each one carries.*

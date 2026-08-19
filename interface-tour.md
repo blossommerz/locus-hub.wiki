@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Core concepts](core-concepts) | Next: [Your first pattern](first-pattern) ›
+<!-- /nav -->
+
 # A tour of the interface
 
 *The menu bar, the Modeling window, the Layers panel, the Nodes window, and the command palette.*

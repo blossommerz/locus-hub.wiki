@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Rulers](rulers) | Next: [Reference images](reference-images) ›
+<!-- /nav -->
+
 # Guides
 
 *Drag reference lines onto the canvas to align and snap your construction against.*

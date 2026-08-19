@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Transform tools](transform-tools) | Next: [Regions & booleans](regions-booleans) ›
+<!-- /nav -->
+
 # Duplicate, detach & ownership
 
 *Make an independent copy, cut an object free from its construction, and understand which objects own which.*

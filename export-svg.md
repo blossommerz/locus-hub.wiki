@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) ›
+<!-- /nav -->
+
 # Exporting SVG
 
 *Export exact vector paths from a selection.*

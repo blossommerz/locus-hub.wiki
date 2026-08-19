@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Reference images](reference-images) | Next: [File](menu-file) ›
+<!-- /nav -->
+
 # The Layers panel
 
 *The running list of everything in your construction — browse, select, group, style, rename, reorder, lock, hide, and redefine.*

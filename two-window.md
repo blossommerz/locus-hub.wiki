@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Bake](bake) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
+<!-- /nav -->
+
 # Two-window mode
 
 *Open the Modeling and Nodes windows as separate windows that stay in sync.*

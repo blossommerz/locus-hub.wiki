@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Weld & seams](weld-seams) | Next: [Dimensions](dimensions) ›
+<!-- /nav -->
+
 # Style palettes & Re-ink
 
 *Eight ready-made strokes per palette — pencil grades, technical-pen nibs, drafting standards — picked from the Layers panel and applied across a whole drawing in one step.*

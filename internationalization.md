@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) ›
+<!-- /nav -->
+
 # Language & internationalization
 
 *How to switch the language of Locus's interface, and what to expect from its translation coverage.*

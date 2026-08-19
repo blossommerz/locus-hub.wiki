@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Style palettes & Re-ink](style-palettes) | Next: [Rulers](rulers) ›
+<!-- /nav -->
+
 # Dimensions
 
 *Place aligned linear dimension annotations on your drawing, and restyle how they look.*

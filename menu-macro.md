@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Transform](menu-transform) | Next: [Select](menu-select) ›
+<!-- /nav -->
+
 <h1>Macro menu</h1>
 <!-- icon pending: images/icons/menu-macro.png — Blossom to design + upload -->
 

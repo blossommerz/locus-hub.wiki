@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Exporting DXF](export-dxf) | Next: [Versioning](versioning) ›
+<!-- /nav -->
+
 # Importing artwork
 
 *Bring SVG vector art into a design as Locus geometry you can build on.*

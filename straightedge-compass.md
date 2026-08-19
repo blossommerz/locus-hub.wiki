@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Ellipses](ellipses) | Next: [Rectangles & squares](rectangles) ›
+<!-- /nav -->
+
 # Straightedge & compass construction
 
 *The paper-geometry move: draw a full line or circle, tick only the crossings you care about, and let the rest disappear.*
@@ -61,9 +65,15 @@ In the Layers panel a tick reads as **tick (segment)** or **tick (arc)** so you 
 
 Click any one piece of a construction — a tick, a struck arc, even the retired host — and Locus lights up the whole system it belongs to. The host circle (or line) is revealed and drawn in **blue**, together with the ticks and strikes built on it, while the exact piece you clicked is drawn in **red** on top. It answers two questions at a glance: what all moves together as one construction, and which mark you actually have hold of.
 
-<p align="center"><img src="images/diagrams/cs-select-compass.png" width="56%" alt="A compass construction selected: the retired host circle is revealed in blue, its ticks in black, and the selected struck arc in red."></p>
+<p align="center">
+<img src="images/diagrams/cs-select-compass.png" width="41%" alt="A compass construction selected: the retired host circle is revealed in blue, its ticks in black, and the selected struck arc in red.">
+&nbsp;&nbsp;&nbsp;
+<img src="images/diagrams/cs-select-ruler.png" width="24%" alt="A straightedge construction selected: the host line is revealed in blue and runs edge to edge, with the selected struck segment in red and a tick in black.">
+</p>
 
-<p align="center"><img src="images/diagrams/cs-select-ruler.png" width="42%" alt="A straightedge construction selected: the host line is revealed in blue and runs edge to edge, with the selected struck segment in red and a tick in black."></p>
+## Adding to a compass or straightedge system
+
+While a construction is selected, invoke its tool again — **Compass** for a circle system, **Straightedge** for a line system — and Locus reopens that system instead of starting a new one: the retired host reappears and you drop back into tick-and-strike mode, free to add more ticks and struck arcs to it. Finish again to tuck it away.
 
 ## Snapping to a hidden host
 

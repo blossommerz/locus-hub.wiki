@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Data-type reference](data-types)
+<!-- /nav -->
+
 # Glossary
 
 *Plain-language definitions of the key terms you'll meet across Locus.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Interface tour](interface-tour) | Next: [Canvas basics](canvas) ›
+<!-- /nav -->
+
 # Your first pattern
 
 *A short hands-on walkthrough — build a small construction, then drive it from the node graph.*

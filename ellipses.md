@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Circles & arcs](circles-arcs) | Next: [Straightedge & compass](straightedge-compass) ›
+<!-- /nav -->
+
 # Ellipses
 
 *Draw exact ellipses and elliptical arcs from a center and two axis points.*

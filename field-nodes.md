@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [The halftone pipeline](pipeline) | Next: [Construction macros](macros) ›
+<!-- /nav -->
+
 # Field-aware nodes
 
 *Which node inputs accept a value field, so an image can drive them per item.*

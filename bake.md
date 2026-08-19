@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Reference](reference) | Next: [Two-window mode](two-window) ›
+<!-- /nav -->
+
 # Bake — free the geometry
 
 *Turn a node-made object into free, editable construction geometry.*

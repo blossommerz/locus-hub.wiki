@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Window](menu-window) | Next: [How the node graph works](overview) ›
+<!-- /nav -->
+
 # Basics of visual programming
 
 *New to node graphs? Start here — what visual programming is, and why Locus uses it for pattern design.*

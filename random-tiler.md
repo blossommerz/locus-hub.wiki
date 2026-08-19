@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Reading the symmetry notation](symmetry-notation) | Next: [The halftone pipeline](pipeline) ›
+<!-- /nav -->
+
 # The random-tiler system
 
 *Controlled randomness inside a wallpaper group — scatter a mix of tiles per cell while keeping strict symmetry.*

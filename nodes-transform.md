@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Construct](nodes-construct) | Next: [Image & Fields](nodes-image-fields) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/nodes-transform.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Transform nodes</h1>
 
 *The Transform category of the node palette.*

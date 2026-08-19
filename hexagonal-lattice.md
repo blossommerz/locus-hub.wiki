@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Square lattice](square-lattice) | Next: [Reading the symmetry notation](symmetry-notation) ›
+<!-- /nav -->
+
 # Hexagonal lattice
 
 *The 120° rhombic cell — 3- and 6-fold rotations, with mirrors in the two mirror groups.*

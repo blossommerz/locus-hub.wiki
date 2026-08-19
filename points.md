@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Canvas basics](canvas) | Next: [Typing coordinates](coordinate-entry) ›
+<!-- /nav -->
+
 # Points
 
 *Free points, sliders on objects, intersections, midpoints, dividing spans, and nudging with the arrow keys.*

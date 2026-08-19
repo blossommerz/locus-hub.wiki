@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) ›
+<!-- /nav -->
+
 # Core concepts
 
 *The ideas the rest of the manual assumes — construction vs. node graph, exact geometry, associativity, and the compass-and-straightedge law.*

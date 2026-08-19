@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Overview](node-library) | Next: [Primitives](nodes-primitives) ›
+<!-- /nav -->
+
 <h1><img src="images/icons/nodes-input.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Input nodes</h1>
 
 *The Input category of the node palette.*

@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Constraining with Shift](constrain) | Next: [Transform tools](transform-tools) ›
+<!-- /nav -->
+
 # Selecting objects
 
 *Click, shift-click, and marquee-drag to select geometry, plus smart commands that pick free points, roots, and outer edges for you.*

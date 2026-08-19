@@ -5,6 +5,10 @@
 
 <!-- /breadcrumb -->
 
+<!-- nav -->
+‹ Previous: [Output](node-cluster-output) | Next: [Reference](reference) ›
+<!-- /nav -->
+
 # Realize — node graph into the model
 
 *The Realize node makes the node graph's geometry real in the Modeling window.*
