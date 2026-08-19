@@ -24,6 +24,8 @@
 - **Fill** (colour)
 - **Stroke** (colour)
 - **Stroke W** (number)
+- **Dash** (number)
+- **Gap** (number)
 
 ## Outputs
 
