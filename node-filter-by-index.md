@@ -10,6 +10,10 @@
 
 *Keep every Nth item and reject the rest — Every sets the step, Offset the phase. Both outputs are live.*
 
+<p align="center"><img src="images/diagrams/node-filter-by-index-effect.png" width="460" alt="A list of eight items indexed 0 to 7. With Every 2 and Offset 0, the Kept output holds items 0, 2, 4, 6 (shown in accent) and the Rejected output holds items 1, 3, 5, 7 (shown ghosted) — the two outputs partition the list by position, and neither is lost."></p>
+
+<p align="center"><img src="images/diagrams/node-filter-by-index-grid-effect.png" width="520" alt="Two side-by-side 6 by 6 grids of 36 items, indexed 0 to 35 in reading order. With Every 4, the left grid highlights the Kept items (0, 4, 8, 12, …, 32) in accent; the right grid highlights their exact complement, the Rejected items, in neutral. Ghosted cells in each grid show what that output drops."></p>
+
 <p align="center"><img src="images/diagrams/node-filter-by-index.png" width="334" alt="Filter by Index node diagram"></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Filter by Index
