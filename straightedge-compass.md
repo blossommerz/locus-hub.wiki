@@ -25,7 +25,7 @@ All three live in the **[Draw menu](menu-draw)** (and the command palette):
 
 ## The flow
 
-<p align="center"><img src="images/diagrams/straightedge-steps.png" width="100%" alt="The three-step flow on a construction circle crossing a line: 1) draw the host (dashed construction circle); 2) tick the crossings (short accent marks on the two intersections); 3) finish — the host retires and only the ticks remain."></p>
+<p align="center"><img src="images/diagrams/straightedge-steps.png" width="100%" alt="The three-step flow on a construction circle crossing a line: 1) draw the host (dashed construction circle); 2) tick the crossings and drag the arcs — the crossing points, tick marks, and a struck arc all appear on the live host; 3) finish — the host retires, leaving just the ticks and the struck arc."></p>
 
 1. **Draw the host.** Pick a tool and place its points — the host previews dashed, the same look as a shape mid-draw.
 2. **Tick the crossings.** Click where the host crosses other geometry. Each click drops a short **tick** mark centered on that crossing.
@@ -37,9 +37,11 @@ Ticking marks a crossing; **striking** lays down the actual arc or segment you'r
 
 On paper, once the compass point is planted you don't stop to switch tools — you drop the ticks you want and strike the full arcs you want in the same pass, all off that one setting of the compass. Locus keeps them unified for exactly that reason: ticking and striking aren't separate modes or separate steps, just a **click** versus a **drag** on the same live host.
 
-<p align="center"><img src="images/diagrams/cs-construct-compass.png" width="60%" alt="Ticking and striking on a live compass circle (blue host): black tick marks sit at the crossing points (one at an intersection, one at a snapped point marked by a green snap ring and a hollow-black intersection ring), and a black struck arc runs along the lower circle. The construction points are shown, and the other circle's struck arc sits in the background."></p>
-
-<p align="center"><img src="images/diagrams/cs-construct-straightedge.png" width="52%" alt="Ticking and striking on a live straightedge line (blue, infinite): with the compass marks already in place, a black struck segment lies along the line and black tick marks cross it, one at the intersection with a compass arc. Construction points are shown."></p>
+<p align="center">
+<img src="images/diagrams/cs-construct-compass.png" width="41%" alt="Ticking and striking on a live compass circle (dotted host): black tick marks sit at the crossing points — one at an intersection (hollow-black ring), one at a snapped point (green snap ring) — and a black struck arc runs along the lower circle. Construction points are shown; the other circle's struck arc sits in the background.">
+&nbsp;&nbsp;&nbsp;
+<img src="images/diagrams/cs-construct-straightedge.png" width="24%" alt="Ticking and striking on a live straightedge line (dotted, infinite): with the compass marks already in place, a black struck segment lies along the line and black tick marks cross it, one at the intersection with a compass arc. Construction points are shown.">
+</p>
 
 1. **Drag along the host** instead of clicking. The preview rides the host — an arc bowing along the compass circle, a segment lying on the straightedge — with a dot at each end marking where it will anchor.
 2. **Ends snap to what's already there.** Each end prefers, in order: a point already on the host, then a crossing of the host with other geometry, then a fresh point that slides along it. So a struck arc can run from one intersection to another and stay pinned there as the construction moves.
