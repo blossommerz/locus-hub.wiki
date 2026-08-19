@@ -14,6 +14,10 @@
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Divide
 
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-divide-effect.png" width="600" alt="Divide effect: a segment from Point A to Point B split into five equal parts by four evenly spaced points."></p>
+
 ## Inputs
 
 - **Point A** (point)

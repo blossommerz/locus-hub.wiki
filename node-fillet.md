@@ -14,6 +14,10 @@
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Fillet
 
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-fillet-effect.png" width="500" alt="Fillet effect: a sharp rectangle (ghosted) with its corners rounded, the radius drawn from the fillet circle's center out to the arc."></p>
+
 ## Inputs
 
 - **Geometry** (any)

@@ -14,6 +14,10 @@
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Scale
 
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-scale-effect.png" width="500" alt="Scale effect: an L-shape enlarged from a center point, with projection rays running from the center through its corners out to the scaled copy."></p>
+
 ## Inputs
 
 - **Geometry** (any)

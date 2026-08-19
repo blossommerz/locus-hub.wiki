@@ -14,6 +14,10 @@
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Array: Directed
 
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-array-directed-effect.png" width="540" alt="Array: Directed effect: an L-shape tiled along two direction vectors (Vector 1 and Vector 2) into a sheared grid."></p>
+
 ## Inputs
 
 - **Geometry** (any)

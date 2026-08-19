@@ -14,6 +14,10 @@
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Array
 
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-array-effect.png" width="560" alt="Array effect: an L-shape repeated into a 3-by-2 grid, with Spacing X and Spacing Y dimensions emanating from the original's lower-left corner."></p>
+
 ## Inputs
 
 - **Geometry** (any)

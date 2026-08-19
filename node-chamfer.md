@@ -14,6 +14,10 @@
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Chamfer
 
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-chamfer-effect.png" width="500" alt="Chamfer effect: a sharp rectangle (ghosted) with its corners cut flat, the Distance marked by a line from a corner perpendicular to the cut."></p>
+
 ## Inputs
 
 - **Geometry** (any)

@@ -14,6 +14,10 @@
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Offset
 
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-offset-effect.png" width="470" alt="Offset effect: a pentagon and its outward offset outline, with the Distance between them marked at the center of the bottom edge."></p>
+
 ## Inputs
 
 - **Geometry** (any)
