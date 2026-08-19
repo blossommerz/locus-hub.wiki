@@ -15,6 +15,8 @@ The Transform menu holds four ways to reshape an object directly on the canvas:
 **Move**, **Scale**, **Rotate**, and **Mirror** (reflect). Each one takes an
 existing object — or a whole group — and produces a live, same-kind result.
 
+<p align="center"><img src="images/diagrams/transform-tools.png" width="100%" alt="The four canvas transform tools, each on an L-shaped motif. Move: the source dragged along a vector into a moved copy. Scale: a resized copy grown from a center along projection rays. Rotate: the original at 9 o'clock swept clockwise about a center into a rotated copy. Mirror: a reflected copy across a mirror line, its handedness flipped. In each the source is neutral, the result accent, and the tool's control (vector, center, arc, axis) in grey."></p>
+
 Before transforming, select the points you want to act on. Running **Select
 Roots** first is the usual setup: it grabs the foundational points so the whole
 construction moves together while everything built on top stays connected. See
@@ -52,6 +54,8 @@ Mirror. If a single infinite line is selected, that's the axis; otherwise the
 last line you selected is used.
 
 ## These are associative constructions
+
+<p align="center"><img src="images/diagrams/transform-assoc.png" width="90%" alt="A mirror as a live construction. Before: an original L and its mirror copy across the axis. After editing the original — its vertical prong drawn twice as tall — the mirror copy updates to match automatically. The copy follows the source."></p>
 
 The key thing about the Transform menu: every result stays **linked to its
 source**. If you go back and move, resize, or edit the original, the transformed
