@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Transform
 
-‹ Previous: [Combine](menu-combine) | Next: [Macro](menu-macro) ›
+‹ Previous: [Difference](combine-difference) | Next: [Macro](menu-macro) ›
 
 # Modeling Menus
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Combine
 
-‹ Previous: [Intersection Point](construct-intersection-point) | Next: [Transform](menu-transform) ›
+‹ Previous: [Intersection Point](construct-intersection-point) | Next: [Region](combine-region) ›
 
 # Modeling Menus
 
@@ -11,14 +11,14 @@
 
 *The Combine menu — regions, fills, and the boolean operations.*
 
-Each command links into the guide that covers it in depth.
+Each command has its own page — the tool in depth, its diagram, and links to the matching node and guide.
 
-<img src="images/icons/cmd-combine-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region](regions-booleans)** — make a filled region from an enclosed set of edges or points.
+<img src="images/icons/cmd-combine-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region](combine-region)** — make a filled region from an enclosed set of edges or points.
 
-<img src="images/icons/cmd-combine-fill.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Fill](regions-booleans)** — fill an enclosed area.
+<img src="images/icons/cmd-combine-fill.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Fill](combine-fill)** — fill an enclosed area.
 
-<img src="images/icons/cmd-bool-union.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Union](regions-booleans)** — merge two regions into one.
+<img src="images/icons/cmd-bool-union.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Union](combine-union)** — merge two regions into one.
 
-<img src="images/icons/cmd-bool-intersection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersect](regions-booleans)** — keep only the overlap of two regions.
+<img src="images/icons/cmd-bool-intersection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersect](combine-intersect)** — keep only the overlap of two regions.
 
-<img src="images/icons/cmd-bool-difference.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Difference](regions-booleans)** — subtract one region from another.
+<img src="images/icons/cmd-bool-difference.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Difference](combine-difference)** — subtract one region from another.
