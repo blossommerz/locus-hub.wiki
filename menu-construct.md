@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Construct
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Draw](menu-draw) | Next: [Combine](menu-combine) ›
 

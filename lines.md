@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Lines, rays & segments
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Typing coordinates](coordinate-entry) | Next: [Circles & arcs](circles-arcs) ›
 

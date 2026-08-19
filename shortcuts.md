@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Keyboard shortcuts
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) ›
 

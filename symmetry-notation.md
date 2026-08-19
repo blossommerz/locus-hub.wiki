@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Reading the symmetry notation
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Hexagonal lattice](hexagonal-lattice) | Next: [The random-tiler system](random-tiler) ›
 

@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Realize
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Output](node-cluster-output) | Next: [Reference](reference) ›
 

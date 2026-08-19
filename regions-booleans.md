@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Regions & booleans
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) ›
 

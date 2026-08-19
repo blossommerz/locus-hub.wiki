@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Themes
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Preferences](preferences) | Next: [Language & i18n](internationalization) ›
 

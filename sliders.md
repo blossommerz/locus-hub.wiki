@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Sliders & number inputs
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Adding & connecting nodes](adding-nodes) | Next: [Keeping the node graph tidy](organizing) ›
 

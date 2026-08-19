@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Rectangular lattice
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Oblique lattice](oblique-lattice) | Next: [Square lattice](square-lattice) ›
 

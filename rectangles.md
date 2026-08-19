@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Rectangles & squares
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Straightedge & compass](straightedge-compass) | Next: [Constraining with Shift](constrain) ›
 

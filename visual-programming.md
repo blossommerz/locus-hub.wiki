@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Basics of visual programming
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Window](menu-window) | Next: [How the node graph works](overview) ›
 

@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Preferences
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Versioning](versioning) | Next: [Themes](themes) ›
 

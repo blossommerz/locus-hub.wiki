@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Input
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Working with clusters](clusters) | Next: [Output](node-cluster-output) ›
 

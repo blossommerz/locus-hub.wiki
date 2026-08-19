@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Window
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Select](menu-select) | Next: [Basics of visual programming](visual-programming) ›
 

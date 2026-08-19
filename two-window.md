@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Two-window mode
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Bake](bake) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
 

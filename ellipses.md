@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Ellipses
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Circles & arcs](circles-arcs) | Next: [Straightedge & compass](straightedge-compass) ›
 

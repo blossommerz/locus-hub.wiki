@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › File
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [The Layers panel](layers-panel) | Next: [Edit](menu-edit) ›
 

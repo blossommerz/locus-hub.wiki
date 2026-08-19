@@ -1,11 +1,11 @@
 <!-- breadcrumb -->
 <table width="100%"><tr>
-<td align="left">
+<td align="left" width="100%">
 
 [Home](Home) › Input
 
 </td>
-<td align="right">
+<td align="right" nowrap>
 
 ‹ Previous: [Overview](node-library) | Next: [Primitives](nodes-primitives) ›
 
