@@ -11,6 +11,8 @@
 
 *A finite edge between two points.*
 
+<p align="center"><img src="images/diagrams/node-segment-effect.png" width="460" alt="A segment produced between two input points, A and B; the segment is accent."></p>
+
 <p align="center"><img src="images/diagrams/node-segment.png" width="334" alt="Segment node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Segment

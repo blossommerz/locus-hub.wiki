@@ -11,6 +11,8 @@
 
 *An axis-aligned rectangle from two opposite corners.*
 
+<p align="center"><img src="images/diagrams/node-rectangle-xy-aligned-effect.png" width="400" alt="An axis-aligned rectangle from two opposite corner points, drawn in accent."></p>
+
 <p align="center"><img src="images/diagrams/node-rectangle-xy-aligned.png" width="334" alt="Rectangle: XY-Aligned node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Rectangle: XY-Aligned

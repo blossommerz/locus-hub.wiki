@@ -11,6 +11,8 @@
 
 *A circular arc from a center, a start point, and an end point.*
 
+<p align="center"><img src="images/diagrams/node-arc-effect.png" width="400" alt="An arc produced from Center, Start and End points; accent, with dashed radius spokes."></p>
+
 <p align="center"><img src="images/diagrams/node-arc.png" width="334" alt="Arc node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Arc

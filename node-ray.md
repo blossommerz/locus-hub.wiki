@@ -11,6 +11,8 @@
 
 *A half-line from each start point, through a second point, extended infinitely.*
 
+<p align="center"><img src="images/diagrams/node-ray-effect.png" width="480" alt="A ray from an Origin point through a Through point, accent, with an arrowhead at the far end."></p>
+
 <p align="center"><img src="images/diagrams/node-ray.png" width="334" alt="Ray node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Ray

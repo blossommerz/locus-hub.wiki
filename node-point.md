@@ -11,6 +11,8 @@
 
 *A single point from an X and Y.*
 
+<p align="center"><img src="images/diagrams/node-point-effect.png" width="300" alt="A single produced point, shown in accent."></p>
+
 <p align="center"><img src="images/diagrams/node-point.png" width="334" alt="Point node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Point

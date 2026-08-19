@@ -11,6 +11,8 @@
 
 *An arc running along an ellipse.*
 
+<p align="center"><img src="images/diagrams/node-elliptical-arc-effect.png" width="420" alt="An arc of an ellipse, drawn in accent."></p>
+
 <p align="center"><img src="images/diagrams/node-elliptical-arc.png" width="334" alt="Elliptical Arc node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Elliptical Arc

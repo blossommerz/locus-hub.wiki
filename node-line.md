@@ -11,6 +11,8 @@
 
 *The infinite line through two points (a long line, not a finite segment).*
 
+<p align="center"><img src="images/diagrams/node-line-effect.png" width="480" alt="An infinite line through two input points, drawn in accent with arrowheads at both ends."></p>
+
 <p align="center"><img src="images/diagrams/node-line.png" width="334" alt="Line node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Line

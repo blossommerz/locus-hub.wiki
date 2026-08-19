@@ -11,6 +11,8 @@
 
 *The circle through three points — the circumcircle.*
 
+<p align="center"><img src="images/diagrams/node-circle-3-points-effect.png" width="340" alt="The unique circle through three input points, drawn in accent."></p>
+
 <p align="center"><img src="images/diagrams/node-circle-3-points.png" width="334" alt="Circle: 3 Points node diagram"></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Circle: 3 Points
