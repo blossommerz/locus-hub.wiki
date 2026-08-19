@@ -24,6 +24,12 @@ Polygon joins an ordered list of **points** into a closed, filled **region** —
 
 - **Region** (region) — the closed filled shape.
 
+## What it does
+
+<p align="center"><img src="images/diagrams/node-polygon-effect.png" width="440" alt="The Polygon node connects an ordered list of points — 1 through 5 — with straight segments and closes the last back to the first, producing a filled region. The order of the points is what determines the shape."></p>
+
+The points are joined **in order** — point 1 to 2 to 3 and so on, then the last back to the first — so the sequence of the list, not just the positions, determines the outline you get.
+
 ## Related
 
 - [Region](node-region) — close existing curves instead of points.

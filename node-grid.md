@@ -26,3 +26,9 @@ Four numbers — two counts and two spacings — define a rectangular lattice. E
 
 - **Points** (point) — the bare lattice of points.
 - **Segments** (curve) — the row and column lines through the lattice.
+
+## What it does
+
+<p align="center"><img src="images/diagrams/node-grid-effect.png" width="500" alt="The Rectangular Grid node produces a Count X by Count Y lattice of points spaced by Spacing X horizontally and Spacing Y vertically. The Segments output draws the row and column lines through the lattice."></p>
+
+The four numbers lay out the lattice: **Count X × Count Y** points at **Spacing X / Spacing Y**. The **Points** output is the bare lattice; the **Segments** output adds the row and column lines shown here.
