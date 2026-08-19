@@ -9,6 +9,8 @@
 
 *The tangent line from a point to a circle; the Side toggle picks which of the two.*
 
+<p align="center"><img src="images/diagrams/node-tangent-effect.png" width="480" alt="A circle and an external From point; the node draws the tangent line touching the circle, with a right-angle mark where the radius meets it. The other Side's tangent is shown ghosted."></p>
+
 <p align="center"><img src="images/diagrams/node-tangent.png" width="334" alt="Tangent node diagram"></p>
 
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Tangent

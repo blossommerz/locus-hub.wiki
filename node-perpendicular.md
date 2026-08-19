@@ -9,6 +9,8 @@
 
 *An infinite line through a point, perpendicular to a line's direction.*
 
+<p align="center"><img src="images/diagrams/node-perpendicular-effect.png" width="440" alt="A reference line and a Through point; the node draws an infinite line through the point at 90 degrees to the line's direction, with a right-angle mark where the two lines cross."></p>
+
 <p align="center"><img src="images/diagrams/node-perpendicular.png" width="334" alt="Perpendicular node diagram"></p>
 
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Perpendicular
