@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Versioning
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Importing artwork](import) | Next: [Preferences](preferences) ›
 
-</td>
-</tr></table>
+</div>
 
 # Saving, Exporting & Files
 

@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Data
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Combine](nodes-combine) | Next: [Display](nodes-display) ›
 
-</td>
-</tr></table>
+</div>
 
 # Node Library
 

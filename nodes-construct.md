@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Construct
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Primitives](nodes-primitives) | Next: [Transform](nodes-transform) ›
 
-</td>
-</tr></table>
+</div>
 
 # Node Library
 

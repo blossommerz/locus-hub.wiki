@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Realize
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Output](node-cluster-output) | Next: [Reference](reference) ›
 
-</td>
-</tr></table>
+</div>
 
 # Bridging Modeling & Nodes
 

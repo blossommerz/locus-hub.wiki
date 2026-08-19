@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › The Layers panel
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Reference images](reference-images) | Next: [File](menu-file) ›
 
-</td>
-</tr></table>
+</div>
 
 # Layers
 

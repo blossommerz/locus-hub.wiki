@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Weld & seams
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Cleanup](cleanup) | Next: [Style palettes & Re-ink](style-palettes) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling — Editing
 

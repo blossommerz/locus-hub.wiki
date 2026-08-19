@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Points
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Canvas basics](canvas) | Next: [Typing coordinates](coordinate-entry) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling — Drawing
 

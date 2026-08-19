@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Adding & connecting nodes
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Sockets & wires](sockets-and-wires) | Next: [Sliders & number inputs](sliders) ›
 
-</td>
-</tr></table>
+</div>
 
 # The Nodes Window
 

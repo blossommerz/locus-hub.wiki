@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › View
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Edit](menu-edit) | Next: [Draw](menu-draw) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling Menus
 

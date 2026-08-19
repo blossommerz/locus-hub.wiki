@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Exporting SVG
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) ›
 
-</td>
-</tr></table>
+</div>
 
 # Saving, Exporting & Files
 

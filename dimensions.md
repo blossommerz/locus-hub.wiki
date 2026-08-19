@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Dimensions
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Style palettes & Re-ink](style-palettes) | Next: [Rulers](rulers) ›
 
-</td>
-</tr></table>
+</div>
 
 # Annotation
 

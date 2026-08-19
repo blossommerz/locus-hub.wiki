@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Rectangles & squares
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Straightedge & compass](straightedge-compass) | Next: [Constraining with Shift](constrain) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling — Drawing
 

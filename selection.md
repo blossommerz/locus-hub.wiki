@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Selecting objects
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Constraining with Shift](constrain) | Next: [Transform tools](transform-tools) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling — Editing
 

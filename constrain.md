@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Constraining with Shift
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Rectangles & squares](rectangles) | Next: [Selecting objects](selection) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling — Drawing
 

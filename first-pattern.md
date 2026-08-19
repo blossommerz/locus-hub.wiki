@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Your first pattern
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Interface tour](interface-tour) | Next: [Canvas basics](canvas) ›
 
-</td>
-</tr></table>
+</div>
 
 # Getting Started
 

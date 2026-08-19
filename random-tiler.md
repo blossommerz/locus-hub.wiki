@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › The random-tiler system
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Reading the symmetry notation](symmetry-notation) | Next: [The halftone pipeline](pipeline) ›
 
-</td>
-</tr></table>
+</div>
 
 # Patterns & Symmetry
 

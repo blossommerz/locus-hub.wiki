@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Output
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Input](node-cluster-input) | Next: [Realize](realize) ›
 
-</td>
-</tr></table>
+</div>
 
 # Clusters
 

@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Reference images
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Guides](guides) | Next: [The Layers panel](layers-panel) ›
 
-</td>
-</tr></table>
+</div>
 
 # Annotation
 

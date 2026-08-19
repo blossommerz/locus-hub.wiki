@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Welcome
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 Next: [Installing & launching](install) ›
 
-</td>
-</tr></table>
+</div>
 
 # Getting Started
 

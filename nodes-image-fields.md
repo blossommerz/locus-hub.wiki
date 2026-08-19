@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Image & Fields
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Transform](nodes-transform) | Next: [Combine](nodes-combine) ›
 
-</td>
-</tr></table>
+</div>
 
 # Node Library
 

@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › How the node graph works
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Basics of visual programming](visual-programming) | Next: [Sockets & wires](sockets-and-wires) ›
 
-</td>
-</tr></table>
+</div>
 
 # The Nodes Window
 

@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Transform tools
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Selecting objects](selection) | Next: [Duplicate, detach & ownership](duplicate-detach) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling — Editing
 

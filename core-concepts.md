@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Core concepts
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) ›
 
-</td>
-</tr></table>
+</div>
 
 # Getting Started
 

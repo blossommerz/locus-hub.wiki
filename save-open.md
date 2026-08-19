@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Saving & opening
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [The .locus file](locus-format) | Next: [Exporting SVG](export-svg) ›
 
-</td>
-</tr></table>
+</div>
 
 # Saving, Exporting & Files
 

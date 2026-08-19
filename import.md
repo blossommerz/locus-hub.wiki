@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Importing artwork
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Exporting DXF](export-dxf) | Next: [Versioning](versioning) ›
 
-</td>
-</tr></table>
+</div>
 
 # Saving, Exporting & Files
 

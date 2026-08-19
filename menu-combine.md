@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Combine
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Construct](menu-construct) | Next: [Transform](menu-transform) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling Menus
 

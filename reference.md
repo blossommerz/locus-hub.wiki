@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Reference
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Realize](realize) | Next: [Bake](bake) ›
 
-</td>
-</tr></table>
+</div>
 
 # Bridging Modeling & Nodes
 

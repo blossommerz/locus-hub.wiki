@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Two-window mode
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Bake](bake) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
 
-</td>
-</tr></table>
+</div>
 
 # Bridging Modeling & Nodes
 

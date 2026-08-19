@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Keeping the node graph tidy
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Sliders & number inputs](sliders) | Next: [Lists & collections](lists-collections) ›
 
-</td>
-</tr></table>
+</div>
 
 # The Nodes Window
 

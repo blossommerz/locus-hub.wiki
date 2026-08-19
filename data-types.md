@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Data-type reference
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Menu reference](menus) | Next: [Glossary](glossary) ›
 
-</td>
-</tr></table>
+</div>
 
 # Reference
 

@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Language & i18n
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) ›
 
-</td>
-</tr></table>
+</div>
 
 # Preferences & Language
 

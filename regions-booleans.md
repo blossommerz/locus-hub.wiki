@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Regions & booleans
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) ›
 
-</td>
-</tr></table>
+</div>
 
 # Modeling — Editing
 

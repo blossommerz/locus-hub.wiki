@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Basics of visual programming
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Window](menu-window) | Next: [How the node graph works](overview) ›
 
-</td>
-</tr></table>
+</div>
 
 # The Nodes Window
 

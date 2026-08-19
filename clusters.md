@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Working with clusters
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Display](nodes-display) | Next: [Input](node-cluster-input) ›
 
-</td>
-</tr></table>
+</div>
 
 # Clusters
 

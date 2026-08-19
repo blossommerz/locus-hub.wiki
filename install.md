@@ -1,16 +1,11 @@
 <!-- breadcrumb -->
-<table width="100%"><tr>
-<td align="left" width="100%">
-
 [Home](Home) › Installing & launching
 
-</td>
-<td align="right" nowrap>
+<div align="right">
 
 ‹ Previous: [Welcome](welcome) | Next: [Licensing & activation](licensing) ›
 
-</td>
-</tr></table>
+</div>
 
 # Getting Started
 
