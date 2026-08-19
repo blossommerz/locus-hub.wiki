@@ -1,0 +1,18 @@
+<!-- breadcrumb -->
+[Home](Home) › [Draw](menu-draw) › Rectangle (XY-aligned)
+
+‹ Previous: [Elliptical Arc](draw-elliptical-arc) | Next: [Rectangle (directed)](draw-rect-directed) ›
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-tool-rectXY.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Rectangle (XY-aligned) (tool)</h1>
+
+*An axis-aligned rectangle from two opposite corners.*
+
+<p align="center"><img src="images/diagrams/node-draw-rect-xy-effect.png" width="400" alt="An axis-aligned rectangle drawn from two opposite corner clicks."></p>
+
+**Menu:** Draw ▸ Rectangle (XY-aligned)  ·  **Node:** [Rectangle (XY-aligned)](node-rectangle-xy-aligned)  ·  **In depth:** [Rectangles & squares](rectangles)
+
+Click two opposite corners; the rectangle stays aligned to the X and Y axes.
