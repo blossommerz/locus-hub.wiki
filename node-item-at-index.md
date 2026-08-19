@@ -11,6 +11,8 @@
 
 *Pull one item out of a list by its position (0-based; negative counts from the end).*
 
+<p align="center"><img src="images/diagrams/node-item-at-index-effect.png" width="500" alt="A list of five items numbered 0 to 4; the item at index 2 is highlighted in accent, the rest greyed."></p>
+
 <p align="center"><img src="images/diagrams/node-item-at-index.png" width="334" alt="Item at Index node diagram"></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Item at Index

@@ -11,6 +11,8 @@
 
 *Gather inputs into one list; each item stays separate (grows a socket as you connect).*
 
+<p align="center"><img src="images/diagrams/node-collect-effect.png" width="500" alt="Separate items on the left gathered into one accent list, shown bracketed, on the right."></p>
+
 <p align="center"><img src="images/diagrams/node-collect.png" width="334" alt="Collect node diagram"></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Collect
