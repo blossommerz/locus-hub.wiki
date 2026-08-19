@@ -11,6 +11,8 @@
 
 *N rotated copies of geometry about a centre point; or wire a value Field into Angle to rotate each item in place by the image (a flow/orientation field).*
 
+<p align="center"><img src="images/diagrams/node-rotate-effect.png" width="420" alt="An L-shape at 9 o'clock rotated clockwise about a center through 90-degree steps."></p>
+
 <p align="center"><img src="images/diagrams/node-rotate.png" width="334" alt="Rotate node diagram"></p>
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Rotate

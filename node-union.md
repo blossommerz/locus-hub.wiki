@@ -11,6 +11,8 @@
 
 *Merge two regions A and B into one.*
 
+<p align="center"><img src="images/diagrams/node-combine-union-effect.png" width="420" alt="Two overlapping circular regions merged into one; the outer boundary is the accent result, the originals shown as neutral outlines."></p>
+
 <p align="center"><img src="images/diagrams/node-union.png" width="334" alt="Union node diagram"></p>
 
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Union

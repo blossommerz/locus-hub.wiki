@@ -12,6 +12,8 @@
 
 *A closed shape's corner points and edge segments.*
 
+<p align="center"><img src="images/diagrams/node-explode-polygon-effect.png" width="460" alt="A rectangle exploded into its corner points and its edge segments, both accent."></p>
+
 <p align="center"><img src="images/diagrams/node-explode-polygon.png" width="334" alt="Explode Rectangle / Polygon node diagram"></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Rectangle / Polygon

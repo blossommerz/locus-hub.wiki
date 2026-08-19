@@ -12,6 +12,8 @@
 
 *An infinite line's two defining points (Point 1, Point 2).*
 
+<p align="center"><img src="images/diagrams/node-explode-line-effect.png" width="460" alt="An infinite line with its two defining points extracted as accent points, Point 1 and Point 2, the line running past them."></p>
+
 <p align="center"><img src="images/diagrams/node-explode-line.png" width="334" alt="Explode Line node diagram"></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Line
