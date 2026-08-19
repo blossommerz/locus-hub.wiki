@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Combine
 
-<div align="right">
-
 ‹ Previous: [Construct](menu-construct) | Next: [Transform](menu-transform) ›
-
-</div>
 
 # Modeling Menus
 

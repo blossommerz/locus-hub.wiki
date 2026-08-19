@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Importing artwork
 
-<div align="right">
-
 ‹ Previous: [Exporting DXF](export-dxf) | Next: [Versioning](versioning) ›
-
-</div>
 
 # Saving, Exporting & Files
 

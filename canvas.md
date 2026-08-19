@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Canvas basics
 
-<div align="right">
-
 ‹ Previous: [Your first pattern](first-pattern) | Next: [Points](points) ›
-
-</div>
 
 # Modeling — Drawing
 

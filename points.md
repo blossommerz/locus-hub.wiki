@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Points
 
-<div align="right">
-
 ‹ Previous: [Canvas basics](canvas) | Next: [Typing coordinates](coordinate-entry) ›
-
-</div>
 
 # Modeling — Drawing
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Installing & launching
 
-<div align="right">
-
 ‹ Previous: [Welcome](welcome) | Next: [Licensing & activation](licensing) ›
-
-</div>
 
 # Getting Started
 

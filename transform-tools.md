@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Transform tools
 
-<div align="right">
-
 ‹ Previous: [Selecting objects](selection) | Next: [Duplicate, detach & ownership](duplicate-detach) ›
-
-</div>
 
 # Modeling — Editing
 

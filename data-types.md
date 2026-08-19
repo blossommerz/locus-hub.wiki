@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Data-type reference
 
-<div align="right">
-
 ‹ Previous: [Menu reference](menus) | Next: [Glossary](glossary) ›
-
-</div>
 
 # Reference
 

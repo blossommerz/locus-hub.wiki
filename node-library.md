@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Overview
 
-<div align="right">
-
 ‹ Previous: [Lists & collections](lists-collections) | Next: [Input](nodes-input) ›
-
-</div>
 
 # Node Library
 

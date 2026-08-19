@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Menu reference
 
-<div align="right">
-
 ‹ Previous: [Keyboard shortcuts](shortcuts) | Next: [Data-type reference](data-types) ›
-
-</div>
 
 # Reference
 

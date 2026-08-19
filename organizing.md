@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Keeping the node graph tidy
 
-<div align="right">
-
 ‹ Previous: [Sliders & number inputs](sliders) | Next: [Lists & collections](lists-collections) ›
-
-</div>
 
 # The Nodes Window
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Adding & connecting nodes
 
-<div align="right">
-
 ‹ Previous: [Sockets & wires](sockets-and-wires) | Next: [Sliders & number inputs](sliders) ›
-
-</div>
 
 # The Nodes Window
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Reference
 
-<div align="right">
-
 ‹ Previous: [Realize](realize) | Next: [Bake](bake) ›
-
-</div>
 
 # Bridging Modeling & Nodes
 

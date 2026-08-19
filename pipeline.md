@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › The halftone pipeline
 
-<div align="right">
-
 ‹ Previous: [The random-tiler system](random-tiler) | Next: [Field-aware nodes](field-nodes) ›
-
-</div>
 
 # Image-Driven Fields
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › How the node graph works
 
-<div align="right">
-
 ‹ Previous: [Basics of visual programming](visual-programming) | Next: [Sockets & wires](sockets-and-wires) ›
-
-</div>
 
 # The Nodes Window
 

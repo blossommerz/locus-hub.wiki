@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Exporting SVG
 
-<div align="right">
-
 ‹ Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) ›
-
-</div>
 
 # Saving, Exporting & Files
 

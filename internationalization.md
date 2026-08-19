@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Language & i18n
 
-<div align="right">
-
 ‹ Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) ›
-
-</div>
 
 # Preferences & Language
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Oblique lattice
 
-<div align="right">
-
 ‹ Previous: [The 17 wallpaper groups](wallpaper-groups) | Next: [Rectangular lattice](rectangular-lattice) ›
-
-</div>
 
 # Patterns & Symmetry
 

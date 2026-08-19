@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Transform
 
-<div align="right">
-
 ‹ Previous: [Combine](menu-combine) | Next: [Macro](menu-macro) ›
-
-</div>
 
 # Modeling Menus
 

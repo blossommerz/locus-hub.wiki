@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Circles & arcs
 
-<div align="right">
-
 ‹ Previous: [Lines, rays & segments](lines) | Next: [Ellipses](ellipses) ›
-
-</div>
 
 # Modeling — Drawing
 

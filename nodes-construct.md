@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Construct
 
-<div align="right">
-
 ‹ Previous: [Primitives](nodes-primitives) | Next: [Transform](nodes-transform) ›
-
-</div>
 
 # Node Library
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Cleanup
 
-<div align="right">
-
 ‹ Previous: [Regions & booleans](regions-booleans) | Next: [Weld & seams](weld-seams) ›
-
-</div>
 
 # Modeling — Editing
 

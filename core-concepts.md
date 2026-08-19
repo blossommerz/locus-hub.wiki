@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Core concepts
 
-<div align="right">
-
 ‹ Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) ›
-
-</div>
 
 # Getting Started
 

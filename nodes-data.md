@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Data
 
-<div align="right">
-
 ‹ Previous: [Combine](nodes-combine) | Next: [Display](nodes-display) ›
-
-</div>
 
 # Node Library
 

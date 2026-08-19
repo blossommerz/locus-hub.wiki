@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Welcome
 
-<div align="right">
-
 Next: [Installing & launching](install) ›
-
-</div>
 
 # Getting Started
 

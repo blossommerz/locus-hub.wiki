@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Input
 
-<div align="right">
-
 ‹ Previous: [Working with clusters](clusters) | Next: [Output](node-cluster-output) ›
-
-</div>
 
 # Clusters
 

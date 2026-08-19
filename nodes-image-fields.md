@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Image & Fields
 
-<div align="right">
-
 ‹ Previous: [Transform](nodes-transform) | Next: [Combine](nodes-combine) ›
-
-</div>
 
 # Node Library
 

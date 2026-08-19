@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Dimensions
 
-<div align="right">
-
 ‹ Previous: [Style palettes & Re-ink](style-palettes) | Next: [Rulers](rulers) ›
-
-</div>
 
 # Annotation
 

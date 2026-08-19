@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Selecting objects
 
-<div align="right">
-
 ‹ Previous: [Constraining with Shift](constrain) | Next: [Transform tools](transform-tools) ›
-
-</div>
 
 # Modeling — Editing
 

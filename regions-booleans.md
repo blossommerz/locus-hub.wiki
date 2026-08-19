@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Regions & booleans
 
-<div align="right">
-
 ‹ Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) ›
-
-</div>
 
 # Modeling — Editing
 

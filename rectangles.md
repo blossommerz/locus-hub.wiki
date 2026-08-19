@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Rectangles & squares
 
-<div align="right">
-
 ‹ Previous: [Straightedge & compass](straightedge-compass) | Next: [Constraining with Shift](constrain) ›
-
-</div>
 
 # Modeling — Drawing
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Rectangular lattice
 
-<div align="right">
-
 ‹ Previous: [Oblique lattice](oblique-lattice) | Next: [Square lattice](square-lattice) ›
-
-</div>
 
 # Patterns & Symmetry
 

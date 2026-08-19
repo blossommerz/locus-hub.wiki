@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Sockets & wires
 
-<div align="right">
-
 ‹ Previous: [How the node graph works](overview) | Next: [Adding & connecting nodes](adding-nodes) ›
-
-</div>
 
 # The Nodes Window
 

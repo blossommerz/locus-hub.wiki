@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Typing coordinates
 
-<div align="right">
-
 ‹ Previous: [Points](points) | Next: [Lines, rays & segments](lines) ›
-
-</div>
 
 # Modeling — Drawing
 

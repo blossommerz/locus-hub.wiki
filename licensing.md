@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Licensing & activation
 
-<div align="right">
-
 ‹ Previous: [Installing & launching](install) | Next: [Core concepts](core-concepts) ›
-
-</div>
 
 # Getting Started
 

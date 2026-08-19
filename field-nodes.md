@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Field-aware nodes
 
-<div align="right">
-
 ‹ Previous: [The halftone pipeline](pipeline) | Next: [Construction macros](macros) ›
-
-</div>
 
 # Image-Driven Fields
 

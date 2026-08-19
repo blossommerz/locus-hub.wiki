@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › The random-tiler system
 
-<div align="right">
-
 ‹ Previous: [Reading the symmetry notation](symmetry-notation) | Next: [The halftone pipeline](pipeline) ›
-
-</div>
 
 # Patterns & Symmetry
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Lists & collections
 
-<div align="right">
-
 ‹ Previous: [Keeping the node graph tidy](organizing) | Next: [Overview](node-library) ›
-
-</div>
 
 # The Nodes Window
 

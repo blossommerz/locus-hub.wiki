@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Edit
 
-<div align="right">
-
 ‹ Previous: [File](menu-file) | Next: [View](menu-view) ›
-
-</div>
 
 # Modeling Menus
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Keyboard shortcuts
 
-<div align="right">
-
 ‹ Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) ›
-
-</div>
 
 # Reference
 

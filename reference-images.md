@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Reference images
 
-<div align="right">
-
 ‹ Previous: [Guides](guides) | Next: [The Layers panel](layers-panel) ›
-
-</div>
 
 # Annotation
 

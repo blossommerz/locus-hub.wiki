@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Two-window mode
 
-<div align="right">
-
 ‹ Previous: [Bake](bake) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
-
-</div>
 
 # Bridging Modeling & Nodes
 

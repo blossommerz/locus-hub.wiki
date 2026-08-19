@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Your first pattern
 
-<div align="right">
-
 ‹ Previous: [Interface tour](interface-tour) | Next: [Canvas basics](canvas) ›
-
-</div>
 
 # Getting Started
 

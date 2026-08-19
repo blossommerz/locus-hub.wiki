@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Window
 
-<div align="right">
-
 ‹ Previous: [Select](menu-select) | Next: [Basics of visual programming](visual-programming) ›
-
-</div>
 
 # Modeling Menus
 

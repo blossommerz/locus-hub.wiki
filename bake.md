@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Bake
 
-<div align="right">
-
 ‹ Previous: [Reference](reference) | Next: [Two-window mode](two-window) ›
-
-</div>
 
 # Bridging Modeling & Nodes
 

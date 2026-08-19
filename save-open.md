@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Saving & opening
 
-<div align="right">
-
 ‹ Previous: [The .locus file](locus-format) | Next: [Exporting SVG](export-svg) ›
-
-</div>
 
 # Saving, Exporting & Files
 

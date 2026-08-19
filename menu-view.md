@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › View
 
-<div align="right">
-
 ‹ Previous: [Edit](menu-edit) | Next: [Draw](menu-draw) ›
-
-</div>
 
 # Modeling Menus
 

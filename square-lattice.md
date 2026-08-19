@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Square lattice
 
-<div align="right">
-
 ‹ Previous: [Rectangular lattice](rectangular-lattice) | Next: [Hexagonal lattice](hexagonal-lattice) ›
-
-</div>
 
 # Patterns & Symmetry
 

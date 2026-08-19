@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Select
 
-<div align="right">
-
 ‹ Previous: [Macro](menu-macro) | Next: [Window](menu-window) ›
-
-</div>
 
 # Modeling Menus
 

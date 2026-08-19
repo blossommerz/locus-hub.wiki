@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › The Layers panel
 
-<div align="right">
-
 ‹ Previous: [Reference images](reference-images) | Next: [File](menu-file) ›
-
-</div>
 
 # Layers
 

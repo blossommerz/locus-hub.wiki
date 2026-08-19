@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Guides
 
-<div align="right">
-
 ‹ Previous: [Rulers](rulers) | Next: [Reference images](reference-images) ›
-
-</div>
 
 # Annotation
 

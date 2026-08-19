@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Output
 
-<div align="right">
-
 ‹ Previous: [Input](node-cluster-input) | Next: [Realize](realize) ›
-
-</div>
 
 # Clusters
 

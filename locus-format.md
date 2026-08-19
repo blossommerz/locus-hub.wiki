@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › The .locus file
 
-<div align="right">
-
 ‹ Previous: [Construction macros](macros) | Next: [Saving & opening](save-open) ›
-
-</div>
 
 # Saving, Exporting & Files
 

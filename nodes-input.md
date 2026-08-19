@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Input
 
-<div align="right">
-
 ‹ Previous: [Overview](node-library) | Next: [Primitives](nodes-primitives) ›
-
-</div>
 
 # Node Library
 

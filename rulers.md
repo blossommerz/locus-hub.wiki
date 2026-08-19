@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Rulers
 
-<div align="right">
-
 ‹ Previous: [Dimensions](dimensions) | Next: [Guides](guides) ›
-
-</div>
 
 # Annotation
 

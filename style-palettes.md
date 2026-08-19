@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Style palettes & Re-ink
 
-<div align="right">
-
 ‹ Previous: [Weld & seams](weld-seams) | Next: [Dimensions](dimensions) ›
-
-</div>
 
 # Modeling — Editing
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Interface tour
 
-<div align="right">
-
 ‹ Previous: [Core concepts](core-concepts) | Next: [Your first pattern](first-pattern) ›
-
-</div>
 
 # Getting Started
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Constraining with Shift
 
-<div align="right">
-
 ‹ Previous: [Rectangles & squares](rectangles) | Next: [Selecting objects](selection) ›
-
-</div>
 
 # Modeling — Drawing
 

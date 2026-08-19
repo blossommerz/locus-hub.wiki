@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Construction macros
 
-<div align="right">
-
 ‹ Previous: [Field-aware nodes](field-nodes) | Next: [The .locus file](locus-format) ›
-
-</div>
 
 # Macros
 

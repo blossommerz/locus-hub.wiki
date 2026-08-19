@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Sliders & number inputs
 
-<div align="right">
-
 ‹ Previous: [Adding & connecting nodes](adding-nodes) | Next: [Keeping the node graph tidy](organizing) ›
-
-</div>
 
 # The Nodes Window
 

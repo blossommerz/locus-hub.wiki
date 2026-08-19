@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › File
 
-<div align="right">
-
 ‹ Previous: [The Layers panel](layers-panel) | Next: [Edit](menu-edit) ›
-
-</div>
 
 # Modeling Menus
 

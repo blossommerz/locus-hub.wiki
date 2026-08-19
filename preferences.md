@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Preferences
 
-<div align="right">
-
 ‹ Previous: [Versioning](versioning) | Next: [Themes](themes) ›
-
-</div>
 
 # Preferences & Language
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Display
 
-<div align="right">
-
 ‹ Previous: [Data](nodes-data) | Next: [Working with clusters](clusters) ›
-
-</div>
 
 # Node Library
 

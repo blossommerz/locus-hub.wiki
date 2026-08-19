@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Themes
 
-<div align="right">
-
 ‹ Previous: [Preferences](preferences) | Next: [Language & i18n](internationalization) ›
-
-</div>
 
 # Preferences & Language
 

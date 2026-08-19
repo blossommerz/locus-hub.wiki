@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Transform
 
-<div align="right">
-
 ‹ Previous: [Construct](nodes-construct) | Next: [Image & Fields](nodes-image-fields) ›
-
-</div>
 
 # Node Library
 

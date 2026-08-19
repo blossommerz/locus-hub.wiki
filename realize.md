@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Realize
 
-<div align="right">
-
 ‹ Previous: [Output](node-cluster-output) | Next: [Reference](reference) ›
-
-</div>
 
 # Bridging Modeling & Nodes
 

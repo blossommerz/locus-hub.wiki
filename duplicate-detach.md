@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Duplicate, detach & ownership
 
-<div align="right">
-
 ‹ Previous: [Transform tools](transform-tools) | Next: [Regions & booleans](regions-booleans) ›
-
-</div>
 
 # Modeling — Editing
 

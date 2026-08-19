@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Lines, rays & segments
 
-<div align="right">
-
 ‹ Previous: [Typing coordinates](coordinate-entry) | Next: [Circles & arcs](circles-arcs) ›
-
-</div>
 
 # Modeling — Drawing
 

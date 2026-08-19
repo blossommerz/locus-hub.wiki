@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Primitives
 
-<div align="right">
-
 ‹ Previous: [Input](nodes-input) | Next: [Construct](nodes-construct) ›
-
-</div>
 
 # Node Library
 

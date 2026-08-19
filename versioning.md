@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Versioning
 
-<div align="right">
-
 ‹ Previous: [Importing artwork](import) | Next: [Preferences](preferences) ›
-
-</div>
 
 # Saving, Exporting & Files
 

@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Exporting DXF
 
-<div align="right">
-
 ‹ Previous: [Exporting SVG](export-svg) | Next: [Importing artwork](import) ›
-
-</div>
 
 # Saving, Exporting & Files
 

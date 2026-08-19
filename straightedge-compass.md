@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Straightedge & compass
 
-<div align="right">
-
 ‹ Previous: [Ellipses](ellipses) | Next: [Rectangles & squares](rectangles) ›
-
-</div>
 
 # Modeling — Drawing
 

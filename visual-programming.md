@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Basics of visual programming
 
-<div align="right">
-
 ‹ Previous: [Window](menu-window) | Next: [How the node graph works](overview) ›
-
-</div>
 
 # The Nodes Window
 

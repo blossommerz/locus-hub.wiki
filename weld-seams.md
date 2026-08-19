@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Weld & seams
 
-<div align="right">
-
 ‹ Previous: [Cleanup](cleanup) | Next: [Style palettes & Re-ink](style-palettes) ›
-
-</div>
 
 # Modeling — Editing
 

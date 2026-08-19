@@ -1,11 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Ellipses
 
-<div align="right">
-
 ‹ Previous: [Circles & arcs](circles-arcs) | Next: [Straightedge & compass](straightedge-compass) ›
-
-</div>
 
 # Modeling — Drawing
 
