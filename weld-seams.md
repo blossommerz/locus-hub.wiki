@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Weld & seams
+
+</td>
+<td align="right">
+
+‹ Previous: [Cleanup](cleanup) | Next: [Style palettes & Re-ink](style-palettes) ›
+
+</td>
+</tr></table>
 
 # Modeling — Editing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Cleanup](cleanup) | Next: [Style palettes & Re-ink](style-palettes) ›
-<!-- /nav -->
 
 # Weld & seams
 

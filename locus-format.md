@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › The .locus file
+
+</td>
+<td align="right">
+
+‹ Previous: [Construction macros](macros) | Next: [Saving & opening](save-open) ›
+
+</td>
+</tr></table>
 
 # Saving, Exporting & Files
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Construction macros](macros) | Next: [Saving & opening](save-open) ›
-<!-- /nav -->
 
 # The .locus file
 

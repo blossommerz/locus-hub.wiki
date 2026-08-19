@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Oblique lattice
+
+</td>
+<td align="right">
+
+‹ Previous: [The 17 wallpaper groups](wallpaper-groups) | Next: [Rectangular lattice](rectangular-lattice) ›
+
+</td>
+</tr></table>
 
 # Patterns & Symmetry
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [The 17 wallpaper groups](wallpaper-groups) | Next: [Rectangular lattice](rectangular-lattice) ›
-<!-- /nav -->
 
 # Oblique lattice
 

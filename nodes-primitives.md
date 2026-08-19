@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Primitives
+
+</td>
+<td align="right">
+
+‹ Previous: [Input](nodes-input) | Next: [Construct](nodes-construct) ›
+
+</td>
+</tr></table>
 
 # Node Library
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Input](nodes-input) | Next: [Construct](nodes-construct) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/nodes-primitives.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Primitives nodes</h1>
 

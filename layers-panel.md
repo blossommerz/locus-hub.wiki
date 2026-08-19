@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › The Layers panel
+
+</td>
+<td align="right">
+
+‹ Previous: [Reference images](reference-images) | Next: [File](menu-file) ›
+
+</td>
+</tr></table>
 
 # Layers
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Reference images](reference-images) | Next: [File](menu-file) ›
-<!-- /nav -->
 
 # The Layers panel
 

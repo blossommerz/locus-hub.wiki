@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Regions & booleans
+
+</td>
+<td align="right">
+
+‹ Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) ›
+
+</td>
+</tr></table>
 
 # Modeling — Editing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) ›
-<!-- /nav -->
 
 # Regions & booleans
 

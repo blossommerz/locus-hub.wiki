@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Glossary
+
+</td>
+<td align="right">
+
+‹ Previous: [Data-type reference](data-types)
+
+</td>
+</tr></table>
 
 # Reference
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Data-type reference](data-types)
-<!-- /nav -->
 
 # Glossary
 

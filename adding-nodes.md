@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Adding & connecting nodes
+
+</td>
+<td align="right">
+
+‹ Previous: [Sockets & wires](sockets-and-wires) | Next: [Sliders & number inputs](sliders) ›
+
+</td>
+</tr></table>
 
 # The Nodes Window
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Sockets & wires](sockets-and-wires) | Next: [Sliders & number inputs](sliders) ›
-<!-- /nav -->
 
 # Adding & connecting nodes
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Your first pattern
+
+</td>
+<td align="right">
+
+‹ Previous: [Interface tour](interface-tour) | Next: [Canvas basics](canvas) ›
+
+</td>
+</tr></table>
 
 # Getting Started
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Interface tour](interface-tour) | Next: [Canvas basics](canvas) ›
-<!-- /nav -->
 
 # Your first pattern
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Overview
+
+</td>
+<td align="right">
+
+‹ Previous: [Lists & collections](lists-collections) | Next: [Input](nodes-input) ›
+
+</td>
+</tr></table>
 
 # Node Library
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Lists & collections](lists-collections) | Next: [Input](nodes-input) ›
-<!-- /nav -->
 
 # The node library
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Guides
+
+</td>
+<td align="right">
+
+‹ Previous: [Rulers](rulers) | Next: [Reference images](reference-images) ›
+
+</td>
+</tr></table>
 
 # Annotation
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Rulers](rulers) | Next: [Reference images](reference-images) ›
-<!-- /nav -->
 
 # Guides
 

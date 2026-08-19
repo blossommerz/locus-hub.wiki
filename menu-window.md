@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Window
+
+</td>
+<td align="right">
+
+‹ Previous: [Select](menu-select) | Next: [Basics of visual programming](visual-programming) ›
+
+</td>
+</tr></table>
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Select](menu-select) | Next: [Basics of visual programming](visual-programming) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/menu-window.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Window menu</h1>
 

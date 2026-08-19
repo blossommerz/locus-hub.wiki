@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Rulers
+
+</td>
+<td align="right">
+
+‹ Previous: [Dimensions](dimensions) | Next: [Guides](guides) ›
+
+</td>
+</tr></table>
 
 # Annotation
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Dimensions](dimensions) | Next: [Guides](guides) ›
-<!-- /nav -->
 
 # Rulers
 

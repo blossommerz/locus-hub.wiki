@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Dimensions
+
+</td>
+<td align="right">
+
+‹ Previous: [Style palettes & Re-ink](style-palettes) | Next: [Rulers](rulers) ›
+
+</td>
+</tr></table>
 
 # Annotation
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Style palettes & Re-ink](style-palettes) | Next: [Rulers](rulers) ›
-<!-- /nav -->
 
 # Dimensions
 

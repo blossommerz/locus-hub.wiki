@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Basics of visual programming
+
+</td>
+<td align="right">
+
+‹ Previous: [Window](menu-window) | Next: [How the node graph works](overview) ›
+
+</td>
+</tr></table>
 
 # The Nodes Window
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Window](menu-window) | Next: [How the node graph works](overview) ›
-<!-- /nav -->
 
 # Basics of visual programming
 

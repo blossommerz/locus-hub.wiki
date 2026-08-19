@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Transform tools
+
+</td>
+<td align="right">
+
+‹ Previous: [Selecting objects](selection) | Next: [Duplicate, detach & ownership](duplicate-detach) ›
+
+</td>
+</tr></table>
 
 # Modeling — Editing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Selecting objects](selection) | Next: [Duplicate, detach & ownership](duplicate-detach) ›
-<!-- /nav -->
 
 # Transform tools
 

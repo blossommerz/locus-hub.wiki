@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Preferences
+
+</td>
+<td align="right">
+
+‹ Previous: [Versioning](versioning) | Next: [Themes](themes) ›
+
+</td>
+</tr></table>
 
 # Preferences & Language
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Versioning](versioning) | Next: [Themes](themes) ›
-<!-- /nav -->
 
 # Preferences
 

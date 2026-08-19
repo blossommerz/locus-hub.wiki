@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Transform
+
+</td>
+<td align="right">
+
+‹ Previous: [Construct](nodes-construct) | Next: [Image & Fields](nodes-image-fields) ›
+
+</td>
+</tr></table>
 
 # Node Library
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Construct](nodes-construct) | Next: [Image & Fields](nodes-image-fields) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/nodes-transform.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Transform nodes</h1>
 

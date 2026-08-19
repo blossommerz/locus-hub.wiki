@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Interface tour
+
+</td>
+<td align="right">
+
+‹ Previous: [Core concepts](core-concepts) | Next: [Your first pattern](first-pattern) ›
+
+</td>
+</tr></table>
 
 # Getting Started
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Core concepts](core-concepts) | Next: [Your first pattern](first-pattern) ›
-<!-- /nav -->
 
 # A tour of the interface
 

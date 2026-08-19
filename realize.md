@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Realize
+
+</td>
+<td align="right">
+
+‹ Previous: [Output](node-cluster-output) | Next: [Reference](reference) ›
+
+</td>
+</tr></table>
 
 # Bridging Modeling & Nodes
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Output](node-cluster-output) | Next: [Reference](reference) ›
-<!-- /nav -->
 
 # Realize — node graph into the model
 

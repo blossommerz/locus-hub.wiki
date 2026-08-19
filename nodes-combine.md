@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Combine
+
+</td>
+<td align="right">
+
+‹ Previous: [Image & Fields](nodes-image-fields) | Next: [Data](nodes-data) ›
+
+</td>
+</tr></table>
 
 # Node Library
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Image & Fields](nodes-image-fields) | Next: [Data](nodes-data) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/nodes-combine.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine nodes</h1>
 

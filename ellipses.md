@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Ellipses
+
+</td>
+<td align="right">
+
+‹ Previous: [Circles & arcs](circles-arcs) | Next: [Straightedge & compass](straightedge-compass) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Circles & arcs](circles-arcs) | Next: [Straightedge & compass](straightedge-compass) ›
-<!-- /nav -->
 
 # Ellipses
 

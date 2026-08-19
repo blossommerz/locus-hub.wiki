@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Welcome
+
+</td>
+<td align="right">
+
+Next: [Installing & launching](install) ›
+
+</td>
+</tr></table>
 
 # Getting Started
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-Next: [Installing & launching](install) ›
-<!-- /nav -->
 
 # Welcome to Locus Studio
 

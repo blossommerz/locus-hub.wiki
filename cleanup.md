@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Cleanup
+
+</td>
+<td align="right">
+
+‹ Previous: [Regions & booleans](regions-booleans) | Next: [Weld & seams](weld-seams) ›
+
+</td>
+</tr></table>
 
 # Modeling — Editing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Regions & booleans](regions-booleans) | Next: [Weld & seams](weld-seams) ›
-<!-- /nav -->
 
 # Cleanup
 

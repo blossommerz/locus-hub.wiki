@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Importing artwork
+
+</td>
+<td align="right">
+
+‹ Previous: [Exporting DXF](export-dxf) | Next: [Versioning](versioning) ›
+
+</td>
+</tr></table>
 
 # Saving, Exporting & Files
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Exporting DXF](export-dxf) | Next: [Versioning](versioning) ›
-<!-- /nav -->
 
 # Importing artwork
 

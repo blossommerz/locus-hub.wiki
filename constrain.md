@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Constraining with Shift
+
+</td>
+<td align="right">
+
+‹ Previous: [Rectangles & squares](rectangles) | Next: [Selecting objects](selection) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Rectangles & squares](rectangles) | Next: [Selecting objects](selection) ›
-<!-- /nav -->
 
 # Constraining creation with Shift
 

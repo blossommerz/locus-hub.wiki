@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Lists & collections
+
+</td>
+<td align="right">
+
+‹ Previous: [Keeping the node graph tidy](organizing) | Next: [Overview](node-library) ›
+
+</td>
+</tr></table>
 
 # The Nodes Window
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Keeping the node graph tidy](organizing) | Next: [Overview](node-library) ›
-<!-- /nav -->
 
 # Lists & collections
 

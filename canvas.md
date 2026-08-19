@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Canvas basics
+
+</td>
+<td align="right">
+
+‹ Previous: [Your first pattern](first-pattern) | Next: [Points](points) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Your first pattern](first-pattern) | Next: [Points](points) ›
-<!-- /nav -->
 
 # Getting around the canvas
 

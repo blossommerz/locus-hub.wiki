@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Keyboard shortcuts
+
+</td>
+<td align="right">
+
+‹ Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) ›
+
+</td>
+</tr></table>
 
 # Reference
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) ›
-<!-- /nav -->
 
 # Keyboard shortcuts
 

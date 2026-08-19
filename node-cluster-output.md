@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Output
+
+</td>
+<td align="right">
+
+‹ Previous: [Input](node-cluster-input) | Next: [Realize](realize) ›
+
+</td>
+</tr></table>
 
 # Clusters
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Input](node-cluster-input) | Next: [Realize](realize) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/node-cluster-output.png" width="60" alt="Output node icon">&nbsp;&nbsp;&nbsp;Output (node)</h1>
 

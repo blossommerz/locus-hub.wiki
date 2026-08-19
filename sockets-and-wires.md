@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Sockets & wires
+
+</td>
+<td align="right">
+
+‹ Previous: [How the node graph works](overview) | Next: [Adding & connecting nodes](adding-nodes) ›
+
+</td>
+</tr></table>
 
 # The Nodes Window
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [How the node graph works](overview) | Next: [Adding & connecting nodes](adding-nodes) ›
-<!-- /nav -->
 
 # Sockets & wires
 

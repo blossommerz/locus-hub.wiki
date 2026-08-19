@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Combine
+
+</td>
+<td align="right">
+
+‹ Previous: [Construct](menu-construct) | Next: [Transform](menu-transform) ›
+
+</td>
+</tr></table>
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Construct](menu-construct) | Next: [Transform](menu-transform) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/menu-combine.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Combine menu</h1>
 

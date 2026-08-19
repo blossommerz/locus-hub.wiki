@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Language & i18n
+
+</td>
+<td align="right">
+
+‹ Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) ›
+
+</td>
+</tr></table>
 
 # Preferences & Language
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) ›
-<!-- /nav -->
 
 # Language & internationalization
 

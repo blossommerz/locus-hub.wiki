@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Themes
+
+</td>
+<td align="right">
+
+‹ Previous: [Preferences](preferences) | Next: [Language & i18n](internationalization) ›
+
+</td>
+</tr></table>
 
 # Preferences & Language
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Preferences](preferences) | Next: [Language & i18n](internationalization) ›
-<!-- /nav -->
 
 # Themes
 

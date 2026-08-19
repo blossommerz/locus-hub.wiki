@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Sliders & number inputs
+
+</td>
+<td align="right">
+
+‹ Previous: [Adding & connecting nodes](adding-nodes) | Next: [Keeping the node graph tidy](organizing) ›
+
+</td>
+</tr></table>
 
 # The Nodes Window
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Adding & connecting nodes](adding-nodes) | Next: [Keeping the node graph tidy](organizing) ›
-<!-- /nav -->
 
 # Sliders & number inputs
 

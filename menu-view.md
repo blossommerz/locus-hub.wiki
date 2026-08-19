@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › View
+
+</td>
+<td align="right">
+
+‹ Previous: [Edit](menu-edit) | Next: [Draw](menu-draw) ›
+
+</td>
+</tr></table>
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Edit](menu-edit) | Next: [Draw](menu-draw) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/menu-view.png" width="60" alt="">&nbsp;&nbsp;&nbsp;View menu</h1>
 

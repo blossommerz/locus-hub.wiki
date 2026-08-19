@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Circles & arcs
+
+</td>
+<td align="right">
+
+‹ Previous: [Lines, rays & segments](lines) | Next: [Ellipses](ellipses) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Lines, rays & segments](lines) | Next: [Ellipses](ellipses) ›
-<!-- /nav -->
 
 # Circles & arcs
 

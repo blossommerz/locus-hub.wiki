@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Licensing & activation
+
+</td>
+<td align="right">
+
+‹ Previous: [Installing & launching](install) | Next: [Core concepts](core-concepts) ›
+
+</td>
+</tr></table>
 
 # Getting Started
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Installing & launching](install) | Next: [Core concepts](core-concepts) ›
-<!-- /nav -->
 
 # Licensing & activation
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Menu reference
+
+</td>
+<td align="right">
+
+‹ Previous: [Keyboard shortcuts](shortcuts) | Next: [Data-type reference](data-types) ›
+
+</td>
+</tr></table>
 
 # Reference
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Keyboard shortcuts](shortcuts) | Next: [Data-type reference](data-types) ›
-<!-- /nav -->
 
 # Menu reference
 

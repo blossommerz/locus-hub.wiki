@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Style palettes & Re-ink
+
+</td>
+<td align="right">
+
+‹ Previous: [Weld & seams](weld-seams) | Next: [Dimensions](dimensions) ›
+
+</td>
+</tr></table>
 
 # Modeling — Editing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Weld & seams](weld-seams) | Next: [Dimensions](dimensions) ›
-<!-- /nav -->
 
 # Style palettes & Re-ink
 

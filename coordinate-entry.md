@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Typing coordinates
+
+</td>
+<td align="right">
+
+‹ Previous: [Points](points) | Next: [Lines, rays & segments](lines) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Points](points) | Next: [Lines, rays & segments](lines) ›
-<!-- /nav -->
 
 # Typing coordinates
 

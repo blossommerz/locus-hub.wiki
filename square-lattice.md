@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Square lattice
+
+</td>
+<td align="right">
+
+‹ Previous: [Rectangular lattice](rectangular-lattice) | Next: [Hexagonal lattice](hexagonal-lattice) ›
+
+</td>
+</tr></table>
 
 # Patterns & Symmetry
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Rectangular lattice](rectangular-lattice) | Next: [Hexagonal lattice](hexagonal-lattice) ›
-<!-- /nav -->
 
 # Square lattice
 

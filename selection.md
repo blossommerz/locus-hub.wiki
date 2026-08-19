@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Selecting objects
+
+</td>
+<td align="right">
+
+‹ Previous: [Constraining with Shift](constrain) | Next: [Transform tools](transform-tools) ›
+
+</td>
+</tr></table>
 
 # Modeling — Editing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Constraining with Shift](constrain) | Next: [Transform tools](transform-tools) ›
-<!-- /nav -->
 
 # Selecting objects
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Rectangular lattice
+
+</td>
+<td align="right">
+
+‹ Previous: [Oblique lattice](oblique-lattice) | Next: [Square lattice](square-lattice) ›
+
+</td>
+</tr></table>
 
 # Patterns & Symmetry
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Oblique lattice](oblique-lattice) | Next: [Square lattice](square-lattice) ›
-<!-- /nav -->
 
 # Rectangular lattice
 

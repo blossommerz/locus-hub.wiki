@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Lines, rays & segments
+
+</td>
+<td align="right">
+
+‹ Previous: [Typing coordinates](coordinate-entry) | Next: [Circles & arcs](circles-arcs) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Typing coordinates](coordinate-entry) | Next: [Circles & arcs](circles-arcs) ›
-<!-- /nav -->
 
 # Lines, rays & segments
 

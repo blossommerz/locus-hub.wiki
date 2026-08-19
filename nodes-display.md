@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Display
+
+</td>
+<td align="right">
+
+‹ Previous: [Data](nodes-data) | Next: [Working with clusters](clusters) ›
+
+</td>
+</tr></table>
 
 # Node Library
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Data](nodes-data) | Next: [Working with clusters](clusters) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/nodes-display.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Display nodes</h1>
 

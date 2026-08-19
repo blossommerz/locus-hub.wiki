@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Saving & opening
+
+</td>
+<td align="right">
+
+‹ Previous: [The .locus file](locus-format) | Next: [Exporting SVG](export-svg) ›
+
+</td>
+</tr></table>
 
 # Saving, Exporting & Files
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [The .locus file](locus-format) | Next: [Exporting SVG](export-svg) ›
-<!-- /nav -->
 
 # Saving & opening
 

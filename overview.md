@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › How the node graph works
+
+</td>
+<td align="right">
+
+‹ Previous: [Basics of visual programming](visual-programming) | Next: [Sockets & wires](sockets-and-wires) ›
+
+</td>
+</tr></table>
 
 # The Nodes Window
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Basics of visual programming](visual-programming) | Next: [Sockets & wires](sockets-and-wires) ›
-<!-- /nav -->
 
 # How the node graph works
 

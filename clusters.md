@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Working with clusters
+
+</td>
+<td align="right">
+
+‹ Previous: [Display](nodes-display) | Next: [Input](node-cluster-input) ›
+
+</td>
+</tr></table>
 
 # Clusters
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Display](nodes-display) | Next: [Input](node-cluster-input) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/clusters.png" width="60" alt="Clusters icon">&nbsp;&nbsp;&nbsp;Clusters</h1>
 

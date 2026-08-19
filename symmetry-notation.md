@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Reading the symmetry notation
+
+</td>
+<td align="right">
+
+‹ Previous: [Hexagonal lattice](hexagonal-lattice) | Next: [The random-tiler system](random-tiler) ›
+
+</td>
+</tr></table>
 
 # Patterns & Symmetry
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Hexagonal lattice](hexagonal-lattice) | Next: [The random-tiler system](random-tiler) ›
-<!-- /nav -->
 
 # Reading the symmetry notation
 

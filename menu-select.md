@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Select
+
+</td>
+<td align="right">
+
+‹ Previous: [Macro](menu-macro) | Next: [Window](menu-window) ›
+
+</td>
+</tr></table>
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Macro](menu-macro) | Next: [Window](menu-window) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/menu-select.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Select menu</h1>
 

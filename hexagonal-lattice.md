@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › [The 17 wallpaper groups](wallpaper-groups) › Hexagonal lattice
+
+</td>
+<td align="right">
+
+‹ Previous: [Square lattice](square-lattice) | Next: [Reading the symmetry notation](symmetry-notation) ›
+
+</td>
+</tr></table>
 
 # Patterns & Symmetry
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Square lattice](square-lattice) | Next: [Reading the symmetry notation](symmetry-notation) ›
-<!-- /nav -->
 
 # Hexagonal lattice
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › The 17 wallpaper groups
+
+</td>
+<td align="right">
+
+‹ Previous: [Two-window mode](two-window) | Next: [Oblique lattice](oblique-lattice) ›
+
+</td>
+</tr></table>
 
 # Patterns & Symmetry
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Two-window mode](two-window) | Next: [Oblique lattice](oblique-lattice) ›
-<!-- /nav -->
 
 # The 17 wallpaper groups
 

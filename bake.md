@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Bake
+
+</td>
+<td align="right">
+
+‹ Previous: [Reference](reference) | Next: [Two-window mode](two-window) ›
+
+</td>
+</tr></table>
 
 # Bridging Modeling & Nodes
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Reference](reference) | Next: [Two-window mode](two-window) ›
-<!-- /nav -->
 
 # Bake — free the geometry
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Exporting SVG
+
+</td>
+<td align="right">
+
+‹ Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) ›
+
+</td>
+</tr></table>
 
 # Saving, Exporting & Files
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) ›
-<!-- /nav -->
 
 # Exporting SVG
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › File
+
+</td>
+<td align="right">
+
+‹ Previous: [The Layers panel](layers-panel) | Next: [Edit](menu-edit) ›
+
+</td>
+</tr></table>
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [The Layers panel](layers-panel) | Next: [Edit](menu-edit) ›
-<!-- /nav -->
 
 <h1><img src="images/icons/menu-file.png" width="60" alt="">&nbsp;&nbsp;&nbsp;File menu</h1>
 

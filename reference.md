@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Reference
+
+</td>
+<td align="right">
+
+‹ Previous: [Realize](realize) | Next: [Bake](bake) ›
+
+</td>
+</tr></table>
 
 # Bridging Modeling & Nodes
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Realize](realize) | Next: [Bake](bake) ›
-<!-- /nav -->
 
 # Reference — model into the node graph
 

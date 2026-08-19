@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Construction macros
+
+</td>
+<td align="right">
+
+‹ Previous: [Field-aware nodes](field-nodes) | Next: [The .locus file](locus-format) ›
+
+</td>
+</tr></table>
 
 # Macros
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Field-aware nodes](field-nodes) | Next: [The .locus file](locus-format) ›
-<!-- /nav -->
 
 # Construction macros
 

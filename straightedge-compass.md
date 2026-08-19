@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Straightedge & compass
+
+</td>
+<td align="right">
+
+‹ Previous: [Ellipses](ellipses) | Next: [Rectangles & squares](rectangles) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Ellipses](ellipses) | Next: [Rectangles & squares](rectangles) ›
-<!-- /nav -->
 
 # Straightedge & compass construction
 
@@ -37,15 +44,15 @@ All three live in the **[Draw menu](menu-draw)** (and the command palette):
 
 ## Striking arcs and segments
 
-Ticking marks a crossing; **striking** lays down the actual arc or segment you're constructing. In tick mode a **click** drops a tick — but a **drag** strikes a real object locked to the host: a **struck arc** along a compass circle, a **struck segment** along a straightedge line. It's the productive half of the classical compass-and-straightedge move.
-
-On paper, once the compass point is planted you don't stop to switch tools — you drop the ticks you want and strike the full arcs you want in the same pass, all off that one setting of the compass. Locus keeps them unified for exactly that reason: ticking and striking aren't separate modes or separate steps, just a **click** versus a **drag** on the same live host.
-
 <p align="center">
 <img src="images/diagrams/cs-construct-compass.png" width="41%" alt="Ticking and striking on a live compass circle (dotted host): black tick marks sit at the crossing points — one at an intersection (hollow-black ring), one at a snapped point (green snap ring) — and a black struck arc runs along the lower circle. Construction points are shown; the other circle's struck arc sits in the background.">
 &nbsp;&nbsp;&nbsp;
 <img src="images/diagrams/cs-construct-straightedge.png" width="24%" alt="Ticking and striking on a live straightedge line (dotted, infinite): with the compass marks already in place, a black struck segment lies along the line and black tick marks cross it, one at the intersection with a compass arc. Construction points are shown.">
 </p>
+
+Ticking marks a crossing; **striking** lays down the actual arc or segment you're constructing. In tick mode a **click** drops a tick — but a **drag** strikes a real object locked to the host: a **struck arc** along a compass circle, a **struck segment** along a straightedge line. It's the productive half of the classical compass-and-straightedge move.
+
+On paper, once the compass point is planted you don't stop to switch tools — you drop the ticks you want and strike the full arcs you want in the same pass, all off that one setting of the compass. Locus keeps them unified for exactly that reason: ticking and striking aren't separate modes or separate steps, just a **click** versus a **drag** on the same live host.
 
 1. **Drag along the host** instead of clicking. The preview rides the host — an arc bowing along the compass circle, a segment lying on the straightedge — with a dot at each end marking where it will anchor.
 2. **Ends snap to what's already there.** Each end prefers, in order: a point already on the host, then a crossing of the host with other geometry, then a fresh point that slides along it. So a struck arc can run from one intersection to another and stay pinned there as the construction moves.
@@ -63,13 +70,13 @@ In the Layers panel a tick reads as **tick (segment)** or **tick (arc)** so you 
 
 ## Selecting a construction
 
-Click any one piece of a construction — a tick, a struck arc, even the retired host — and Locus lights up the whole system it belongs to. The host circle (or line) is revealed and drawn in **blue**, together with the ticks and strikes built on it, while the exact piece you clicked is drawn in **red** on top. It answers two questions at a glance: what all moves together as one construction, and which mark you actually have hold of.
-
 <p align="center">
 <img src="images/diagrams/cs-select-compass.png" width="41%" alt="A compass construction selected: the retired host circle is revealed in blue, its ticks in black, and the selected struck arc in red.">
 &nbsp;&nbsp;&nbsp;
 <img src="images/diagrams/cs-select-ruler.png" width="24%" alt="A straightedge construction selected: the host line is revealed in blue and runs edge to edge, with the selected struck segment in red and a tick in black.">
 </p>
+
+Click any one piece of a construction — a tick, a struck arc, even the retired host — and Locus lights up the whole system it belongs to. The host circle (or line) is revealed and drawn in **blue**, together with the ticks and strikes built on it, while the exact piece you clicked is drawn in **red** on top. It answers two questions at a glance: what all moves together as one construction, and which mark you actually have hold of.
 
 ## Adding to a compass or straightedge system
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Versioning
+
+</td>
+<td align="right">
+
+‹ Previous: [Importing artwork](import) | Next: [Preferences](preferences) ›
+
+</td>
+</tr></table>
 
 # Saving, Exporting & Files
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Importing artwork](import) | Next: [Preferences](preferences) ›
-<!-- /nav -->
 
 # Versioning
 

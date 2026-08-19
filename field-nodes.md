@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Field-aware nodes
+
+</td>
+<td align="right">
+
+‹ Previous: [The halftone pipeline](pipeline) | Next: [Construction macros](macros) ›
+
+</td>
+</tr></table>
 
 # Image-Driven Fields
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [The halftone pipeline](pipeline) | Next: [Construction macros](macros) ›
-<!-- /nav -->
 
 # Field-aware nodes
 

@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Core concepts
+
+</td>
+<td align="right">
+
+‹ Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) ›
+
+</td>
+</tr></table>
 
 # Getting Started
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) ›
-<!-- /nav -->
 
 # Core concepts
 

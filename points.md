@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Points
+
+</td>
+<td align="right">
+
+‹ Previous: [Canvas basics](canvas) | Next: [Typing coordinates](coordinate-entry) ›
+
+</td>
+</tr></table>
 
 # Modeling — Drawing
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Canvas basics](canvas) | Next: [Typing coordinates](coordinate-entry) ›
-<!-- /nav -->
 
 # Points
 

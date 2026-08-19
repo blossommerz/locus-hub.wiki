@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › The random-tiler system
+
+</td>
+<td align="right">
+
+‹ Previous: [Reading the symmetry notation](symmetry-notation) | Next: [The halftone pipeline](pipeline) ›
+
+</td>
+</tr></table>
 
 # Patterns & Symmetry
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Reading the symmetry notation](symmetry-notation) | Next: [The halftone pipeline](pipeline) ›
-<!-- /nav -->
 
 # The random-tiler system
 

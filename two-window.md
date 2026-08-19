@@ -1,13 +1,20 @@
 <!-- breadcrumb -->
+<table width="100%"><tr>
+<td align="left">
+
 [Home](Home) › Two-window mode
+
+</td>
+<td align="right">
+
+‹ Previous: [Bake](bake) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
+
+</td>
+</tr></table>
 
 # Bridging Modeling & Nodes
 
 <!-- /breadcrumb -->
-
-<!-- nav -->
-‹ Previous: [Bake](bake) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
-<!-- /nav -->
 
 # Two-window mode
 
