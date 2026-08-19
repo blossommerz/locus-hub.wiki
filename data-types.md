@@ -45,6 +45,8 @@ This is why some nodes' sockets seem to "change color" as you connect them: they
 
 ## Matching sockets when you wire
 
+<p align="center"><img src="images/diagrams/data-types-matrix.png" width="86%" alt="A nine-by-nine compatibility grid: output types down the left, input types across the top. A check marks a valid connection — the diagonal (same type to same type) plus the whole any row and any column, highlighted as universally compatible; every other cell is blocked"></p>
+
 You can connect an output to an input whenever their types are compatible. In practice that means:
 
 - Same type to same type always connects — a region output into a region input, a number into a number.
@@ -52,8 +54,6 @@ You can connect an output to an input whenever their types are compatible. In pr
 - A concrete output (say, a curve) won't fit a socket that expects a different concrete type (say, a color).
 
 If a wire won't attach, check that the two sockets' shapes and colors are compatible — the visual cue is telling you the types don't line up.
-
-<p align="center"><img src="images/diagrams/data-types-matrix.png" width="86%" alt="A nine-by-nine compatibility grid: output types down the left, input types across the top. A check marks a valid connection — the diagonal (same type to same type) plus the whole any row and any column, highlighted as universally compatible; every other cell is blocked"></p>
 
 *Outputs (rows) against inputs (columns): a check means they connect. Same type always connects, and **any** — the last row and column — bridges everything.*
 

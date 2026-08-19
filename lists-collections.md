@@ -15,11 +15,11 @@ Wires don't only carry single things — they carry **lists**. A list might be a
 
 ## One operation, a whole list
 
+<p align="center"><img src="images/diagrams/lists-collect-trio.png" width="100%" alt="Three shapes wired into a Collect node's Item, Item 2 and Item 3 inputs; Collect's List output feeds an Item at Index node (Index 1, returning one Item) and a List Length node (returning a Count)"></p>
+
 When a list flows into a node, the node applies to **every item in it**. Rotate a list of tiles and each tile rotates; offset a list of regions and each region offsets. You don't loop or repeat anything by hand — placing the operation once is enough, because the list flows through it.
 
 The visual cue is the **fat wire**: whenever a connection carries more than one item it's drawn thick, so you can see at a glance where a list is moving. See [How the node graph works](overview) for the socket and wire basics.
-
-<p align="center"><img src="images/diagrams/lists-collect-trio.png" width="100%" alt="Three shapes wired into a Collect node's Item, Item 2 and Item 3 inputs; Collect's List output feeds an Item at Index node (Index 1, returning one Item) and a List Length node (returning a Count)"></p>
 
 *The three list nodes together: **Collect** bundles separate feeds into one list, then **Item at Index** pulls one item back out and **List Length** counts them.*
 

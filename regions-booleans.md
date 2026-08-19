@@ -30,9 +30,9 @@ There are three ways to make one.
 
 ## Union, Intersect, Difference
 
-The three boolean operations combine regions, and every result comes back as **exact geometry** — arcs stay arcs. This is Locus's own analytic boolean engine, so a circle-and-arc shape survives the operation instead of degrading into a many-sided polygon.
-
 <p align="center"><img src="images/diagrams/regions-booleans.png" width="100%" alt="Two overlapping regions A and B, then the three boolean results — Union (their merged outline), Intersect (the shared lens), and Difference (A minus B, a crescent) — each showing the kept area filled with the two inputs ghosted as dashed outlines"></p>
+
+The three boolean operations combine regions, and every result comes back as **exact geometry** — arcs stay arcs. This is Locus's own analytic boolean engine, so a circle-and-arc shape survives the operation instead of degrading into a many-sided polygon.
 
 *The same two regions under each operation: **Union** merges them into one shape, **Intersect** keeps only the area they share, and **Difference** returns A minus B. In each result panel the two inputs are ghosted so you can read what was kept.*
 

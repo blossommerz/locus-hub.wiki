@@ -13,11 +13,11 @@
 
 ## The Transform menu
 
+<p align="center"><img src="images/diagrams/transform-tools.png" width="100%" alt="The four canvas transform tools, each on an L-shaped motif. Move: the source dragged along a vector into a moved copy. Scale: a resized copy grown from a center along projection rays. Rotate: the original at 9 o'clock swept clockwise about a center into a rotated copy. Mirror: a reflected copy across a mirror line, its handedness flipped. In each the source is neutral, the result accent, and the tool's control (vector, center, arc, axis) in grey."></p>
+
 The Transform menu holds four ways to reshape an object directly on the canvas:
 **Move**, **Scale**, **Rotate**, and **Mirror** (reflect). Each one takes an
 existing object — or a whole group — and produces a live, same-kind result.
-
-<p align="center"><img src="images/diagrams/transform-tools.png" width="100%" alt="The four canvas transform tools, each on an L-shaped motif. Move: the source dragged along a vector into a moved copy. Scale: a resized copy grown from a center along projection rays. Rotate: the original at 9 o'clock swept clockwise about a center into a rotated copy. Mirror: a reflected copy across a mirror line, its handedness flipped. In each the source is neutral, the result accent, and the tool's control (vector, center, arc, axis) in grey."></p>
 
 Before transforming, select the points you want to act on. Running **Select
 Roots** first is the usual setup: it grabs the foundational points so the whole

@@ -11,9 +11,9 @@
 
 *Every node you can drop into the node graph, grouped by the category it lives under in the node menu.*
 
-The node graph is built from **nodes** — boxes with typed input and output sockets you wire together. Categories below each have their own page; every node has its own page with inputs, outputs, and parameters.
-
 <p align="center"><img src="images/diagrams/node-library-map.png" width="100%" alt="The eight node categories in menu order, flowing from sources to output: Input (Slider, Toggle, Color) → Primitives (point, line, circle) → Construct (perpendicular, bisector, tangent) → Transform (move, array, offset), then wrapping to Image & Fields (image, sample, mapper) → Combine (booleans, intersections) → Data (math, measure, list) → Display (Style, Preview, Realize)."></p>
+
+The node graph is built from **nodes** — boxes with typed input and output sockets you wire together. Categories below each have their own page; every node has its own page with inputs, outputs, and parameters.
 
 ## Categories
 

@@ -15,21 +15,21 @@ A **cluster** collapses a whole sub-recipe into a single node. Instead of a tang
 
 ## Making a cluster
 
-Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native macOS bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
-
 <p align="center"><img src="images/diagrams/cluster-before.png" width="100%" alt="A node graph building a perpendicular bisector: a reference segment s1 feeds Explode Segment, whose Start and End points feed two Circle: Center Point nodes; the two circles feed Intersection Points, whose two points are pulled out by two Item at Index nodes and joined by a Line node."></p>
 
-*Before — a perpendicular-bisector recipe: eight nodes turning one segment into the line that bisects it.*
-
 <p align="center"><img src="images/diagrams/cluster-after.png" width="100%" alt="The same graph after Group Selection: the eight construction nodes are replaced by a single stacked cluster card labelled Perp Bisector with a Cluster tag, exposing just a Segment input and a Line output, wired from s1 to a Preview."></p>
+
+Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native macOS bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
+
+*Before — a perpendicular-bisector recipe: eight nodes turning one segment into the line that bisects it.*
 
 *After **Group Selection** — the eight nodes collapse into one **Perp Bisector** cluster, showing only the sockets that matter: a **Segment** in, a **Line** out.*
 
 ## Editing inside a cluster
 
-**Double-click a cluster's body** to step inside and edit its child nodes in place. A breadcrumb trail (Root ▸ Cluster ▸ …) across the top shows how deep you are; click a crumb or press **Esc** to pop back out. Clusters can nest, so you can descend through several levels.
-
 <p align="center"><img src="images/diagrams/cluster-inside.png" width="100%" alt="Inside the Perp Bisector cluster. A breadcrumb reading Root then Perp Bisector sits in the top-left. The construction runs left to right between two boundary nodes: a Segment Input node on the left and a Line Output node on the right, which declare the cluster's Segment and Line face sockets."></p>
+
+**Double-click a cluster's body** to step inside and edit its child nodes in place. A breadcrumb trail (Root ▸ Cluster ▸ …) across the top shows how deep you are; click a crumb or press **Esc** to pop back out. Clusters can nest, so you can descend through several levels.
 
 *Inside the cluster — the breadcrumb (**Root ▸ Perp Bisector**) shows where you are and gets you back out. The **Input** and **Output** nodes at either end are what declare the cluster's face sockets.*
 

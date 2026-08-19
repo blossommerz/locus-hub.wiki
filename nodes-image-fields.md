@@ -11,9 +11,9 @@
 
 *The Image & Fields category of the node palette.*
 
-Add these from **Image & Fields** in the node menu. Each links to its own page.
-
 <p align="center"><img src="images/diagrams/image-fields-chain.png" width="100%" alt="The three Image and Fields nodes wired in sequence: an Image node showing a gradient thumbnail feeds Image Sample, whose Field output feeds Graph Mapper's In; Graph Mapper remaps it with Out Min, Out Max and Preview"></p>
+
+Add these from **Image & Fields** in the node menu. Each links to its own page.
 
 *The three nodes in sequence: **Image** holds the picture, **Image Sample** turns it into a value **field**, and **Graph Mapper** remaps that field. The field output then drives any field-aware node downstream.*
 
