@@ -1,0 +1,18 @@
+<!-- breadcrumb -->
+[Home](Home) › [Construct](menu-construct) › Perpendicular
+
+‹ Previous: [Construct](menu-construct) | Next: [Parallel](construct-parallel) ›
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-tool-perp.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Perpendicular (tool)</h1>
+
+*A line through a point, at a right angle to another line's direction.*
+
+<p align="center"><img src="images/diagrams/node-perpendicular-effect.png" width="440" alt="A reference line and a Through point, with the constructed line at 90 degrees through the point and a right-angle mark where they cross."></p>
+
+**Menu:** Construct ▸ Perpendicular  ·  **Node:** [Perpendicular](node-perpendicular)  ·  **In depth:** [Lines, rays & segments](lines)
+
+Pick the reference line (or segment/ray), then the point the perpendicular runs through. The result stays live — move either input and it re-orients.

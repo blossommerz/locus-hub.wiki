@@ -1,0 +1,18 @@
+<!-- breadcrumb -->
+[Home](Home) › [Construct](menu-construct) › Parallel
+
+‹ Previous: [Perpendicular](construct-perpendicular) | Next: [Midpoint](construct-midpoint) ›
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-tool-parallel.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Parallel (tool)</h1>
+
+*A line through a point, parallel to another line's direction.*
+
+<p align="center"><img src="images/diagrams/node-parallel-effect.png" width="480" alt="A reference line and a Through point, with the constructed line running parallel through the point, marked with chevrons."></p>
+
+**Menu:** Construct ▸ Parallel  ·  **Node:** [Parallel](node-parallel)  ·  **In depth:** [Lines, rays & segments](lines)
+
+Pick the reference line, then the point. The new line takes only the reference's *direction* — its position doesn't matter.

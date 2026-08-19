@@ -1,0 +1,18 @@
+<!-- breadcrumb -->
+[Home](Home) › [Construct](menu-construct) › Intersection Point
+
+‹ Previous: [Tangent](construct-tangent) | Next: [Combine](menu-combine) ›
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-construct-intersection.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Intersection Point (tool)</h1>
+
+*A point where two objects cross.*
+
+<p align="center"><img src="images/diagrams/node-intersection-points-effect.png" width="440" alt="Two overlapping circles with accent dots at the two points where their boundaries cross."></p>
+
+**Menu:** Construct ▸ Intersection Point  ·  **Node:** [Intersection Point](node-intersection-points)  ·  **In depth:** [Canvas basics](canvas)
+
+Click the two objects; Locus drops a point at each crossing and keeps them live as the objects move.

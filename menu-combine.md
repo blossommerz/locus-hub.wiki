@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Combine
 
-‹ Previous: [Construct](menu-construct) | Next: [Transform](menu-transform) ›
+‹ Previous: [Intersection Point](construct-intersection-point) | Next: [Transform](menu-transform) ›
 
 # Modeling Menus
 

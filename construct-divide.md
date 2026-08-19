@@ -1,0 +1,18 @@
+<!-- breadcrumb -->
+[Home](Home) › [Construct](menu-construct) › Divide
+
+‹ Previous: [Midpoint](construct-midpoint) | Next: [Point on Object](construct-point-on-object) ›
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-tool-divide.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Divide (tool)</h1>
+
+*Split a span or segment into equal parts.*
+
+<p align="center"><img src="images/diagrams/node-divide-effect.png" width="600" alt="A segment from Point A to Point B with accent division points marking equal parts along it."></p>
+
+**Menu:** Construct ▸ Divide  ·  **Node:** [Divide](node-divide)  ·  **In depth:** [Points](points)
+
+Pick the two endpoints (or a segment) and set the number of parts; Locus drops evenly-spaced points between them.
