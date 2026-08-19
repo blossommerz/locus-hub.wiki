@@ -11,6 +11,8 @@
 
 Ellipses are first-class construction objects in Locus, right alongside circles and arcs. You build them from three points, they render exactly, and they stay fully live — retarget any of the defining points and the ellipse reshapes.
 
+<p align="center"><img src="images/diagrams/ellipse-tools.png" width="72%" alt="Left: an ellipse from three points — a center, a Major Axis point (the spoke to it sets the long radius and the tilt), and a Minor Axis point (the short radius). Right: an elliptical arc on the same ellipse, swept from a start point to an end point with a winding arrow; the rest of the ellipse is shown dashed."></p>
+
 ## The Ellipse tool
 
 An ellipse is defined by three points: a **center**, a point on the **major axis** (which sets the long radius and the tilt), and a **minor-axis point** (whose distance from the major axis sets the short radius). Click those three in turn and Locus draws the filled ellipse.

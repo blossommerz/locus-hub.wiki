@@ -11,6 +11,8 @@
 
 Locus gives you a couple of ways to lay down four-sided shapes, each suited to a different way of thinking about the shape you want. This page covers the rectangle and square tools.
 
+<p align="center"><img src="images/diagrams/rectangle-methods.png" width="100%" alt="Three placement methods, numbered by click order. Rectangle: XY-Aligned — click two opposite corners (1, 2); stays axis-aligned. Rectangle: Directed — click two adjacent corners (1, 2) to set a tilted edge, then a third click sets the width. Square — click two adjacent corners (1, 2); the equal side is locked at 90° automatically, shown by a right-angle marker and equal-length ticks."></p>
+
 ## Rectangles
 
 There are two rectangle tools, and the difference is which corners you click.

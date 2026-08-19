@@ -11,6 +11,8 @@
 
 Points are the anchors everything else is built on. Locus keeps several kinds of point, and the difference between them is *how each one is positioned* — some you drag freely, some are pinned to a curve, some are computed from other objects and update on their own.
 
+<p align="center"><img src="images/diagrams/points-kinds.png" width="100%" alt="Five point kinds side by side: a free point with four drag arrows; a glider on a circle with a green travel arc riding along the curve; an intersection point where two lines cross, marked with a crosshair; a midpoint between points A and B; and a span from A to B divided into four equal parts by three interior points. Defining points are drawn dark; computed points (intersection, midpoint, divide) are blue."></p>
+
 ## Free points
 
 A free point is one you place anywhere and drag at will. It's the most basic building block and behaves like a parameter of your design: move it, and everything built on it follows.
