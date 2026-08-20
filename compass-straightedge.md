@@ -49,7 +49,7 @@ On paper, once the compass point is planted you don't stop to switch tools — y
 2. **Ends snap to what's already there.** Each end prefers, in order: a point already on the host, then a crossing of the host with other geometry, then a fresh point that slides along it. So a struck arc can run from one intersection to another and stay pinned there as the construction moves.
 3. **The compass keeps its radius.** A struck arc takes the host circle's own center, so its radius *is* the compass radius — nothing to set, nothing to keep in sync. It winds the way you drag, not always the short way around.
 
-An end you **create** by dragging is hidden, like a tick's own endpoints; an end you **reuse** — an existing point or crossing — stays visible. A struck object is ordinary geometry: it styles, layers (reading as **struck arc** / **struck seg**), and exports like any arc or segment, it can itself be ticked, and selecting it lights up its whole host system just as a tick does.
+An end you **create** by dragging is a glider on the host — a real, editable point, not throwaway scaffolding. It hides in place when you strike, tidying away with the rest of the construction, but you can reveal it from the Layers panel and drag it along its host to re-place the strike later. An end you **reuse** — an existing point or crossing — stays visible. A struck object is ordinary geometry: it styles, layers (reading as **struck arc** / **struck seg**), and exports like any arc or segment, it can itself be ticked, and selecting it lights up its whole host system just as a tick does.
 
 A click and a drag are told apart on release, so a small wobble still counts as a click — and a plain click still just ticks.
 
