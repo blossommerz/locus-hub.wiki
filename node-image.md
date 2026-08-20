@@ -27,3 +27,8 @@
 ## Outputs
 
 - **Image** (any) — the placed reference image.
+
+## Related
+
+- [Image Sample](node-image-sample) — read this image into a value field · [Graph Mapper](node-graph-mapper) — remap that field through a curve.
+- [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)

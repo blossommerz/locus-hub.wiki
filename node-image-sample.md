@@ -25,3 +25,8 @@
 ## Outputs
 
 - **Field** (any) — the sampled channel as a position-to-value field.
+
+## Related
+
+- [Image](node-image) — place the picture this samples · [Graph Mapper](node-graph-mapper) — remap the field through a curve · [Random](node-random) — a value field from a random draw instead of an image.
+- [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)
