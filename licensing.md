@@ -33,7 +33,7 @@ A license is tied to the machine ID it was issued for, so that ID is what you se
 
 ## Getting a license
 
-A **free 90-day trial license** is available. Copy your machine ID from the Activate dialog and email it to the address shown in the dialog; you'll be sent a license to paste in and Activate. A full license works the same way — send the machine ID shown in the dialog.
+A **free 90-day trial license** is available. Copy your machine ID from the Activate dialog and **email it to [algoristanm@gmail.com](mailto:algoristanm@gmail.com)** (the same address the dialog shows); you'll be sent a license to paste in and Activate. A full license works the same way — send your machine ID to that address.
 
 > [!NOTE]
 > Activation is **fully offline**. There's no account to create and nothing phones home — the license is a signed token verified on your own machine. A self-serve purchase page is planned; until it lands, licenses are issued by email.
