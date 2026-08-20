@@ -16,3 +16,7 @@
 **Menu:** Construct ▸ Perpendicular  ·  **Node:** [Perpendicular](node-perpendicular)  ·  **In depth:** [Lines, rays & segments](lines)
 
 Pick the reference line (or segment/ray), then the point the perpendicular runs through. The result stays live — move either input and it re-orients.
+
+## Related
+
+- **In the node graph:** [Perpendicular](node-perpendicular) — build the same perpendicular as a node.

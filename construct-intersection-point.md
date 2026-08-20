@@ -16,3 +16,7 @@
 **Menu:** Construct ▸ Intersection Point  ·  **Node:** [Intersection Point](node-intersection-points)  ·  **In depth:** [Canvas basics](canvas)
 
 Click the two objects; Locus drops a point at each crossing and keeps them live as the objects move.
+
+## Related
+
+- **In the node graph:** [Intersection Points](node-intersection-points) — build the same intersection points as a node.

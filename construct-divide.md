@@ -16,3 +16,7 @@
 **Menu:** Construct ▸ Divide  ·  **Node:** [Divide](node-divide)  ·  **In depth:** [Points](points)
 
 Pick the two endpoints (or a segment) and set the number of parts; Locus drops evenly-spaced points between them.
+
+## Related
+
+- **In the node graph:** [Divide](node-divide) — build the same division points as a node.

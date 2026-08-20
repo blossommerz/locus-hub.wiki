@@ -16,3 +16,7 @@
 **Menu:** Construct ▸ Midpoint  ·  **Node:** [Midpoint](node-midpoint)  ·  **In depth:** [Points](points)
 
 Click the two points. The midpoint updates live as either end moves.
+
+## Related
+
+- **In the node graph:** [Midpoint](node-midpoint) — build the same midpoint as a node.

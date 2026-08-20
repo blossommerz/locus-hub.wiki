@@ -16,3 +16,7 @@
 **Menu:** Construct ▸ Parallel  ·  **Node:** [Parallel](node-parallel)  ·  **In depth:** [Lines, rays & segments](lines)
 
 Pick the reference line, then the point. The new line takes only the reference's *direction* — its position doesn't matter.
+
+## Related
+
+- **In the node graph:** [Parallel](node-parallel) — build the same parallel as a node.

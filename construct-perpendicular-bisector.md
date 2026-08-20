@@ -16,3 +16,7 @@
 **Menu:** Construct ▸ Perpendicular Bisector  ·  **Node:** [Perpendicular Bisector](node-perpendicular-bisector)  ·  **In depth:** [Lines, rays & segments](lines)
 
 Give it two points, or a single segment. Built from a segment, it follows the segment's endpoints as they move.
+
+## Related
+
+- **In the node graph:** [Perpendicular Bisector](node-perpendicular-bisector) — build the same perpendicular bisector as a node.

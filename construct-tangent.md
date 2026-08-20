@@ -16,3 +16,7 @@
 **Menu:** Construct ▸ Tangent  ·  **Node:** [Tangent](node-tangent)  ·  **In depth:** [Lines, rays & segments](lines)
 
 Click the outside point, then the circle. Locus drops a draggable tangent point — drag it to flip which of the two tangents you get.
+
+## Related
+
+- **In the node graph:** [Tangent](node-tangent) — build the same tangent as a node.
