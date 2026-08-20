@@ -28,5 +28,6 @@ _Inputs grow as you wire them in — this node adds sockets as you connect._
 
 ## Related
 
+- **In the modeling view:** [Difference](combine-difference) — apply the same difference directly on the canvas.
 - [Union](node-union) — merge both · [Intersect](node-intersect) — keep only the overlap · [Region](node-region) — make the regions to combine.
 - [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)

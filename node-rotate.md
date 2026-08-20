@@ -39,5 +39,6 @@
 
 ## Related
 
+- **In the modeling view:** [Rotate](transform-rotate) — apply the same rotation directly on the canvas.
 - [RotateVariant](node-rotatevariant) — turn a different member of a Collection into each rotation slot instead of one fixed shape.
 - [Transform nodes](nodes-transform)

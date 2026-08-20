@@ -28,3 +28,7 @@ A centre plus a point on the long axis and a point on the short axis define the 
 ## Outputs
 
 - **Geometry** (region) — one ellipse per triple of points.
+
+## Related
+
+- **In the modeling view:** [Ellipse](draw-ellipse) — draw the same ellipse directly on the canvas.

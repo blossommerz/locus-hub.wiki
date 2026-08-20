@@ -40,3 +40,7 @@ Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray 
 - **Mixed** — one line arm and one point arm, with a Vertex — each arm contributes a direction outward from the Vertex, and the bisector sits at the Vertex.
 
 Turn on **Only Ray** to emit a ray from the anchor instead of a full line.
+
+## Related
+
+- **In the modeling view:** [Angle Bisector](construct-angle-bisector) — construct the same angle bisector directly on the canvas.

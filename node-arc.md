@@ -28,3 +28,7 @@ The arc is the piece of a circle centred at **Center** that runs from the **Star
 ## Outputs
 
 - **Arc** (curve) — one open arc per triple of points.
+
+## Related
+
+- **In the modeling view:** [Arc](draw-arc) — draw the same arc directly on the canvas.

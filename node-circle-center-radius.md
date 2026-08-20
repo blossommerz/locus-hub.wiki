@@ -61,5 +61,6 @@ Wire in a value *field* (for example [Image Sample](node-image-sample) → [Grap
 
 ## Related
 
+- **In the modeling view:** [Compass Circle](draw-compass-circle) — draw the same circle directly on the canvas.
 - [Image Sample](node-image-sample) · [Graph Mapper](node-graph-mapper) · [Random](node-random) — value-field sources for the **Radius** input.
 - [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)

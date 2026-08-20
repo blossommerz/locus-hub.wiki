@@ -27,3 +27,7 @@ Two diagonally opposite corners define an upright rectangle whose sides run alon
 ## Outputs
 
 - **Geometry** (region) — one rectangle per pair of corners.
+
+## Related
+
+- **In the modeling view:** [Rectangle (XY-aligned)](draw-rect-xy) — draw the same rectangle directly on the canvas.

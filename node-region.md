@@ -30,5 +30,6 @@ Region takes loose **curves** you built in the node graph — segments and arcs 
 
 ## Related
 
+- **In the modeling view:** [Region](combine-region) — build the same region directly on the canvas.
 - [Union](node-union) · [Intersect](node-intersect) · [Difference](node-difference) — feed this into the booleans.
 - [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)

@@ -28,5 +28,6 @@ _Inputs grow as you wire them in — this node adds sockets as you connect._
 
 ## Related
 
+- **In the modeling view:** [Intersect](combine-intersect) — apply the same intersection directly on the canvas.
 - [Union](node-union) — merge both · [Difference](node-difference) — subtract one from the other · [Region](node-region) — make the regions to combine.
 - [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)

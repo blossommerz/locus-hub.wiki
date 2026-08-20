@@ -26,3 +26,7 @@
 ## Outputs
 
 - **Ray** (curve) — the half-line from the start through the second point.
+
+## Related
+
+- **In the modeling view:** [Ray](draw-ray) — draw the same ray directly on the canvas.

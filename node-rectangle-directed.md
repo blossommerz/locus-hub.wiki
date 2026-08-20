@@ -51,5 +51,6 @@ Wire a value field into **Width** (for example [Image Sample](node-image-sample)
 
 ## Related
 
+- **In the modeling view:** [Rectangle (directed)](draw-rect-directed) — draw the same rectangle directly on the canvas.
 - [Image Sample](node-image-sample) · [Graph Mapper](node-graph-mapper) — value-field sources for the **Width** input (image-driven bars).
 - [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)

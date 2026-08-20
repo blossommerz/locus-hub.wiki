@@ -26,3 +26,7 @@
 ## Outputs
 
 - **Line** (curve) — the infinite line through the two points.
+
+## Related
+
+- **In the modeling view:** [Line](draw-line) — draw the same line directly on the canvas.

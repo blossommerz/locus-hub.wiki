@@ -27,3 +27,7 @@ Give it a centre and a point that lies on the circle, and it draws the circle th
 ## Outputs
 
 - **Geometry** (region) — a circle per centre/point pair.
+
+## Related
+
+- **In the modeling view:** [Circle](draw-circle) — draw the same circle directly on the canvas.

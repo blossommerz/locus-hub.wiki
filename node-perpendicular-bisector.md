@@ -27,3 +27,7 @@ There are two ways to hand it the segment to bisect, and you use **one or the ot
 ## Outputs
 
 - **Line** (curve) — the perpendicular bisector line.
+
+## Related
+
+- **In the modeling view:** [Perpendicular Bisector](construct-perpendicular-bisector) — construct the same perpendicular bisector directly on the canvas.

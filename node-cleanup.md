@@ -35,3 +35,7 @@ Each pass toggles on/off.
 ## Outputs
 
 - **Geometry** (any) — the cleaned geometry.
+
+## Related
+
+- **In the modeling view:** [Clean Up](edit-cleanup) — run the same cleanup from the Edit menu.

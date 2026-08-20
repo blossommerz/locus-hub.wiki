@@ -27,3 +27,7 @@ Give it two adjacent corners — one side of the square — and it builds the fu
 ## Outputs
 
 - **Geometry** (region) — one square per pair of corners.
+
+## Related
+
+- **In the modeling view:** [Square](draw-square) — draw the same square directly on the canvas.

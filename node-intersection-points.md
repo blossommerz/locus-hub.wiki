@@ -27,3 +27,7 @@ Distinct from the boolean Intersect (which keeps the shared area).
 ## Outputs
 
 - **Points** (point) — the points where the two shapes cross.
+
+## Related
+
+- **In the modeling view:** [Intersection Point](construct-intersection-point) — construct the same intersection points directly on the canvas.

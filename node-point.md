@@ -26,3 +26,7 @@
 ## Outputs
 
 - **Point** (point) — the point at those coordinates.
+
+## Related
+
+- **In the modeling view:** [Point](draw-point) — draw the same point directly on the canvas.

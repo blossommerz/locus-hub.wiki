@@ -26,3 +26,7 @@
 ## Outputs
 
 - **Segment** (curve) — the finite straight edge between the two points.
+
+## Related
+
+- **In the modeling view:** [Segment](draw-segment) — draw the same segment directly on the canvas.
