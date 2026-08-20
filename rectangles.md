@@ -35,3 +35,7 @@ The **square** tool works like the directed rectangle's first two clicks, but th
 Rectangles and squares draw as an **outline group**, not a filled block of color. Each one is a tidy bundle of its four corner points and four boundary segments, kept together as a group. This matches Locus's "draw the curves, fill on demand" approach — you get editable outline geometry you can fill later if you want, rather than a solid region forced on you up front.
 
 Because the corners are real points, you can drag any corner to resize, and the shape stays a proper rectangle as you do. Deleting the rectangle removes its whole group cleanly. A rectangle with zero width or height is rejected, so you can't accidentally create a flat one.
+
+## Related
+
+- **In the node graph:** [Rectangle: XY-Aligned](node-rectangle-xy-aligned) · [Rectangle: Directed](node-rectangle-directed) · [Square](node-square) — build the same rectangles as nodes.

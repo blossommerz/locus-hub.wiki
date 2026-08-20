@@ -51,3 +51,7 @@ Either way Locus fills the closed curve in place. Its Fill swatch then shows in 
 
 > [!TIP]
 > Because circles and arcs stay exact, a boolean between them round-trips as arcs — not as a polygon approximation — and offsets and SVG export stay exact too. Reach for real arcs rather than many-sided polygons whenever precision matters.
+
+## Related
+
+- **In the node graph:** [Circle: Center Point](node-circle-center-point) · [Circle: Center Radius](node-circle-center-radius) · [Circle: 3 Points](node-circle-3-points) · [Arc](node-arc) — build the same circles and arcs as nodes.

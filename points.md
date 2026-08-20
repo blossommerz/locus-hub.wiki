@@ -61,3 +61,7 @@ Gliders nudge too, but they move **along their host** rather than in free X/Y. T
 
 > [!NOTE]
 > Arrow nudging applies to free points and gliders. Computed points — intersections, midpoints, divide points — and locked points aren't nudged, because their position comes from their parents.
+
+## Related
+
+- **In the node graph:** [Point](node-point) — build the same point as a node.

@@ -36,3 +36,7 @@ Ellipses draw as true ellipses on screen, not as chains of tiny straight edges. 
 > [!CAUTION]
 > **Confirm against the build**
 > A couple of boundaries to keep in mind. Where an ellipse meets a **circle, arc, or another ellipse**, the crossing is solved to very high precision but by a numerical method rather than a closed form. And ellipses aren't yet part of the flood-fill arrangement, so you can't flood-fill a region against an ellipse boundary. Confirm these against your version if a design leans on them.
+
+## Related
+
+- **In the node graph:** [Ellipse](node-ellipse) · [Elliptical Arc](node-elliptical-arc) — build the same ellipses as nodes.
