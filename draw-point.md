@@ -19,4 +19,4 @@ Click anywhere to drop a point. It snaps to existing points, intersections, and 
 
 ## Related
 
-- **In the node graph:** [Point](node-point) — build the same point as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Point](node-point) — build the same point as a node.

@@ -19,4 +19,4 @@ Click the centre, then a point the circle passes through. Drag either later and 
 
 ## Related
 
-- **In the node graph:** [Circle: Center Point](node-circle-center-point) — build the same circle as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Circle: Center Point](node-circle-center-point) — build the same circle as a node.

@@ -19,4 +19,4 @@ Click the centre, then the start point, then wind to the end — the direction y
 
 ## Related
 
-- **In the node graph:** [Arc](node-arc) — build the same arc as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Arc](node-arc) — build the same arc as a node.

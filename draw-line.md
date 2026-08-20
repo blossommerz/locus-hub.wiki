@@ -19,4 +19,4 @@ Click two points; the line runs infinitely both ways through them and registers 
 
 ## Related
 
-- **In the node graph:** [Line](node-line) — build the same line as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Line](node-line) — build the same line as a node.

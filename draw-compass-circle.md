@@ -19,4 +19,4 @@ Click the centre, then pick an existing circle, arc, or segment to borrow its si
 
 ## Related
 
-- **In the node graph:** [Circle: Center Radius](node-circle-center-radius) — build the same circle as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Circle: Center Radius](node-circle-center-radius) — build the same circle as a node.

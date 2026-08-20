@@ -19,4 +19,4 @@ Click two adjacent corners; the side length and right angles are locked, so the 
 
 ## Related
 
-- **In the node graph:** [Square](node-square) — build the same square as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Square](node-square) — build the same square as a node.

@@ -19,4 +19,4 @@ Click the two endpoints. A segment is finite — it only registers crossings **b
 
 ## Related
 
-- **In the node graph:** [Segment](node-segment) — build the same segment as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Segment](node-segment) — build the same segment as a node.

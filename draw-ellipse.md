@@ -19,4 +19,4 @@ Click the centre, then a point on the major axis, then a point on the minor axis
 
 ## Related
 
-- **In the node graph:** [Ellipse](node-ellipse) — build the same ellipse as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Ellipse](node-ellipse) — build the same ellipse as a node.

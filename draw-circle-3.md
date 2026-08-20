@@ -19,4 +19,4 @@ Click three points; Locus fits the one circle that passes through all of them. M
 
 ## Related
 
-- **In the node graph:** [Circle: 3 Points](node-circle-3-points) — build the same circle as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Circle: 3 Points](node-circle-3-points) — build the same circle as a node.

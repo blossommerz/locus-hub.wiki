@@ -19,4 +19,4 @@ Click two adjacent corners to set the base edge at any angle, then a third click
 
 ## Related
 
-- **In the node graph:** [Rectangle: Directed](node-rectangle-directed) — build the same rectangle as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Rectangle: Directed](node-rectangle-directed) — build the same rectangle as a node.

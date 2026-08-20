@@ -19,4 +19,4 @@ Click two opposite corners; the rectangle stays aligned to the X and Y axes.
 
 ## Related
 
-- **In the node graph:** [Rectangle: XY-Aligned](node-rectangle-xy-aligned) — build the same rectangle as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Rectangle: XY-Aligned](node-rectangle-xy-aligned) — build the same rectangle as a node.

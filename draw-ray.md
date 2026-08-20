@@ -19,4 +19,4 @@ Click the start point, then a second point to set the direction. A ray only regi
 
 ## Related
 
-- **In the node graph:** [Ray](node-ray) — build the same ray as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Ray](node-ray) — build the same ray as a node.

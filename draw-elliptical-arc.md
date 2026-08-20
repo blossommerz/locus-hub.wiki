@@ -19,4 +19,4 @@ Define the ellipse first — centre, major-axis point, minor-axis point — then
 
 ## Related
 
-- **In the node graph:** [Elliptical Arc](node-elliptical-arc) — build the same elliptical arc as a node, so it arrays across a pattern from wired inputs.
+- **In the node graph:** [Elliptical Arc](node-elliptical-arc) — build the same elliptical arc as a node.
