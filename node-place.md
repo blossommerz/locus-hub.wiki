@@ -38,3 +38,8 @@ Both **Rotation°** and **Scale** are typed *any* and apply about the copy's bas
 
 - **A number** — the same rotation / scale for every copy.
 - **A value field** — sampled at each **target point**, so each copy is turned or resized by the image where it lands.
+
+## Related
+
+- [PlaceVariant](node-placevariant) — stamp a different member of a Collection at each site instead of one fixed shape.
+- [Transform nodes](nodes-transform)

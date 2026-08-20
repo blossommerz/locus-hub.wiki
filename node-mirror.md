@@ -28,3 +28,8 @@
 ## Outputs
 
 - **Geometry** (any) — the reflected copy (plus the original with Add OG), each its own group.
+
+## Related
+
+- [MirrorVariant](node-mirrorvariant) — reflect a different member of a Collection per copy instead of one fixed shape.
+- [Transform nodes](nodes-transform)

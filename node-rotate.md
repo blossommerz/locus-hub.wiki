@@ -36,3 +36,8 @@
 
 - **A number** — the rotational array: **Repeat** copies of the geometry, each turned a further Angle° about the **Center** point (**Add OG** keeps the original alongside them).
 - **A value field** — each item is instead rotated **in place**, about its own centroid, by the field's value there. **Repeat**, **Center**, and **Add OG** are ignored — this is a flow/orientation field off an image. (A rotationally symmetric item like a circle shows no change.)
+
+## Related
+
+- [RotateVariant](node-rotatevariant) — turn a different member of a Collection into each rotation slot instead of one fixed shape.
+- [Transform nodes](nodes-transform)

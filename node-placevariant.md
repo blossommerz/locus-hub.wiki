@@ -42,3 +42,8 @@ Wire a Random Per-Point field into Index for a different variant per site (a til
 - **Any other value field** — sampled per site, so a spatial pattern picks the member.
 
 **Rotation°** and **Scale** behave like [Place](node-place)'s: a number applies uniformly, a value field samples where each copy lands.
+
+## Related
+
+- [Place](node-place) — the single-shape version · [RotateVariant](node-rotatevariant) · [MirrorVariant](node-mirrorvariant) · [RotateMirrorVariant](node-rotatemirrorvariant) — the same idea with rotation and reflection.
+- [Collect](node-collect) — build the Collection · [Random](node-random) — a different member per site via **Index** · [Lists & collections](lists-collections)
