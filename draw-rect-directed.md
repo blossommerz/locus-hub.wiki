@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Rectangle (directed)  ·  **Node:** [Rectangle (directed)](node-rectangle-directed)  ·  **In depth:** [Rectangles & squares](rectangles)
 
 Click two adjacent corners to set the base edge at any angle, then a third click to set the width.
+
+## Related
+
+- **In the node graph:** [Rectangle: Directed](node-rectangle-directed) — build the same rectangle as a node, so it arrays across a pattern from wired inputs.

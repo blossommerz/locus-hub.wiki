@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Ellipse  ·  **Node:** [Ellipse](node-ellipse)  ·  **In depth:** [Ellipses](ellipses)
 
 Click the centre, then a point on the major axis, then a point on the minor axis. All three stay editable.
+
+## Related
+
+- **In the node graph:** [Ellipse](node-ellipse) — build the same ellipse as a node, so it arrays across a pattern from wired inputs.

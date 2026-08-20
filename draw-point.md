@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Point  ·  **Node:** [Point](node-point)  ·  **In depth:** [Points](points)
 
 Click anywhere to drop a point. It snaps to existing points, intersections, and guides as you hover. A free point can be dragged later; points pinned to a curve or computed from other objects update on their own.
+
+## Related
+
+- **In the node graph:** [Point](node-point) — build the same point as a node, so it arrays across a pattern from wired inputs.

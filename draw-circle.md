@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Circle  ·  **Node:** [Circle](node-circle-center-point)  ·  **In depth:** [Circles & arcs](circles-arcs)
 
 Click the centre, then a point the circle passes through. Drag either later and the circle updates.
+
+## Related
+
+- **In the node graph:** [Circle: Center Point](node-circle-center-point) — build the same circle as a node, so it arrays across a pattern from wired inputs.

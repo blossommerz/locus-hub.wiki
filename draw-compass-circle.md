@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Compass Circle  ·  **Node:** [Compass Circle](node-circle-center-radius)  ·  **In depth:** [Circles & arcs](circles-arcs)
 
 Click the centre, then pick an existing circle, arc, or segment to borrow its size. The circle's radius then tracks that object — resize the source and the circle follows.
+
+## Related
+
+- **In the node graph:** [Circle: Center Radius](node-circle-center-radius) — build the same circle as a node, so it arrays across a pattern from wired inputs.

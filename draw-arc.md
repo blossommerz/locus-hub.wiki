@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Arc  ·  **Node:** [Arc](node-arc)  ·  **In depth:** [Circles & arcs](circles-arcs)
 
 Click the centre, then the start point, then wind to the end — the direction you wind sets whether you get the minor or major arc.
+
+## Related
+
+- **In the node graph:** [Arc](node-arc) — build the same arc as a node, so it arrays across a pattern from wired inputs.

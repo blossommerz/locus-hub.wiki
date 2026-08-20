@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Circle through 3 Points  ·  **Node:** [Circle through 3 Points](node-circle-3-points)  ·  **In depth:** [Circles & arcs](circles-arcs)
 
 Click three points; Locus fits the one circle that passes through all of them. Move any point and the circle re-fits.
+
+## Related
+
+- **In the node graph:** [Circle: 3 Points](node-circle-3-points) — build the same circle as a node, so it arrays across a pattern from wired inputs.

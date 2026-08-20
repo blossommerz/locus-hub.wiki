@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Line  ·  **Node:** [Line](node-line)  ·  **In depth:** [Lines, rays & segments](lines)
 
 Click two points; the line runs infinitely both ways through them and registers crossings along its whole length. Its defining points stay editable.
+
+## Related
+
+- **In the node graph:** [Line](node-line) — build the same line as a node, so it arrays across a pattern from wired inputs.

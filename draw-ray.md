@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Ray  ·  **Node:** [Ray](node-ray)  ·  **In depth:** [Lines, rays & segments](lines)
 
 Click the start point, then a second point to set the direction. A ray only registers crossings on the **forward** half, ahead of its start.
+
+## Related
+
+- **In the node graph:** [Ray](node-ray) — build the same ray as a node, so it arrays across a pattern from wired inputs.

@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Elliptical Arc  ·  **Node:** [Elliptical Arc](node-elliptical-arc)  ·  **In depth:** [Ellipses](ellipses)
 
 Define the ellipse first — centre, major-axis point, minor-axis point — then click a start and an end to trim it to an arc. Five clicks in all.
+
+## Related
+
+- **In the node graph:** [Elliptical Arc](node-elliptical-arc) — build the same elliptical arc as a node, so it arrays across a pattern from wired inputs.

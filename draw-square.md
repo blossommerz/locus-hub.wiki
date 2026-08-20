@@ -16,3 +16,7 @@
 **Menu:** Draw ▸ Square  ·  **Node:** [Square](node-square)  ·  **In depth:** [Rectangles & squares](rectangles)
 
 Click two adjacent corners; the side length and right angles are locked, so the second click sets the whole square.
+
+## Related
+
+- **In the node graph:** [Square](node-square) — build the same square as a node, so it arrays across a pattern from wired inputs.
