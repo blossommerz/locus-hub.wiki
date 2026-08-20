@@ -17,16 +17,20 @@ This two-part walkthrough builds a small construction by hand and then feeds it 
 
 Part 1 shows the two ideas that make Locus tick: geometry stays **associative** — it updates the moment its inputs move — and a point can be **pinned to a curve** so it slides along it.
 
-### Draw two points and a circle
+### Draw two points
 
-<img src="images/first-pattern/two-points.png" width="49%" alt="Two free points, A and B, on the canvas"> <img src="images/first-pattern/circle.png" width="49%" alt="A circle built from the two points — A at the center, B on the edge">
+<p align="center"><img src="images/first-pattern/two-points.png" width="100%" alt="Two free points, A and B, on the canvas"></p>
 
-1. Choose **Draw ▸ Points** and click twice on the canvas to drop two points. Then press **Esc**.
+Choose **Draw ▸ Points** and click twice on the canvas to drop two points. Then press **Esc**.
 
 > [!IMPORTANT]
 > **Press Escape between commands.** Escape does two things: it finishes the tool you're in, *and* it clears your current selection. That second part matters — most Locus commands will pick up whatever geometry you already have selected and use it as their input if they can, so a leftover selection can quietly feed into your next command and change what it does. Pressing **Esc** first gives each command a clean slate. Build the habit now: **command → Escape → next command.**
 
-2. Choose **Draw ▸ Circle: Center Point**. Click the first point to set the center, then the second point to set the radius — a circle appears, passing through that second point. Then press **Esc**.
+### Draw the circle
+
+<p align="center"><img src="images/first-pattern/circle.png" width="100%" alt="A circle built from the two points — A at the center, B on the edge"></p>
+
+Choose **Draw ▸ Circle: Center Point**. Click the first point to set the center, then the second point to set the radius — a circle appears, passing through that second point. Then press **Esc**.
 
 ### Watch it stay connected
 
@@ -34,7 +38,7 @@ Grab either point and move it. The circle follows — drag the center and the wh
 
 ### Pin a point to the circle
 
-<img src="images/first-pattern/glider.png" width="49%" alt="A segment from glider C on the circle to point B">
+<p align="center"><img src="images/first-pattern/glider.png" width="100%" alt="A segment from glider C on the circle to point B"></p>
 
 1. Press **Esc** to clear any selection, then choose **Draw ▸ Segment**.
 2. Click the point that sits **on** the circle, then click **anywhere along the circle itself** for the segment's far end. Because that second click lands on the circle, Locus binds the new point to it — a **glider** — and draws a segment between the two points. Then press **Esc**.
