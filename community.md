@@ -36,6 +36,8 @@ Found something broken? Open an [**Issue**](https://github.com/blossommerz/locus
 
 Locus Studio is entering public beta soon. To be notified the moment it launches, email an inquiry to **[algoristanm@gmail.com](mailto:algoristanm@gmail.com)**.
 
+Everyone who actively takes part in the public beta receives a **free one-year license** — see [Licensing & activation](licensing) to claim it once you're in.
+
 ## How this community runs
 
 Locus Studio is a small, one-person project built in the open — so a few things to set expectations:
