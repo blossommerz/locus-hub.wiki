@@ -16,3 +16,7 @@
 **Menu:** Combine ▸ Region  ·  **Node:** [Region](node-region)  ·  **In depth:** [Regions & booleans](regions-booleans)
 
 Select an enclosed set of edges — or the points that define them — and Locus fills the area they bound into a single region. It updates live as the boundary moves; an unclosed boundary won't fill.
+
+## Related
+
+- **In the node graph:** [Region](node-region) — build the same region as a node.

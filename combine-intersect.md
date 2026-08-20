@@ -16,3 +16,7 @@
 **Menu:** Combine ▸ Intersect  ·  **Node:** [Intersect](node-intersect)  ·  **In depth:** [Regions & booleans](regions-booleans)
 
 Pick two overlapping regions; Intersect keeps only the area they share.
+
+## Related
+
+- **In the node graph:** [Intersect](node-intersect) — apply the same intersection as a node.

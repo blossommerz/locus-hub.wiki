@@ -16,3 +16,7 @@
 **Menu:** Combine ▸ Union  ·  **Node:** [Union](node-union)  ·  **In depth:** [Regions & booleans](regions-booleans)
 
 Pick two overlapping regions; Union merges them into a single region bounded by their outer edge.
+
+## Related
+
+- **In the node graph:** [Union](node-union) — apply the same union as a node.

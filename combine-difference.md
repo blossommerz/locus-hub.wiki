@@ -16,3 +16,7 @@
 **Menu:** Combine ▸ Difference  ·  **Node:** [Difference](node-difference)  ·  **In depth:** [Regions & booleans](regions-booleans)
 
 Pick two regions; Difference subtracts the second from the first, leaving the part of the first that the second doesn't cover.
+
+## Related
+
+- **In the node graph:** [Difference](node-difference) — apply the same difference as a node.
