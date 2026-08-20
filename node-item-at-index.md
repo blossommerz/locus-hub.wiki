@@ -26,3 +26,8 @@
 ## Outputs
 
 - **Item** (any) — the single item at that index.
+
+## Related
+
+- [Collect](node-collect) — build the list to index into · [List Length](node-list-length) — how many items there are, which bounds the Index.
+- [Lists & collections](lists-collections) · [Data nodes](nodes-data)

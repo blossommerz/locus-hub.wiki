@@ -25,3 +25,8 @@
 ## Outputs
 
 - **Count** (number) — how many items the list holds.
+
+## Related
+
+- [Collect](node-collect) — build the list · [Item at Index](node-item-at-index) — pull one item out by position.
+- [Lists & collections](lists-collections) · [Data nodes](nodes-data)

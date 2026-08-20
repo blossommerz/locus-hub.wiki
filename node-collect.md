@@ -25,3 +25,8 @@
 ## Outputs
 
 - **List** (any) — the gathered items as one list.
+
+## Related
+
+- [Item at Index](node-item-at-index) — pull one item back out by position · [List Length](node-list-length) — count what's in the list.
+- [Lists & collections](lists-collections) · [Data nodes](nodes-data)
