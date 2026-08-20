@@ -58,3 +58,8 @@ Wire in a list of *points*. With two points the node uses the distance between t
 <p align="center"><img src="images/diagrams/node-circle-radius-field.png" width="380" alt="Radius from a value field"></p>
 
 Wire in a value *field* (for example [Image Sample](node-image-sample) → [Graph Mapper](node-graph-mapper)). Each circle's radius is sampled from the field at its own centre, so a grid of centres becomes a halftone — dots sized by local tone.
+
+## Related
+
+- [Image Sample](node-image-sample) · [Graph Mapper](node-graph-mapper) · [Random](node-random) — value-field sources for the **Radius** input.
+- [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)

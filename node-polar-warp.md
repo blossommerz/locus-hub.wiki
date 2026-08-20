@@ -38,3 +38,8 @@ Endpoints move, lines stay straight. Power eases the radial spacing; wire a Grap
 ## Outputs
 
 - **Geometry** (any) — the warped geometry on the annulus.
+
+## Related
+
+- [Graph Mapper](node-graph-mapper) — the curve the **Radial** input reads to shape the warp.
+- [Field-aware nodes](field-nodes) — which inputs can read a field
