@@ -7,6 +7,9 @@
 
 <!-- /breadcrumb -->
 
+> [!IMPORTANT]
+> **🚀 Public beta is coming soon.** Locus Studio is about to open up for public beta. Want to be notified the moment it launches? **Email an inquiry to [algoristanm@gmail.com](mailto:algoristanm@gmail.com)** and we'll add you to the list.
+
 # Licensing & activation
 
 *Drawing and building are always unlocked; saving and exporting need a license. Here's how activation works.*
