@@ -17,12 +17,13 @@
 
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Perpendicular Bisector
 
+There are two ways to hand it the segment to bisect, and you use **one or the other**: wire a ready-made **Segment**, or give it the two endpoints as **Point A** and **Point B**. If a segment is wired, it takes priority and the two point inputs are ignored; with nothing on Segment, the node falls back to A and B.
 
 ## Inputs
 
-- **Point A** (point)
-- **Point B** (point)
+- **Segment** (curve) — a segment (or any geometry containing straight segments) whose endpoints set the segment to bisect. Built this way, the bisector tracks those endpoints as they move. Every straight segment wired in yields its own bisector.
+- **Point A** (point) / **Point B** (point) — the fallback, used only when no segment is wired: the bisector crosses the midpoint of A→B at a right angle. Point lists pair index-for-index, one line per pair.
 
 ## Outputs
 
-- **Line** (curve)
+- **Line** (curve) — the perpendicular bisector line.

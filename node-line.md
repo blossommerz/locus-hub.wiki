@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **Point 1** (point)
-- **Point 2** (point)
+- **Point 1** (point) — the first point the line passes through.
+- **Point 2** (point) — the second point the line passes through.
 
 ## Outputs
 
-- **Line** (curve)
+- **Line** (curve) — the infinite line through the two points.

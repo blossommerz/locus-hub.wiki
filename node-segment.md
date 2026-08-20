@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **Start** (point)
-- **End** (point)
+- **Start** (point) — the point the segment begins at.
+- **End** (point) — the point the segment ends at.
 
 ## Outputs
 
-- **Segment** (curve)
+- **Segment** (curve) — the finite straight edge between the two points.

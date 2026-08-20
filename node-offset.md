@@ -20,13 +20,13 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Distance** (any)
-- **Corner** (number)
+- **Geometry** (any) — the shape(s) to grow or shrink.
+- **Distance** (any) — the signed offset distance (a number or a value field).
+- **Corner** (number) — how outer corners fill (0 Sharp/miter, 1 Round, 2 Chamfer, 3 None).
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the offset geometry.
 
 ## The Distance input — number vs field
 

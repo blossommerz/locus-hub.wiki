@@ -20,10 +20,10 @@
 
 ## Inputs
 
-- **Point A** (point)
-- **Point B** (point)
-- **Parts** (any)
+- **Segment** (curve) — a segment whose two endpoints set the span to divide; wire this *or* the two points below. A wired segment takes priority over Point A / Point B, and every straight segment wired in gets divided.
+- **Point A** (point) / **Point B** (point) — the span endpoints, used when no segment is wired. Point lists pair index-for-index; a lone point on one side is shared with every point on the other.
+- **Parts** (any) — how many equal pieces to split each span into (editable, default 4 → 3 interior points). Takes a number or a value field.
 
 ## Outputs
 
-- **Points** (point)
+- **Points** (point) — a **list** of points, not a single one: the n−1 interior division points for each span, flattened into one flat list (all spans in order). Divide a segment into 5 parts and you get a list of 4 points. To pull out one specific point — the first split, or the middle — wire this into an [Item at Index](node-item-at-index) node and set its **Index** (0-based: 0 is the point nearest A, counting toward B). Everything downstream that accepts a point list (Place, Polygon via [Collect](node-collect), and so on) can take the whole list at once.

@@ -21,9 +21,9 @@ Add these from **Primitives** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-ray.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ray](node-ray)** — a half-line from each start point, through a second point, extended infinitely.
 
-<img src="images/icons/node-circle-center-radius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: Center Radius](node-circle-center-radius)** — a circle at each centre; radius from a number, an arc/circle's radius, or a segment's length; or wire a value Field into Radius for per-circle image-driven halftones.
-
 <img src="images/icons/node-circle-center-point.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: Center Point](node-circle-center-point)** — a circle at each centre through a second point on it (radius = the distance between them).
+
+<img src="images/icons/node-circle-center-radius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: Center Radius](node-circle-center-radius)** — a circle at each centre; radius from a number, an arc/circle's radius, or a segment's length; or wire a value Field into Radius for per-circle image-driven halftones.
 
 <img src="images/icons/node-circle-3-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: 3 Points](node-circle-3-points)** — the circle through three points (circumcircle); pairs point lists index-for-index.
 

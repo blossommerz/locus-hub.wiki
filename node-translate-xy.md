@@ -20,12 +20,12 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **X** (number)
-- **Y** (number)
-- **Count** (number)
-- **Add OG** (on/off)
+- **Geometry** (any) — the shape(s) to step into copies.
+- **X** (number) — the horizontal offset between successive copies.
+- **Y** (number) — the vertical offset between successive copies.
+- **Count** (number) — how many copies to make; copy k lands at k × (X, Y).
+- **Add OG** (on/off) — also keep the original in place alongside the copies.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the copies as a list, each a distinct group.

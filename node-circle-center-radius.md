@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Circle: Center Radius
 
-‹ Previous: [Ray](node-ray) | Next: [Circle: Center Point](node-circle-center-point) ›
+‹ Previous: [Circle: Center Point](node-circle-center-point) | Next: [Circle: 3 Points](node-circle-3-points) ›
 
 # Node Library
 
@@ -18,12 +18,12 @@
 
 ## Inputs
 
-- **Center** (point)
-- **Radius** (any)
+- **Center** (point) — the center point of each circle.
+- **Radius** (any) — the radius, as a number or taken from another arc/circle's radius or a segment's length.
 
 ## Outputs
 
-- **Geometry** (region)
+- **Geometry** (region) — one full circle per center.
 
 ## The Radius input
 

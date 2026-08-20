@@ -20,11 +20,11 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Axis Start** (point)
-- **Axis End** (point)
-- **Add OG** (on/off)
+- **Geometry** (any) — the shape to reflect.
+- **Axis Start** (point) — first point defining the mirror axis; defaults to the origin.
+- **Axis End** (point) — second point defining the mirror axis; defaults to the Y-axis.
+- **Add OG** (on/off) — also keep the original alongside the mirror.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the reflected copy (plus the original with Add OG), each its own group.

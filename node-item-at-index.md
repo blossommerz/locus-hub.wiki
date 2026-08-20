@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **List** (any)
-- **Index** (number)
+- **List** (any) — the list to pull an item out of.
+- **Index** (number) — which item to pull, 0-based (negative counts from the end).
 
 ## Outputs
 
-- **Item** (any)
+- **Item** (any) — the single item at that index.

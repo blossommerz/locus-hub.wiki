@@ -22,19 +22,19 @@ Endpoints move, lines stay straight. Power eases the radial spacing; wire a Grap
 
 ## Inputs
 
-- **Geometry** (any)
-- **Center** (point)
-- **Inner Radius** (number)
-- **Outer Radius** (number)
-- **Power** (number)
-- **Start Angle°** (number)
-- **Turns** (number)
-- **Repeat** (number)
-- **Clockwise** (on/off)
-- **Weld Seams** (on/off)
-- **Weld Tol** (number)
-- **Radial** (any)
+- **Geometry** (any) — the shape whose bounding box is the flat domain to warp.
+- **Center** (point) — the center the annulus is built around.
+- **Inner Radius** (number) — the radius at the domain's bottom edge.
+- **Outer Radius** (number) — the radius at the domain's top edge.
+- **Power** (number) — eases the radial spacing of rows.
+- **Start Angle°** (number) — the angle where the seam is pinned.
+- **Turns** (number) — the angular span of one copy, in revolutions.
+- **Repeat** (number) — how many copies to wrap around the ring.
+- **Clockwise** (on/off) — sweeps clockwise when on.
+- **Weld Seams** (on/off) — dissolves shared edges between copies.
+- **Weld Tol** (number) — the distance tolerance for welding seams.
+- **Radial** (any) — a Graph Mapper field that shapes the radial spacing.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the warped geometry on the annulus.

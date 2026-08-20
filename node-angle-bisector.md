@@ -22,14 +22,14 @@ Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray 
 
 ## Inputs
 
-- **Vertex** (point)
-- **Arm 1** (any)
-- **Arm 2** (any)
-- **Only Ray** (on/off)
+- **Vertex** (point) — the corner point the bisector sits at (ignored in the two-line form).
+- **Arm 1** (any) — the first arm, as a point or as a line/ray/segment.
+- **Arm 2** (any) — the second arm, as a point or as a line/ray/segment.
+- **Only Ray** (on/off) — output a forward ray from the vertex instead of a full line.
 
 ## Outputs
 
-- **Line** (curve)
+- **Line** (curve) — the bisecting line (or ray, with Only Ray on).
 
 ## Two ways to give the arms
 

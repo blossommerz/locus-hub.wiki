@@ -33,6 +33,16 @@ Changing the working unit only **relabels** the numbers in the Layers panel's X/
 
 The same unit also drives the arrow-key nudge step (see below), so a default step of 0.1 reads as 0.1 mm in millimeters and scales naturally when you switch units.
 
+### The node graph is always millimeters
+
+The working unit relabels the **modeling** side only. The node graph does not follow it — **node number inputs are always in millimeters**, whatever your working unit. Nothing on the node side is unit-aware, because a node's numbers aren't all lengths: Count X and Spacing X sit side by side, and Seed, Index, and Angle aren't lengths at all. There's no sensible single unit to relabel them with, so they stay in mm.
+
+That's fine as long as you're working in mm. But the moment your working unit is *not* mm, the two panes show numbers that look alike and mean different things — a `25` in the Layers panel is 25 inches, while a `25` on a node is 25 millimeters. So Locus says so, plainly: a warning stripe appears across the top of the node pane, just under its icon bar, reading
+
+> ⚠ Node values are in Millimeters — working unit is Inches
+
+drawn in your theme's Selection Highlight so it's hard to miss. It's only there while the working unit isn't mm — switch back to millimeters and it clears itself. You can also dismiss it with the **×** on the stripe; it stays dismissed for the rest of that run of the app (closing and reopening the node window won't bring it back), and re-arms on a genuine relaunch or when you next leave mm.
+
 ## Nudge step
 
 When the modeling pane is focused and you're not typing in a field, the arrow keys move selected free points by a small step. Hold **Shift** to move ten times as far. You set the base step in Settings, expressed in your current working unit (default 0.1).

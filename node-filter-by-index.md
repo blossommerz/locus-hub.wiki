@@ -27,7 +27,7 @@ Every and Offset are inline-editable on the node face — double-click and type,
 
 ## Inputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the list of items to filter by position.
 - **Every** (number, editable — default 2)
 - **Offset** (number, editable — default 0)
 

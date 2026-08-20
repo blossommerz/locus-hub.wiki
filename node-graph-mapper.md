@@ -20,14 +20,14 @@
 
 ## Inputs
 
-- **In** (any)
-- **Out Min** (number)
-- **Out Max** (number)
-- **Preview** (on/off)
+- **In** (any) — the number or field to remap through the curve.
+- **Out Min** (number) — the low end of the output range.
+- **Out Max** (number) — the high end of the output range.
+- **Preview** (on/off) — toggles the in-place curve preview.
 
 ## Outputs
 
-- **Out** (any)
+- **Out** (any) — the remapped value or field.
 
 ## The In input — a value or a field
 

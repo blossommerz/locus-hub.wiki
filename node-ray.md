@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Ray
 
-‹ Previous: [Line](node-line) | Next: [Circle: Center Radius](node-circle-center-radius) ›
+‹ Previous: [Line](node-line) | Next: [Circle: Center Point](node-circle-center-point) ›
 
 # Node Library
 
@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **Start** (point)
-- **Through** (point)
+- **Start** (point) — the point the ray shoots out from.
+- **Through** (point) — the point the ray aims through before extending infinitely.
 
 ## Outputs
 
-- **Ray** (curve)
+- **Ray** (curve) — the half-line from the start through the second point.

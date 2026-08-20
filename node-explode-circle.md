@@ -24,9 +24,9 @@
 
 ## Inputs
 
-- **Circle** (any)
+- **Circle** (any) — the circle to break apart.
 
 ## Outputs
 
-- **Center** (point)
-- **Radius** (number)
+- **Center** (point) — the circle's center point.
+- **Radius** (number) — the circle's radius.

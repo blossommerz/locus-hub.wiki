@@ -18,7 +18,7 @@
 It has two outputs, and the difference is the key to random patterns:
 
 - **Value** is a single number — one draw for the whole node graph.
-- **Per-Point** is a *spatial field*: a fresh draw at every position it's sampled, one pick per lattice site. This is how a `_rand` scatter gives every cell of a pattern its own random tile.
+- **Per-Point** is a *spatial field*: a fresh draw at every site it's sampled, one pick per lattice position. Each draw is keyed to the **site's index** — its place in the lattice's emission order — not its coordinates, so a site's pick **stays glued to that site** even as you move, scale, or rotate the whole field. This is how a `_rand` scatter gives every cell of a pattern its own random tile that survives being transformed.
 
 **Category:** Input · **Add menu:** Input ▸ Random
 
@@ -30,8 +30,8 @@ It has two outputs, and the difference is the key to random patterns:
 
 ## Outputs
 
-- **Value** (number) — one draw, shared everywhere it's wired.
-- **Per-Point** (field) — a fresh draw at each position it's sampled.
+- **Value** (number) — one draw, shared everywhere it's wired. Snaps to the **Min + k·Step** series; change **Seed** to reroll.
+- **Per-Point** (field) — a *value field*, not a plain number: a distinct draw at every site it's sampled, each one snapped to the same **Min + k·Step** series. Because it's a field, it only connects to **field-aware inputs** (the ones that sample per site — see the tip); wire it into an ordinary number input and it won't read as a number. Every draw is keyed to its site's **index**, so the field is deterministic — the same site always gets the same pick until **Seed**, **Min**, **Max**, or **Step** changes, and the pick follows the site through any transform.
 
 > [!TIP]
-> Wire **Per-Point** into an input that's sampled across space — a [Place](nodes-transform)/PlaceVariant **Index**, a [Rotate](nodes-transform) **Angle**, a [Circle](nodes-primitives) **Radius** — to vary each copy independently. Wire **Value** in for one shared random number.
+> Wire **Per-Point** into a field-aware input — one that's sampled once per site — to vary each copy independently: a [Place](nodes-transform)/PlaceVariant **Index**, a [Rotate](nodes-transform) **Angle**, a [Circle](nodes-primitives) **Radius**. Wire **Value** in for one shared random number.

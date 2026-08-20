@@ -23,10 +23,10 @@ Sorts a mixed bundle of geometry into three clean streams by kind — so you can
 
 ## Inputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the mixed geometry to split.
 
 ## Outputs
 
-- **Points** (point)
+- **Points** (point) — the loose points.
 - **Curves** (curve) — the open (unclosed) contours
 - **Regions** (region) — the closed contours

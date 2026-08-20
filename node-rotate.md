@@ -20,15 +20,15 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Center** (point)
-- **Angle°** (any)
-- **Repeat** (number)
-- **Add OG** (on/off)
+- **Geometry** (any) — the shape to rotate.
+- **Center** (point) — the pivot the copies turn about.
+- **Angle°** (any) — degrees per step (positive turns clockwise); a number for the array, or a value field to spin each item in place.
+- **Repeat** (number) — how many rotated copies to make; copy k is turned k × Angle°.
+- **Add OG** (on/off) — also keep the original alongside the copies.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the rotated copies as a list, each its own group.
 
 ## The Angle° input — number vs field
 

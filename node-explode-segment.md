@@ -23,9 +23,9 @@
 
 ## Inputs
 
-- **Segment** (any)
+- **Segment** (any) — the segment to break apart.
 
 ## Outputs
 
-- **Start** (point)
-- **End** (point)
+- **Start** (point) — the segment's first endpoint.
+- **End** (point) — the segment's other endpoint.

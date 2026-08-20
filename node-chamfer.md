@@ -20,10 +20,10 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Distance** (number)
-- **Edges** (number)
+- **Geometry** (any) — the shape(s) whose corners to bevel.
+- **Distance** (number) — how far back each corner is cut.
+- **Edges** (number) — bevel segments per corner (1 = a flat bevel, higher = a faceted round).
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the corner-beveled geometry.

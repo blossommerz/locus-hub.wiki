@@ -20,11 +20,11 @@
 
 ## Inputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the circle, arc, segment, or points to measure.
 
 ## Outputs
 
-- **Radius** (number)
+- **Radius** (number) — the radius (or segment length), as a number.
 
 ## What Radius reads
 

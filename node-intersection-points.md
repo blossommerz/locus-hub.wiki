@@ -21,9 +21,9 @@ Distinct from the boolean Intersect (which keeps the shared area).
 
 ## Inputs
 
-- **A** (any)
-- **B** (any)
+- **A** (any) — the first shape.
+- **B** (any) — the second shape.
 
 ## Outputs
 
-- **Points** (point)
+- **Points** (point) — the points where the two shapes cross.

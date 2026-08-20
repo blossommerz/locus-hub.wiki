@@ -20,19 +20,19 @@ Wire a Random Per-Point field into Index for a fresh draw per copy. Repeat 1/2/3
 
 ## Inputs
 
-- **Collection** (any)
-- **Points** (point)
-- **Base Point** (point)
-- **Angle\u00b0** (any)
-- **Repeat** (number)
-- **Add OG** (on/off)
-- **Axis A** (point)
-- **Axis B** (point)
-- **Index** (any)
+- **Collection** (any) — the set of members to pick from.
+- **Points** (point) — the sites; a mirrored rosette is stamped on each.
+- **Base Point** (point) — the spot each member reflects, turns about, and lands on; defaults to its centroid.
+- **Angle°** (any) — degrees per rotation slot; copy k sits at k × Angle° (positive turns clockwise).
+- **Repeat** (number) — rotation slots per rosette; 1/2/3/5 gives D2/D3/D4/D6.
+- **Add OG** (on/off) — also include the un-rotated slot at 0.
+- **Axis A** (point) — first point defining the reflection axis; keep it at the base.
+- **Axis B** (point) — second point defining the reflection axis.
+- **Index** (any) — which member each copy draws (0-based, wraps); a number, or a per-copy field.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the mirrored-rosette copies as a list, each its own group.
 
 ## The Index input — one member or a per-copy draw
 

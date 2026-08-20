@@ -24,11 +24,11 @@
 
 ## Inputs
 
-- **Arc** (any)
+- **Arc** (any) — the arc to break into its parts.
 
 ## Outputs
 
-- **Center** (point)
-- **Start** (point)
-- **End** (point)
-- **Radius** (number)
+- **Center** (point) — the arc's center point.
+- **Start** (point) — the point where the arc begins.
+- **End** (point) — the point where the arc ends.
+- **Radius** (number) — the arc's radius.

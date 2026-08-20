@@ -20,10 +20,10 @@
 
 ## Inputs
 
-- **Lower Left** (point)
-- **Lower Right** (point)
-- **Alpha** (number)
+- **Lower Left** (point) — pins the image's lower-left corner in the world.
+- **Lower Right** (point) — pins the lower-right corner, setting size and tilt.
+- **Alpha** (number) — the image's opacity.
 
 ## Outputs
 
-- **Image** (any)
+- **Image** (any) — the placed reference image.

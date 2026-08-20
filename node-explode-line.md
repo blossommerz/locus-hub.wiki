@@ -26,9 +26,9 @@ An infinite construction line is drawn far past its two defining points, but it 
 
 ## Inputs
 
-- **Line** (any)
+- **Line** (any) — the infinite line to break apart.
 
 ## Outputs
 
-- **Point 1** (point)
-- **Point 2** (point)
+- **Point 1** (point) — the line's first defining point.
+- **Point 2** (point) — the line's second defining point.

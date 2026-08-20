@@ -26,9 +26,9 @@ Breaks a rectangle, square, or other straight-edged closed shape into its parts:
 
 ## Inputs
 
-- **Shape** (any)
+- **Shape** (any) — the closed shape to break apart.
 
 ## Outputs
 
-- **Corners** (point)
-- **Edges** (curve)
+- **Corners** (point) — the shape's corner points.
+- **Edges** (curve) — each side as its own segment.

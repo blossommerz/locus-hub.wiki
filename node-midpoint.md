@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **Point A** (point)
-- **Point B** (point)
+- **Point A** (point) — one end of the span.
+- **Point B** (point) — the other end of the span.
 
 ## Outputs
 
-- **Point** (point)
+- **Point** (point) — the point halfway between A and B.

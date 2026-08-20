@@ -18,7 +18,7 @@
 
 ## Inputs
 
-- **Data** (any)
+- **Data** (any) — the value to display as text.
 
 ## Outputs
 

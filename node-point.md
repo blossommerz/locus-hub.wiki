@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **X** (number)
-- **Y** (number)
+- **X** (number) — the horizontal coordinate of the point.
+- **Y** (number) — the vertical coordinate of the point.
 
 ## Outputs
 
-- **Point** (point)
+- **Point** (point) — the point at those coordinates.

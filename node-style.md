@@ -20,13 +20,13 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Fill** (colour)
-- **Stroke** (colour)
-- **Stroke W** (number)
-- **Dash** (number)
-- **Gap** (number)
+- **Geometry** (any) — the shape to stamp the style onto.
+- **Fill** (colour) — tints the region's interior.
+- **Stroke** (colour) — colours the outline or open curve.
+- **Stroke W** (number) — the stroke width in mm; 0 = no stroke.
+- **Dash** (number) — the dash length in mm; 0 leaves it undashed.
+- **Gap** (number) — the gap length in mm between dashes.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the same geometry with the style attached.

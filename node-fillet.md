@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Radius** (number)
+- **Geometry** (any) — the shape(s) whose corners to round.
+- **Radius** (number) — the tangent-arc radius each corner rounds to.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the corner-rounded geometry.

@@ -20,8 +20,8 @@
 
 ## Inputs
 
-- **Image** (any)
+- **Image** (any) — the image to sample across space.
 
 ## Outputs
 
-- **Field** (any)
+- **Field** (any) — the sampled channel as a position-to-value field.

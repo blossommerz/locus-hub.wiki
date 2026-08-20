@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Circle: 3 Points
 
-‹ Previous: [Circle: Center Point](node-circle-center-point) | Next: [Arc](node-arc) ›
+‹ Previous: [Circle: Center Radius](node-circle-center-radius) | Next: [Arc](node-arc) ›
 
 # Node Library
 
@@ -21,9 +21,9 @@ Feed it three points and it finds the one circle that passes through all three �
 
 ## Inputs
 
-- **Point 1** (point)
-- **Point 2** (point)
-- **Point 3** (point)
+- **Point 1** (point) — the first point the circle passes through.
+- **Point 2** (point) — the second point the circle passes through.
+- **Point 3** (point) — the third point the circle passes through.
 
 ## Outputs
 

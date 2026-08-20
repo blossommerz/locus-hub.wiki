@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **Point** (point)
+- **Point** (point) — the point to split into numbers.
 
 ## Outputs
 
-- **X** (number)
-- **Y** (number)
+- **X** (number) — the point's horizontal coordinate.
+- **Y** (number) — the point's vertical coordinate.

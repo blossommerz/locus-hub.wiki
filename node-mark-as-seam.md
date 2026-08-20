@@ -22,9 +22,9 @@ from Select Outer Edges) as seams so Weld can dissolve tile/copy boundaries. Onl
 
 ## Inputs
 
-- **Geometry** (any)
-- **Edges** (curve)
+- **Geometry** (any) — the geometry to tag seams on.
+- **Edges** (curve) — the edges (e.g. from Select Outer Edges) to mark as seams.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the geometry with matching straight edges flagged as seams.

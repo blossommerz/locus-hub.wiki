@@ -20,19 +20,19 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Count X** (number)
-- **Count Y** (number)
-- **Upright** (number)
-- **Vector 1** (any)
-- **Vector 2** (any)
-- **Base** (point)
-- **Weld** (on/off)
-- **Weld Tol** (number)
+- **Geometry** (any) — the shape to tile across the lattice.
+- **Count X** (number) — number of steps along Vector 1.
+- **Count Y** (number) — number of steps along Vector 2.
+- **Upright** (number) — 0 off, 1 straightens V1 across columns, 2 straightens V2 across rows, to keep the block rectangular.
+- **Vector 1** (any) — the first basis step; a segment (a→b), or a point tip paired with Base.
+- **Vector 2** (any) — the second basis step; a segment (a→b), or a point tip paired with Base.
+- **Base** (point) — the point a Vector given as a tip is measured from (tip − base).
+- **Weld** (on/off) — fuse touching copies into merged regions.
+- **Weld Tol** (number) — the distance tolerance for welding.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the lattice of copies as a list, each cell its own group.
 
 ## Vector 1 & Vector 2 — a segment, or a point + Base
 

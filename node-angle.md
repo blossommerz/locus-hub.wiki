@@ -20,10 +20,10 @@
 
 ## Inputs
 
-- **Point A** (point)
-- **Vertex** (point)
-- **Point B** (point)
+- **Point A** (point) — the end of the first arm.
+- **Vertex** (point) — the corner the angle is measured at.
+- **Point B** (point) — the end of the second arm.
 
 ## Outputs
 
-- **Angle** (number)
+- **Angle** (number) — the interior angle in degrees (0-180).

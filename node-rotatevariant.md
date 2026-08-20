@@ -20,17 +20,17 @@ Wire a Random Per-Point field into Index and every petal at every site is a fres
 
 ## Inputs
 
-- **Collection** (any)
-- **Points** (point)
-- **Base Point** (point)
-- **Angle\u00b0** (any)
-- **Repeat** (number)
-- **Add OG** (on/off)
-- **Index** (any)
+- **Collection** (any) — the set of members to pick from.
+- **Points** (point) — the sites; a rosette is stamped on each.
+- **Base Point** (point) — the spot each member turns about and lands on; defaults to its centroid.
+- **Angle°** (any) — degrees per rotation slot; copy k sits at k × Angle° (positive turns clockwise).
+- **Repeat** (number) — how many rotated copies per rosette.
+- **Add OG** (on/off) — also include the un-rotated pick at slot 0.
+- **Index** (any) — which member each slot draws (0-based, wraps); a number, or a per-copy field.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the rosette copies as a list, each its own group.
 
 ## The Index input — one member or a per-copy draw
 

@@ -20,8 +20,8 @@
 
 ## Inputs
 
-- **Item** (any)
+- **Item** (any) — one item to gather into the list.
 
 ## Outputs
 
-- **List** (any)
+- **List** (any) — the gathered items as one list.

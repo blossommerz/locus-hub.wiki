@@ -22,16 +22,16 @@ Each pass toggles on/off.
 
 ## Inputs
 
-- **Geometry** (any)
-- **Tolerance** (number)
-- **Weld Points** (on/off)
-- **Remove Spikes** (on/off)
-- **Spike** (number)
-- **Min Area** (on/off)
-- **Area** (number)
-- **Blunt Tips** (on/off)
-- **Blunt** (number)
+- **Geometry** (any) — the geometry to clean.
+- **Tolerance** (number) — the weld/whisker size; how close counts as coincident.
+- **Weld Points** (on/off) — merge coincident vertices.
+- **Remove Spikes** (on/off) — retract needle whiskers and overshoot spikes.
+- **Spike** (number) — the largest overshoot spike to retract.
+- **Min Area** (on/off) — drop contours below a minimum area.
+- **Area** (number) — the smallest contour area to keep.
+- **Blunt Tips** (on/off) — cap genuine sharp cusps flat.
+- **Blunt** (number) — how far back each cusp tip is trimmed.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the cleaned geometry.

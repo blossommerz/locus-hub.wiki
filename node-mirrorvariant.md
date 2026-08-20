@@ -20,17 +20,17 @@ Wire a Random Per-Point field into Index for a fresh draw per copy; Add OG keeps
 
 ## Inputs
 
-- **Collection** (any)
-- **Points** (point)
-- **Base Point** (point)
-- **Axis A** (point)
-- **Axis B** (point)
-- **Add OG** (on/off)
-- **Index** (any)
+- **Collection** (any) — the set of members to pick from.
+- **Points** (point) — the target sites; a mirrored pair lands on each.
+- **Base Point** (point) — the spot on each member that lands on the site; defaults to its centroid.
+- **Axis A** (point) — first point defining the reflection axis; keep it through the base.
+- **Axis B** (point) — second point defining the reflection axis.
+- **Add OG** (on/off) — also keep the un-mirrored original alongside the reflection.
+- **Index** (any) — which member each copy draws (0-based, wraps); a number, or a per-copy field.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the mirrored pairs as a list, each copy its own group.
 
 ## The Index input — one member or a per-copy draw
 

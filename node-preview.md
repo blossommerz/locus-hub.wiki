@@ -18,13 +18,13 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **On** (on/off)
-- **Fill** (colour)
-- **Stroke** (colour)
-- **Stroke W** (number)
-- **Numbers** (on/off)
+- **Geometry** (any) — the shape to show as a ghost.
+- **On** (on/off) — enables the ghost; off draws nothing.
+- **Fill** (colour) — tints the ghost's region interiors.
+- **Stroke** (colour) — tints the ghost's outlines and points.
+- **Stroke W** (number) — the ghost's stroke width; 0 hides strokes.
+- **Numbers** (on/off) — shows the per-item number badges.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the input passed straight through.

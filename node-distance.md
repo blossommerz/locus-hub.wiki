@@ -20,9 +20,9 @@
 
 ## Inputs
 
-- **Point A** (point)
-- **Point B** (point)
+- **Point A** (point) — the first point.
+- **Point B** (point) — the second point.
 
 ## Outputs
 
-- **Distance** (number)
+- **Distance** (number) — the straight-line distance between them.

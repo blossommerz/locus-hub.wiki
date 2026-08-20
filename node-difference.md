@@ -24,4 +24,4 @@ _Inputs grow as you wire them in — this node adds sockets as you connect._
 
 ## Outputs
 
-- **Region** (region)
+- **Region** (region) — subject A with B subtracted.

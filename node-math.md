@@ -18,9 +18,9 @@
 
 ## Inputs
 
-- **A** (number)
-- **B** (number)
+- **A** (number) — the first operand.
+- **B** (number) — the second operand.
 
 ## Outputs
 
-- **Result** (number)
+- **Result** (number) — A and B combined by the chosen operation.

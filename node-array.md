@@ -20,14 +20,14 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Count X** (number)
-- **Count Y** (number)
-- **Spacing X** (number)
-- **Spacing Y** (number)
-- **Weld** (on/off)
-- **Weld Tol** (number)
+- **Geometry** (any) — the shape to tile across the grid.
+- **Count X** (number) — number of columns.
+- **Count Y** (number) — number of rows.
+- **Spacing X** (number) — horizontal distance between cells.
+- **Spacing Y** (number) — vertical distance between cells.
+- **Weld** (on/off) — fuse touching copies into merged regions.
+- **Weld Tol** (number) — the distance tolerance for welding.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the grid of copies as a list, each cell its own group.

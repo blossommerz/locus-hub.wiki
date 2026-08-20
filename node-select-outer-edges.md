@@ -22,8 +22,8 @@ Outputs the boundary edges; feed into Mark as Seam.
 
 ## Inputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the tiled input to find the perimeter of.
 
 ## Outputs
 
-- **Edges** (curve)
+- **Edges** (curve) — the boundary edges, each with only one neighbour.

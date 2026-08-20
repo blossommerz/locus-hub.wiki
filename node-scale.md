@@ -20,13 +20,13 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **Center** (point)
-- **Scale** (any)
+- **Geometry** (any) — the shape to resize.
+- **Center** (point) — the pivot to scale about; defaults to the geometry's own centroid.
+- **Scale** (any) — the factor; a number for the whole geometry, or a value field to size each item in place.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the resized geometry.
 
 ## The Scale input — number vs field
 

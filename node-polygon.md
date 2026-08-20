@@ -22,7 +22,7 @@ Polygon joins an ordered list of **points** into a closed, filled **region** —
 
 ## Inputs
 
-- **Points** (point) — the ordered corners of the polygon.
+- **Points** (point) — the ordered corners of the polygon, taken as **one list** on a single wire. The list order *is* the corner order: Polygon walks it 1 → 2 → 3 → … → last and closes the last back to the first, so re-ordering the points re-shapes the polygon. Anything that already outputs a list of points — a [Grid](node-grid), an Explode, a point field — wires straight in. Individual [Point](node-point) nodes each emit a *single* point, so to build a polygon from separate points, run them through [Collect](node-collect) first to gather them into one ordered list, then wire that in. Fewer than three points produces nothing.
 
 ## Outputs
 

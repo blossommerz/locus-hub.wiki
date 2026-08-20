@@ -18,7 +18,7 @@
 
 ## Inputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the procedural geometry to bake into real, editable objects.
 
 ## Outputs
 

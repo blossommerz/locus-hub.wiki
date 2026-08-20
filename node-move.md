@@ -20,12 +20,12 @@
 
 ## Inputs
 
-- **Geometry** (any)
-- **From** (point)
-- **To** (point)
-- **Count** (number)
-- **Add OG** (on/off)
+- **Geometry** (any) — the shape to step into copies.
+- **From** (point) — the start of the step vector.
+- **To** (point) — the end of the step vector; the step is To − From.
+- **Count** (number) — how many copies to make; copy k is offset by k × the step.
+- **Add OG** (on/off) — also keep the original alongside the copies.
 
 ## Outputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the copies as a list, each its own group.

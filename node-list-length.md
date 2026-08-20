@@ -20,8 +20,8 @@
 
 ## Inputs
 
-- **List** (any)
+- **List** (any) — the list/collection to count.
 
 ## Outputs
 
-- **Count** (number)
+- **Count** (number) — how many items the list holds.

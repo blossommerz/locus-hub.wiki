@@ -20,11 +20,11 @@
 
 ## Inputs
 
-- **Geometry** (any)
+- **Geometry** (any) — the curve geometry to measure.
 
 ## Outputs
 
-- **Length** (number)
+- **Length** (number) — the total length of the input curves (segments + arcs summed).
 
 ## What Length measures
 
