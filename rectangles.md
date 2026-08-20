@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Rectangles & squares
 
-‹ Previous: [Straightedge & compass](straightedge-compass) | Next: [Constraining with Shift](constrain) ›
+‹ Previous: [Compass & straightedge](compass-straightedge) | Next: [Constraining with Shift](constrain) ›
 
 # Modeling — Drawing
 

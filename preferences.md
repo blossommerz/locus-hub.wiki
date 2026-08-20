@@ -39,7 +39,7 @@ When the modeling pane is focused and you're not typing in a field, the arrow ke
 
 ## Tick length
 
-Two settings, in millimeters, set the default length of the marks the [straightedge & compass](straightedge-compass) tools drop — one for **straightedge** (line) ticks and one for **compass** (arc) ticks. This is only the starting length; you can resize any tick afterward with the Up/Down arrows.
+Two settings, in millimeters, set the default length of the marks the [compass & straightedge](compass-straightedge) tools drop — one for **compass** (arc) ticks and one for **straightedge** (line) ticks. This is only the starting length; you can resize any tick afterward with the Up/Down arrows.
 
 ## Command sort cap
 

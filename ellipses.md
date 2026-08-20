@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Ellipses
 
-‹ Previous: [Circles & arcs](circles-arcs) | Next: [Straightedge & compass](straightedge-compass) ›
+‹ Previous: [Circles & arcs](circles-arcs) | Next: [Compass & straightedge](compass-straightedge) ›
 
 # Modeling — Drawing
 

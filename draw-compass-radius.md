@@ -13,6 +13,6 @@
 
 <p align="center"><img src="images/diagrams/node-draw-compass-circle-effect.png" width="420" alt="A circle whose radius is borrowed from a separate source segment labelled 'radius from this'."></p>
 
-**Menu:** Draw ▸ Compass: Radius  ·  **In depth:** [Straightedge & compass](straightedge-compass)
+**Menu:** Draw ▸ Compass: Radius  ·  **In depth:** [Compass & straightedge](compass-straightedge)
 
 Place the centre, then pick an existing circle, arc, or segment to set the radius — the construction circle matches that object's size. Tick its crossings, then hide it like any construction.

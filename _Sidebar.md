@@ -17,7 +17,7 @@
 - [Lines, rays & segments](lines)
 - [Circles & arcs](circles-arcs)
 - [Ellipses](ellipses)
-- [Straightedge & compass](straightedge-compass)
+- [Compass & straightedge](compass-straightedge)
 - [Rectangles & squares](rectangles)
 - [Constraining with Shift](constrain)
 

@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) › Straightedge & compass
+[Home](Home) › Compass & straightedge
 
 ‹ Previous: [Ellipses](ellipses) | Next: [Rectangles & squares](rectangles) ›
 
@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Straightedge & compass construction
+# Compass & straightedge construction
 
 *The paper-geometry move: draw a full line or circle, tick only the crossings you care about, and let the rest disappear.*
 
@@ -83,7 +83,7 @@ Even after the host is hidden, it stays a **live snap target** — you can still
 - **Add more ticks:** with any part of a tick system selected, invoke the matching tool again (Straightedge for a line system, Compass for a circle) — Locus reveals the retired host and drops you back into ticking mode instead of starting fresh.
 - **Selecting a tick isolates its system:** click a tick and everything related — its anchor, its sibling ticks, the host and the host's points — fades back so you see just that construction, with the selected tick drawn opaque on top.
 
-The default tick length is set in [Preferences](preferences) — separate lengths for straightedge and compass ticks.
+The default tick length is set in [Preferences](preferences) — separate lengths for compass and straightedge ticks.
 
 > [!CAUTION]
 > **Confirm against the build**

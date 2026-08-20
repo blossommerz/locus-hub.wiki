@@ -24,7 +24,7 @@ A few things worth knowing:
 - **File lives only on the Modeling side.** Saving, opening, and exporting all happen from here — the Nodes window has no File menu.
 - **The App menu** (the "Locus Studio" menu) holds **Settings…** and, just below it, **Themes…** — the accent-colour picker. See [Preferences](preferences) and [Themes](themes).
 - **Open Recent** under File lets you jump back into designs you've worked on lately.
-- **Draw, Construct, and Combine** hold the drawing and geometry tools (points, lines, circles, arcs, rectangles; perpendiculars, midpoints, intersections; regions, fills, and booleans). Draw also holds the [straightedge & compass](straightedge-compass) construction tools.
+- **Draw, Construct, and Combine** hold the drawing and geometry tools (points, lines, circles, arcs, rectangles; perpendiculars, midpoints, intersections; regions, fills, and booleans). Draw also holds the [compass & straightedge](compass-straightedge) construction tools.
 - **The Macro menu** defines a construction macro and replays saved ones from a Library submenu. See [Construction macros](macros) and the [Macro menu](menu-macro) reference.
 - **Select** gathers the selection commands — Select All, Deselect, Inverse, and the "Same" submenu for picking everything that shares a type, color, source, or radius.
 
