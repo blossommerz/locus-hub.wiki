@@ -1,3 +1,5 @@
+<p align="center"><img src="images/first-pattern/realize.png" width="100%" alt="An eight-point star built in Locus Studio — a compass-and-straightedge construction driven by a live node graph"></p>
+
 # Locus Studio Documentation
 
 Welcome to the documentation for **Locus Studio**, a new kind of CAD software for
