@@ -8,7 +8,7 @@
 <!-- /breadcrumb -->
 
 > [!IMPORTANT]
-> **🚀 Public beta is coming soon.** Locus Studio is about to open up for public beta. Want to be notified the moment it launches? **Email an inquiry to [algoristanm@gmail.com](mailto:algoristanm@gmail.com)** and we'll add you to the list.
+> **🚀 Public beta is coming soon.** Locus Studio is about to open up for public beta. Want to be notified the moment it launches? **Email an inquiry to [algoristanm@gmail.com](mailto:algoristanm@gmail.com)** and we'll add you to the list — or watch our progress on the [Beta v1 milestone](https://github.com/blossommerz/locus-hub/milestones).
 
 # Licensing & activation
 

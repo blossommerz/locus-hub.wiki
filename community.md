@@ -36,6 +36,8 @@ Found something broken? Open an [**Issue**](https://github.com/blossommerz/locus
 
 Locus Studio is entering public beta soon. To be notified the moment it launches, email an inquiry to **[algoristanm@gmail.com](mailto:algoristanm@gmail.com)**.
 
+**How close is it?** No firm date yet — but you can watch it happen: the **[Beta v1 milestone](https://github.com/blossommerz/locus-hub/milestones)** bar fills as the last issues close, and beta lands when it hits 100%.
+
 Everyone who actively takes part in the public beta receives a **free one-year license** — see [Licensing & activation](licensing) to claim it once you're in.
 
 ## How this community runs
