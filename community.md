@@ -18,7 +18,7 @@ Locus Studio is built in the open, and there are a few places to reach us — ea
 The [**GitHub Discussions**](https://github.com/blossommerz/locus-hub/discussions) board is the community space. Head there to:
 
 - ask **how do I…** questions and get help,
-- **show what you've made** — patterns, jewelry, anything Locus helped you build,
+- **show what you've made** — constructions, patterns, anything Locus helped you build,
 - suggest **features** or flag workflows that feel clunky,
 - follow **announcements** and release news.
 
