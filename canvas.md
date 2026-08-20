@@ -30,6 +30,12 @@ The background shows a world-space grid with light minor lines and emphasized ma
 
 ## Snapping while you draw
 
+<p align="center">
+<img src="images/diagrams/node-edit-snap-points-effect.png" width="31%" alt="Snap to point: an orange dot marks where the new point will land on an existing point">
+<img src="images/diagrams/node-edit-snap-intersections-effect.png" width="31%" alt="Snap to intersection: a blue crosshair where two objects cross">
+<img src="images/diagrams/node-edit-snap-objects-effect.png" width="31%" alt="Snap to object: a green ring binding the point to the object under it as a slider">
+</p>
+
 While a point-placing tool is active, the canvas watches where your cursor lands and previews the smartest place to drop the point. You'll see one of three cues, in the order the click prefers them:
 
 - An **orange dot** means the point will snap onto an existing point.
@@ -45,6 +51,8 @@ A plain click selects one object. Click empty space to deselect. Selection is **
 To build up a selection, hold Shift and click to add more, or hold Command (Control on Windows) to toggle a single item in or out. When several objects overlap under the cursor, a small chooser pops up listing every candidate — points first, then other objects top-most first — so you can pick exactly the one you mean instead of guessing.
 
 ### Marquee selection
+
+<p align="center"><img src="images/diagrams/node-draw-select-effect.png" width="420" alt="Marquee selection: a solid blue window box that grabs only fully-enclosed objects, versus a green dashed crossing box that grabs anything it touches"></p>
 
 Drag across empty space to rubber-band a box, and the direction you drag sets the rule:
 
