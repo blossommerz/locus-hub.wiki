@@ -16,3 +16,7 @@
 **Menu:** Transform ▸ Scale  ·  **Node:** [Scale](node-scale)  ·  **In depth:** [Transform tools](transform-tools)
 
 Pick a center, then drag a handle to resize the selected free points around that center.
+
+## Related
+
+- **In the node graph:** [Scale](node-scale) — apply the same scaling as a node.

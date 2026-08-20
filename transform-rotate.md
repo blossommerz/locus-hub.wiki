@@ -16,3 +16,7 @@
 **Menu:** Transform ▸ Rotate  ·  **Node:** [Rotate](node-rotate)  ·  **In depth:** [Transform tools](transform-tools)
 
 Pick a center, then drag to turn the selected free points around it. A positive angle turns clockwise.
+
+## Related
+
+- **In the node graph:** [Rotate](node-rotate) — apply the same rotation as a node.
