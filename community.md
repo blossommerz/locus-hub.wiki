@@ -36,6 +36,14 @@ Found something broken? Open an [**Issue**](https://github.com/blossommerz/locus
 
 Locus Studio is entering public beta soon. To be notified the moment it launches, email an inquiry to **[algoristanm@gmail.com](mailto:algoristanm@gmail.com)**.
 
+## How this community runs
+
+Locus Studio is a small, one-person project built in the open — so a few things to set expectations:
+
+- **Post in public when you can.** A question in [Discussions](https://github.com/blossommerz/locus-hub/discussions) helps the next person with the same question, and usually gets answered faster than email. Keep email for things that must stay private — licensing and machine IDs.
+- **Give replies a little time.** Everything here gets read, but it's one person reading it, so a few days is normal — and busier around releases. The beta especially moves in bursts.
+- **Announcements land here first.** To catch release and beta news without checking back, use the repo's **Watch** button (top-right) → **Custom** → **Discussions**.
+
 ## Related
 
 - [Licensing & activation](licensing) — trials, licenses, and the machine-ID flow.
