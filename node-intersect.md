@@ -25,3 +25,8 @@ _Inputs grow as you wire them in — this node adds sockets as you connect._
 ## Outputs
 
 - **Region** (region) — the overlapping area of A and B.
+
+## Related
+
+- [Union](node-union) — merge both · [Difference](node-difference) — subtract one from the other · [Region](node-region) — make the regions to combine.
+- [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)

@@ -25,3 +25,8 @@ _Inputs grow as you wire them in — this node adds sockets as you connect._
 ## Outputs
 
 - **Region** (region) — subject A with B subtracted.
+
+## Related
+
+- [Union](node-union) — merge both · [Intersect](node-intersect) — keep only the overlap · [Region](node-region) — make the regions to combine.
+- [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)
