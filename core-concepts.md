@@ -72,3 +72,7 @@ The two windows exchange geometry through two nodes:
 
 Everything you build ultimately flows across this bridge. See
 **[Bridging Modeling & Nodes](realize)**.
+
+## Related
+
+- [Community & support](community) — ask questions, share your work, and get a license.

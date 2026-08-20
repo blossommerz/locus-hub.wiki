@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Welcome
 
-Next: [Installing & launching](install) ›
+Next: [Community & support](community) ›
 
 # Getting Started
 
@@ -55,3 +55,7 @@ zoom — which matters for any precise output.
 - **[A tour of the interface](interface-tour)** — what's on screen.
 - **[Your first pattern](first-pattern)** — a full walkthrough.
 - **[Core concepts](core-concepts)** — the ideas the rest of the manual assumes.
+
+## Related
+
+- [Community & support](community) — ask questions, share your work, and get a license.

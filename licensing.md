@@ -52,5 +52,6 @@ When a license reaches its expiry date, Save and Export lock again and the dialo
 
 ## Related
 
+- [Community & support](community) — ask questions, share your work, and get a license.
 - [Saving & opening](save-open)
 - [Exporting SVG](export-svg) · [Exporting DXF](export-dxf)

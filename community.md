@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Community & support
 
-‹ Previous: [Glossary](glossary)
+‹ Previous: [Welcome](welcome) | Next: [Installing & launching](install) ›
 
 # Community
 

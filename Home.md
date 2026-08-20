@@ -15,6 +15,7 @@ always see where you are and jump anywhere.
 ## New here? Start with these
 
 - [Welcome to Locus Studio](welcome) — what it is and how the two windows fit together
+- [Community & support](community) — ask questions, share your work, and get a license
 - [Installing & launching](install)
 - [Core concepts](core-concepts) — the ideas the rest of the docs assume
 - [Interface tour](interface-tour) — where everything is on screen
@@ -28,7 +29,10 @@ always see where you are and jump anywhere.
 - **[Patterns & symmetry](wallpaper-groups)** — the 17 wallpaper groups and the random-tiler system
 - **[Files & export](save-open)** — saving, and SVG/DXF export
 
-## Found a bug or have feedback?
+## Community & support
 
-Head to the repository's [**Issues**](https://github.com/blossommerz/locus-hub/issues/new/choose)
-— there's a short bug-report form to fill in.
+See the [**Community & support**](community) page for where everything goes:
+
+- 💬 **Questions, ideas, show & tell** → [GitHub Discussions](https://github.com/blossommerz/locus-hub/discussions)
+- 🐛 **Found a bug?** → the repository's [Issues](https://github.com/blossommerz/locus-hub/issues/new/choose) (short bug-report form)
+- 🔑 **A license?** → email your machine ID to **algoristanm@gmail.com** (not the public boards)

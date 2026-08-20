@@ -4,6 +4,7 @@
 
 **Getting Started**
 - [Welcome](welcome)
+- [Community & support](community)
 - [Installing & launching](install)
 - [Licensing & activation](licensing)
 - [Core concepts](core-concepts)
@@ -243,6 +244,3 @@
 - [Menu reference](menus)
 - [Data-type reference](data-types)
 - [Glossary](glossary)
-
-**Community**
-- [Community & support](community)

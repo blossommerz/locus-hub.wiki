@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Installing & launching
 
-‹ Previous: [Welcome](welcome) | Next: [Licensing & activation](licensing) ›
+‹ Previous: [Community & support](community) | Next: [Licensing & activation](licensing) ›
 
 # Getting Started
 
@@ -26,3 +26,7 @@ Locus Studio ships as **Locus Studio.app**.
 > **First launch only**
 > The right-click ▸ Open step is a one-time Gatekeeper handshake for unsigned apps.
 > Double-clicking works for every launch after that.
+
+## Related
+
+- [Community & support](community) — ask questions, share your work, and get a license.

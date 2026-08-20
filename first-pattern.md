@@ -148,3 +148,7 @@ Because the realized lines are real objects, you can construct on them — draw 
 > Don't lean on this just yet. The realized geometry is **remade every time the count changes** — so anything you've built on top of it can be rebuilt out from under you, giving unexpected results when you drag the slider. Think of this as a preview of what's possible once you have more experience, not a foundation to build a finished pattern on today.
 
 You've now gone the whole way around the circuit: a construction in the Modeling window, sent into the node graph, rotated, driven by a slider, shaped by a little arithmetic, and brought back into the model as real geometry. That's Locus Studio end to end.
+
+## Related
+
+- [Community & support](community) — ask questions, share your work, and get a license.
