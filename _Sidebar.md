@@ -243,3 +243,6 @@
 - [Menu reference](menus)
 - [Data-type reference](data-types)
 - [Glossary](glossary)
+
+**Community**
+- [Community & support](community)
