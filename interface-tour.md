@@ -16,9 +16,10 @@ two workspaces. Here's what's on screen.
 
 ## The menu bar
 
-On the desktop app, Locus drives the **real macOS menu bar**. The menus follow the
-macOS convention — App, File, Edit, View, then the drawing and construction menus,
-Window near the end. The menu bar is **context-sensitive**: it shows the Modeling
+On the desktop app, Locus drives a **real native menu bar** — the menu bar across
+the top of the screen on macOS, or across the top of the window on Windows. The
+menus follow the usual order — App, File, Edit, View, then the drawing and
+construction menus, Window near the end. The menu bar is **context-sensitive**: it shows the Modeling
 menus when the model window is focused and the Nodes menus when the node window is.
 
 > [!NOTE]

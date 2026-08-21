@@ -41,7 +41,7 @@ model window and the node graph sees it.
 
 - The **File** menu lives only on the model window — it owns the document, so there's
   one save owner.
-- The macOS menu bar follows whichever window is focused.
+- The native menu bar follows whichever window is focused.
 
 > [!CAUTION]
 > **Desktop feature, still maturing**

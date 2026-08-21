@@ -15,11 +15,11 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-file-new.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[New](save-open)** — clear to an empty design.
 
-<img src="images/icons/cmd-file-open.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Open](save-open)** — open a .locus design from your Mac.
+<img src="images/icons/cmd-file-open.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Open](save-open)** — open a .locus design from your computer.
 
 <img src="images/icons/cmd-file-open-recent.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Open Recent](save-open)** — reopen a recently-used design.
 
-<img src="images/icons/cmd-file-save.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Save](save-open)** — save this design to your Mac.
+<img src="images/icons/cmd-file-save.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Save](save-open)** — save this design to your computer.
 
 <img src="images/icons/cmd-file-append.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Append](import)** — append another .locus design into this one, as its own group.
 

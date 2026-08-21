@@ -13,6 +13,9 @@
 
 Locus has two windows — Modeling (the drawing canvas) and Nodes (the node graph editor) — and many shortcuts are specific to one. Tool letters and delete route to whichever pane you last clicked.
 
+> [!NOTE]
+> **On Windows**, use **Ctrl** wherever the tables below show **⌘**, and **Alt** wherever they show **⌥**. Everything else is the same.
+
 > [!CAUTION]
 > **Confirm against the build**
 > Shortcuts evolve between versions. The app menus always show the current key equivalents next to each command — treat the menus as the source of truth if a shortcut here doesn't match.

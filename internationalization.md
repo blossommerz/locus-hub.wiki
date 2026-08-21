@@ -21,9 +21,9 @@ At present Locus ships:
 
 ## Choosing your language
 
-1. Open **Settings…** from the app menu (or press **⌘,**).
+1. Open **Settings…** from the app menu (or press **⌘,** — **Ctrl+,** on Windows).
 2. Find the language row and open the dropdown.
-3. Pick a language, or choose **System default** to follow whatever language your Mac is set to.
+3. Pick a language, or choose **System default** to follow whatever language your computer is set to.
 
 When you change the language, Locus reloads the window so every menu, label, and tooltip rebuilds in the new language. This is a deliberate, one-time refresh — not an error.
 

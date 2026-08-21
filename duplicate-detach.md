@@ -13,7 +13,7 @@
 
 ## Duplicate
 
-**Duplicate** (Edit menu, or ⌘D) makes an **independent clone** of the selected
+**Duplicate** (Edit menu, or ⌘D — Ctrl+D on Windows) makes an **independent clone** of the selected
 object or group. The copy is its own thing: it carries its own boundary edges
 rather than sharing them with the original, so editing or adding a seam to one
 tile no longer changes its copy, and deleting a tile only drops its own edges.

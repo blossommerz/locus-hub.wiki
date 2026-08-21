@@ -11,7 +11,7 @@
 
 *Set your working units, tune how the command palette sorts, and keep your view settings between sessions.*
 
-Locus keeps a small set of preferences that shape how the app looks and behaves as you work. You reach them from **Settings…** in the app menu, or with **⌘,**.
+Locus keeps a small set of preferences that shape how the app looks and behaves as you work. You reach them from **Settings…** in the app menu, or with **⌘,** (**Ctrl+,** on Windows).
 
 > [!TIP]
 > Settings is for *behaviour* — units, nudge step, the command palette. To change the app's **colours**, use the separate **Themes…** dialog (just under Settings… in the app menu). See [Themes](themes).

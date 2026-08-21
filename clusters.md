@@ -19,7 +19,7 @@ A **cluster** collapses a whole sub-recipe into a single node. Instead of a tang
 
 <p align="center"><img src="images/diagrams/cluster-after.png" width="100%" alt="The same graph after Group Selection: the eight construction nodes are replaced by a single stacked cluster card labelled Perp Bisector with a Cluster tag, exposing just a Segment input and a Line output, wired from s1 to a Preview."></p>
 
-Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native macOS bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
+Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native menu bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
 
 *Before — a perpendicular-bisector recipe: eight nodes turning one segment into the line that bisects it.*
 

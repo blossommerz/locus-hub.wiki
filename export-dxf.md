@@ -15,7 +15,7 @@ DXF is the common exchange format for CAD and CAM tools and many machine control
 
 ## How to export
 
-Select what you want, then choose **File ▸ Export ▸ DXF** and pick a flavor. Like SVG, only the selected objects are exported, and the file is written straight to disk — a Finder Save panel in the desktop app, or a direct download in the browser. The export is in millimetres.
+Select what you want, then choose **File ▸ Export ▸ DXF** and pick a flavor. Like SVG, only the selected objects are exported, and the file is written straight to disk — a native Save panel in the desktop app (Finder on macOS, File Explorer on Windows), or a direct download in the browser. The export is in millimetres.
 
 ## The two flavors
 

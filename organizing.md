@@ -15,7 +15,7 @@ A pattern recipe grows quickly. These tools keep a dense node graph readable —
 
 ## Groups
 
-Wrap a set of nodes in a **Group**: a coloured, labelled box drawn behind them that fits itself around its members. Press **⌘G** to group your selection and **⌘⇧G** to remove a group. Recolour or rename it from its label chip or right-click menu. Groups are saved with your file, and moving a group carries its members with it.
+Wrap a set of nodes in a **Group**: a coloured, labelled box drawn behind them that fits itself around its members. Press **⌘G** to group your selection and **⌘⇧G** to remove a group (on Windows, use **Ctrl** wherever these pages show **⌘**). Recolour or rename it from its label chip or right-click menu. Groups are saved with your file, and moving a group carries its members with it.
 
 > [!NOTE]
 > A Group here is purely a visual backdrop for organising the canvas. It's different from a cluster, which collapses nodes into one reusable node — see [Clusters](clusters).

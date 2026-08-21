@@ -15,7 +15,7 @@ Locus exports your geometry as clean, exact SVG — the kind of clean vector fil
 
 ## How to export
 
-Select the objects you want, then choose **File ▸ Export ▸ SVG** (under the File menu's Export group). You'll be prompted for a filename, and the file is written straight to disk — in the desktop app through a Finder Save panel, in the browser as a direct download.
+Select the objects you want, then choose **File ▸ Export ▸ SVG** (under the File menu's Export group). You'll be prompted for a filename, and the file is written straight to disk — in the desktop app through a native Save panel (Finder on macOS, File Explorer on Windows), in the browser as a direct download.
 
 Only what you've **selected** is exported. Groups expand to their members automatically, so selecting a group exports everything inside it.
 

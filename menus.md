@@ -9,9 +9,9 @@
 
 # Menu reference
 
-*A guide to the macOS menu bar, which changes depending on whether the Modeling or Nodes window is focused.*
+*A guide to the native menu bar, which changes depending on whether the Modeling or Nodes window is focused.*
 
-Locus uses the standard macOS menu bar at the top of the screen, and it's **context-sensitive**: the menus follow whichever window you have focused. Click into the Modeling window and you get the modeling menus; click into the Nodes window and the bar switches to the node menus.
+Locus uses a standard **native menu bar** — at the top of the screen on macOS, or across the top of the window on Windows — and it's **context-sensitive**: the menus follow whichever window you have focused. Click into the Modeling window and you get the modeling menus; click into the Nodes window and the bar switches to the node menus.
 
 ## Modeling menus
 

@@ -20,7 +20,7 @@ All file commands live in the **File menu** on the Modeling side of the window. 
 - **Save** — write your current design back to its file.
 - **Save As** — write a copy under a new name, leaving the original untouched.
 
-In the desktop app these open the standard macOS Finder panels, so saving and opening feel like any other Mac program — you pick the folder and name yourself, anywhere on your disk.
+In the desktop app these open the standard native file panels — Finder on macOS, File Explorer on Windows — so saving and opening feel like any other program: you pick the folder and name yourself, anywhere on your disk.
 
 ## Open Recent
 
@@ -43,7 +43,7 @@ Appending is one undo step, and the new group is selected when it lands, so you 
 
 ## In the browser dev version
 
-If you're running Locus in a browser rather than the desktop app, there are no native Finder panels. Instead the app saves into a local project folder and lists your saved designs by name in the File menu, where Save, New, and Open work from that list. Append works the same way, with its own list beside Open.
+If you're running Locus in a browser rather than the desktop app, there are no native file panels. Instead the app saves into a local project folder and lists your saved designs by name in the File menu, where Save, New, and Open work from that list. Append works the same way, with its own list beside Open.
 
 ## Related
 
