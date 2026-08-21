@@ -11,7 +11,7 @@
 
 *A circle by its centre and a point on it.*
 
-<p align="center"><img src="images/diagrams/node-draw-circle-effect.png" width="340" alt="A circle drawn from a centre click and a second click on the circle; the radius spoke is dashed."></p>
+<p align="center"><a href="images/diagrams/node-draw-circle-effect.png"><img src="images/diagrams/node-draw-circle-effect.png" width="340" alt="A circle drawn from a centre click and a second click on the circle; the radius spoke is dashed."></a></p>
 
 **Menu:** Draw ▸ Circle  ·  **Node:** [Circle](node-circle-center-point)  ·  **In depth:** [Circles & arcs](circles-arcs)
 

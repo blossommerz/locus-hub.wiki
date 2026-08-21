@@ -11,7 +11,7 @@
 
 *Turn the selected free points around a center.*
 
-<p align="center"><img src="images/diagrams/node-rotate-effect.png" width="420" alt="An L-shape at 9 o'clock rotated clockwise around a center through 90-degree steps."></p>
+<p align="center"><a href="images/diagrams/node-rotate-effect.png"><img src="images/diagrams/node-rotate-effect.png" width="420" alt="An L-shape at 9 o'clock rotated clockwise around a center through 90-degree steps."></a></p>
 
 **Menu:** Transform ▸ Rotate  ·  **Node:** [Rotate](node-rotate)  ·  **In depth:** [Transform tools](transform-tools)
 

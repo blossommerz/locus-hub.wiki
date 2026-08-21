@@ -11,7 +11,7 @@ Next: [Community & support](community) ›
 
 *What Locus Studio is, who it's for, and how its two windows fit together.*
 
-<img src="images/welcome/two-windows.png" width="100%" alt="The full Locus Studio interface: the Modeling window on the left showing a blue ogee-tile pattern under construction, the Layers panel in the middle listing the grouped construction objects, and the Nodes window on the right with the Tile → Offset → p1 cluster node graph that repeats the motif">
+<a href="images/welcome/two-windows.png"><img src="images/welcome/two-windows.png" width="100%" alt="The full Locus Studio interface: the Modeling window on the left showing a blue ogee-tile pattern under construction, the Layers panel in the middle listing the grouped construction objects, and the Nodes window on the right with the Tile → Offset → p1 cluster node graph that repeats the motif"></a>
 
 Locus Studio is an application for designing **geometric patterns** parametrically.
 It was built from scratch to replace a patchwork of general-purpose design tools with
@@ -19,7 +19,7 @@ a single application that speaks the language of geometry directly - exact const
 
 ## The two-window idea
 
-<img src="images/welcome/finished-pattern.png" width="100%" alt="A finished Locus pattern: an interlocking dogbone/H-tile weave in grey with white outlines on a dark ground, tiled across the plane">
+<a href="images/welcome/finished-pattern.png"><img src="images/welcome/finished-pattern.png" width="100%" alt="A finished Locus pattern: an interlocking dogbone/H-tile weave in grey with white outlines on a dark ground, tiled across the plane"></a>
 
 Everything in Locus lives in one of two workspaces, and they're linked live:
 

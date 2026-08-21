@@ -11,9 +11,9 @@
 
 *Region A minus region B.*
 
-<p align="center"><img src="images/diagrams/node-combine-difference-effect.png" width="420" alt="Region A minus region B: the crescent of A that B does not cover, kept as the accent result."></p>
+<p align="center"><a href="images/diagrams/node-combine-difference-effect.png"><img src="images/diagrams/node-combine-difference-effect.png" width="420" alt="Region A minus region B: the crescent of A that B does not cover, kept as the accent result."></a></p>
 
-<p align="center"><img src="images/diagrams/node-difference.png" width="334" alt="Difference node diagram"></p>
+<p align="center"><a href="images/diagrams/node-difference.png"><img src="images/diagrams/node-difference.png" width="334" alt="Difference node diagram"></a></p>
 
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Difference
 

@@ -12,9 +12,9 @@
 
 *A segment's two endpoints (Start, End).*
 
-<p align="center"><img src="images/diagrams/node-explode-segment-effect.png" width="460" alt="A neutral segment with its two endpoints extracted as accent points, Start and End."></p>
+<p align="center"><a href="images/diagrams/node-explode-segment-effect.png"><img src="images/diagrams/node-explode-segment-effect.png" width="460" alt="A neutral segment with its two endpoints extracted as accent points, Start and End."></a></p>
 
-<p align="center"><img src="images/diagrams/node-explode-segment.png" width="334" alt="Explode Segment node diagram"></p>
+<p align="center"><a href="images/diagrams/node-explode-segment.png"><img src="images/diagrams/node-explode-segment.png" width="334" alt="Explode Segment node diagram"></a></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Segment
 

@@ -11,9 +11,9 @@
 
 *Offset geometry by a signed distance; corner 0 Sharp/1 Round/2 Chamfer/3 None.*
 
-<p align="center"><img src="images/diagrams/node-offset-effect.png" width="470" alt="Offset effect: a pentagon and its outward offset outline, with the Distance between them marked at the center of the bottom edge."></p>
+<p align="center"><a href="images/diagrams/node-offset-effect.png"><img src="images/diagrams/node-offset-effect.png" width="470" alt="Offset effect: a pentagon and its outward offset outline, with the Distance between them marked at the center of the bottom edge."></a></p>
 
-<p align="center"><img src="images/diagrams/node-offset.png" width="334" alt="Offset node diagram"></p>
+<p align="center"><a href="images/diagrams/node-offset.png"><img src="images/diagrams/node-offset.png" width="334" alt="Offset node diagram"></a></p>
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Offset
 

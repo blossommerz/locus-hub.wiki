@@ -11,7 +11,7 @@
 
 *Show a text read-out of whatever data flows in.*
 
-<p align="center"><img src="images/diagrams/node-data-box.png" width="334" alt="Data Box node diagram"></p>
+<p align="center"><a href="images/diagrams/node-data-box.png"><img src="images/diagrams/node-data-box.png" width="334" alt="Data Box node diagram"></a></p>
 
 **Category:** [Display](nodes-display) · **Add menu:** Display ▸ Data Box
 

@@ -11,7 +11,7 @@
 
 *Place a free point on the canvas.*
 
-<p align="center"><img src="images/diagrams/node-draw-point-effect.png" width="300" alt="A single point placed on the canvas, with a click badge marking the placement."></p>
+<p align="center"><a href="images/diagrams/node-draw-point-effect.png"><img src="images/diagrams/node-draw-point-effect.png" width="300" alt="A single point placed on the canvas, with a click badge marking the placement."></a></p>
 
 **Menu:** Draw ▸ Point  ·  **Node:** [Point](node-point)  ·  **In depth:** [Points](points)
 

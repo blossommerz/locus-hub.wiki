@@ -11,7 +11,7 @@
 
 *The reflection twin of PlaceVariant: at each site a mirrored pair whose original and reflection are each an independent member of a Collection, across an Axis (Axis A→Axis B).*
 
-<p align="center"><img src="images/diagrams/node-mirrorvariant.png" width="334" alt="MirrorVariant node diagram"></p>
+<p align="center"><a href="images/diagrams/node-mirrorvariant.png"><img src="images/diagrams/node-mirrorvariant.png" width="334" alt="MirrorVariant node diagram"></a></p>
 
 Wire a Random Per-Point field into Index for a fresh draw per copy; Add OG keeps the un-mirrored original. Covers the pure-reflection groups (pm/pg/cm)
 

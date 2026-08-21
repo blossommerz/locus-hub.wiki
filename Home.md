@@ -1,4 +1,4 @@
-<p align="center"><img src="images/first-pattern/realize.png" width="100%" alt="An eight-point star built in Locus Studio — a compass-and-straightedge construction driven by a live node graph"></p>
+<p align="center"><a href="images/first-pattern/realize.png"><img src="images/first-pattern/realize.png" width="100%" alt="An eight-point star built in Locus Studio — a compass-and-straightedge construction driven by a live node graph"></a></p>
 
 # Locus Studio Documentation
 

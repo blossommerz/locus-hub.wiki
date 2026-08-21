@@ -11,7 +11,7 @@
 
 *Fill an enclosed area.*
 
-<p align="center"><img src="images/diagrams/node-combine-fill-effect.png" width="420" alt="An area enclosed by two arcs and two crossing lines; a click badge inside marks where you click to fill it."></p>
+<p align="center"><a href="images/diagrams/node-combine-fill-effect.png"><img src="images/diagrams/node-combine-fill-effect.png" width="420" alt="An area enclosed by two arcs and two crossing lines; a click badge inside marks where you click to fill it."></a></p>
 
 **Menu:** Combine ▸ Fill  ·  **In depth:** [Regions & booleans](regions-booleans)
 

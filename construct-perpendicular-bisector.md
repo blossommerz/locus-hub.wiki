@@ -11,7 +11,7 @@
 
 *The line perpendicular to a segment through its midpoint.*
 
-<p align="center"><img src="images/diagrams/node-perpendicular-bisector-effect.png" width="440" alt="Points A and B, with the constructed line crossing the segment's midpoint at a right angle and equal ticks on both halves."></p>
+<p align="center"><a href="images/diagrams/node-perpendicular-bisector-effect.png"><img src="images/diagrams/node-perpendicular-bisector-effect.png" width="440" alt="Points A and B, with the constructed line crossing the segment's midpoint at a right angle and equal ticks on both halves."></a></p>
 
 **Menu:** Construct ▸ Perpendicular Bisector  ·  **Node:** [Perpendicular Bisector](node-perpendicular-bisector)  ·  **In depth:** [Lines, rays & segments](lines)
 

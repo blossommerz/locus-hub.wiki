@@ -30,13 +30,13 @@ varying dots, lines, or tiles — a halftone. It's a small, composable pipeline 
 
 ## The canonical example
 
-<p align="center"><img src="images/diagrams/pipeline-placement.png" width="70%" alt="Modeling canvas: a soft radial-gradient image placed by its two lower-corner points labeled LL and LR, with a single small square outline at the origin"></p>
+<p align="center"><a href="images/diagrams/pipeline-placement.png"><img src="images/diagrams/pipeline-placement.png" width="70%" alt="Modeling canvas: a soft radial-gradient image placed by its two lower-corner points labeled LL and LR, with a single small square outline at the origin"></a></p>
 
-<p align="center"><img src="images/diagrams/pipeline-array.png" width="70%" alt="The single square arrayed into a 21 by 21 grid of squares covering the image footprint, corner points LL and LR marked"></p>
+<p align="center"><a href="images/diagrams/pipeline-array.png"><img src="images/diagrams/pipeline-array.png" width="70%" alt="The single square arrayed into a 21 by 21 grid of squares covering the image footprint, corner points LL and LR marked"></a></p>
 
-<p align="center"><img src="images/diagrams/pipeline-graph.png" width="100%" alt="The node graph: referenced LL and LR points into an Image node showing the gradient thumbnail, into Image Sample; a referenced Square Region into Array; Array into Scale's geometry and the image field into Scale's scale input; Scale into a Preview, with previews also on the image and the array"></p>
+<p align="center"><a href="images/diagrams/pipeline-graph.png"><img src="images/diagrams/pipeline-graph.png" width="100%" alt="The node graph: referenced LL and LR points into an Image node showing the gradient thumbnail, into Image Sample; a referenced Square Region into Array; Array into Scale's geometry and the image field into Scale's scale input; Scale into a Preview, with previews also on the image and the array"></a></p>
 
-<p align="center"><img src="images/diagrams/pipeline-result.png" width="70%" alt="The halftone result: a field of black squares, large in the bright center and tapering to tiny dots toward the dark edges, corner points LL and LR marked"></p>
+<p align="center"><a href="images/diagrams/pipeline-result.png"><img src="images/diagrams/pipeline-result.png" width="70%" alt="The halftone result: a field of black squares, large in the bright center and tapering to tiny dots toward the dark edges, corner points LL and LR marked"></a></p>
 
 A grid of small shapes → **Scale** driven by an image field → each shape sized by the
 local brightness = a classic halftone. Swap Scale for Rotate or Offset and the same

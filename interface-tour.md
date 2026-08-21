@@ -29,7 +29,7 @@ menus when the model window is focused and the Nodes menus when the node window 
 
 ## The Modeling window
 
-<img src="images/interface-tour/modeling-and-layers.png" width="100%" alt="The Modeling window on the left — a circle through points A and B on the origin axes — beside the Layers panel on the right, which lists the construction hierarchy: a perpendicular line L2, the circle c1 (selected) with its CENTER A and RADIUS B, line L1, and the points B and A">
+<a href="images/interface-tour/modeling-and-layers.png"><img src="images/interface-tour/modeling-and-layers.png" width="100%" alt="The Modeling window on the left — a circle through points A and B on the origin axes — beside the Layers panel on the right, which lists the construction hierarchy: a perpendicular line L2, the circle c1 (selected) with its CENTER A and RADIUS B, line L1, and the points B and A"></a>
 
 The construction canvas, usually on the left. You draw here with tools: pick a tool
 (from a toolbar, a menu, or the command palette), then click on the canvas to place
@@ -38,7 +38,7 @@ points and build objects. The canvas has an optional **grid** and **origin axes*
 
 ## The Layers panel
 
-<img src="images/interface-tour/layers-panel.png" width="360" alt="The Layers panel listing a construction: a perpendicular line and its sources, a circle with its CENTER and RADIUS points, and free points A and B, with the style strip at the bottom">
+<a href="images/interface-tour/layers-panel.png"><img src="images/interface-tour/layers-panel.png" width="360" alt="The Layers panel listing a construction: a perpendicular line and its sources, a circle with its CENTER and RADIUS points, and free points A and B, with the style strip at the bottom"></a>
 
 Alongside the canvas, the Layers panel lists everything in your construction, with
 hierarchy. From here you can select objects, **group** them, **rename** them, restyle
@@ -53,7 +53,7 @@ Every icon, chip, and style option is broken down on the full **[Layers panel](l
 
 ## The Nodes window
 
-<img src="images/interface-tour/nodes-window.png" width="100%" alt="The Nodes window: a Tile node and an Offset Distance slider feeding an Offset node, with V1, V2 and a Repeat slider wiring into a p1 Cluster node, whose Pattern output runs into a Preview node fed by two Color nodes — wires colour-coded green for geometry, grey for numbers, and pink for colour">
+<a href="images/interface-tour/nodes-window.png"><img src="images/interface-tour/nodes-window.png" width="100%" alt="The Nodes window: a Tile node and an Offset Distance slider feeding an Offset node, with V1, V2 and a Repeat slider wiring into a p1 Cluster node, whose Pattern output runs into a Preview node fed by two Color nodes — wires colour-coded green for geometry, grey for numbers, and pink for colour"></a>
 
 The dataflow node graph, usually on the right. Nodes are boxes with **input sockets** on
 one side and **output sockets** on the other; you drag a **wire** from an output to
@@ -64,7 +64,7 @@ Sockets and their wires are **colour-coded by data type** — geometry, numbers,
 
 ## The command palette
 
-<img src="images/interface-tour/command-palette.png" width="480" alt="The command palette with 'ci' typed, fuzzy-matching commands: Circle: Center Point (highlighted), Circle: Center Radius, Circle: Through 3 Points, Line: Tangent to Circle, Clean Up: Merge Coincident Points, Center in View, and more">
+<a href="images/interface-tour/command-palette.png"><img src="images/interface-tour/command-palette.png" width="480" alt="The command palette with 'ci' typed, fuzzy-matching commands: Circle: Center Point (highlighted), Circle: Center Radius, Circle: Through 3 Points, Line: Tangent to Circle, Clean Up: Merge Coincident Points, Center in View, and more"></a>
 
 A searchable list of every command and node, each with a short description. It also **learns your workflow**, floating the commands you use most toward the top. Once you've learned a few commands and the palette has learned how you work, you can issue them almost instantly — just type a few letters and press Enter. And when you can't remember which menu something lives under, the palette is the fastest way in.
 

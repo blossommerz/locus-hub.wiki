@@ -26,11 +26,11 @@ A **Relay** is a small pass-through capsule that reroutes and labels a wire with
 
 ## Tidy Layout
 
-<p align="center"><img src="images/diagrams/asanoha-recipe.png" width="100%" alt="Five stages, left to right: a compass-circle construction holding a small triangle A–E–C; that triangle offset inward to a thin rib; the triangle rotated into a three-fold unit; rotated again into a six-fold rosette; and the rosette tiled into a continuous asanoha field."></p>
+<p align="center"><a href="images/diagrams/asanoha-recipe.png"><img src="images/diagrams/asanoha-recipe.png" width="100%" alt="Five stages, left to right: a compass-circle construction holding a small triangle A–E–C; that triangle offset inward to a thin rib; the triangle rotated into a three-fold unit; rotated again into a six-fold rosette; and the rosette tiled into a continuous asanoha field."></a></p>
 
-<p align="center"><img src="images/diagrams/organizing-before.png" width="100%" alt="A tangled node graph: cards overlapping and stacked on top of one another, short wires doubling back on themselves, no clear direction of flow."></p>
+<p align="center"><a href="images/diagrams/organizing-before.png"><img src="images/diagrams/organizing-before.png" width="100%" alt="A tangled node graph: cards overlapping and stacked on top of one another, short wires doubling back on themselves, no clear direction of flow."></a></p>
 
-<p align="center"><img src="images/diagrams/organizing-after.png" width="100%" alt="The same node graph after Tidy: the same cards and wires arranged in clean left-to-right layers, source nodes on the left flowing through Offset, Rotate, Segment and Array: Directed to a Preview on the right, with the wires routing cleanly between layers."></p>
+<p align="center"><a href="images/diagrams/organizing-after.png"><img src="images/diagrams/organizing-after.png" width="100%" alt="The same node graph after Tidy: the same cards and wires arranged in clean left-to-right layers, source nodes on the left flowing through Offset, Rotate, Segment and Array: Directed to a Preview on the right, with the wires routing cleanly between layers."></a></p>
 
 Press **⌘L** to auto-arrange the whole node graph. Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
 

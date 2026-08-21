@@ -11,7 +11,7 @@
 
 *An ellipse from centre, a major-axis point, and a minor-axis point.*
 
-<p align="center"><img src="images/diagrams/node-draw-ellipse-effect.png" width="420" alt="An ellipse defined by three clicks: centre, a major-axis point, and a minor-axis point, with dashed axes."></p>
+<p align="center"><a href="images/diagrams/node-draw-ellipse-effect.png"><img src="images/diagrams/node-draw-ellipse-effect.png" width="420" alt="An ellipse defined by three clicks: centre, a major-axis point, and a minor-axis point, with dashed axes."></a></p>
 
 **Menu:** Draw ▸ Ellipse  ·  **Node:** [Ellipse](node-ellipse)  ·  **In depth:** [Ellipses](ellipses)
 

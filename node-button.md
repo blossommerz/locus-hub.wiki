@@ -12,7 +12,7 @@
 
 *Emits a pulse when pressed — wire it into a trigger input to run that node.*
 
-<p align="center"><img src="images/diagrams/node-button.png" width="334" alt="Button node diagram"></p>
+<p align="center"><a href="images/diagrams/node-button.png"><img src="images/diagrams/node-button.png" width="334" alt="Button node diagram"></a></p>
 
 **Category:** [Input](nodes-input) · **Add menu:** Input ▸ Button
 

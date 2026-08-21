@@ -12,9 +12,9 @@
 
 *A closed filled region through an ordered list of points.*
 
-<p align="center"><img src="images/diagrams/node-polygon-effect.png" width="440" alt="The Polygon node connects an ordered list of points — 1 through 5 — with straight segments and closes the last back to the first, producing a filled region. The order of the points is what determines the shape."></p>
+<p align="center"><a href="images/diagrams/node-polygon-effect.png"><img src="images/diagrams/node-polygon-effect.png" width="440" alt="The Polygon node connects an ordered list of points — 1 through 5 — with straight segments and closes the last back to the first, producing a filled region. The order of the points is what determines the shape."></a></p>
 
-<p align="center"><img src="images/diagrams/node-polygon.png" width="334" alt="Polygon node diagram"></p>
+<p align="center"><a href="images/diagrams/node-polygon.png"><img src="images/diagrams/node-polygon.png" width="334" alt="Polygon node diagram"></a></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Polygon
 

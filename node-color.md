@@ -11,7 +11,7 @@
 
 *An RGBA colour source that outputs the colour as a vector.*
 
-<p align="center"><img src="images/diagrams/node-color.png" width="560" alt="Color node diagram"></p>
+<p align="center"><a href="images/diagrams/node-color.png"><img src="images/diagrams/node-color.png" width="560" alt="Color node diagram"></a></p>
 
 The **Color** node holds a colour and hands it to the node graph. Its most common job is tinting a live preview: wire it into a [Preview](nodes-display) node's **Fill** or **Stroke** input and the ghost geometry in the Modeling window takes that colour.
 

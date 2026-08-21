@@ -11,7 +11,7 @@
 
 *A line through a point, at a right angle to another line's direction.*
 
-<p align="center"><img src="images/diagrams/node-perpendicular-effect.png" width="440" alt="A reference line and a Through point, with the constructed line at 90 degrees through the point and a right-angle mark where they cross."></p>
+<p align="center"><a href="images/diagrams/node-perpendicular-effect.png"><img src="images/diagrams/node-perpendicular-effect.png" width="440" alt="A reference line and a Through point, with the constructed line at 90 degrees through the point and a right-angle mark where they cross."></a></p>
 
 **Menu:** Construct ▸ Perpendicular  ·  **Node:** [Perpendicular](node-perpendicular)  ·  **In depth:** [Lines, rays & segments](lines)
 

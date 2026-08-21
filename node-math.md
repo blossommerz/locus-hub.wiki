@@ -11,7 +11,7 @@
 
 *Combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.*
 
-<p align="center"><img src="images/diagrams/node-math.png" width="334" alt="Math node diagram"></p>
+<p align="center"><a href="images/diagrams/node-math.png"><img src="images/diagrams/node-math.png" width="334" alt="Math node diagram"></a></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Math
 

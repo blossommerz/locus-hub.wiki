@@ -11,7 +11,7 @@
 
 *Copy the selection's defining points to new free points.*
 
-<p align="center"><img src="images/diagrams/node-edit-detach-effect.png" width="480" alt="A point pinned on a curve, with an arrow to a new independent free point."></p>
+<p align="center"><a href="images/diagrams/node-edit-detach-effect.png"><img src="images/diagrams/node-edit-detach-effect.png" width="480" alt="A point pinned on a curve, with an arrow to a new independent free point."></a></p>
 
 **Menu:** Edit ▸ Detach  ·  **In depth:** [Duplicate, detach & ownership](duplicate-detach)
 

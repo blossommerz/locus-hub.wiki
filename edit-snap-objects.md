@@ -12,7 +12,7 @@
 
 *While dragging, snap a point onto a curve to bind it as a glider.*
 
-<p align="center"><img src="images/diagrams/node-edit-snap-objects-effect.png" width="420" alt="A point snapping onto a curve, marked with a green ring and centre dot — it binds as a glider that slides along the curve."></p>
+<p align="center"><a href="images/diagrams/node-edit-snap-objects-effect.png"><img src="images/diagrams/node-edit-snap-objects-effect.png" width="420" alt="A point snapping onto a curve, marked with a green ring and centre dot — it binds as a glider that slides along the curve."></a></p>
 
 **Menu:** Edit ▸ Snap to Objects  ·  **In depth:** [Canvas basics](canvas)
 

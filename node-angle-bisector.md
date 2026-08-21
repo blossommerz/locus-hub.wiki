@@ -11,9 +11,9 @@
 
 *Bisects an angle: vertex + two arms (points, or segments/rays/lines).*
 
-<p align="center"><img src="images/diagrams/node-angle-bisector-effect.png" width="620" alt="Two frames. Left, Line (default): a vertex with two arms and the accent bisector drawn as a full line running both ways through the vertex; equal-angle tick marks show the two halves are equal. Right, Only Ray: the same angle, but the bisector is a ray anchored at the vertex and running forward only."></p>
+<p align="center"><a href="images/diagrams/node-angle-bisector-effect.png"><img src="images/diagrams/node-angle-bisector-effect.png" width="620" alt="Two frames. Left, Line (default): a vertex with two arms and the accent bisector drawn as a full line running both ways through the vertex; equal-angle tick marks show the two halves are equal. Right, Only Ray: the same angle, but the bisector is a ray anchored at the vertex and running forward only."></a></p>
 
-<p align="center"><img src="images/diagrams/node-angle-bisector.png" width="334" alt="Angle Bisector node diagram"></p>
+<p align="center"><a href="images/diagrams/node-angle-bisector.png"><img src="images/diagrams/node-angle-bisector.png" width="334" alt="Angle Bisector node diagram"></a></p>
 
 Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray from the vertex instead of a full line.
 

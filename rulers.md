@@ -11,7 +11,7 @@
 
 *Turn on measurement rulers along the top and left of the canvas to read positions and sizes at a glance.*
 
-<p align="center"><img src="images/diagrams/rulers-guides-rulers.png" width="560" alt="The modeling window with rulers along the top and left edges: tick marks labeled in millimetres, a 'mm' unit label in the corner where they meet, world zero at the axes, and the cursor's position shown by a marker sliding along each ruler with a crosshair back to the pointer."></p>
+<p align="center"><a href="images/diagrams/rulers-guides-rulers.png"><img src="images/diagrams/rulers-guides-rulers.png" width="560" alt="The modeling window with rulers along the top and left edges: tick marks labeled in millimetres, a 'mm' unit label in the corner where they meet, world zero at the axes, and the cursor's position shown by a marker sliding along each ruler with a crosshair back to the pointer."></a></p>
 
 Rulers put a measuring scale along the top and left edges of the modeling canvas, so you can read a position or eyeball a size without stopping to measure. They sit on top of the view as a heads-up overlay and don't become part of your drawing.
 

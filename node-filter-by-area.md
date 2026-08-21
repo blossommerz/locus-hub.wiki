@@ -12,9 +12,9 @@
 
 *Keep or reject closed regions by area. Points and open curves always pass through to Kept.*
 
-<p align="center"><img src="images/diagrams/node-filter-by-area-effect.png" width="500" alt="Four regions of different sizes; the two mid-sized ones are kept in accent, the too-small and too-big ones greyed out."></p>
+<p align="center"><a href="images/diagrams/node-filter-by-area-effect.png"><img src="images/diagrams/node-filter-by-area-effect.png" width="500" alt="Four regions of different sizes; the two mid-sized ones are kept in accent, the too-small and too-big ones greyed out."></a></p>
 
-<p align="center"><img src="images/diagrams/node-filter-by-area.png" width="334" alt="Filter by Area node diagram"></p>
+<p align="center"><a href="images/diagrams/node-filter-by-area.png"><img src="images/diagrams/node-filter-by-area.png" width="334" alt="Filter by Area node diagram"></a></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Filter by Area
 

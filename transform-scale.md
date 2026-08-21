@@ -11,7 +11,7 @@
 
 *Resize the selected free points around a center.*
 
-<p align="center"><img src="images/diagrams/node-scale-effect.png" width="460" alt="An L-shape scaled up around a marked center, with projection rays from the center through the corners."></p>
+<p align="center"><a href="images/diagrams/node-scale-effect.png"><img src="images/diagrams/node-scale-effect.png" width="460" alt="An L-shape scaled up around a marked center, with projection rays from the center through the corners."></a></p>
 
 **Menu:** Transform ▸ Scale  ·  **Node:** [Scale](node-scale)  ·  **In depth:** [Transform tools](transform-tools)
 

@@ -12,9 +12,9 @@
 
 *An arc's center, endpoints, and radius.*
 
-<p align="center"><img src="images/diagrams/node-explode-arc-effect.png" width="440" alt="An arc with its Center, Start and End extracted as accent points and a dashed Radius spoke."></p>
+<p align="center"><a href="images/diagrams/node-explode-arc-effect.png"><img src="images/diagrams/node-explode-arc-effect.png" width="440" alt="An arc with its Center, Start and End extracted as accent points and a dashed Radius spoke."></a></p>
 
-<p align="center"><img src="images/diagrams/node-explode-arc.png" width="334" alt="Explode Arc node diagram"></p>
+<p align="center"><a href="images/diagrams/node-explode-arc.png"><img src="images/diagrams/node-explode-arc.png" width="334" alt="Explode Arc node diagram"></a></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Arc
 

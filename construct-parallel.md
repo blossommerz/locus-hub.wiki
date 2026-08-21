@@ -11,7 +11,7 @@
 
 *A line through a point, parallel to another line's direction.*
 
-<p align="center"><img src="images/diagrams/node-parallel-effect.png" width="480" alt="A reference line and a Through point, with the constructed line running parallel through the point, marked with chevrons."></p>
+<p align="center"><a href="images/diagrams/node-parallel-effect.png"><img src="images/diagrams/node-parallel-effect.png" width="480" alt="A reference line and a Through point, with the constructed line running parallel through the point, marked with chevrons."></a></p>
 
 **Menu:** Construct ▸ Parallel  ·  **Node:** [Parallel](node-parallel)  ·  **In depth:** [Lines, rays & segments](lines)
 

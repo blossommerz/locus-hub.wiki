@@ -11,7 +11,7 @@
 
 *While dragging, snap a point onto existing points.*
 
-<p align="center"><img src="images/diagrams/node-edit-snap-points-effect.png" width="420" alt="A dragged point snapping onto an existing point, marked with a gold filled dot and outer ring."></p>
+<p align="center"><a href="images/diagrams/node-edit-snap-points-effect.png"><img src="images/diagrams/node-edit-snap-points-effect.png" width="420" alt="A dragged point snapping onto an existing point, marked with a gold filled dot and outer ring."></a></p>
 
 **Menu:** Edit ▸ Snap to Points  ·  **In depth:** [Canvas basics](canvas)
 

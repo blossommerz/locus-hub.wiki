@@ -30,7 +30,7 @@ There are three ways to make one.
 
 ## Union, Intersect, Difference
 
-<p align="center"><img src="images/diagrams/regions-booleans.png" width="100%" alt="Two overlapping regions A and B, then the three boolean results — Union (their merged outline), Intersect (the shared lens), and Difference (A minus B, a crescent) — each showing the kept area filled with the two inputs ghosted as dashed outlines"></p>
+<p align="center"><a href="images/diagrams/regions-booleans.png"><img src="images/diagrams/regions-booleans.png" width="100%" alt="Two overlapping regions A and B, then the three boolean results — Union (their merged outline), Intersect (the shared lens), and Difference (A minus B, a crescent) — each showing the kept area filled with the two inputs ghosted as dashed outlines"></a></p>
 
 The three boolean operations combine regions, and every result comes back as **exact geometry** — arcs stay arcs. This is Locus's own analytic boolean engine, so a circle-and-arc shape survives the operation instead of degrading into a many-sided polygon.
 

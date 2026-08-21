@@ -11,7 +11,7 @@
 
 *A square from two adjacent corners.*
 
-<p align="center"><img src="images/diagrams/node-draw-square-effect.png" width="400" alt="A square from two adjacent corner clicks, with a right-angle mark and equal-length ticks."></p>
+<p align="center"><a href="images/diagrams/node-draw-square-effect.png"><img src="images/diagrams/node-draw-square-effect.png" width="400" alt="A square from two adjacent corner clicks, with a right-angle mark and equal-length ticks."></a></p>
 
 **Menu:** Draw ▸ Square  ·  **Node:** [Square](node-square)  ·  **In depth:** [Rectangles & squares](rectangles)
 

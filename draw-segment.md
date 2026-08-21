@@ -11,7 +11,7 @@
 
 *A finite edge between two points.*
 
-<p align="center"><img src="images/diagrams/node-draw-segment-effect.png" width="460" alt="A finite segment drawn between two clicked endpoints, badges 1 and 2."></p>
+<p align="center"><a href="images/diagrams/node-draw-segment-effect.png"><img src="images/diagrams/node-draw-segment-effect.png" width="460" alt="A finite segment drawn between two clicked endpoints, badges 1 and 2."></a></p>
 
 **Menu:** Draw ▸ Segment  ·  **Node:** [Segment](node-segment)  ·  **In depth:** [Lines, rays & segments](lines)
 

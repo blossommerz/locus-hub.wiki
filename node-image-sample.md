@@ -11,9 +11,9 @@
 
 *Turn an image into a FIELD of values (brightness/R/G/B/alpha) to drive other nodes; click the pills to set channel and wrap (tile/mirror/stretch).*
 
-<p align="center"><img src="images/diagrams/node-image-sample-effect.png" width="500" alt="A gradient image on the left turned into a field of dots on the right, each sized by the sampled brightness."></p>
+<p align="center"><a href="images/diagrams/node-image-sample-effect.png"><img src="images/diagrams/node-image-sample-effect.png" width="500" alt="A gradient image on the left turned into a field of dots on the right, each sized by the sampled brightness."></a></p>
 
-<p align="center"><img src="images/diagrams/node-image-sample.png" width="334" alt="Image Sample node diagram"></p>
+<p align="center"><a href="images/diagrams/node-image-sample.png"><img src="images/diagrams/node-image-sample.png" width="334" alt="Image Sample node diagram"></a></p>
 
 **Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Image Sample
 

@@ -11,7 +11,7 @@
 
 *The tangent line from a point to a circle or arc.*
 
-<p align="center"><img src="images/diagrams/node-tangent-effect.png" width="480" alt="A circle and an external From point, with the tangent line touching the circle at a right angle to the radius; the other side's tangent shown ghosted."></p>
+<p align="center"><a href="images/diagrams/node-tangent-effect.png"><img src="images/diagrams/node-tangent-effect.png" width="480" alt="A circle and an external From point, with the tangent line touching the circle at a right angle to the radius; the other side's tangent shown ghosted."></a></p>
 
 **Menu:** Construct ▸ Tangent  ·  **Node:** [Tangent](node-tangent)  ·  **In depth:** [Lines, rays & segments](lines)
 

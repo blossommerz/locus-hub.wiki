@@ -11,7 +11,7 @@
 
 *The paper-geometry move: draw a full line or circle, tick only the crossings you care about, and let the rest disappear.*
 
-<p align="center"><img src="images/diagrams/cs-construction.png" width="52%" alt="A finished construction: the host lines and circles have retired, leaving only the ticks and struck arcs — the crossings and curves that were kept — over the base line."></p>
+<p align="center"><a href="images/diagrams/cs-construction.png"><img src="images/diagrams/cs-construction.png" width="52%" alt="A finished construction: the host lines and circles have retired, leaving only the ticks and struck arcs — the crossings and curves that were kept — over the base line."></a></p>
 
 Classical compass-and-straightedge constructions clutter up fast — every step leaves a whole line or circle on the page when all you needed was one crossing. Locus's straightedge-and-compass tools keep the **crossings** and tidy the **hosts** away.
 
@@ -27,7 +27,7 @@ All three live in the **[Draw menu](menu-draw)** (and the command palette):
 
 ## The flow
 
-<p align="center"><img src="images/diagrams/straightedge-steps.png" width="100%" alt="The three-step flow on a construction circle crossing a line: 1) draw the host (dashed construction circle); 2) tick the crossings and drag the arcs — the crossing points, tick marks, and a struck arc all appear on the live host; 3) finish — the host retires, leaving just the ticks and the struck arc."></p>
+<p align="center"><a href="images/diagrams/straightedge-steps.png"><img src="images/diagrams/straightedge-steps.png" width="100%" alt="The three-step flow on a construction circle crossing a line: 1) draw the host (dashed construction circle); 2) tick the crossings and drag the arcs — the crossing points, tick marks, and a struck arc all appear on the live host; 3) finish — the host retires, leaving just the ticks and the struck arc."></a></p>
 
 1. **Draw the host.** Pick a tool and place its points — the host previews dashed, the same look as a shape mid-draw.
 2. **Tick the crossings.** Click where the host crosses other geometry. Each click drops a short **tick** mark centered on that crossing.
@@ -36,9 +36,9 @@ All three live in the **[Draw menu](menu-draw)** (and the command palette):
 ## Striking arcs and segments
 
 <p align="center">
-<img src="images/diagrams/cs-construct-compass.png" width="41%" alt="Ticking and striking on a live compass circle (dotted host): black tick marks sit at the crossing points — one at an intersection (hollow-black ring), one at a snapped point (green snap ring) — and a black struck arc runs along the lower circle. Construction points are shown; the other circle's struck arc sits in the background.">
+<a href="images/diagrams/cs-construct-compass.png"><img src="images/diagrams/cs-construct-compass.png" width="41%" alt="Ticking and striking on a live compass circle (dotted host): black tick marks sit at the crossing points — one at an intersection (hollow-black ring), one at a snapped point (green snap ring) — and a black struck arc runs along the lower circle. Construction points are shown; the other circle's struck arc sits in the background."></a>
 &nbsp;&nbsp;&nbsp;
-<img src="images/diagrams/cs-construct-straightedge.png" width="24%" alt="Ticking and striking on a live straightedge line (dotted, infinite): with the compass marks already in place, a black struck segment lies along the line and black tick marks cross it, one at the intersection with a compass arc. Construction points are shown.">
+<a href="images/diagrams/cs-construct-straightedge.png"><img src="images/diagrams/cs-construct-straightedge.png" width="24%" alt="Ticking and striking on a live straightedge line (dotted, infinite): with the compass marks already in place, a black struck segment lies along the line and black tick marks cross it, one at the intersection with a compass arc. Construction points are shown."></a>
 </p>
 
 Ticking marks a crossing; **striking** lays down the actual arc or segment you're constructing. In tick mode a **click** drops a tick — but a **drag** strikes a real object locked to the host: a **struck arc** along a compass circle, a **struck segment** along a straightedge line. It's the productive half of the classical compass-and-straightedge move.
@@ -62,9 +62,9 @@ In the Layers panel a tick reads as **tick (segment)** or **tick (arc)** so you 
 ## Selecting a construction
 
 <p align="center">
-<img src="images/diagrams/cs-select-compass.png" width="41%" alt="A compass construction selected: the retired host circle is revealed in blue, its ticks in black, and the selected struck arc in red.">
+<a href="images/diagrams/cs-select-compass.png"><img src="images/diagrams/cs-select-compass.png" width="41%" alt="A compass construction selected: the retired host circle is revealed in blue, its ticks in black, and the selected struck arc in red."></a>
 &nbsp;&nbsp;&nbsp;
-<img src="images/diagrams/cs-select-ruler.png" width="24%" alt="A straightedge construction selected: the host line is revealed in blue and runs edge to edge, with the selected struck segment in red and a tick in black.">
+<a href="images/diagrams/cs-select-ruler.png"><img src="images/diagrams/cs-select-ruler.png" width="24%" alt="A straightedge construction selected: the host line is revealed in blue and runs edge to edge, with the selected struck segment in red and a tick in black."></a>
 </p>
 
 Click any one piece of a construction — a tick, a struck arc, even the retired host — and Locus lights up the whole system it belongs to. The host circle (or line) is revealed and drawn in **blue**, together with the ticks and strikes built on it, while the exact piece you clicked is drawn in **red** on top. It answers two questions at a glance: what all moves together as one construction, and which mark you actually have hold of.

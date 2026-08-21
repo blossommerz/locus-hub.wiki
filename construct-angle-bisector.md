@@ -11,7 +11,7 @@
 
 *The line that bisects the angle between two arms.*
 
-<p align="center"><img src="images/diagrams/node-angle-bisector-effect.png" width="620" alt="Two frames: Line (a full line through the vertex splitting the angle) and Only Ray (a ray anchored at the vertex)."></p>
+<p align="center"><a href="images/diagrams/node-angle-bisector-effect.png"><img src="images/diagrams/node-angle-bisector-effect.png" width="620" alt="Two frames: Line (a full line through the vertex splitting the angle) and Only Ray (a ray anchored at the vertex)."></a></p>
 
 **Menu:** Construct ▸ Angle Bisector  ·  **Node:** [Angle Bisector](node-angle-bisector)  ·  **In depth:** [Lines, rays & segments](lines)
 

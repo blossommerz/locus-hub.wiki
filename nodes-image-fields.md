@@ -11,7 +11,7 @@
 
 *The Image & Fields category of the node palette.*
 
-<p align="center"><img src="images/diagrams/image-fields-chain.png" width="100%" alt="The three Image and Fields nodes wired in sequence: an Image node showing a gradient thumbnail feeds Image Sample, whose Field output feeds Graph Mapper's In; Graph Mapper remaps it with Out Min, Out Max and Preview"></p>
+<p align="center"><a href="images/diagrams/image-fields-chain.png"><img src="images/diagrams/image-fields-chain.png" width="100%" alt="The three Image and Fields nodes wired in sequence: an Image node showing a gradient thumbnail feeds Image Sample, whose Field output feeds Graph Mapper's In; Graph Mapper remaps it with Out Min, Out Max and Preview"></a></p>
 
 Add these from **Image & Fields** in the node menu. Each links to its own page.
 

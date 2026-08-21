@@ -11,9 +11,9 @@
 
 *A circle at each centre, through a second point on it — the radius is the distance between them.*
 
-<p align="center"><img src="images/diagrams/node-circle-center-point-effect.png" width="340" alt="A circle produced from a Center and a Point on it; accent, with a dashed radius spoke."></p>
+<p align="center"><a href="images/diagrams/node-circle-center-point-effect.png"><img src="images/diagrams/node-circle-center-point-effect.png" width="340" alt="A circle produced from a Center and a Point on it; accent, with a dashed radius spoke."></a></p>
 
-<p align="center"><img src="images/diagrams/node-circle-center-point.png" width="334" alt="Circle: Center Point node diagram"></p>
+<p align="center"><a href="images/diagrams/node-circle-center-point.png"><img src="images/diagrams/node-circle-center-point.png" width="334" alt="Circle: Center Point node diagram"></a></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Circle: Center Point
 

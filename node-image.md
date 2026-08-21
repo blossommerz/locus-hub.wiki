@@ -11,9 +11,9 @@
 
 *A reference image pinned by two point inputs (lower-left / lower-right) with an Alpha; double-click the node to load a picture, then wire it to Realize.*
 
-<p align="center"><img src="images/diagrams/node-image-effect.png" width="480" alt="Image effect: a reference picture pinned by its Lower Left and Lower Right corner points along a baseline that sets position, scale, and rotation, shown semi-transparent to indicate the Alpha opacity input."></p>
+<p align="center"><a href="images/diagrams/node-image-effect.png"><img src="images/diagrams/node-image-effect.png" width="480" alt="Image effect: a reference picture pinned by its Lower Left and Lower Right corner points along a baseline that sets position, scale, and rotation, shown semi-transparent to indicate the Alpha opacity input."></a></p>
 
-<p align="center"><img src="images/diagrams/node-image.png" width="334" alt="Image node diagram"></p>
+<p align="center"><a href="images/diagrams/node-image.png"><img src="images/diagrams/node-image.png" width="334" alt="Image node diagram"></a></p>
 
 **Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Image
 

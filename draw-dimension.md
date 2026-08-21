@@ -11,7 +11,7 @@
 
 *A linear dimension annotation that follows the geometry.*
 
-<p align="center"><img src="images/diagrams/node-draw-dimension-effect.png" width="440" alt="A linear dimension above a measured segment: extension lines, a dimension line with arrows, and the value 26.0 mm; a third click places the dimension line."></p>
+<p align="center"><a href="images/diagrams/node-draw-dimension-effect.png"><img src="images/diagrams/node-draw-dimension-effect.png" width="440" alt="A linear dimension above a measured segment: extension lines, a dimension line with arrows, and the value 26.0 mm; a third click places the dimension line."></a></p>
 
 **Menu:** Draw ▸ Dimension  ·  **In depth:** [Dimensions](dimensions)
 

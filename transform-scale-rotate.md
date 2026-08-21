@@ -11,7 +11,7 @@
 
 *Scale and rotate at once so a reference point lands on the handle.*
 
-<p align="center"><img src="images/diagrams/node-scale-rotate-effect.png" width="480" alt="An L-shape scaled and rotated about a center so its lower-right reference corner travels along a curved path to land on the handle."></p>
+<p align="center"><a href="images/diagrams/node-scale-rotate-effect.png"><img src="images/diagrams/node-scale-rotate-effect.png" width="480" alt="An L-shape scaled and rotated about a center so its lower-right reference corner travels along a curved path to land on the handle."></a></p>
 
 **Menu:** Transform ▸ Scale & Rotate  ·  **In depth:** [Transform tools](transform-tools)
 

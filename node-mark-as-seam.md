@@ -11,9 +11,9 @@
 
 *Flag the given edges (e.g.*
 
-<p align="center"><img src="images/diagrams/node-mark-as-seam-effect.png" width="400" alt="Two adjacent tiles sharing an edge; the shared edge is flagged as a seam in green."></p>
+<p align="center"><a href="images/diagrams/node-mark-as-seam-effect.png"><img src="images/diagrams/node-mark-as-seam-effect.png" width="400" alt="Two adjacent tiles sharing an edge; the shared edge is flagged as a seam in green."></a></p>
 
-<p align="center"><img src="images/diagrams/node-mark-as-seam.png" width="334" alt="Mark as Seam node diagram"></p>
+<p align="center"><a href="images/diagrams/node-mark-as-seam.png"><img src="images/diagrams/node-mark-as-seam.png" width="334" alt="Mark as Seam node diagram"></a></p>
 
 from Select Outer Edges) as seams so Weld can dissolve tile/copy boundaries. Only straight lines can be seams.
 

@@ -11,7 +11,7 @@
 
 *Add a Reference node in the node graph for each selected object.*
 
-<p align="center"><img src="images/diagrams/realize-reference-bridge.png" width="460" alt="A bridge schematic from the Modeling window into the Nodes window, carrying a selected object in as a Reference."></p>
+<p align="center"><a href="images/diagrams/realize-reference-bridge.png"><img src="images/diagrams/realize-reference-bridge.png" width="460" alt="A bridge schematic from the Modeling window into the Nodes window, carrying a selected object in as a Reference."></a></p>
 
 **Menu:** Edit ▸ Reference in Nodes  ·  **In depth:** [Reference](reference)
 

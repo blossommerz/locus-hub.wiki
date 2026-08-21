@@ -11,7 +11,7 @@
 
 *A rectangle at any angle from two adjacent corners and a width.*
 
-<p align="center"><img src="images/diagrams/node-draw-rect-directed-effect.png" width="440" alt="A rotated rectangle from two adjacent corner clicks that set the base edge, then a third click that sets the width."></p>
+<p align="center"><a href="images/diagrams/node-draw-rect-directed-effect.png"><img src="images/diagrams/node-draw-rect-directed-effect.png" width="440" alt="A rotated rectangle from two adjacent corner clicks that set the base edge, then a third click that sets the width."></a></p>
 
 **Menu:** Draw ▸ Rectangle (directed)  ·  **Node:** [Rectangle (directed)](node-rectangle-directed)  ·  **In depth:** [Rectangles & squares](rectangles)
 

@@ -11,7 +11,7 @@
 
 *A circular arc from centre, start, and end points.*
 
-<p align="center"><img src="images/diagrams/arc-winding.png" width="400" alt="A minor and a major arc between the same two endpoints, with a winding arrow showing the sweep direction."></p>
+<p align="center"><a href="images/diagrams/arc-winding.png"><img src="images/diagrams/arc-winding.png" width="400" alt="A minor and a major arc between the same two endpoints, with a winding arrow showing the sweep direction."></a></p>
 
 **Menu:** Draw ▸ Arc  ·  **Node:** [Arc](node-arc)  ·  **In depth:** [Circles & arcs](circles-arcs)
 

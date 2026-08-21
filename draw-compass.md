@@ -11,7 +11,7 @@
 
 *Draw a construction circle from a centre and a point, tick its crossings, then hide the circle.*
 
-<p align="center"><img src="images/diagrams/cs-construct-compass.png" width="300" alt="A construction compass circle drawn as a dotted host; black ticks and a struck arc mark its crossings."></p>
+<p align="center"><a href="images/diagrams/cs-construct-compass.png"><img src="images/diagrams/cs-construct-compass.png" width="300" alt="A construction compass circle drawn as a dotted host; black ticks and a struck arc mark its crossings."></a></p>
 
 **Menu:** Draw ▸ Compass  ·  **In depth:** [Compass & straightedge](compass-straightedge)
 

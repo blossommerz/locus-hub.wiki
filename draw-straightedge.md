@@ -11,7 +11,7 @@
 
 *Draw a construction line, tick the crossings you want, then hide the line.*
 
-<p align="center"><img src="images/diagrams/cs-construct-straightedge.png" width="300" alt="A construction straightedge line drawn as a dotted host; black ticks mark its crossings with other geometry."></p>
+<p align="center"><a href="images/diagrams/cs-construct-straightedge.png"><img src="images/diagrams/cs-construct-straightedge.png" width="300" alt="A construction straightedge line drawn as a dotted host; black ticks mark its crossings with other geometry."></a></p>
 
 **Menu:** Draw ▸ Straightedge  ·  **In depth:** [Compass & straightedge](compass-straightedge)
 

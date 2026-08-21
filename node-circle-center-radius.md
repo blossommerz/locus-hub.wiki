@@ -11,7 +11,7 @@
 
 *A circle at each centre; radius from a number, an arc/circle's radius, or a segment's length; or wire a value Field into Radius for per-circle image-driven halftones.*
 
-<p align="center"><img src="images/diagrams/node-circle-center-radius.png" width="334" alt="Circle: Center Radius node diagram"></p>
+<p align="center"><a href="images/diagrams/node-circle-center-radius.png"><img src="images/diagrams/node-circle-center-radius.png" width="334" alt="Circle: Center Radius node diagram"></a></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Circle: Center Radius
 
@@ -31,31 +31,31 @@ The **Radius** socket is typed *any*, so it takes on the colour and shape of wha
 
 ### A number
 
-<p align="center"><img src="images/diagrams/node-circle-radius-number.png" width="380" alt="Radius from a number"></p>
+<p align="center"><a href="images/diagrams/node-circle-radius-number.png"><img src="images/diagrams/node-circle-radius-number.png" width="380" alt="Radius from a number"></a></p>
 
 Wire in a number — typed into the Radius value, or fed from a [Slider](node-slider), [Number](node-number), or [Math](node-math) node. Every centre gets a circle of exactly that radius.
 
 ### A circle
 
-<p align="center"><img src="images/diagrams/node-circle-radius-circle.png" width="380" alt="Radius from a circle"></p>
+<p align="center"><a href="images/diagrams/node-circle-radius-circle.png"><img src="images/diagrams/node-circle-radius-circle.png" width="380" alt="Radius from a circle"></a></p>
 
 Wire in another circle (a *region*). The node reads that circle's exact radius and reuses it — read directly, never measured or sampled — so many circles can all match one master.
 
 ### An arc or a segment
 
-<p align="center"><img src="images/diagrams/node-circle-radius-curve.png" width="380" alt="Radius from an arc or segment"></p>
+<p align="center"><a href="images/diagrams/node-circle-radius-curve.png"><img src="images/diagrams/node-circle-radius-curve.png" width="380" alt="Radius from an arc or segment"></a></p>
 
 Wire in a *curve*. From an **arc** the node takes the arc's radius; from a straight **segment** it takes the segment's length. Either way, that distance becomes the radius.
 
 ### Two or more points
 
-<p align="center"><img src="images/diagrams/node-circle-radius-points.png" width="380" alt="Radius from two or more points"></p>
+<p align="center"><a href="images/diagrams/node-circle-radius-points.png"><img src="images/diagrams/node-circle-radius-points.png" width="380" alt="Radius from two or more points"></a></p>
 
 Wire in a list of *points*. With two points the node uses the distance between them; with three or more it uses their average distance from the centroid — a mean radius.
 
 ### A value field
 
-<p align="center"><img src="images/diagrams/node-circle-radius-field.png" width="380" alt="Radius from a value field"></p>
+<p align="center"><a href="images/diagrams/node-circle-radius-field.png"><img src="images/diagrams/node-circle-radius-field.png" width="380" alt="Radius from a value field"></a></p>
 
 Wire in a value *field* (for example [Image Sample](node-image-sample) → [Graph Mapper](node-graph-mapper)). Each circle's radius is sampled from the field at its own centre, so a grid of centres becomes a halftone — dots sized by local tone.
 

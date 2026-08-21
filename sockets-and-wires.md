@@ -15,7 +15,7 @@ Every connection in the node graph carries **typed** data, and Locus encodes tha
 
 ## Socket types — colour and shape
 
-<p align="center"><img src="images/diagrams/socket-types-legend.png" width="640" alt="The nine socket types, each shown with its shape and colour"></p>
+<p align="center"><a href="images/diagrams/socket-types-legend.png"><img src="images/diagrams/socket-types-legend.png" width="640" alt="The nine socket types, each shown with its shape and colour"></a></p>
 
 Each data type has its own **colour** and its own **shape**, so you can tell types apart even at a glance (and even if colour is hard to distinguish). A **wire is drawn in the colour of the type it carries**, so both ends and the line between them match.
 
@@ -37,7 +37,7 @@ Because a wire takes its colour from the type it carries, colour-coding tells yo
 
 ## Wire thickness — one value vs. a list
 
-<p align="center"><img src="images/diagrams/wire-thickness-legend.png" width="260" alt="A thin wire (a single value) above a fat wire (a list — translucent casing around a solid core)"></p>
+<p align="center"><a href="images/diagrams/wire-thickness-legend.png"><img src="images/diagrams/wire-thickness-legend.png" width="260" alt="A thin wire (a single value) above a fat wire (a list — translucent casing around a solid core)"></a></p>
 
 Colour tells you *what type* a wire carries; **thickness tells you *how many*.** A wire carrying a **single value** is a thin line. A wire carrying **more than one thing** — several points, a whole set of tiles — is drawn **thick**, as a translucent casing around a solid core.
 

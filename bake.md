@@ -11,7 +11,7 @@
 
 *Turn a node-made object into free, editable construction geometry.*
 
-<p align="center"><img src="images/diagrams/bake-vs-detach.png" width="100%" alt="Two cut-it-loose operations compared. Top: from a Node graph chip, a tie runs to an object; a scissors labeled Bake cuts it (the tie goes dashed past the cut), freeing the object as free (baked) construction — cut from the node graph. Bottom: from a Construction chip, the same tie is cut by a scissors labeled Detach, freeing the object — cut from the construction."></p>
+<p align="center"><a href="images/diagrams/bake-vs-detach.png"><img src="images/diagrams/bake-vs-detach.png" width="100%" alt="Two cut-it-loose operations compared. Top: from a Node graph chip, a tie runs to an object; a scissors labeled Bake cuts it (the tie goes dashed past the cut), freeing the object as free (baked) construction — cut from the node graph. Bottom: from a Construction chip, the same tie is cut by a scissors labeled Detach, freeing the object — cut from the construction."></a></p>
 
 **Bake** takes an object the node graph created (via [Realize](realize)) and turns
 it into **free, editable construction geometry** — detached from the node graph that made

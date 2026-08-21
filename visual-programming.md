@@ -21,7 +21,7 @@ That's it. There's no code to type and no syntax to remember. You place the piec
 
 ## Nodes, wires, and flow
 
-<p align="center"><img src="images/diagrams/visual-programming-graph.png" width="100%" alt="A small node graph read left to right: a Repeat slider set to 5 feeds the Count X and Count Y inputs of an Array node; a Square feeds the Array's Geometry input; the Array outputs to a Pattern preview"></p>
+<p align="center"><a href="images/diagrams/visual-programming-graph.png"><img src="images/diagrams/visual-programming-graph.png" width="100%" alt="A small node graph read left to right: a Repeat slider set to 5 feeds the Count X and Count Y inputs of an Array node; a Square feeds the Array's Geometry input; the Array outputs to a Pattern preview"></a></p>
 
 Three words cover almost everything:
 

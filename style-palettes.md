@@ -19,7 +19,7 @@ A stroke's width is measured in **millimetres**, not screen pixels — the same 
 
 ## The eight palettes
 
-<p align="center"><img src="images/diagrams/style-palettes.png" width="100%" alt="The eight style palettes as a grid — each palette a row of its eight ordered stroke slots (Graphite 4H to 6B, Rapidograph ISO nibs, Colored Pencil hue ring, Sepia, ISO 128 dash-coded, Blueprint, AutoCAD, Fusion), with the slots aligned in columns across every palette"></p>
+<p align="center"><a href="images/diagrams/style-palettes.png"><img src="images/diagrams/style-palettes.png" width="100%" alt="The eight style palettes as a grid — each palette a row of its eight ordered stroke slots (Graphite 4H to 6B, Rapidograph ISO nibs, Colored Pencil hue ring, Sepia, ISO 128 dash-coded, Blueprint, AutoCAD, Fusion), with the slots aligned in columns across every palette"></a></p>
 
 Each palette is eight swatches sharing one idea. A stroke-only swatch re-inks a shape without touching its fill.
 

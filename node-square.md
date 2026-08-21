@@ -11,9 +11,9 @@
 
 *A square from one side — two adjacent corners.*
 
-<p align="center"><img src="images/diagrams/node-square-effect.png" width="400" alt="A square from two adjacent corner points, accent, with a right-angle mark."></p>
+<p align="center"><a href="images/diagrams/node-square-effect.png"><img src="images/diagrams/node-square-effect.png" width="400" alt="A square from two adjacent corner points, accent, with a right-angle mark."></a></p>
 
-<p align="center"><img src="images/diagrams/node-square.png" width="334" alt="Square node diagram"></p>
+<p align="center"><a href="images/diagrams/node-square.png"><img src="images/diagrams/node-square.png" width="334" alt="Square node diagram"></a></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Square
 

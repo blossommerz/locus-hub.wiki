@@ -11,7 +11,7 @@
 
 *Hide the selected objects; bring them back with the eye toggle.*
 
-<p align="center"><img src="images/diagrams/node-edit-hide-effect.png" width="420" alt="A ghosted object with an eye-with-slash glyph, marking it hidden."></p>
+<p align="center"><a href="images/diagrams/node-edit-hide-effect.png"><img src="images/diagrams/node-edit-hide-effect.png" width="420" alt="A ghosted object with an eye-with-slash glyph, marking it hidden."></a></p>
 
 **Menu:** Edit ▸ Hide  ·  **In depth:** [The Layers panel](layers-panel)
 

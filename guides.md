@@ -11,7 +11,7 @@
 
 *Drag reference lines onto the canvas to align and snap your construction against.*
 
-<p align="center"><img src="images/diagrams/rulers-guides-guides.png" width="560" alt="The modeling window with a vertical and a horizontal cyan guide line. One guide is being dragged down out of the top ruler band with the cursor; a filled blue dot marks a point snapping to a guide, and a blue circle-and-cross marks a crossing where the two guides meet."></p>
+<p align="center"><a href="images/diagrams/rulers-guides-guides.png"><img src="images/diagrams/rulers-guides-guides.png" width="560" alt="The modeling window with a vertical and a horizontal cyan guide line. One guide is being dragged down out of the top ruler band with the cursor; a filled blue dot marks a point snapping to a guide, and a blue circle-and-cross marks a crossing where the two guides meet."></a></p>
 
 A guide is a straight reference line you place on the canvas to line things up against. A horizontal guide runs left-to-right at a fixed height; a vertical guide runs up-and-down at a fixed position. Guides are non-printing helpers — they don't become geometry, nothing you build depends on them, and they're left out of SVG export. They stick with your file, though: they save, undo, can be selected, and appear in the Layers panel like other objects.
 

@@ -11,7 +11,7 @@
 
 *A fixed numeric constant — click its value to type a new one.*
 
-<p align="center"><img src="images/diagrams/node-number.png" width="560" alt="Number node diagram"></p>
+<p align="center"><a href="images/diagrams/node-number.png"><img src="images/diagrams/node-number.png" width="560" alt="Number node diagram"></a></p>
 
 <p align="center"><em>Left: the node at rest, showing its value. Right: the same node with its value clicked — an inline field where you type a new one.</em></p>
 

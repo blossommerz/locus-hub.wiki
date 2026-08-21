@@ -11,7 +11,7 @@
 
 *The Realize node makes the node graph's geometry real in the Modeling window.*
 
-<p align="center"><img src="images/diagrams/realize-reference-bridge.png" width="100%" alt="Dataflow across the Modeling | Nodes divide: a drawn object in the Modeling window is pulled into the node graph by a Reference node (a live pointer, model → node graph), flows through node operations, and reaches a Realize node whose output is sent back into the model as realized geometry the node graph manages (node graph → model). Reference and Realize are the two opposite-direction bridges between the windows."></p>
+<p align="center"><a href="images/diagrams/realize-reference-bridge.png"><img src="images/diagrams/realize-reference-bridge.png" width="100%" alt="Dataflow across the Modeling | Nodes divide: a drawn object in the Modeling window is pulled into the node graph by a Reference node (a live pointer, model → node graph), flows through node operations, and reaches a Realize node whose output is sent back into the model as realized geometry the node graph manages (node graph → model). Reference and Realize are the two opposite-direction bridges between the windows."></a></p>
 
 **Realize** is one of the two bridge nodes. It takes whatever geometry a branch of the
 node graph produces and **materializes it as real objects** in the Modeling window — a live

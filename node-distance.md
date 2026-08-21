@@ -11,9 +11,9 @@
 
 *The straight-line distance between two points, as a number; measure a span instead of deriving it (a hexagon's second-vertex-over, say).*
 
-<p align="center"><img src="images/diagrams/node-distance-effect.png" width="440" alt="Two points A and B with a dashed span between them and the distance read out as an accent value, 24.0 mm."></p>
+<p align="center"><a href="images/diagrams/node-distance-effect.png"><img src="images/diagrams/node-distance-effect.png" width="440" alt="Two points A and B with a dashed span between them and the distance read out as an accent value, 24.0 mm."></a></p>
 
-<p align="center"><img src="images/diagrams/node-distance.png" width="334" alt="Distance node diagram"></p>
+<p align="center"><a href="images/diagrams/node-distance.png"><img src="images/diagrams/node-distance.png" width="334" alt="Distance node diagram"></a></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Distance
 

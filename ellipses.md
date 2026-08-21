@@ -11,7 +11,7 @@
 
 *Draw exact ellipses and elliptical arcs from a center and two axis points.*
 
-<p align="center"><img src="images/diagrams/ellipse-tools.png" width="72%" alt="Left: an ellipse from three points — a center, a Major Axis point (the spoke to it sets the long radius and the tilt), and a Minor Axis point (the short radius). Right: an elliptical arc on the same ellipse, swept from a start point to an end point with a winding arrow; the rest of the ellipse is shown dashed."></p>
+<p align="center"><a href="images/diagrams/ellipse-tools.png"><img src="images/diagrams/ellipse-tools.png" width="72%" alt="Left: an ellipse from three points — a center, a Major Axis point (the spoke to it sets the long radius and the tilt), and a Minor Axis point (the short radius). Right: an elliptical arc on the same ellipse, swept from a start point to an end point with a winding arrow; the rest of the ellipse is shown dashed."></a></p>
 
 Ellipses are first-class construction objects in Locus, right alongside circles and arcs. You build them from three points, they render exactly, and they stay fully live — retarget any of the defining points and the ellipse reshapes.
 

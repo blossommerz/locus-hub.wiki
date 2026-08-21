@@ -11,7 +11,7 @@
 
 *An axis-aligned rectangle from two opposite corners.*
 
-<p align="center"><img src="images/diagrams/node-draw-rect-xy-effect.png" width="400" alt="An axis-aligned rectangle drawn from two opposite corner clicks."></p>
+<p align="center"><a href="images/diagrams/node-draw-rect-xy-effect.png"><img src="images/diagrams/node-draw-rect-xy-effect.png" width="400" alt="An axis-aligned rectangle drawn from two opposite corner clicks."></a></p>
 
 **Menu:** Draw ▸ Rectangle (XY-aligned)  ·  **Node:** [Rectangle (XY-aligned)](node-rectangle-xy-aligned)  ·  **In depth:** [Rectangles & squares](rectangles)
 

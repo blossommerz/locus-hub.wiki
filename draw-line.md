@@ -11,7 +11,7 @@
 
 *The infinite line through two points.*
 
-<p align="center"><img src="images/diagrams/node-draw-line-effect.png" width="480" alt="An infinite line through two clicked points, arrowheads at both ends."></p>
+<p align="center"><a href="images/diagrams/node-draw-line-effect.png"><img src="images/diagrams/node-draw-line-effect.png" width="480" alt="An infinite line through two clicked points, arrowheads at both ends."></a></p>
 
 **Menu:** Draw ▸ Line  ·  **Node:** [Line](node-line)  ·  **In depth:** [Lines, rays & segments](lines)
 

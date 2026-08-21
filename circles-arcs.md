@@ -11,7 +11,7 @@
 
 *Draw circles by center-and-point, by compass radius, or through three points, and sweep exact arcs.*
 
-<p align="center"><img src="images/diagrams/circle-methods.png" width="100%" alt="Three ways to build a circle. Circle: Center Point — a center and one point on the circle, joined by a radius spoke. Circle: Center Radius — the radius taken from another object: a source circle feeds its radius across to the new circle. Circle: 3 Points — the circumcircle passing through three points. The produced circle is blue; defining points and source geometry are dark."></p>
+<p align="center"><a href="images/diagrams/circle-methods.png"><img src="images/diagrams/circle-methods.png" width="100%" alt="Three ways to build a circle. Circle: Center Point — a center and one point on the circle, joined by a radius spoke. Circle: Center Radius — the radius taken from another object: a source circle feeds its radius across to the new circle. Circle: 3 Points — the circumcircle passing through three points. The produced circle is blue; defining points and source geometry are dark."></a></p>
 
 Circles and arcs in Locus are exact — they stay true circular geometry all the way through, rather than being approximated by many short edges. That precision is what lets booleans, offsets, and export come out clean.
 
@@ -34,7 +34,7 @@ Click three points and Locus draws the one circle that passes through all of the
 
 ## The Arc tool
 
-<p align="center"><img src="images/diagrams/arc-winding.png" width="70%" alt="The same center, start, and end points in both panels. Minor arc: winding the cursor the short way commits the shorter arc (the alternative, longer arc is shown dashed). Major arc: winding the long way commits the longer arc (the shorter one dashed). An arrow shows the winding direction along the committed arc."></p>
+<p align="center"><a href="images/diagrams/arc-winding.png"><img src="images/diagrams/arc-winding.png" width="70%" alt="The same center, start, and end points in both panels. Minor arc: winding the cursor the short way commits the shorter arc (the alternative, longer arc is shown dashed). Major arc: winding the long way commits the longer arc (the shorter one dashed). An arrow shows the winding direction along the committed arc."></a></p>
 
 An arc is a partial circle. Click a center, then a start point, then **wind the cursor** to sweep the arc out to its end — the arc previews live as you move, and the click commits it. The radius comes from the center-to-start distance.
 

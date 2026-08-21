@@ -15,7 +15,7 @@ Locus keeps three straight-edge objects strictly distinct, because they behave d
 
 ## Segment, line, and ray
 
-<p align="center"><img src="images/diagrams/line-kinds.png" width="100%" alt="The same two defining points A and B and the same three crossing walls in each row. Segment: only the wall between A and B registers a crossing (blue dot); the walls beyond each end do not (grey ✕), and the object's full extent is shown dashed. Line: infinite both ways, so all three walls register, with arrowheads on both ends. Ray: forward from A only, so the wall behind the start does not register but the ones ahead do."></p>
+<p align="center"><a href="images/diagrams/line-kinds.png"><img src="images/diagrams/line-kinds.png" width="100%" alt="The same two defining points A and B and the same three crossing walls in each row. Segment: only the wall between A and B registers a crossing (blue dot); the walls beyond each end do not (grey ✕), and the object's full extent is shown dashed. Line: infinite both ways, so all three walls register, with arrowheads on both ends. Ray: forward from A only, so the wall behind the start does not register but the ones ahead do."></a></p>
 
 A **segment** is finite — the edge between two points, and nothing beyond. A **line** is fully infinite, running forever in both directions. A **ray** is a half-line: it starts *at* a point and shoots infinitely through a second one.
 
@@ -29,7 +29,7 @@ So if you want two short edges to register a crossing out past their ends, build
 
 ## Parallel and perpendicular lines
 
-<p align="center"><img src="images/diagrams/line-constructions.png" width="100%" alt="Five line constructions. Parallel: a constructed line through an external point P, running parallel to a base line. Perpendicular: a line dropped from P to the base at a right angle. Perpendicular bisector: a line through the midpoint of segment A–B at a right angle, with equal-length ticks on both halves. Angle bisector: a line splitting the angle at vertex V, with two equal sub-angle arcs. Tangents from a point: the two tangent lines from P touching a circle. In each, the input geometry is dark and the constructed line is blue."></p>
+<p align="center"><a href="images/diagrams/line-constructions.png"><img src="images/diagrams/line-constructions.png" width="100%" alt="Five line constructions. Parallel: a constructed line through an external point P, running parallel to a base line. Perpendicular: a line dropped from P to the base at a right angle. Perpendicular bisector: a line through the midpoint of segment A–B at a right angle, with equal-length ticks on both halves. Angle bisector: a line splitting the angle at vertex V, with two equal sub-angle arcs. Tangents from a point: the two tangent lines from P touching a circle. In each, the input geometry is dark and the constructed line is blue."></a></p>
 
 Give the parallel tool a base line (or segment) and a point, and it draws the infinite line through that point running parallel to the base. The perpendicular tool does the same at a right angle to the base. Both stay live — move the base or the point and the result re-orients.
 

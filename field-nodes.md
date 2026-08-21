@@ -11,7 +11,7 @@
 
 *Which node inputs accept a value field, so an image can drive them per item.*
 
-<p align="center"><img src="images/diagrams/field-nodes-effects.png" width="100%" alt="Six panels, the same radial image field driving a different field-aware node in each: Scale (squares sized by brightness), Circle radius (circles), Rotate (squares turned), Rectangle width (widening bars), Offset (nested outlines), and Rotate and Scale (marks that both grow and turn) — larger toward the bright center, shrinking to nothing at the dark edges"></p>
+<p align="center"><a href="images/diagrams/field-nodes-effects.png"><img src="images/diagrams/field-nodes-effects.png" width="100%" alt="Six panels, the same radial image field driving a different field-aware node in each: Scale (squares sized by brightness), Circle radius (circles), Rotate (squares turned), Rectangle width (widening bars), Offset (nested outlines), and Rotate and Scale (marks that both grow and turn) — larger toward the bright center, shrinking to nothing at the dark edges"></a></p>
 
 A **value field** is a number that varies across space (see
 [The halftone pipeline](pipeline)). Certain node inputs accept a field in

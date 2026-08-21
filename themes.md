@@ -31,21 +31,21 @@ At the top of the dialog is a **Preset** dropdown. Choosing one recolours **ever
 
 | Preset | Colours |
 | --- | --- |
-| **Blueprint** | <img src="images/themes/blueprint.png" width="380" alt="Blueprint theme swatches"> |
-| **Harbor** | <img src="images/themes/harbor.png" width="380" alt="Harbor theme swatches"> |
-| **Graphite** | <img src="images/themes/graphite.png" width="380" alt="Graphite theme swatches"> |
-| **Sage** | <img src="images/themes/sage.png" width="380" alt="Sage theme swatches"> |
-| **Lavender** | <img src="images/themes/lavender.png" width="380" alt="Lavender theme swatches"> |
-| **Terracotta** | <img src="images/themes/terracotta.png" width="380" alt="Terracotta theme swatches"> |
-| **Sandstone** | <img src="images/themes/sandstone.png" width="380" alt="Sandstone theme swatches"> |
-| **Merlot** | <img src="images/themes/merlot.png" width="380" alt="Merlot theme swatches"> |
-| **Royal** | <img src="images/themes/royal.png" width="380" alt="Royal theme swatches"> |
-| **Magenta** | <img src="images/themes/magenta.png" width="380" alt="Magenta theme swatches"> |
-| **Synthwave** | <img src="images/themes/synthwave.png" width="380" alt="Synthwave theme swatches"> |
-| **Toxic** | <img src="images/themes/toxic.png" width="380" alt="Toxic theme swatches"> |
-| **Fire&Ice** | <img src="images/themes/fireice.png" width="380" alt="Fire&Ice theme swatches"> |
-| **Ultraviolet** | <img src="images/themes/ultraviolet.png" width="380" alt="Ultraviolet theme swatches"> |
-| **Circuit** | <img src="images/themes/circuit.png" width="380" alt="Circuit theme swatches"> |
+| **Blueprint** | <a href="images/themes/blueprint.png"><img src="images/themes/blueprint.png" width="380" alt="Blueprint theme swatches"></a> |
+| **Harbor** | <a href="images/themes/harbor.png"><img src="images/themes/harbor.png" width="380" alt="Harbor theme swatches"></a> |
+| **Graphite** | <a href="images/themes/graphite.png"><img src="images/themes/graphite.png" width="380" alt="Graphite theme swatches"></a> |
+| **Sage** | <a href="images/themes/sage.png"><img src="images/themes/sage.png" width="380" alt="Sage theme swatches"></a> |
+| **Lavender** | <a href="images/themes/lavender.png"><img src="images/themes/lavender.png" width="380" alt="Lavender theme swatches"></a> |
+| **Terracotta** | <a href="images/themes/terracotta.png"><img src="images/themes/terracotta.png" width="380" alt="Terracotta theme swatches"></a> |
+| **Sandstone** | <a href="images/themes/sandstone.png"><img src="images/themes/sandstone.png" width="380" alt="Sandstone theme swatches"></a> |
+| **Merlot** | <a href="images/themes/merlot.png"><img src="images/themes/merlot.png" width="380" alt="Merlot theme swatches"></a> |
+| **Royal** | <a href="images/themes/royal.png"><img src="images/themes/royal.png" width="380" alt="Royal theme swatches"></a> |
+| **Magenta** | <a href="images/themes/magenta.png"><img src="images/themes/magenta.png" width="380" alt="Magenta theme swatches"></a> |
+| **Synthwave** | <a href="images/themes/synthwave.png"><img src="images/themes/synthwave.png" width="380" alt="Synthwave theme swatches"></a> |
+| **Toxic** | <a href="images/themes/toxic.png"><img src="images/themes/toxic.png" width="380" alt="Toxic theme swatches"></a> |
+| **Fire&Ice** | <a href="images/themes/fireice.png"><img src="images/themes/fireice.png" width="380" alt="Fire&Ice theme swatches"></a> |
+| **Ultraviolet** | <a href="images/themes/ultraviolet.png"><img src="images/themes/ultraviolet.png" width="380" alt="Ultraviolet theme swatches"></a> |
+| **Circuit** | <a href="images/themes/circuit.png"><img src="images/themes/circuit.png" width="380" alt="Circuit theme swatches"></a> |
 
 ## Editing individual colours
 

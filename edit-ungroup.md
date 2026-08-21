@@ -11,7 +11,7 @@
 
 *Dissolve the selected group(s), freeing their members.*
 
-<p align="center"><img src="images/diagrams/node-edit-ungroup-effect.png" width="470" alt="A group's three members shown individually highlighted, the enclosing folder gone."></p>
+<p align="center"><a href="images/diagrams/node-edit-ungroup-effect.png"><img src="images/diagrams/node-edit-ungroup-effect.png" width="470" alt="A group's three members shown individually highlighted, the enclosing folder gone."></a></p>
 
 **Menu:** Edit ▸ Ungroup  ·  **In depth:** [The Layers panel](layers-panel)
 

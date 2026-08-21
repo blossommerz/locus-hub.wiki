@@ -11,9 +11,9 @@
 
 *A filled ellipse from a centre and two axis points.*
 
-<p align="center"><img src="images/diagrams/node-ellipse-effect.png" width="420" alt="An ellipse from Center, Major-axis and Minor-axis points; accent, with dashed axes."></p>
+<p align="center"><a href="images/diagrams/node-ellipse-effect.png"><img src="images/diagrams/node-ellipse-effect.png" width="420" alt="An ellipse from Center, Major-axis and Minor-axis points; accent, with dashed axes."></a></p>
 
-<p align="center"><img src="images/diagrams/node-ellipse.png" width="334" alt="Ellipse node diagram"></p>
+<p align="center"><a href="images/diagrams/node-ellipse.png"><img src="images/diagrams/node-ellipse.png" width="334" alt="Ellipse node diagram"></a></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Ellipse
 

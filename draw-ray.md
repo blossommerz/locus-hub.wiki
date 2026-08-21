@@ -11,7 +11,7 @@
 
 *A half-line from a start point through a second point.*
 
-<p align="center"><img src="images/diagrams/node-draw-ray-effect.png" width="480" alt="A ray from a start point through a second point, with an arrowhead at the far end."></p>
+<p align="center"><a href="images/diagrams/node-draw-ray-effect.png"><img src="images/diagrams/node-draw-ray-effect.png" width="480" alt="A ray from a start point through a second point, with an arrowhead at the far end."></a></p>
 
 **Menu:** Draw ▸ Ray  ·  **Node:** [Ray](node-ray)  ·  **In depth:** [Lines, rays & segments](lines)
 

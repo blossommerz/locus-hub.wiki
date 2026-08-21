@@ -11,9 +11,9 @@
 
 *Copy geometry stepped by a typed X/Y offset (n copies), each a distinct group; the numeric twin of Move.*
 
-<p align="center"><img src="images/diagrams/node-translate-xy-effect.png" width="520" alt="Translate XY effect: an L-shape stepped by a numeric X then Y offset into repeated copies, the offset shown as a right-angle dimension off the lower-right corner."></p>
+<p align="center"><a href="images/diagrams/node-translate-xy-effect.png"><img src="images/diagrams/node-translate-xy-effect.png" width="520" alt="Translate XY effect: an L-shape stepped by a numeric X then Y offset into repeated copies, the offset shown as a right-angle dimension off the lower-right corner."></a></p>
 
-<p align="center"><img src="images/diagrams/node-translate-xy.png" width="334" alt="Translate XY node diagram"></p>
+<p align="center"><a href="images/diagrams/node-translate-xy.png"><img src="images/diagrams/node-translate-xy.png" width="334" alt="Translate XY node diagram"></a></p>
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Translate XY
 

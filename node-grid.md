@@ -11,9 +11,9 @@
 
 *A parametric rectangular lattice of points.*
 
-<p align="center"><img src="images/diagrams/node-grid-effect.png" width="500" alt="The Rectangular Grid node produces a Count X by Count Y lattice of points spaced by Spacing X horizontally and Spacing Y vertically. The Segments output draws the row and column lines through the lattice."></p>
+<p align="center"><a href="images/diagrams/node-grid-effect.png"><img src="images/diagrams/node-grid-effect.png" width="500" alt="The Rectangular Grid node produces a Count X by Count Y lattice of points spaced by Spacing X horizontally and Spacing Y vertically. The Segments output draws the row and column lines through the lattice."></a></p>
 
-<p align="center"><img src="images/diagrams/node-grid.png" width="360" alt="Grid node diagram"></p>
+<p align="center"><a href="images/diagrams/node-grid.png"><img src="images/diagrams/node-grid.png" width="360" alt="Grid node diagram"></a></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Grid
 

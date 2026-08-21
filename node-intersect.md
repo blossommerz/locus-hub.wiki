@@ -11,9 +11,9 @@
 
 *Keep only the area common to regions A and B.*
 
-<p align="center"><img src="images/diagrams/node-combine-intersect-effect.png" width="420" alt="Two overlapping regions; only the lens-shaped overlap is kept as the accent result."></p>
+<p align="center"><a href="images/diagrams/node-combine-intersect-effect.png"><img src="images/diagrams/node-combine-intersect-effect.png" width="420" alt="Two overlapping regions; only the lens-shaped overlap is kept as the accent result."></a></p>
 
-<p align="center"><img src="images/diagrams/node-intersect.png" width="334" alt="Intersect node diagram"></p>
+<p align="center"><a href="images/diagrams/node-intersect.png"><img src="images/diagrams/node-intersect.png" width="334" alt="Intersect node diagram"></a></p>
 
 **Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Intersect
 

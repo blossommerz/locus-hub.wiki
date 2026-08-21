@@ -11,7 +11,7 @@
 
 *Make a filled region from an enclosed set of edges or points.*
 
-<p align="center"><img src="images/diagrams/node-region-effect.png" width="500" alt="A set of curves forming a closed boundary is turned into a single filled region; a roof-with-a-gap example shows an unclosed boundary does not fill."></p>
+<p align="center"><a href="images/diagrams/node-region-effect.png"><img src="images/diagrams/node-region-effect.png" width="500" alt="A set of curves forming a closed boundary is turned into a single filled region; a roof-with-a-gap example shows an unclosed boundary does not fill."></a></p>
 
 **Menu:** Combine ▸ Region  ·  **Node:** [Region](node-region)  ·  **In depth:** [Regions & booleans](regions-booleans)
 

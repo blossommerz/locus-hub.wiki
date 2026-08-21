@@ -11,7 +11,7 @@
 
 *Merge points sitting on top of each other so shared vertices join.*
 
-<p align="center"><img src="images/diagrams/node-edit-cleanup-effect.png" width="460" alt="Two coincident points merged by an arrow into a single accent point."></p>
+<p align="center"><a href="images/diagrams/node-edit-cleanup-effect.png"><img src="images/diagrams/node-edit-cleanup-effect.png" width="460" alt="Two coincident points merged by an arrow into a single accent point."></a></p>
 
 **Menu:** Edit ▸ Clean Up  ·  **In depth:** [Cleanup](cleanup)
 

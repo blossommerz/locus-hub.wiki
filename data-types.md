@@ -15,7 +15,7 @@ Every connection in the Nodes window carries a specific **kind** of data. Socket
 
 ## The types
 
-<p align="center"><img src="images/diagrams/data-types-legend.png" width="72%" alt="The nine data types, each with its socket glyph and colour: number (grey dot), boolean (red rounded square), string (purple capsule), point (blue square), curve (amber ring), region (green diamond), color (pink triangle), trigger (yellow pulse), any (dashed hollow ring)"></p>
+<p align="center"><a href="images/diagrams/data-types-legend.png"><img src="images/diagrams/data-types-legend.png" width="72%" alt="The nine data types, each with its socket glyph and colour: number (grey dot), boolean (red rounded square), string (purple capsule), point (blue square), curve (amber ring), region (green diamond), color (pink triangle), trigger (yellow pulse), any (dashed hollow ring)"></a></p>
 
 *Each type has its own colour and socket shape — the same pairing everywhere sockets, wires, and legends appear.*
 
@@ -45,7 +45,7 @@ This is why some nodes' sockets seem to "change color" as you connect them: they
 
 ## Matching sockets when you wire
 
-<p align="center"><img src="images/diagrams/data-types-matrix.png" width="86%" alt="A nine-by-nine compatibility grid: output types down the left, input types across the top. A check marks a valid connection — the diagonal (same type to same type) plus the whole any row and any column, highlighted as universally compatible; every other cell is blocked"></p>
+<p align="center"><a href="images/diagrams/data-types-matrix.png"><img src="images/diagrams/data-types-matrix.png" width="86%" alt="A nine-by-nine compatibility grid: output types down the left, input types across the top. A check marks a valid connection — the diagonal (same type to same type) plus the whole any row and any column, highlighted as universally compatible; every other cell is blocked"></a></p>
 
 You can connect an output to an input whenever their types are compatible. In practice that means:
 

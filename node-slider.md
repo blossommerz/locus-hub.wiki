@@ -11,7 +11,7 @@
 
 *A draggable number source you can plug into many inputs at once.*
 
-<p align="center"><img src="images/diagrams/node-slider.png" width="282" alt="Slider node diagram"></p>
+<p align="center"><a href="images/diagrams/node-slider.png"><img src="images/diagrams/node-slider.png" width="282" alt="Slider node diagram"></a></p>
 
 The **Slider** is the workhorse input of the node graph: a number you set by dragging, wired into as many downstream inputs as you like. Because the whole node graph is live, dragging the slider updates everything it feeds in real time — a repeat count, an angle, a radius, a spacing.
 

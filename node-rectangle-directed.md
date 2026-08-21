@@ -11,7 +11,7 @@
 
 *A rectangle from one edge and a perpendicular width — at any angle.*
 
-<p align="center"><img src="images/diagrams/node-rectangle-directed.png" width="334" alt="Rectangle: Directed node diagram"></p>
+<p align="center"><a href="images/diagrams/node-rectangle-directed.png"><img src="images/diagrams/node-rectangle-directed.png" width="334" alt="Rectangle: Directed node diagram"></a></p>
 
 **Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Rectangle: Directed
 
@@ -23,19 +23,19 @@ There are three ways to set the width, checked in order: a wired **Through** poi
 
 ### Through a point
 
-<p align="center"><img src="images/diagrams/node-rectangle-directed-through.png" width="380" alt="Width from a Through point"></p>
+<p align="center"><a href="images/diagrams/node-rectangle-directed-through.png"><img src="images/diagrams/node-rectangle-directed-through.png" width="380" alt="Width from a Through point"></a></p>
 
 Wire a point into **Through** and the far edge's line is placed to pass through it — the width becomes the perpendicular distance from the baseline to that point. Reach for this when the rectangle needs to reach a specific point. A wired Through point overrides whatever is on **Width**.
 
 ### A number
 
-<p align="center"><img src="images/diagrams/node-rectangle-directed-width-number.png" width="380" alt="Width from a number"></p>
+<p align="center"><a href="images/diagrams/node-rectangle-directed-width-number.png"><img src="images/diagrams/node-rectangle-directed-width-number.png" width="380" alt="Width from a number"></a></p>
 
 With no Through point wired, wire a number into **Width** — typed, or from a [Slider](node-slider) or [Number](node-number). Every rectangle gets that fixed perpendicular width; a negative value builds it on the other side of the baseline.
 
 ### A value field
 
-<p align="center"><img src="images/diagrams/node-rectangle-directed-width-field.png" width="380" alt="Width from a value field"></p>
+<p align="center"><a href="images/diagrams/node-rectangle-directed-width-field.png"><img src="images/diagrams/node-rectangle-directed-width-field.png" width="380" alt="Width from a value field"></a></p>
 
 Wire a value field into **Width** (for example [Image Sample](node-image-sample) → [Graph Mapper](node-graph-mapper)). Each rectangle's width is sampled from the field at the midpoint of its baseline, so a row of baselines becomes bars whose heights read off the image.
 

@@ -19,7 +19,7 @@ Part 1 shows the two ideas that make Locus tick: geometry stays **associative** 
 
 ### Draw two points
 
-<p align="center"><img src="images/first-pattern/two-points.png" width="100%" alt="Two free points, A and B, on the canvas"></p>
+<p align="center"><a href="images/first-pattern/two-points.png"><img src="images/first-pattern/two-points.png" width="100%" alt="Two free points, A and B, on the canvas"></a></p>
 
 Choose **Draw ▸ Points** and click twice on the canvas to drop two points. Then press **Esc**.
 
@@ -28,7 +28,7 @@ Choose **Draw ▸ Points** and click twice on the canvas to drop two points. The
 
 ### Draw the circle
 
-<p align="center"><img src="images/first-pattern/circle.png" width="100%" alt="A circle built from the two points — A at the center, B on the edge"></p>
+<p align="center"><a href="images/first-pattern/circle.png"><img src="images/first-pattern/circle.png" width="100%" alt="A circle built from the two points — A at the center, B on the edge"></a></p>
 
 Choose **Draw ▸ Circle: Center Point**. Click the first point to set the center, then the second point to set the radius — a circle appears, passing through that second point. Then press **Esc**.
 
@@ -38,7 +38,7 @@ Grab either point and move it. The circle follows — drag the center and the wh
 
 ### Pin a point to the circle
 
-<p align="center"><img src="images/first-pattern/glider.png" width="100%" alt="A segment from glider C on the circle to point B"></p>
+<p align="center"><a href="images/first-pattern/glider.png"><img src="images/first-pattern/glider.png" width="100%" alt="A segment from glider C on the circle to point B"></a></p>
 
 1. Press **Esc** to clear any selection, then choose **Draw ▸ Segment**.
 2. Click the point that sits **on** the circle, then click **anywhere along the circle itself** for the segment's far end. Because that second click lands on the circle, Locus binds the new point to it — a **glider** — and draws a segment between the two points. Then press **Esc**.
@@ -57,7 +57,7 @@ Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the
 
 ### Send the geometry into the node graph
 
-<img src="images/first-pattern/reference.png" width="100%" alt="The s1 segment and point A referenced into the Nodes window as two Reference nodes (notched on the left)">
+<a href="images/first-pattern/reference.png"><img src="images/first-pattern/reference.png" width="100%" alt="The s1 segment and point A referenced into the Nodes window as two Reference nodes (notched on the left)"></a>
 
 1. Press **Esc** to clear your selection. Then **Shift-click** the circle's **center point** and the **segment** you drew, so both are selected.
 2. Choose **Edit ▸ Reference in Nodes**. Two nodes appear in the Nodes window, one for each object. Each carries a small **notch on its left edge** — the mark that it came from the Modeling window. (These are **[Reference](reference)** nodes: live pointers back to your construction.)
@@ -67,7 +67,7 @@ Part 1 stayed in the Modeling window. Part 2 sends that geometry across into the
 
 ### Rotate it in the node graph
 
-<img src="images/first-pattern/rotate.png" width="100%" alt="The Rotate node wired to the s1 segment (Geometry) and point A (Center), Angle 45 — the model shows the original segment and one rotated copy">
+<a href="images/first-pattern/rotate.png"><img src="images/first-pattern/rotate.png" width="100%" alt="The Rotate node wired to the s1 segment (Geometry) and point A (Center), Angle 45 — the model shows the original segment and one rotated copy"></a>
 
 1. Click into the Nodes window, then choose **Transform ▸ Rotate** to drop a Rotate node.
 2. Drag from the **geometry** socket on your segment's node into the **geometry** socket on the Rotate node. Then drag the **center point's** node into the Rotate node's **center** socket.
@@ -84,7 +84,7 @@ Click off the node and the highlight disappears. That's the general rule: **sele
 
 ### Keep the preview on screen
 
-<img src="images/first-pattern/preview.png" width="100%" alt="The Rotate node's Geometry output wired into a Preview node, keeping the result on screen">
+<a href="images/first-pattern/preview.png"><img src="images/first-pattern/preview.png" width="100%" alt="The Rotate node's Geometry output wired into a Preview node, keeping the result on screen"></a>
 
 1. To keep a result visible even when nothing is selected, choose **Display ▸ Preview** to add a Preview node.
 2. Plug the geometry flowing out of **Rotate** into the **Preview** node. The rotated copies now stay shown in the Modeling window on their own.
@@ -95,7 +95,7 @@ Go back to the Modeling window and drag one of your points. The circle resizes, 
 
 ## Part 3: Making changes interactive with sliders
 
-<img src="images/first-pattern/slider.png" width="100%" alt="The Slider set to Value 3, Min 1, Max 10, Step 1, wired into the Rotate node's Repeat socket — the model shows three lines fanning out from C">
+<a href="images/first-pattern/slider.png"><img src="images/first-pattern/slider.png" width="100%" alt="The Slider set to Value 3, Min 1, Max 10, Step 1, wired into the Rotate node's Repeat socket — the model shows three lines fanning out from C"></a>
 
 Right now the Rotate node's **Repeat** value is a fixed number you edit by hand. A **Slider** turns it into a control you can drag — and because the whole chain is live, the pattern responds as you move it.
 
@@ -109,7 +109,7 @@ Everything upstream still applies: move a point in the Modeling window and the c
 
 ## Part 4: Real programming in the node system
 
-<img src="images/first-pattern/program.png" width="100%" alt="The Slider (8) feeding a Math node that computes 360 ÷ 8 = 45° into the Rotate angle, with eight lines forming an even star in the model">
+<a href="images/first-pattern/program.png"><img src="images/first-pattern/program.png" width="100%" alt="The Slider (8) feeding a Math node that computes 360 ÷ 8 = 45° into the Rotate angle, with eight lines forming an even star in the model"></a>
 
 The slider sets how many copies you get — but at most values those copies don't evenly fill the circle. Let's fix that with a little arithmetic, and turn the whole thing into a small program.
 
@@ -134,7 +134,7 @@ For extra fun, go back to the Modeling window and move any of your original poin
 
 Your fan of lines looks finished — but try to click one of the rotated copies in the Modeling window. You can't. They slide right past your cursor. Those copies are **ghosts**: a live preview of what the Rotate node is producing, not real geometry you can grab, measure, or build on. To bring them into the model for good, you **Realize** them.
 
-<img src="images/first-pattern/realize.png" width="100%" alt="The Rotate node's output wired into a Realize node, with a new group of eight solid segments appearing in the model view">
+<a href="images/first-pattern/realize.png"><img src="images/first-pattern/realize.png" width="100%" alt="The Rotate node's output wired into a Realize node, with a new group of eight solid segments appearing in the model view"></a>
 
 1. In the Nodes window, **delete the Preview node** — you're about to replace it with something that makes real geometry.
 2. Choose **Display ▸ Realize** to drop a **Realize** node.
@@ -146,7 +146,7 @@ Now go back to the Modeling window and click one of those lines. It selects, and
 
 Because the realized lines are real objects, you can construct on them — draw a circle centered on one, pin a point to another — and those new objects stay pinned, tracking the realized geometry as your construction changes upstream.
 
-<img src="images/first-pattern/realize-build.png" width="100%" alt="A new circle built on top of the realized geometry, staying pinned to it">
+<a href="images/first-pattern/realize-build.png"><img src="images/first-pattern/realize-build.png" width="100%" alt="A new circle built on top of the realized geometry, staying pinned to it"></a>
 
 > [!CAUTION]
 > Don't lean on this just yet. The realized geometry is **remade every time the count changes** — so anything you've built on top of it can be rebuilt out from under you, giving unexpected results when you drag the slider. Think of this as a preview of what's possible once you have more experience, not a foundation to build a finished pattern on today.

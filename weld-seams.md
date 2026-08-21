@@ -11,7 +11,7 @@
 
 *Merge tiled copies into one continuous shape by marking the boundary edges that should dissolve.*
 
-<p align="center"><img src="images/diagrams/weld-seams-stages.png" width="680" alt="Three stages: a single base tile with a circle cut at each edge and its edges marked as seams; four tiles arrayed 2x2 so the edge-circles meet into full circles with the shared boundaries marked as seams; and a large welded field where the interior seams have dissolved, leaving continuous complete circles with the outer rim intact."></p>
+<p align="center"><a href="images/diagrams/weld-seams-stages.png"><img src="images/diagrams/weld-seams-stages.png" width="680" alt="Three stages: a single base tile with a circle cut at each edge and its edges marked as seams; four tiles arrayed 2x2 so the edge-circles meet into full circles with the shared boundaries marked as seams; and a large welded field where the interior seams have dissolved, leaving continuous complete circles with the outer rim intact."></a></p>
 
 When you replicate a motif into a tiled or arrayed field, each copy keeps its own edges — so where two copies touch, you get a doubled line running down the seam. **Weld** dissolves those shared boundaries and merges the copies into one continuous region. The trick is telling Weld which edges are copy boundaries (dissolve them) and which are real pattern lines (keep them). That's what **seams** are for.
 
@@ -37,7 +37,7 @@ To check your work, turn on **View ▸ View Seams** — every seam-marked edge t
 
 ## How seams guide the weld
 
-<p align="center"><img src="images/diagrams/weld-seams-conditions.png" width="560" alt="A rule card of four edge cases: a seam meeting another seam (a shared copy boundary) dissolves; a seam with no partner such as an outer rim survives; an unmarked pattern line survives; and any arc or curve, which is never a seam, survives."></p>
+<p align="center"><a href="images/diagrams/weld-seams-conditions.png"><img src="images/diagrams/weld-seams-conditions.png" width="560" alt="A rule card of four edge cases: a seam meeting another seam (a shared copy boundary) dissolves; a seam with no partner such as an outer rim survives; an unmarked pattern line survives; and any arc or curve, which is never a seam, survives."></a></p>
 
 The rule is deliberately strict: Weld dissolves a straight edge **only when it's a seam sitting on top of another seam**. Everything else survives — unmarked interior pattern lines, arcs and curves (which are never seams), and a seam with no partner, like an outer rim. So marking the copy boundaries and only the copy boundaries gives you a clean merge with the perimeter intact and no holes.
 
@@ -46,7 +46,7 @@ The rule is deliberately strict: Weld dissolves a straight edge **only when it's
 
 ## Why the domain has to be square
 
-<p align="center"><img src="images/diagrams/weld-seams-polar.png" width="560" alt="Two Polar Warp rings. An askew domain warps into a ring that fails to close: a radial seam splays open into a gap that widens toward the outer radius, so the seam stays unwelded. A squared, axis-aligned domain warps into a continuous ring with the seams dissolved."></p>
+<p align="center"><a href="images/diagrams/weld-seams-polar.png"><img src="images/diagrams/weld-seams-polar.png" width="560" alt="Two Polar Warp rings. An askew domain warps into a ring that fails to close: a radial seam splays open into a gap that widens toward the outer radius, so the seam stays unwelded. A squared, axis-aligned domain warps into a continuous ring with the seams dissolved."></a></p>
 
 For two copies to weld, their shared boundaries have to line up exactly — copy one's right profile has to match copy two's left profile, edge for edge. That only happens when the domain you tile from is **axis-aligned and spans a whole number of lattice periods**.
 

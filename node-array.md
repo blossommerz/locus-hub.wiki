@@ -11,9 +11,9 @@
 
 *Copy geometry into a countX × countY grid at Spacing X / Y.*
 
-<p align="center"><img src="images/diagrams/node-array-effect.png" width="560" alt="Array effect: an L-shape repeated into a 3-by-2 grid, with Spacing X and Spacing Y dimensions emanating from the original's lower-left corner."></p>
+<p align="center"><a href="images/diagrams/node-array-effect.png"><img src="images/diagrams/node-array-effect.png" width="560" alt="Array effect: an L-shape repeated into a 3-by-2 grid, with Spacing X and Spacing Y dimensions emanating from the original's lower-left corner."></a></p>
 
-<p align="center"><img src="images/diagrams/node-array.png" width="334" alt="Array node diagram"></p>
+<p align="center"><a href="images/diagrams/node-array.png"><img src="images/diagrams/node-array.png" width="334" alt="Array node diagram"></a></p>
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Array
 

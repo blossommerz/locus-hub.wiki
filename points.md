@@ -11,7 +11,7 @@
 
 *Free points, sliders on objects, intersections, midpoints, dividing spans, and nudging with the arrow keys.*
 
-<p align="center"><img src="images/diagrams/points-kinds.png" width="100%" alt="Five point kinds side by side: a free point with four drag arrows; a glider on a circle with a green travel arc riding along the curve; an intersection point where two lines cross, marked with a crosshair; a midpoint between points A and B; and a span from A to B divided into four equal parts by three interior points. Defining points are drawn dark; computed points (intersection, midpoint, divide) are blue."></p>
+<p align="center"><a href="images/diagrams/points-kinds.png"><img src="images/diagrams/points-kinds.png" width="100%" alt="Five point kinds side by side: a free point with four drag arrows; a glider on a circle with a green travel arc riding along the curve; an intersection point where two lines cross, marked with a crosshair; a midpoint between points A and B; and a span from A to B divided into four equal parts by three interior points. Defining points are drawn dark; computed points (intersection, midpoint, divide) are blue."></a></p>
 
 Points are the anchors everything else is built on. Locus keeps several kinds of point, and the difference between them is *how each one is positioned* — some you drag freely, some are pinned to a curve, some are computed from other objects and update on their own.
 
@@ -51,7 +51,7 @@ Divide is the midpoint's bigger sibling. Pick two points — or a single segment
 
 ## Nudging with the arrow keys
 
-<p align="center"><img src="images/diagrams/points-nudge.png" width="100%" alt="Arrow-key nudging. A free point moves in free X and Y — the four arrow keys step it up, down, left, or right. A glider moves along its host curve instead: the keypress drives it along the curve, following the tangent, rather than in free X/Y."></p>
+<p align="center"><a href="images/diagrams/points-nudge.png"><img src="images/diagrams/points-nudge.png" width="100%" alt="Arrow-key nudging. A free point moves in free X and Y — the four arrow keys step it up, down, left, or right. A glider moves along its host curve instead: the keypress drives it along the curve, following the tangent, rather than in free X/Y."></a></p>
 
 With the modeling pane focused (and not typing in a field), the arrow keys nudge the selected point by a small step. Up moves it up, and the four keys map to the obvious directions. Hold Shift to move ten times as far for a coarse jump, or Option for a tenth of the step for fine adjustment. Nudging several selected points at once is a single undo step.
 

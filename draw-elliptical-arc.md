@@ -11,7 +11,7 @@
 
 *An arc of an ellipse.*
 
-<p align="center"><img src="images/diagrams/node-draw-elliptical-arc-effect.png" width="440" alt="Five clicks: centre, major-axis and minor-axis points define the ellipse (shown faint), then start and end points trim the accent arc."></p>
+<p align="center"><a href="images/diagrams/node-draw-elliptical-arc-effect.png"><img src="images/diagrams/node-draw-elliptical-arc-effect.png" width="440" alt="Five clicks: centre, major-axis and minor-axis points define the ellipse (shown faint), then start and end points trim the accent arc."></a></p>
 
 **Menu:** Draw ▸ Elliptical Arc  ·  **Node:** [Elliptical Arc](node-elliptical-arc)  ·  **In depth:** [Ellipses](ellipses)
 

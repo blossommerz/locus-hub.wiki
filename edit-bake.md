@@ -11,7 +11,7 @@
 
 *Turn a Realize node output into free, editable geometry.*
 
-<p align="center"><img src="images/diagrams/bake-vs-detach.png" width="460" alt="A lineage fork: a source is cut by a scissors glyph to yield a freed, editable object."></p>
+<p align="center"><a href="images/diagrams/bake-vs-detach.png"><img src="images/diagrams/bake-vs-detach.png" width="460" alt="A lineage fork: a source is cut by a scissors glyph to yield a freed, editable object."></a></p>
 
 **Menu:** Edit ▸ Bake  ·  **In depth:** [Bake](bake)
 

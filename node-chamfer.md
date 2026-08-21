@@ -11,9 +11,9 @@
 
 *Bevel corners with straight edges (the straight cousin of Fillet); Edges = bevel segments per corner (1 = a flat bevel, higher = a faceted round).*
 
-<p align="center"><img src="images/diagrams/node-chamfer-effect.png" width="500" alt="Chamfer effect: a sharp rectangle (ghosted) with its corners cut flat, the Distance marked by a line from a corner perpendicular to the cut."></p>
+<p align="center"><a href="images/diagrams/node-chamfer-effect.png"><img src="images/diagrams/node-chamfer-effect.png" width="500" alt="Chamfer effect: a sharp rectangle (ghosted) with its corners cut flat, the Distance marked by a line from a corner perpendicular to the cut."></a></p>
 
-<p align="center"><img src="images/diagrams/node-chamfer.png" width="334" alt="Chamfer node diagram"></p>
+<p align="center"><a href="images/diagrams/node-chamfer.png"><img src="images/diagrams/node-chamfer.png" width="334" alt="Chamfer node diagram"></a></p>
 
 **Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Chamfer
 

@@ -11,9 +11,9 @@
 
 *Stamp one member of a Collection onto each site, chosen by Index (0-based, wraps).*
 
-<p align="center"><img src="images/diagrams/node-placevariant-effect.png" width="540" alt="PlaceVariant effect: a 3-member collection (triangle, square, pentagon, indexed 0-1-2) stamped one member per site across a 3-by-2 grid, the index cycling so each site receives a different variant."></p>
+<p align="center"><a href="images/diagrams/node-placevariant-effect.png"><img src="images/diagrams/node-placevariant-effect.png" width="540" alt="PlaceVariant effect: a 3-member collection (triangle, square, pentagon, indexed 0-1-2) stamped one member per site across a 3-by-2 grid, the index cycling so each site receives a different variant."></a></p>
 
-<p align="center"><img src="images/diagrams/node-placevariant.png" width="334" alt="PlaceVariant node diagram"></p>
+<p align="center"><a href="images/diagrams/node-placevariant.png"><img src="images/diagrams/node-placevariant.png" width="334" alt="PlaceVariant node diagram"></a></p>
 
 Wire a Random Per-Point field into Index for a different variant per site (a tile per lattice cell); a plain number gives every site the same member. Rotation/Scale each take a number or a value field sampled where the copy lands
 

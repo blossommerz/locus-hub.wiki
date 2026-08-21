@@ -11,9 +11,9 @@
 
 *An infinite line through a point, parallel to a line's direction.*
 
-<p align="center"><img src="images/diagrams/node-parallel-effect.png" width="480" alt="A reference line (direction only) and a Through point; the node draws an infinite line through the point in the same direction, marked parallel with matching chevrons."></p>
+<p align="center"><a href="images/diagrams/node-parallel-effect.png"><img src="images/diagrams/node-parallel-effect.png" width="480" alt="A reference line (direction only) and a Through point; the node draws an infinite line through the point in the same direction, marked parallel with matching chevrons."></a></p>
 
-<p align="center"><img src="images/diagrams/node-parallel.png" width="334" alt="Parallel node diagram"></p>
+<p align="center"><a href="images/diagrams/node-parallel.png"><img src="images/diagrams/node-parallel.png" width="334" alt="Parallel node diagram"></a></p>
 
 **Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Parallel
 

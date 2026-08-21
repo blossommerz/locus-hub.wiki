@@ -11,7 +11,7 @@
 
 *Select objects and move them; the drag direction sets how the marquee behaves.*
 
-<p align="center"><img src="images/diagrams/node-draw-select-effect.png" width="640" alt="Two marquees over four objects. Dragging left to right draws a solid blue box that selects only objects fully enclosed; dragging right to left draws a dotted green box that selects anything it touches. Unselected objects stay grey."></p>
+<p align="center"><a href="images/diagrams/node-draw-select-effect.png"><img src="images/diagrams/node-draw-select-effect.png" width="640" alt="Two marquees over four objects. Dragging left to right draws a solid blue box that selects only objects fully enclosed; dragging right to left draws a dotted green box that selects anything it touches. Unselected objects stay grey."></a></p>
 
 **Menu:** Draw ▸ Select / Move  ·  **In depth:** [Selecting objects](selection)
 

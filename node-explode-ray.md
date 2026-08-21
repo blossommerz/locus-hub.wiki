@@ -12,9 +12,9 @@
 
 *A ray's origin and a point along it (Origin, Through).*
 
-<p align="center"><img src="images/diagrams/node-explode-ray-effect.png" width="460" alt="A ray with its Origin and Through points extracted as accent points."></p>
+<p align="center"><a href="images/diagrams/node-explode-ray-effect.png"><img src="images/diagrams/node-explode-ray-effect.png" width="460" alt="A ray with its Origin and Through points extracted as accent points."></a></p>
 
-<p align="center"><img src="images/diagrams/node-explode-ray.png" width="334" alt="Explode Ray node diagram"></p>
+<p align="center"><a href="images/diagrams/node-explode-ray.png"><img src="images/diagrams/node-explode-ray.png" width="334" alt="Explode Ray node diagram"></a></p>
 
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Ray
 
