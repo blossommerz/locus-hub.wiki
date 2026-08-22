@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Collect
 
-‹ Previous: [Area](node-area) | Next: [Item at Index](node-item-at-index) ›
+‹ Previous: [Series](node-series) | Next: [Item at Index](node-item-at-index) ›
 
 # Node Library
 

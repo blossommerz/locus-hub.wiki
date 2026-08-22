@@ -19,11 +19,11 @@
 ## Inputs
 
 - **Center** (point) — the center point of each circle.
-- **Radius** (any) — the radius in **mm** — as a number, or taken from another arc/circle's radius or a segment's length.
+- **Radius** (any) — the radius in **mm** — a number, a **list** (one radius per centre), a value field, or taken from another arc/circle's radius or a segment's length.
 
 ## Outputs
 
-- **Geometry** (region) — one full circle per center.
+- **Geometry** (region) — one full circle per centre, each its **own region**. Overlapping circles stay separate shapes, not even-odd cut-outs.
 
 ## The Radius input
 
@@ -58,6 +58,10 @@ Wire in a list of *points*. With two points the node uses the distance between t
 <p align="center"><a href="images/diagrams/node-circle-radius-field.png"><img src="images/diagrams/node-circle-radius-field.png" width="380" alt="Radius from a value field"></a></p>
 
 Wire in a value *field* (for example [Image Sample](node-image-sample) → [Graph Mapper](node-graph-mapper)). Each circle's radius is sampled from the field at its own centre, so a grid of centres becomes a halftone — dots sized by local tone.
+
+### A list of radii
+
+Wire in a **list** of numbers and the circles take one radius each, paired with the centres index-for-index — a [Series](node-series) run through some [Math](node-math), say. This is how a [Phyllotaxis](phyllotaxis) scatter grows its florets: the √-index radii that place the points also size the circles.
 
 ## Related
 

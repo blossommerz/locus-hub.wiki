@@ -26,7 +26,7 @@ Wire a Random Per-Point field into Index and every petal at every site is a fres
 - **Angle°** (any) — degrees per rotation slot; copy k sits at k × Angle° (positive turns clockwise).
 - **Repeat** (number) — how many rotated copies per rosette.
 - **Add OG** (on/off) — also include the un-rotated pick at slot 0.
-- **Index** (any) — which member each slot draws (0-based, wraps); a number, or a per-copy field.
+- **Index** (any) — which member each slot draws (0-based, wraps); a number, a per-copy field, or a **list** (one index per copy).
 
 ## Outputs
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Area
 
-‹ Previous: [Radius](node-radius) | Next: [Collect](node-collect) ›
+‹ Previous: [Radius](node-radius) | Next: [Series](node-series) ›
 
 # Node Library
 

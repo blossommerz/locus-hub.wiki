@@ -40,6 +40,8 @@ For speed, open the command palette and start typing. It searches **everything**
 >
 > - **Math:** `pi`, `tau`, `e`, `phi`, `sqrt 2` / `sqrt 3` / `sqrt 5`, `silver`, and `goldenAngle` (137.5°, in the same degrees Rotate uses).
 > - **Unit conversions:** because [node numbers are always millimetres](preferences#the-node-graph-is-always-millimeters), these constants convert to and from your working unit. `intomm` (25.4) and `mmtoin`, plus `fttomm` / `mmtoft` and `mtomm` / `mmtom` — and the **area** versions `sqintosqmm` / `sqmmtosqin` (and the ft/m equivalents). Multiply by one to move a value across units: a Math node doing `value × mmtoin` reads an mm length out in inches, `area × sqmmtosqin` turns mm² into in². New units added to the app get their four constants automatically.
+>
+> The full list, with worked examples, is on the [Constants & unit conversions](constants) page.
 
 ## Connecting nodes
 

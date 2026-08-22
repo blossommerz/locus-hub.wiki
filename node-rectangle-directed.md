@@ -43,7 +43,7 @@ Wire a value field into **Width** (for example [Image Sample](node-image-sample)
 
 - **Corner 1** (point) / **Corner 2** (point) — the baseline edge.
 - **Through** (point) — optional; the far edge passes through this point. When wired, it overrides Width.
-- **Width** (any) — a number (in **mm**) or a value field; the perpendicular distance to the far edge when no Through point is wired.
+- **Width** (any) — a number (in **mm**), a value field, or a **list** (one width per rectangle); the perpendicular distance to the far edge when no Through point is wired.
 
 ## Outputs
 

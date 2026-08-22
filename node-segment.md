@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Primitives](nodes-primitives) › Segment
 
-‹ Previous: [Point](node-point) | Next: [Line](node-line) ›
+‹ Previous: [Point: Polar](node-point-polar) | Next: [Line](node-line) ›
 
 # Node Library
 

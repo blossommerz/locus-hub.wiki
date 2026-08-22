@@ -109,6 +109,7 @@
 - [Sliders & number inputs](sliders)
 - [Keeping the node graph tidy](organizing)
 - [Lists & collections](lists-collections)
+- [Constants & unit conversions](constants)
 
 **Node Library**
 - [Overview](node-library)
@@ -121,6 +122,7 @@
   - [Button](node-button)
 - [Primitives](nodes-primitives)
   - [Point](node-point)
+  - [Point: Polar](node-point-polar)
   - [Segment](node-segment)
   - [Line](node-line)
   - [Ray](node-ray)
@@ -188,6 +190,7 @@
   - [Angle](node-angle)
   - [Radius](node-radius)
   - [Area](node-area)
+  - [Series](node-series)
   - [Collect](node-collect)
   - [Item at Index](node-item-at-index)
   - [List Length](node-list-length)
@@ -220,6 +223,7 @@
   - [Hexagonal lattice](hexagonal-lattice)
 - [Reading the symmetry notation](symmetry-notation)
 - [The random-tiler system](random-tiler)
+- [Phyllotaxis](phyllotaxis)
 
 **Image-Driven Fields**
 - [The halftone pipeline](pipeline)

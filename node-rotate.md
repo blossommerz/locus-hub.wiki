@@ -22,7 +22,7 @@
 
 - **Geometry** (any) — the shape to rotate.
 - **Center** (point) — the pivot the copies turn about.
-- **Angle°** (any) — degrees per step (positive turns clockwise); a number for the array, or a value field to spin each item in place.
+- **Angle°** (any) — degrees per step (positive turns clockwise); a number for the array, a value field to spin each item in place, or a **list** (one angle per item).
 - **Repeat** (number) — how many rotated copies to make; copy k is turned k × Angle°.
 - **Add OG** (on/off) — also keep the original alongside the copies.
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › The halftone pipeline
 
-‹ Previous: [The random-tiler system](random-tiler) | Next: [Field-aware nodes](field-nodes) ›
+‹ Previous: [Phyllotaxis](phyllotaxis) | Next: [Field-aware nodes](field-nodes) ›
 
 # Image-Driven Fields
 

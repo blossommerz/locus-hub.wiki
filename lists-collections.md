@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Lists & collections
 
-‹ Previous: [Keeping the node graph tidy](organizing) | Next: [Overview](node-library) ›
+‹ Previous: [Keeping the node graph tidy](organizing) | Next: [Constants & unit conversions](constants) ›
 
 # The Nodes Window
 
@@ -22,6 +22,18 @@ When a list flows into a node, the node applies to **every item in it**. Rotate 
 The visual cue is the **fat wire**: whenever a connection carries more than one item it's drawn thick, so you can see at a glance where a list is moving. See [How the node graph works](overview) for the socket and wire basics.
 
 *The three list nodes together: **Collect** bundles separate feeds into one list, then **Item at Index** pulls one item back out and **List Length** counts them.*
+
+## List-aware nodes
+
+A list travels on a **thick wire**. Many node inputs are now **list-aware**: instead of taking one value, they map over a list, running once for each item in it.
+
+**[Series](node-series)** is the source of a bare number list — a run of numbers on one wire. **[Math](node-math)** maps its operation over a list: a list against a scalar **broadcasts** — the single value applies to every element — while two lists **pair up index-for-index**, matching element 0 to element 0, element 1 to element 1, and so on, down to the length of the shorter list.
+
+The per-item inputs across the transforms and shapes are list-aware too. Rotate, Scale, and Offset's amount; Place and PlaceVariant's Rotation, Scale, and Index; **[Circle: Center Radius](node-circle-center-radius)**'s Radius; **[Rectangle: Directed](node-rectangle-directed)**'s Width — each now accepts a **list** just as readily as a single number or a field. Feed a list of radii into a circle and you get a circle per radius; feed a list of angles into a rotation and each copy turns by its own amount.
+
+It's worth contrasting a **list** with a **field**. A field — sampled from an image — is read by **position** in space: move an object and it picks up whatever the field holds there. A list is read by **item order**: the third item gets the third value, wherever it sits. Both let one input drive many outputs — one is position-driven, the other index-driven.
+
+The panel readouts name what a wire is carrying: a number list reads `values · N`, a point list reads `points · N` — the count `N` tells you how many items are on the wire at a glance.
 
 ## Collect
 

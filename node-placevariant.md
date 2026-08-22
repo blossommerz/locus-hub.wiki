@@ -24,10 +24,10 @@ Wire a Random Per-Point field into Index for a different variant per site (a til
 
 - **Collection** (any) — the set of members to pick from.
 - **Points** (point) — the target sites; one member lands on each.
-- **Index** (any) — which member to stamp (0-based, wraps); a number, or a field for a per-site draw.
+- **Index** (any) — which member to stamp (0-based, wraps); a number, a field for a per-site draw, or a **list** (one index per site).
 - **Base Point** (point) — the spot on the chosen member that lands on each site; defaults to its centroid.
-- **Rotation°** (any) — spin about the base before the move; a number, or a value field sampled where the copy lands.
-- **Scale** (any) — resize about the base before the move; a number, or a value field sampled where the copy lands.
+- **Rotation°** (any) — spin about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
+- **Scale** (any) — resize about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
 
 ## Outputs
 

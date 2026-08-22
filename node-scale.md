@@ -22,7 +22,7 @@
 
 - **Geometry** (any) — the shape to resize.
 - **Center** (point) — the pivot to scale about; defaults to the geometry's own centroid.
-- **Scale** (any) — the factor; a number for the whole geometry, or a value field to size each item in place.
+- **Scale** (any) — the factor; a number for the whole geometry, a value field to size each item in place, or a **list** (one factor per item).
 
 ## Outputs
 

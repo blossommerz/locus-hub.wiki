@@ -28,7 +28,7 @@ Wire a Random Per-Point field into Index for a fresh draw per copy. Repeat 1/2/3
 - **Add OG** (on/off) — also include the un-rotated slot at 0.
 - **Axis A** (point) — first point defining the reflection axis; keep it at the base.
 - **Axis B** (point) — second point defining the reflection axis.
-- **Index** (any) — which member each copy draws (0-based, wraps); a number, or a per-copy field.
+- **Index** (any) — which member each copy draws (0-based, wraps); a number, a per-copy field, or a **list** (one index per copy).
 
 ## Outputs
 

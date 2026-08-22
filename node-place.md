@@ -25,8 +25,8 @@ Rotation/Scale apply about the base point and each take a number or a value Fiel
 - **Geometry** (any) — the shape to stamp onto each point.
 - **Points** (point) — the target sites; one copy lands on each.
 - **Base Point** (point) — the spot on the source that lands on each point; defaults to the centroid.
-- **Rotation°** (any) — spin about the base point before the move; a number, or a value field sampled where the copy lands.
-- **Scale** (any) — resize about the base point before the move; a number, or a value field sampled where the copy lands.
+- **Rotation°** (any) — spin about the base point before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
+- **Scale** (any) — resize about the base point before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
 
 ## Outputs
 
