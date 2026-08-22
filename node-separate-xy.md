@@ -24,5 +24,5 @@
 
 ## Outputs
 
-- **X** (number) — the point's horizontal coordinate.
-- **Y** (number) — the point's vertical coordinate.
+- **X** (number) — the point's horizontal coordinate, in **mm**.
+- **Y** (number) — the point's vertical coordinate, in **mm**.

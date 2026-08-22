@@ -23,7 +23,7 @@ Like [Grid](node-grid), but with a **single** spacing: each row is staggered by 
 
 - **Count X** (number) — points per row.
 - **Count Y** (number) — number of rows.
-- **Spacing** (number) — the single step; both the horizontal pitch and (via the equilateral height) the row spacing derive from it.
+- **Spacing** (number) — the single step, in **mm**; both the horizontal pitch and (via the equilateral height) the row spacing derive from it.
 
 ## Outputs
 

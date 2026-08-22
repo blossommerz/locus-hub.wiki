@@ -24,7 +24,7 @@
 
 ## Outputs
 
-- **Length** (number) — the total length of the input curves (segments + arcs summed).
+- **Length** (number) — the total length of the input curves (segments + arcs summed), in **mm**.
 
 ## What Length measures
 

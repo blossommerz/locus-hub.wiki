@@ -26,8 +26,8 @@ Min and Max are inline-editable on the node face — double-click and type, no w
 ## Inputs
 
 - **Geometry** (any) — the geometry to filter by region area.
-- **Min Area** (number, editable — default 0)
-- **Max Area** (number, editable — default 0; 0 = no upper bound)
+- **Min Area** (number, editable — default 0) — the smallest area to keep, in **mm²**.
+- **Max Area** (number, editable — default 0; 0 = no upper bound) — the largest area to keep, in **mm²**.
 
 ## Outputs
 

@@ -25,4 +25,4 @@
 
 ## Outputs
 
-- **Distance** (number) — the straight-line distance between them.
+- **Distance** (number) — the straight-line distance between them, in **mm**.

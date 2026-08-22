@@ -23,8 +23,8 @@ Four numbers — two counts and two spacings — define a rectangular lattice. E
 
 - **Count X** (number) — how many columns.
 - **Count Y** (number) — how many rows.
-- **Spacing X** (number) — horizontal gap between points.
-- **Spacing Y** (number) — vertical gap between points.
+- **Spacing X** (number) — horizontal gap between points, in **mm**.
+- **Spacing Y** (number) — vertical gap between points, in **mm**.
 
 ## Outputs
 

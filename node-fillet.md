@@ -21,7 +21,7 @@
 ## Inputs
 
 - **Geometry** (any) — the shape(s) whose corners to round.
-- **Radius** (number) — the tangent-arc radius each corner rounds to.
+- **Radius** (number) — the tangent-arc radius each corner rounds to, in **mm**.
 
 ## Outputs
 

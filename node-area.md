@@ -25,7 +25,7 @@
 
 ## Outputs
 
-- **Area** (number) — the total enclosed area of the input regions.
+- **Area** (number) — the total enclosed area of the input regions, in **square millimetres (mm²)**. (Node geometry is always in millimetres, so an area comes out in mm².)
 
 ## What Area measures
 

@@ -24,8 +24,8 @@ Endpoints move, lines stay straight. Power eases the radial spacing; wire a Grap
 
 - **Geometry** (any) — the shape whose bounding box is the flat domain to warp.
 - **Center** (point) — the center the annulus is built around.
-- **Inner Radius** (number) — the radius at the domain's bottom edge.
-- **Outer Radius** (number) — the radius at the domain's top edge.
+- **Inner Radius** (number) — the radius at the domain's bottom edge, in **mm**.
+- **Outer Radius** (number) — the radius at the domain's top edge, in **mm**.
 - **Power** (number) — eases the radial spacing of rows.
 - **Start Angle°** (number) — the angle where the seam is pinned.
 - **Turns** (number) — the angular span of one copy, in revolutions.

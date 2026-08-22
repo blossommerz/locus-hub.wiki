@@ -24,7 +24,7 @@
 
 ## Outputs
 
-- **Radius** (number) — the radius (or segment length), as a number.
+- **Radius** (number) — the radius (or segment length) as a number, in **mm**.
 
 ## What Radius reads
 

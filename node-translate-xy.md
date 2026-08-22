@@ -21,8 +21,8 @@
 ## Inputs
 
 - **Geometry** (any) — the shape(s) to step into copies.
-- **X** (number) — the horizontal offset between successive copies.
-- **Y** (number) — the vertical offset between successive copies.
+- **X** (number) — the horizontal offset between successive copies, in **mm**.
+- **Y** (number) — the vertical offset between successive copies, in **mm**.
 - **Count** (number) — how many copies to make; copy k lands at k × (X, Y).
 - **Add OG** (on/off) — also keep the original in place alongside the copies.
 

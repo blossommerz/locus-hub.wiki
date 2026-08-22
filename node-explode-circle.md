@@ -29,4 +29,4 @@
 ## Outputs
 
 - **Center** (point) — the circle's center point.
-- **Radius** (number) — the circle's radius.
+- **Radius** (number) — the circle's radius, in **mm**.

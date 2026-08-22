@@ -20,8 +20,8 @@
 
 ## Inputs
 
-- **X** (number) — the horizontal coordinate of the point.
-- **Y** (number) — the vertical coordinate of the point.
+- **X** (number) — the horizontal coordinate of the point, in **mm**.
+- **Y** (number) — the vertical coordinate of the point, in **mm**.
 
 ## Outputs
 

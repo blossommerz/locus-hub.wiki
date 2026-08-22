@@ -28,7 +28,7 @@ Each pass toggles on/off.
 - **Remove Spikes** (on/off) — retract needle whiskers and overshoot spikes.
 - **Spike** (number) — the largest overshoot spike to retract.
 - **Min Area** (on/off) — drop contours below a minimum area.
-- **Area** (number) — the smallest contour area to keep.
+- **Area** (number) — the smallest contour area to keep, in **mm²**.
 - **Blunt Tips** (on/off) — cap genuine sharp cusps flat.
 - **Blunt** (number) — how far back each cusp tip is trimmed.
 

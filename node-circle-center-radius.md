@@ -19,7 +19,7 @@
 ## Inputs
 
 - **Center** (point) — the center point of each circle.
-- **Radius** (any) — the radius, as a number or taken from another arc/circle's radius or a segment's length.
+- **Radius** (any) — the radius in **mm** — as a number, or taken from another arc/circle's radius or a segment's length.
 
 ## Outputs
 
