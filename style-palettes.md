@@ -42,6 +42,10 @@ The palettes are authored **twice** — once for a light ground, once for a dark
 
 Click a swatch to ink the current selection. With **nothing** stylable selected, the swatch you pick becomes **sticky** — new geometry takes it. But when you *do* have something selected and its objects agree on one style, new geometry inherits **that** instead, so what you draw matches what's already there. Clearing the selection reverts to the sticky swatch.
 
+## Copy Style — the eyedropper
+
+To make one object look like another, use **Copy Style** (the eyedropper — from the command palette). Select the object or objects you want to change first, run Copy Style, then click the object whose look you want: its whole style — **fill, stroke colour, width, and dash** — is handed to your selection in one step. A field the source doesn't carry (say it has no fill) is *cleared* on the targets rather than left behind, so the result really matches the source. It lands as a single undo, and **Esc** cancels the pick.
+
 ## Re-ink — restyle a whole drawing
 
 **Re-ink** takes an entire drawing into the selected palette in one move. Each object's current style is matched against every palette's swatches and re-inked to the **same slot** of the target — Graphite's *HB* becomes Sepia's *mid*, ISO 128's *hidden* becomes Blueprint's *hidden*, and so on. It's a single undo step, and it reaches across a light↔dark switch: it searches both authored sets, so an object inked in light mode still re-inks correctly after you flip to dark.

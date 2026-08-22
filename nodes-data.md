@@ -44,6 +44,8 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-radius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Radius](node-radius)** — the radius of a circle or arc (exact), or a segment's length, pulled out as a number.
 
+**[Area](node-area)** — the total enclosed area of the input regions as a number (holes subtracted, arcs exact); the area twin of Length.
+
 <img src="images/icons/node-collect.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Collect](node-collect)** — gather inputs into one list; each item stays separate (grows a socket as you connect).
 
 <img src="images/icons/node-item-at-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Item at Index](node-item-at-index)** — pull one item out of a list by its position (0-based; negative counts from the end).

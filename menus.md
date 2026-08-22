@@ -48,6 +48,10 @@ A menu item greys out when there's nothing left to undo or redo on that side, so
 > [!TIP]
 > The keyboard shortcuts shown next to each menu command are the current, authoritative ones for your version — a handy way to learn or double-check a shortcut.
 
+## Help menu
+
+Every window carries a **Help** menu, always the rightmost one. **Help ▸ Open** (or **F1**) opens the built-in **offline docs viewer** — a searchable copy of this wiki, right inside the app, so you can look something up without a browser or a connection. Links that point outside the docs open in your system browser or mail client.
+
 ## Per-menu reference
 
 Each Modeling menu has its own page listing every command with its icon and a link into the guide that covers it:

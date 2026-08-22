@@ -21,7 +21,8 @@
 ## Inputs
 
 - **Geometry** (any) — the shape to reflect.
-- **Axis Start** (point) — first point defining the mirror axis; defaults to the origin.
+- **Axis Segment** (any) — a segment to mirror across; wire this *or* the two Axis points below. A wired segment takes priority over the points.
+- **Axis Start** (point) — first point defining the mirror axis, used when no Axis Segment is wired; defaults to the origin.
 - **Axis End** (point) — second point defining the mirror axis; defaults to the Y-axis.
 - **Add OG** (on/off) — also keep the original alongside the mirror.
 

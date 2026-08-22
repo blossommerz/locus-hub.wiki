@@ -35,6 +35,9 @@ For speed, open the command palette and start typing. It searches **everything**
 > [!TIP]
 > Typing three comma-separated numbers into the palette makes a slider instead of searching. See [Sliders & number inputs](sliders).
 
+> [!TIP]
+> **Quick-entry for value sources.** Type a bare number and press Enter to drop a **Number** node holding that value; type a named constant like `pi`, `tau`, or `phi` — they're fuzzy-matched, so a few letters find them — to drop the constant. A fast way to add a source without hunting for the node.
+
 ## Connecting nodes
 
 To wire two nodes, drag from an **output** socket to an **input** socket. The connection only takes if the two ends are compatible types — a matching type, or an *any* socket that accepts anything.

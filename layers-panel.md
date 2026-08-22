@@ -38,6 +38,10 @@ A search field sits at the top of the panel. Type into it and the list filters l
 > [!TIP]
 > Press Enter to select every current match on the canvas at once. Hold ⌘ (or Ctrl) and press Enter to add the matches to whatever you already have selected.
 
+### Reveal what's selected
+
+It works the other way round too: select an object **on the canvas** and the Layers panel scrolls to its row and reveals it — expanding any collapsed group it lives in — so you can jump from a shape on screen straight to its place in the tree.
+
 ## Grouping
 
 Grouping tidies the panel without changing any geometry — a group is just a folder. Select the objects you want to collect and press ⌘G. To take a group apart again, select it and press ⇧⌘G; its members drop back into place and nothing is lost. You can also rearrange membership by dragging rows: drop a row onto a group to file it inside, or drag it out to the top level to remove it.

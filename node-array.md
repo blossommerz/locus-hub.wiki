@@ -25,6 +25,7 @@
 - **Count Y** (number) — number of rows.
 - **Spacing X** (number) — horizontal distance between cells.
 - **Spacing Y** (number) — vertical distance between cells.
+- **Center** (on/off) — off (default) grows the grid in one direction from the anchor; on centers the grid on the anchor.
 - **Weld** (on/off) — fuse touching copies into merged regions.
 - **Weld Tol** (number) — the distance tolerance for welding.
 

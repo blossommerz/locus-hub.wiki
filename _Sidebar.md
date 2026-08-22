@@ -187,6 +187,7 @@
   - [Length](node-length)
   - [Angle](node-angle)
   - [Radius](node-radius)
+  - [Area](node-area)
   - [Collect](node-collect)
   - [Item at Index](node-item-at-index)
   - [List Length](node-list-length)

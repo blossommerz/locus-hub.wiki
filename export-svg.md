@@ -51,6 +51,10 @@ You don't have to realize a node onto the drawing first to export it. Right-clic
 > [!TIP]
 > Choose SVG for most uses and for handing art to other apps. If you're feeding CAD or CAM software, [DXF](export-dxf) is usually the better fit.
 
+## Hairline-black export
+
+For cutting and plotting, turn on **Hairline black SVG export** in Settings. With it on, every exported path drops its fill, stroke colour, and stroke weight and comes out as a single thin **black hairline** — the form a laser cutter or pen plotter expects, rather than your on-screen inks. It applies to both the whole-model export and a [single node's export](#exporting-a-single-nodes-output).
+
 ## Related
 
 - [Exporting DXF](export-dxf)

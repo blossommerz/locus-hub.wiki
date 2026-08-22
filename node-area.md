@@ -1,0 +1,36 @@
+<!-- breadcrumb -->
+[Home](Home) › [Data](nodes-data) › Area
+
+‹ Previous: [Radius](node-radius) | Next: [Collect](node-collect) ›
+
+# Node Library
+
+<!-- /breadcrumb -->
+
+<!-- assets pending: images/icons/node-area.png, images/diagrams/node-area-effect.png, images/diagrams/node-area.png -->
+<h1><img src="images/icons/node-area.png" width="60" alt="Area node icon">&nbsp;&nbsp;&nbsp;Area (node)</h1>
+
+*The total enclosed area of the input regions — holes subtracted, arcs exact. The area twin of [Length](node-length).*
+
+<p align="center"><a href="images/diagrams/node-area-effect.png"><img src="images/diagrams/node-area-effect.png" width="440" alt="A region with a cut-out, its enclosed area read out as an accent value in square millimetres."></a></p>
+
+<p align="center"><a href="images/diagrams/node-area.png"><img src="images/diagrams/node-area.png" width="334" alt="Area node diagram"></a></p>
+
+**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Area
+
+
+## Inputs
+
+- **Geometry** (any) — the region geometry to measure.
+
+## Outputs
+
+- **Area** (number) — the total enclosed area of the input regions.
+
+## What Area measures
+
+**Area** sums the enclosed area of every **closed** contour in the geometry, with exact handling for curves:
+
+- **Holes subtract.** A region with cut-outs reports its true material area — inner loops wind the opposite way and are removed from the total.
+- **Arcs are exact.** Arc-edged regions use real arc area, not a polygon approximation.
+- **Open contours and loose points contribute nothing** — only closed regions have an area.

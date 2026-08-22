@@ -20,7 +20,9 @@ it. It's the answer to "I like this node output; now let me edit it by hand."
 ## How it works
 
 Select a realized (managed) object in the model and run **Bake** (Edit menu, palette,
-or the model toolbar, next to Detach). Locus:
+or the model toolbar, next to Detach). What you select controls how much bakes: select a
+node's **whole group** to bake the entire node, or select **individual objects** to bake
+only those — a *selective bake* that leaves the rest of the node live. Locus:
 
 - **clones** the node's geometry into new free objects,
 - tucks the defining points into a nested **"Scaffold"** sub-group so nothing is left

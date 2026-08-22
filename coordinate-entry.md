@@ -40,7 +40,7 @@ With **no** single point selected, a leading sign is just a negative coordinate 
 
 ## Moving a point you've already placed
 
-To reposition an existing point, expand its row in the Layers panel and edit its **X / Y** fields — those also accept simple `+`/`−` expressions. See [Points](points).
+To reposition an existing point, expand its row in the Layers panel and edit its **X / Y** fields — those accept arithmetic, not just a plain number: `+`, `−`, `*`, and `/`, with normal precedence (so `10*2+5` reads as 25). The same expressions work in node number inputs. See [Points](points).
 
 > [!NOTE]
 > **Millimeters are the internal unit.** Everything you type in a unit-bearing field — here, the Layers-panel X/Y fields, and node number inputs — is converted to millimeters for storage and back to your display unit for reading. If a number ever looks off by a unit-conversion factor, check your working unit in Preferences.
