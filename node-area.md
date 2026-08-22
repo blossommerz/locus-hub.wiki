@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<!-- effect diagram node-area-effect.png DONE 2026-08-20 (build_node_effects.mjs 'area'). Still pending: images/icons/node-area.png (icon — Blossom to draw), images/diagrams/node-area.png (node card — build_batch.py). -->
+<!-- diagrams DONE 2026-08-20: node-area-effect.png (build_node_effects.mjs 'area') + node-area.png card (build_batch.py; spec added to diagram_specs.json). Still pending: images/icons/node-area.png (icon — Blossom to draw). -->
 <h1><img src="images/icons/node-area.png" width="60" alt="Area node icon">&nbsp;&nbsp;&nbsp;Area (node)</h1>
 
 *The total enclosed area of the input regions — holes subtracted, arcs exact. The area twin of [Length](node-length).*
