@@ -16,11 +16,22 @@ two workspaces. Here's what's on screen.
 
 ## The menu bar
 
-On the desktop app, Locus drives a **real native menu bar** — the menu bar across
-the top of the screen on macOS, or across the top of the window on Windows. The
-menus follow the usual order — App, File, Edit, View, then the drawing and
-construction menus, Window near the end. The menu bar is **context-sensitive**: it shows the Modeling
-menus when the model window is focused and the Nodes menus when the node window is.
+On the desktop app, Locus drives a **real native menu bar** — across the top of the
+screen on macOS, or across the top of the window on Windows. With the model window
+focused the menus run **File · Edit · View · Draw · Construct · Combine · Transform ·
+Select · Window · Help** (plus the App menu on macOS). The bar is
+**context-sensitive**: it shows the Modeling menus when the model window is focused
+and the Nodes menus when the node window is.
+
+<p align="center"><a href="images/interface-tour/menubar-mac.png"><img src="images/interface-tour/menubar-mac.png" width="100%" alt="The macOS menu bar: the Apple menu, then Locus Studio, File, Edit, View, Draw, Construct, Combine, Transform, Select, Window, Help"></a></p>
+
+<p align="center"><a href="images/interface-tour/menubar-win.png"><img src="images/interface-tour/menubar-win.png" width="100%" alt="The Windows menu bar inside the window's title bar: File, Edit, View, Draw, Construct, Combine, Transform, Select, Window, Help, each with its access-key letter underlined"></a></p>
+
+Inside the model window there's also an **icon menu bar** — the same menus drawn as
+language-agnostic icons, so the tools read the same whatever language you work in.
+Hover an icon and a tooltip gives its name and a one-line description.
+
+<p align="center"><a href="images/interface-tour/icon-menubar.png"><img src="images/interface-tour/icon-menubar.png" width="100%" alt="The model window's icon menu bar — File, Edit, Macro, View, Draw, Construct, Combine, Transform, Select, Window, and a Help disc, all as icons — with the Draw menu open showing its tool icons (Select, Point, Segment, Ray, Circle, Straightedge, Compass, and more) and a hover tooltip naming Circle: Center Point"></a></p>
 
 > [!NOTE]
 > **File lives on the Modeling side**
@@ -71,6 +82,8 @@ A searchable list of every command and node, each with a short description. It a
 ## The status bar
 
 Pinned along the bottom of the Modeling viewport is a **status bar** with three zones:
+
+<p align="center"><a href="images/interface-tour/statusbar.png"><img src="images/interface-tour/statusbar.png" width="100%" alt="The status bar: a left zone filled with the theme accent reading 'Circle: Center Point — click a center', a middle zone reading 'Saved', and a right zone showing 'Locus Studio v0.1.304'"></a></p>
 
 - **Left — the active command.** When a tool or command is live, this fills with your theme accent and shows the command and its next-input prompt ("click a center", "click the second point"). Idle, it reads a muted **Ready**. It's the at-a-glance answer to "is a command running, and what does it want next?"
 - **Middle — messages.** Transient notices — saved, exported, warnings — appear here and fade.
