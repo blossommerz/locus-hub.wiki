@@ -47,6 +47,12 @@ drawn in your theme's Selection Highlight so it's hard to miss. It's only there 
 
 When the modeling pane is focused and you're not typing in a field, the arrow keys move selected free points by a small step. Hold **Shift** to move ten times as far. You set the base step in Settings, expressed in your current working unit (default 0.1).
 
+## Auto-save interval
+
+How often Locus writes a background **recovery snapshot** of your work, in seconds — **default 120**. The snapshot is a safety net taken off to the side; it never touches your saved `.locus` file, and if the app quits unexpectedly the next launch offers to restore the recovered work. See [Saving & opening](save-open) for the full picture.
+
+Auto-save is a **licensed feature** — the interval applies when your copy of Locus is licensed.
+
 ## Tick length
 
 Two settings, in millimeters, set the default length of the marks the [compass & straightedge](compass-straightedge) tools drop — one for **compass** (arc) ticks and one for **straightedge** (line) ticks. This is only the starting length; you can resize any tick afterward with the Up/Down arrows.

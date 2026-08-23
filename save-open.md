@@ -15,12 +15,27 @@ All file commands live in the **File menu** on the Modeling side of the window. 
 
 ## The basics
 
-- **New** — start a fresh, empty design.
-- **Open** — load an existing `.locus` design.
-- **Save** — write your current design back to its file.
-- **Save As** — write a copy under a new name, leaving the original untouched.
+- **New** (**⌘N**) — start a fresh, empty design.
+- **Open** (**⌘O**) — load an existing `.locus` design.
+- **Save** (**⌘S**) — write your current design back to its file in place.
+- **Save As** (**⇧⌘S**) — write a copy under a new name, leaving the original untouched.
 
 In the desktop app these open the standard native file panels — Finder on macOS, File Explorer on Windows — so saving and opening feel like any other program: you pick the folder and name yourself, anywhere on your disk.
+
+## Unsaved-changes guard
+
+If you close a window or quit the app (**⌘Q**) while the current design has unsaved changes, Locus stops and asks first — a **Save / Discard / Cancel** prompt. **Save** writes your work before closing, **Discard** closes without saving, and **Cancel** backs out so nothing is lost. You never lose changes to a stray keystroke.
+
+## Auto-save & recovery
+
+Locus keeps a background safety net for the times something goes wrong. Every so often it writes a **recovery snapshot** of your current work off to the side. This snapshot does **not** touch your real `.locus` file — it's a separate backup, taken quietly while you work, so your saved file only ever changes when *you* save it.
+
+How often the snapshot is taken is set by the **auto-save interval** preference in Settings, **120 seconds by default**. See [Preferences](preferences). Auto-save is a **licensed feature** — it runs when your copy of Locus is licensed.
+
+If the app ever quits unexpectedly or crashes, the **next launch prompts you to restore** the recovered work, so a power cut or a hung session doesn't cost you the last few minutes.
+
+> [!IMPORTANT]
+> Recovery is a safety net, not a substitute for saving. The snapshot only helps after a crash, and only when the feature is licensed and running — keep saving your work with **⌘S** as you go.
 
 ## Open Recent
 

@@ -9,9 +9,9 @@
 
 # Dimensions
 
-*Place aligned linear dimension annotations on your drawing, and restyle how they look.*
+*Place dimension annotations on your drawing, choose what each one measures, and restyle how they look.*
 
-A dimension is a linear measurement you place directly on the drawing to call out the distance between two spots — the kind of aligned dimension line, with extension lines and arrowheads, you'd expect on a technical drawing. It reads the span between its two ends and labels it with the number.
+A dimension is a measurement you place directly on the drawing to call out the size of something — the kind of dimension line, with extension lines and arrowheads, you'd expect on a technical drawing. It reads its measurement live and labels it with the number.
 
 Unlike a construction, a dimension is purely an annotation. It never becomes part of your geometry, nothing you build depends on it, and it is left out when you export to SVG. It's there to communicate a measurement, not to drive one.
 
@@ -19,11 +19,27 @@ Unlike a construction, a dimension is purely an annotation. It never becomes par
 
 Reach for the dimension tool, then work in three clicks:
 
-1. Click the start of the span. If there's a point there, the end latches onto it; otherwise it drops at that spot.
+1. Click the start of the span. If there's a point there, the end latches onto it; otherwise it drops at that spot. You can also pick a segment or an edge instead of a free point — hover a segment and it highlights, ready to measure.
 2. Click the end of the span, the same way.
 3. Click where you want the dimension line to sit — this sets how far it floats off to the side of what it measures.
 
 A live preview follows your cursor as you go. The finished dimension shows extension lines, the dimension line with arrowheads, and the value on a small chip, upright along the line. The number reads in your current working unit at that unit's precision.
+
+### Dimension types
+
+A dimension carries a **type** that decides what it measures. New dimensions start out **Aligned**; you can set the type when you draw, and change it afterwards. The five types are:
+
+- **Aligned** (default) — measures the straight distance between the two picked points, along the line that joins them.
+- **Horizontal** — measures only the X span between the two points, ignoring any vertical offset.
+- **Vertical** — measures only the Y span between the two points, ignoring any horizontal offset.
+- **Radial** — measures the radius of a circle or arc.
+- **Angular** — measures the angle between two edges or segments.
+
+Because Horizontal and Vertical read a single axis, the same pair of points can give three different numbers depending on the type — the aligned distance, the width, or the height. Radial and Angular read what you pick directly: a curve's radius, or the opening between two segments.
+
+### Switching a dimension's type
+
+**Right-click an existing dimension** to switch its type — aligned ↔ horizontal ↔ vertical ↔ radial ↔ angular. The measurement re-reads immediately from the same picks, so you can place a span once and flip between its aligned length, its width, and its height without redrawing. The value chip and its label follow the new type.
 
 ### Live and associative
 

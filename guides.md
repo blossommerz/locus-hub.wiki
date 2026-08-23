@@ -24,6 +24,8 @@ Turn on rulers first (View ▸ Show Rulers), then drag inward from a ruler:
 
 The guide follows your cursor and drops where you release. Release back over the ruler band and it's discarded. Guides draw as thin cyan lines over your geometry, and you can hide or show them all with View ▸ Show Guides (remembered between sessions).
 
+You don't have to place a guide by eye. When you create one, you can **type an exact coordinate** for where it lands — the X for a vertical guide, the Y for a horizontal one, in your current unit — instead of dragging it off the ruler and nudging it into place. Handy when you already know the position you want.
+
 ### Adjusting and removing
 
 - **Reposition:** select a guide and drag it to a new spot.

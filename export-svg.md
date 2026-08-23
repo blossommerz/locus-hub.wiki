@@ -40,6 +40,10 @@ Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or re
 > [!NOTE]
 > Each region contour exports as its own path, so a **boolean-difference hole** would fill solid rather than punching through. For a single filled circle or a simple region — the common case — the fill comes out exactly as you see it.
 
+## Groups and layers in the file
+
+Your structure carries into the export: a group becomes a nested `<g>` in the SVG, tucked inside its layer, so the file opens with the same hierarchy you built rather than a flat pile of paths. And it isn't only closed shapes — **points, infinite lines, and dimensions export too**.
+
 ## Reference images don't export
 
 Any reference image you've placed as a backdrop is a tracing aid only — it never appears in the exported SVG. You get just the vector geometry, ready to use. See [reference images](reference-images).

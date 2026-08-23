@@ -89,7 +89,9 @@ Hiding a group hides everything inside it on the canvas — but without changing
 
 ## Locking objects
 
-Each object has a padlock, just to the left of its eye. Click it to lock the object: a locked object can't be moved, nudged with the arrow keys, edited, or deleted directly. It stays selectable, though, so you can always click it and unlock it again. An open shackle means unlocked; a closed shackle means locked. Locking is handy for a background frame or a reference shape you want to build against without nudging by accident. If you've selected several objects, clicking one padlock locks or unlocks the whole selection.
+Each object has a padlock, just to the left of its eye. Click it to lock the object: a locked object can't be moved, nudged with the arrow keys, edited, or deleted. It also drops out of reach on the canvas — clicking it, dragging a marquee over it, and Select All all skip a locked object, so it never gets caught up in an edit by accident. An open shackle means unlocked; a closed shackle means locked. Locking is handy for a background frame or a reference shape you want to build against without nudging by accident. If you've selected several objects, clicking one padlock locks or unlocks the whole selection.
+
+Because a locked object can't be clicked on the canvas, its padlock here in the Layers panel is the way back — click the closed shackle on its row to unlock it. If you've locked something and lost the ability to grab it on screen, find its row and toggle the lock off.
 
 > [!NOTE]
 > Objects owned by the node graph don't have a padlock — the node graph controls them.

@@ -16,3 +16,5 @@
 **Menu:** Edit ▸ Reference in Nodes  ·  **In depth:** [Reference](reference)
 
 Reference in Nodes drops a Reference node into the node graph for each selected object, so the node side can build on your hand-drawn geometry.
+
+You can also reference a **dimension**. A Reference node pointing at a dimension emits its **measured value as a number** into the graph, so a measured length or angle can drive what the nodes build. The Reference output's label follows the dimension's type — a length for aligned, horizontal, vertical, or radial dimensions, an angle for angular ones — and, because dimensions read live, the number updates as the geometry changes.

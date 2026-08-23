@@ -29,6 +29,10 @@ Select what you want, then choose **File ▸ Export ▸ DXF** and pick a flavor.
 
 Each object's top-level group name becomes its **layer** in the DXF file. Organizing your work into named groups before exporting gives you a tidy, layered file on the CAD/CAM side — no extra step needed.
 
+## Groups, colour, and coverage
+
+Groups export as DXF **blocks** inside their layer, so the file keeps the hierarchy you built. Each entity carries its own **colour**, and angular values use a proper degree glyph. As with SVG, **points, infinite lines, and dimensions** come across too — not just closed shapes.
+
 ## When to choose DXF over SVG
 
 - Your CAD or CAM software expects DXF (many do).

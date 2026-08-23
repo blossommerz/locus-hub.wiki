@@ -32,3 +32,6 @@ Each command links into the guide that covers it in depth.
 <img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](weld-seams)** — highlight every segment marked as a seam.
 
 <img src="images/icons/cmd-view-command-descriptions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Command Descriptions](preferences)** — show or hide the one-line description under each palette row.
+
+> [!NOTE]
+> The model window's grid options live here too — the **lattice** choice and grid **snapping** are set from the View menu.

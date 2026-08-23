@@ -32,6 +32,12 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 | `⌘G` | Group the selected objects |
 | `⌘⇧G` | Ungroup the selected group |
 | `⌘Z` / `⌘⇧Z` | Undo / Redo |
+| `⌘N` / `⌘O` | New / Open a document |
+| `⌘S` / `⌘⇧S` | Save (in place) / Save As… |
+| `⌘D` | Duplicate the selection as a clean, detached copy |
+| `⌘0` / `⌘=` / `⌘-` | Zoom to fit / in / out |
+| `⌘⇧0` | Reset zoom to 100% |
+| `⇧2` | Zoom to the selection |
 | Arrow keys | Nudge selected free points |
 | Shift + arrow | Nudge ten times as far |
 | Shift (while drawing) | Constrain the shape you're drawing |
@@ -47,6 +53,9 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 | `⌘U` / `⌘⇧U` | Select upstream / downstream along the wires |
 | `⌘L` | Tidy Layout (auto-arrange the node graph) |
 | `⌘C` / `⌘V` | Copy / paste nodes |
+| `⌘A` | Select all nodes |
+| `⌘D` | Duplicate the selected nodes |
+| `⌘F` | Find a node (opens the search palette) |
 | `⌘Z` / `⌘⇧Z` | Undo / Redo (a separate history from Modeling) |
 | `Tab` / `⇧Tab` | Advance / retreat through editable value fields |
 | Alt-click a wire | Add a waypoint to reshape the wire |

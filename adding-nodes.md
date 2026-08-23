@@ -57,6 +57,7 @@ This is the fast way to drop a Rotate or a Style into the middle of a finished c
 
 - **Tab** commits the field you're editing and jumps to the **next editable value** on the node, with its text pre-selected. Shift+Tab steps backward. A multi-field node — say a point's X and Y — fills in without touching the mouse.
 - **Double-click a node's header** to rename it. Your custom name sits on the left; the node's underlying type stays on the right in smaller, lighter text so you never lose track of what it is. Clear the name to return to the default.
+- **Right-click a node ▸ Help** opens that node's wiki page in the in-app docs viewer — the fastest way from a node to its reference.
 
 > [!NOTE]
 > Renaming a node is a label only — it doesn't change what the node does or how it connects.

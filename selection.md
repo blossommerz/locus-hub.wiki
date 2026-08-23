@@ -34,6 +34,13 @@ The marquee behaves differently depending on which way you drag:
 > leftward crossing drag when you want to sweep up everything a loose box brushes
 > against.
 
+### Locked objects are skipped
+
+A locked object can't be selected on the canvas. Clicking it, dragging a marquee
+across it, and Select All all pass it by, so a locked background or reference
+shape never gets swept into a selection you didn't mean. To get it back, unlock
+it from its row in the [Layers panel](layers-panel#locking-objects).
+
 ## Smart selection commands
 
 Beyond clicking, Locus can work out a meaningful selection for you. These live in

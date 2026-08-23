@@ -60,6 +60,16 @@ Move a single node and its waypoints stay put while the ends follow the sockets.
 
 To grab a whole branch, use **⌘U** to add everything feeding *into* your selection (upstream) and **⌘⇧U** to add everything that *depends on* it (downstream). Both are also in a node's right-click menu. Handy for selecting a sub-recipe before grouping or moving it.
 
+## Marquee a bundle of wires
+
+Drag a marquee across the node graph and you normally sweep up nodes. But when the box catches **no node at all**, it selects the **wires** it crosses instead — so you can rubber-band a loose bundle of connections and delete them in one move, without hunting each one down. Start the drag on empty canvas, draw the box over just the wires you want, and press **Delete** to cut them.
+
+## Lock a node
+
+Right-click a node and choose **Lock** to hold it in place. A locked node can't be moved or edited, so a part of the graph you've settled stays put while you work around it.
+
+Locking is **dependency-aware and reaches across into the model**: locking a node also locks the model objects that node drives through a Reference. While the node is locked, those objects can't be moved or edited out from under it on the canvas — the recipe and the geometry it produces stay in step. Unlock the node and they're free again.
+
 ## Undo for the node graph
 
 The node editor keeps its **own** undo history, separate from the model's — up to 100 steps. A whole drag or edit counts as a single step, and every kind of change is covered: adding, deleting, wiring, editing a value, grouping, and reshaping waypoints. Use **⌘Z** to undo and **⌘⇧Z** to redo while the Nodes pane is active.
