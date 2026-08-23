@@ -21,6 +21,8 @@
 ## Inputs
 
 - **Image** (any) — the image to sample across space.
+- **Channel** (pulldown) — which channel to read: **Brightness** (default), **Red**, **Green**, **Blue**, or **Alpha**. Shown as a pulldown when unwired; wire an integer 0–4 to drive it.
+- **Wrap** (pulldown) — how the field reads outside the image's edges: **Stretch** (clamp the edge, default), **Tile** (repeat), or **Mirror**.
 
 ## Outputs
 

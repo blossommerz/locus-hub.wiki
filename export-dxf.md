@@ -40,6 +40,10 @@ For most uses and for handing art to illustration tools, [SVG](export-svg) is us
 > [!NOTE]
 > You can also export a single node's geometry directly: right-click a node and choose **Export as… ▸ DXF (polyline)** or **DXF (spline)**, without realizing it onto the drawing first.
 
+## Hairline-black export
+
+The **Hairline-black export** Settings option applies to DXF as well as SVG: with it on, every exported entity comes out as a single thin black line with no fill or weight — the form a cutter or plotter expects. See [Hairline-black export](export-svg#hairline-black-export).
+
 ## Related
 
 - [Exporting SVG](export-svg)

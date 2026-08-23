@@ -23,7 +23,7 @@
 - **Geometry** (any) — the shape to tile across the lattice.
 - **Count X** (number) — number of steps along Vector 1.
 - **Count Y** (number) — number of steps along Vector 2.
-- **Upright** (number) — 0 off, 1 straightens V1 across columns, 2 straightens V2 across rows, to keep the block rectangular.
+- **Deskew** (pulldown) — keeps the block rectangular despite sheared vectors: **0** off, **1** straightens Vector 1 across columns, **2** straightens Vector 2 across rows. Shown as a pulldown when unwired.
 - **Vector 1** (any) — the first basis step; a segment (a→b), or a point tip paired with Base.
 - **Vector 2** (any) — the second basis step; a segment (a→b), or a point tip paired with Base.
 - **Base** (point) — the point a Vector given as a tip is measured from (tip − base).

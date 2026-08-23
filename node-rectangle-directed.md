@@ -19,19 +19,19 @@
 
 ## Setting the width
 
-There are three ways to set the width, checked in order: a wired **Through** point wins; otherwise the **Width** input is read — as a number, or as a value field.
+The single **Width** input sets the far edge, and *how* depends on what you wire in — a point, a number, or a value field.
 
 ### Through a point
 
-<p align="center"><a href="images/diagrams/node-rectangle-directed-through.png"><img src="images/diagrams/node-rectangle-directed-through.png" width="380" alt="Width from a Through point"></a></p>
+<p align="center"><a href="images/diagrams/node-rectangle-directed-through.png"><img src="images/diagrams/node-rectangle-directed-through.png" width="380" alt="Width from a point wired into the Width input"></a></p>
 
-Wire a point into **Through** and the far edge's line is placed to pass through it — the width becomes the perpendicular distance from the baseline to that point. Reach for this when the rectangle needs to reach a specific point. A wired Through point overrides whatever is on **Width**.
+Wire a **point** into **Width** and the far edge is placed to pass through it — the width becomes the perpendicular distance from the baseline to that point. Reach for this when the rectangle needs to reach a specific spot. A wired point takes priority; a number or field is read otherwise.
 
 ### A number
 
 <p align="center"><a href="images/diagrams/node-rectangle-directed-width-number.png"><img src="images/diagrams/node-rectangle-directed-width-number.png" width="380" alt="Width from a number"></a></p>
 
-With no Through point wired, wire a number into **Width** — typed, or from a [Slider](node-slider) or [Number](node-number). Every rectangle gets that fixed perpendicular width; a negative value builds it on the other side of the baseline.
+Wire a number into **Width** — typed, or from a [Slider](node-slider) or [Number](node-number). Every rectangle gets that fixed perpendicular width; a negative value builds it on the other side of the baseline.
 
 ### A value field
 
@@ -42,8 +42,7 @@ Wire a value field into **Width** (for example [Image Sample](node-image-sample)
 ## Inputs
 
 - **Corner 1** (point) / **Corner 2** (point) — the baseline edge.
-- **Through** (point) — optional; the far edge passes through this point. When wired, it overrides Width.
-- **Width** (any) — a number (in **mm**), a value field, or a **list** (one width per rectangle); the perpendicular distance to the far edge when no Through point is wired.
+- **Width** (any) — sets the far edge four ways: a **point** (the edge passes through it), a **number** (in **mm**), a **value field**, or a **list** (one width per rectangle). Point and number lists pair with the corners index-for-index.
 
 ## Outputs
 
