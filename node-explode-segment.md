@@ -19,7 +19,7 @@
 **Category:** [Data](nodes-data) · **Add menu:** Data ▸ Explode Segment
 
 > [!NOTE]
-> **The input is a wildcard.** Its socket is typed `any` (grey), not segment/curve (amber). Every Explode node takes `any` geometry and pulls out the parts its name implies — a consequence of a node's output sockets being fixed when it's defined. So you can feed in mixed geometry and get just the segments' endpoints back. *(Whether Explode Segment should instead reject non-segment input is under review — [#162](https://github.com/blossommerz/locus-hub/issues/162).)*
+> **The input is a wildcard.** Its socket is typed `any` (grey), not segment/curve (green). Every Explode node takes `any` geometry and pulls out the parts its name implies — a consequence of a node's output sockets being fixed when it's defined. So you can feed in mixed geometry and get just the segments' endpoints back. *(Whether Explode Segment should instead reject non-segment input is under review — [#162](https://github.com/blossommerz/locus-hub/issues/162).)*
 
 ## Inputs
 

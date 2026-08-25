@@ -15,25 +15,26 @@ Every connection in the node graph carries **typed** data, and Locus encodes tha
 
 ## Socket types — colour and shape
 
-<p align="center"><a href="images/diagrams/socket-types-legend.png"><img src="images/diagrams/socket-types-legend.png" width="640" alt="The nine socket types, each shown with its shape and colour"></a></p>
+<p align="center"><a href="images/diagrams/socket-types-legend.png"><img src="images/diagrams/socket-types-legend.png" width="640" alt="The ten socket types, each shown with its shape and colour"></a></p>
 
 Each data type has its own **colour** and its own **shape**, so you can tell types apart even at a glance (and even if colour is hard to distinguish). A **wire is drawn in the colour of the type it carries**, so both ends and the line between them match.
 
 | Type | Colour | Shape | What it carries |
 |---|---|---|---|
-| **Number** | `#9aa6b8` cool grey | small filled dot | a plain value |
-| **Boolean** | `#e06c75` red | rounded square | an on/off flag |
-| **String** | `#c792ea` purple | rounded capsule | text |
-| **Point** | `#6aa6ff` blue | filled square | a position |
-| **Curve** | `#f0a24e` amber | hollow ring | a line or contour |
-| **Region** | `#5fd08a` green | diamond | a filled area |
-| **Color** | `#ff8fd0` pink | triangle | an RGBA colour |
-| **Any** | `#8c98ad` muted grey | hollow circle | a flexible socket that takes whatever you give it |
-| **Trigger** | `#e8c547` yellow | button pad | a pulse that fires a node's Calculate input |
+| **Number** | `#cc5de8` grape | filled circle | a plain value |
+| **Point** | `#4dabf7` blue | filled diamond | a position |
+| **Curve** | `#40c057` green | filled pentagon | a line or contour |
+| **Region** | `#ff922b` orange | filled square | a filled area |
+| **Boolean** | `#f06595` pink | right-pointing triangle | an on/off flag |
+| **Color** | `#fcc419` yellow | filled hexagon | an RGBA colour |
+| **Image** | `#22b8cf` cyan | outline square | a raster image |
+| **String** | `#aeb6bf` slate grey | ring | text |
+| **Trigger** | `#845ef7` violet | hollow diamond | a pulse (execution) that runs a manual node |
+| **Any** | `#7c8a86` neutral grey | small dot | a flexible socket that adopts whatever you give it |
 
 ## Wire colour follows the value
 
-Because a wire takes its colour from the type it carries, colour-coding tells you the *flow* at a glance. The **Any** socket is the interesting case: it **adopts the type of whatever passes through it**. Wire a region into an `any` socket and that socket and its wire read as a region (green); wire in points and they read blue. The colour you see is the *live* type — so an `any` wire still tells you exactly what it's carrying.
+Because a wire takes its colour from the type it carries, colour-coding tells you the *flow* at a glance. The **Any** socket is the interesting case: it **adopts the type of whatever passes through it**. Wire a region into an `any` socket and that socket and its wire read as a region (orange); wire in points and they read blue. The colour you see is the *live* type — so an `any` wire still tells you exactly what it's carrying.
 
 ## Wire thickness — one value vs. a list
 

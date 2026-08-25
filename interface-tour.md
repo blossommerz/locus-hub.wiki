@@ -31,7 +31,7 @@ Inside the model window there's also an **icon menu bar** — the same menus dra
 language-agnostic icons, so the tools read the same whatever language you work in.
 Hover an icon and a tooltip gives its name and a one-line description.
 
-<p align="center"><a href="images/interface-tour/icon-menubar.png"><img src="images/interface-tour/icon-menubar.png" width="100%" alt="The model window's icon menu bar — File, Edit, Macro, View, Draw, Construct, Combine, Transform, Select, Window, and a Help disc, all as icons — with the Draw menu open showing its tool icons (Select, Point, Segment, Ray, Circle, Straightedge, Compass, and more) and a hover tooltip naming Circle: Center Point"></a></p>
+<p align="center"><a href="images/interface-tour/icon-menubar.png"><img src="images/interface-tour/icon-menubar.png" width="100%" alt="The model window's icon menu bar — File, Edit, Macro, View, Draw, Construct, Combine, Transform, Select, Window, and a Help disc, all as icons — with the Draw menu open showing its full tool list (Select, Point, Segment, Line, Ray, Circle: Center Point, Circle: Center Radius, Circle: Through 3 Points, Straightedge, Compass, Compass: Radius, Arc, Ellipse, Elliptical Arc, Rectangle: XY-Aligned, Rectangle: Directed, Square, Dimension) and a hover tooltip naming Circle: Center Point"></a></p>
 
 > [!NOTE]
 > **File lives on the Modeling side**
@@ -83,7 +83,7 @@ A searchable list of every command and node, each with a short description. It a
 
 Pinned along the bottom of the Modeling viewport is a **status bar** with three zones:
 
-<p align="center"><a href="images/interface-tour/statusbar.png"><img src="images/interface-tour/statusbar.png" width="100%" alt="The status bar: a left zone filled with the theme accent reading 'Circle: Center Point — click a center', a middle zone reading 'Saved', and a right zone showing 'Locus Studio v0.1.304'"></a></p>
+<p align="center"><a href="images/interface-tour/statusbar.png"><img src="images/interface-tour/statusbar.png" width="100%" alt="The status bar: a left zone filled with the theme accent reading 'Circle: Center Point — click a center', a middle zone reading 'Saved', and a right zone showing 'Locus Studio v0.1.335'"></a></p>
 
 - **Left — the active command.** When a tool or command is live, this fills with your theme accent and shows the command and its next-input prompt ("click a center", "click the second point"). Idle, it reads a muted **Ready**. It's the at-a-glance answer to "is a command running, and what does it want next?"
 - **Middle — messages.** Transient notices — saved, exported, warnings — appear here and fade.
