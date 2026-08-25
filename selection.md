@@ -29,6 +29,8 @@ The marquee behaves differently depending on which way you drag:
 - **Drag to the left** (crossing select, shown as a dashed box) — selects any
   object the box **touches**, even partially.
 
+<p align="center"><a href="images/diagrams/selection-marquee.png"><img src="images/diagrams/selection-marquee.png" width="100%" alt="Two panels with the same four shapes. Left, a solid window box dragged rightward selects only the two shapes fully inside it (two selected). Right, a dashed crossing box dragged leftward also catches the circle it only partly overlaps (three selected)."></a></p>
+
 > [!TIP]
 > Use a rightward window drag when you want just the things fully enclosed, and a
 > leftward crossing drag when you want to sweep up everything a loose box brushes
@@ -57,6 +59,8 @@ reference-image handles, and the like). Hidden free points are included too.
 The usual reason to run it: grab all your free points at once, then scale, to
 resize an entire construction in a single move.
 
+<p align="center"><a href="images/diagrams/selection-free-points.png"><img src="images/diagrams/selection-free-points.png" width="72%" alt="A triangle and a circle. The three hand-placed corner points are selected (blue), while a derived intersection point and a glider on the circle stay grey — skipped."></a></p>
+
 ### Select Roots
 
 Start from a selection, and this walks back through each object's history to find
@@ -68,6 +72,8 @@ selected.
 
 Where Select Free Points grabs every free point for scaling, Select Roots grabs
 only the roots reachable from the sub-tree you started with.
+
+<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="72%" alt="A small dependency graph: the object you selected on the right, its derived parents in the middle (grey), and the two foundational free points on the left selected as roots — the command walks back the history to reach them."></a></p>
 
 ### Select Outer Edges
 

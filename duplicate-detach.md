@@ -22,6 +22,8 @@ The copy still rests on the same underlying points as the original — so it lan
 on the same lattice — but everything that makes it a separate object is cloned.
 The result is a clean top level and simple, predictable deletion.
 
+<p align="center"><a href="images/diagrams/duplicate-result.png"><img src="images/diagrams/duplicate-result.png" width="100%" alt="Left, the model: a star and its independent clone nudged off the original. Right, the Layers panel result: two top-level Star regions, each owning its own Edge — the copy is a separate object, not a shared one."></a></p>
+
 > [!NOTE]
 > Because a duplicate has its own edges, per-edge changes don't travel between an
 > object and its copy. If you want the two to stay in step, transform the original
@@ -49,6 +51,8 @@ fresh free points, so the original scaffolding can be deleted without taking the
 object with it. This is how you lift a shape off the geometry it was constructed
 on (for example, a construction resting on an imported SVG) and let it stand on
 its own.
+
+<p align="center"><a href="images/diagrams/detach-result.png"><img src="images/diagrams/detach-result.png" width="100%" alt="Left, the model: a region lifted off its grey scaffold onto fresh blue free points. Right, the Layers panel before and after: before, the Region is nested (owned) under an Imported outline group; after, the Region stands free at the top level and the outline can be deleted without it."></a></p>
 
 Detach is careful with shared geometry: if a point or edge is also used by
 something outside your selection, it copies that piece rather than dragging the
