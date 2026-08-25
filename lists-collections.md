@@ -52,6 +52,25 @@ Because the count is a live number, it tracks the list: add or remove an item up
 > [!TIP]
 > Pair List Length with a randomizer to scatter a set of tiles: the count tells the picker how many options exist, so adding a tile to the set is all it takes to include it.
 
+## Selecting and reordering a list
+
+Once a list is flowing, a small family of nodes lets you **choose which items to keep** and **what order they're in** — without ever unpacking the list by hand.
+
+Keep some, drop the rest (each has a live **Rejected** output, so nothing is lost):
+
+- **[Keep Every Nth](node-filter-by-index)** — thin the list by a fixed step (every 2nd, every 3rd…).
+- **[Keep Range](node-keep-range)** — take a contiguous block, from Start to Start + Count.
+- **[Keep by Pattern](node-keep-by-pattern)** — select by a text mask (`110`, `FTF`) or an index list (`0,2,5`), fed from a **[Text](node-text)** node.
+- **[Keep by Area](node-filter-by-area)** — keep regions whose area falls in a range.
+
+Reorder the whole list:
+
+- **[Reverse](node-reverse)** — flip it end-for-end.
+- **[Shift](node-shift)** — rotate the order, wrapping around, to re-phase a pattern.
+- **[Sort](node-sort)** — order by a measured key: Area, X, Y, Radius, or Angle.
+
+These compose: **Sort** by Area, then **Keep Range** `Start 0, Count 3`, and you've kept the three largest items — no loop, no manual indexing.
+
 ## One level of nesting: a list of groups
 
 Sometimes an item is itself made of several parts — a tile built from several regions. Locus supports **one level of nesting** so a list can hold whole multi-region tiles as its members, rather than flattening everything into loose regions.

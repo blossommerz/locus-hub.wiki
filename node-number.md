@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Input](nodes-input) › Number
 
-‹ Previous: [Slider](node-slider) | Next: [Toggle](node-toggle) ›
+‹ Previous: [Slider](node-slider) | Next: [Text](node-text) ›
 
 # Node Library
 

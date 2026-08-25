@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Keep Every Nth
 
-‹ Previous: [Filter by Area](node-filter-by-area) | Next: [Math](node-math) ›
+‹ Previous: [Filter by Area](node-filter-by-area) | Next: [Keep Range](node-keep-range) ›
 
 # Node Library
 

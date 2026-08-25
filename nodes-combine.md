@@ -21,4 +21,8 @@ Add these from **Combine** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-difference.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Difference](node-difference)** — region A minus region B.
 
+<img src="images/icons/node-split.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split](node-split)** — shatter overlapping regions into every disjoint face, each its own group.
+
+<img src="images/icons/node-split-manual.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split (Manual)](node-split-manual)** — the same shatter, run only when a trigger fires; parks the result between pulses.
+
 <img src="images/icons/node-intersection-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Points](node-intersection-points)** — a point wherever the boundaries of the two inputs cross (lines, circles, arcs, regions).

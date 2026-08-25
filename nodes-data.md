@@ -27,11 +27,19 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 **[Explode Rectangle / Polygon](node-explode-polygon)** — a closed shape's corner points and edge segments.
 
+**[Vertices](node-vertices)** — the corner points of a region or curve, as points; wire to Preview to inspect corners or spot duplicates.
+
+**[Control Points](node-control-points)** — the Bézier control points of any cubic edges, as points (empty for line/arc edges).
+
 **[Separate by Type](node-separate-by-type)** — split geometry into its loose points, open curves, and closed regions.
 
 **[Filter by Area](node-filter-by-area)** — keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Kept.
 
 **[Keep Every Nth](node-filter-by-index)** — keep every Nth item and reject the rest (Every sets the step, Offset the phase); both outputs live.
+
+**[Keep Range](node-keep-range)** — keep a contiguous run of items (Start to Start+Count); the rest go to Rejected.
+
+**[Keep by Pattern](node-keep-by-pattern)** — keep items by a text mask (0/1 or T/F) or an index list, wired from a Text node; the rest go to Rejected.
 <img src="images/icons/node-math.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Math](node-math)** — combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.
 
 <img src="images/icons/node-separate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate XY](node-separate-xy)** — split a point into its X and Y numbers (two number outputs).
@@ -52,7 +60,15 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-list-length.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[List Length](node-list-length)** — how many items a list/collection holds (each region, curve, point, or ray is one item, the same split Item at Index uses); feed it into a Random Max or an Array count.
 
+<img src="images/icons/node-reverse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reverse](node-reverse)** — reverse the order of the items in a list.
+
+<img src="images/icons/node-shift.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Shift](node-shift)** — rotate the list order by Amount, wrapping (positive moves front items to the back).
+
+<img src="images/icons/node-sort.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Sort](node-sort)** — order items by Area, X, Y, Radius, or Angle; Descending flips it.
+
 <img src="images/icons/node-dedupe.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dedupe](node-dedupe)** — remove functionally-identical duplicate shapes (same shape, same place, within a tolerance), keeping the first; e.g.
+
+<img src="images/icons/node-weld-vertices.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Weld Vertices](node-weld-vertices)** — merge coincident vertices within each contour and drop the zero-length edges they leave (Tolerance sets how close); the fix for fillets failing on duplicated points.
 
 <img src="images/icons/node-cleanup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Cleanup](node-cleanup)** — remove needle/sliver artifacts: weld coincident vertices, remove spikes (the whiskers a near-tangent boolean clip leaves), and drop contours below a minimum area.
 

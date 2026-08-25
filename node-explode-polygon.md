@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Explode Rectangle / Polygon
 
-‹ Previous: [Explode Circle](node-explode-circle) | Next: [Separate by Type](node-separate-by-type) ›
+‹ Previous: [Explode Circle](node-explode-circle) | Next: [Vertices](node-vertices) ›
 
 # Node Library
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Dedupe
 
-‹ Previous: [List Length](node-list-length) | Next: [Cleanup](node-cleanup) ›
+‹ Previous: [Sort](node-sort) | Next: [Weld Vertices](node-weld-vertices) ›
 
 # Node Library
 
