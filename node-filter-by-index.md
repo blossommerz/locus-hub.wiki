@@ -7,9 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<h1>Keep Every Nth (node)</h1>
-<!-- icon pending: images/icons/node-filter-by-index.png — Blossom to design + upload -->
-<!-- Renamed "Filter by Index" → "Keep Every Nth" (v0.1.33x). Page slug/filename kept as node-filter-by-index to preserve inbound links; type id is still filterByIndex. -->
+<h1><img src="images/icons/node-filter-by-index.png" width="60" alt="Keep Every Nth node icon">&nbsp;&nbsp;&nbsp;Keep Every Nth (node)</h1>
+<!-- Renamed "Filter by Index" → "Keep Every Nth" (v0.1.33x). Page slug/filename kept as node-filter-by-index to preserve inbound links; type id is still filterByIndex. Icon (Vera, 2026-08-25) reuses the filterByIndex glyph. -->
 
 *Keep every Nth item and reject the rest — Every sets the step, Offset the phase. Both outputs are live.*
 
