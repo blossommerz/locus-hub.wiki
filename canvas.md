@@ -28,18 +28,18 @@ The background shows a world-space grid with light minor lines and emphasized ma
 > [!NOTE]
 > The grid and axes are reference guides only. They never appear in exports or affect your geometry.
 
-## Outline mode
+## Schematic mode
 
-<p align="center"><a href="images/diagrams/outline-mode.png"><img src="images/diagrams/outline-mode.png" width="72%" alt="The same rosette shown twice. On the left, in normal mode: filled regions, coloured strokes of varying weight, and a dashed guide circle. On the right, in outline mode: no fills, every edge reduced to a single thin black hairline of one constant width, dashes gone — a clean line drawing of just the boundaries."></a></p>
+<p align="center"><a href="images/diagrams/schematic-mode.png"><img src="images/diagrams/schematic-mode.png" width="72%" alt="The same rosette shown twice. On the left, in normal mode: filled regions, coloured strokes of varying weight, and a dashed guide circle. On the right, in schematic mode: every filled shape washed a flat light grey, every edge reduced to a single thin black hairline of one constant width, dashes gone — the drawing read as plain grey placeholders with clean boundaries."></a></p>
 
-**Outline mode** (View ▸ Outline, **⌘Y**) strips the drawing down to its boundaries — a preview of what the laser actually cuts. While it's on:
+**Schematic mode** (View ▸ Schematic, **⌘Y**) reduces the drawing to a simplified schematic — filled shapes become flat grey placeholders with clean hairline edges, so you read *structure* over styling. While it's on:
 
-- **No fills.** Every filled region is drawn hollow, so you can see edges that a fill was hiding.
-- **One constant hairline.** Every stroke becomes a single thin line of the same width, ignoring each object's stored weight *and* the zoom level — so a 0.13 mm nib and a 2 mm nib read identically, and nothing thickens as you zoom in.
-- **No dashes.** Dashed styles draw solid; outline mode is about the path, not its decoration.
-- **Reads against the theme.** The hairline is black on a light canvas and white on a dark one, so it always stands out.
+- **Grey placeholder fills.** Every filled shape is washed a flat, light neutral grey — its own fill and colour set aside — so solids read as plain filled blocks, not styled artwork.
+- **One constant hairline.** Every edge becomes a single thin line of the same width, ignoring each object's stored weight *and* the zoom level — so a 0.13 mm nib and a 2 mm nib read identically, and nothing thickens as you zoom in.
+- **No dashes.** Dashed styles draw solid; schematic mode is about the shape, not its decoration.
+- **Reads against the theme.** The hairline is black on a light canvas and white on a dark one, and ghost previews turn plain grey — so it always stands out.
 
-Selection still recolours a line, so you can pick and edit as normal with outline on. It's a *view* — it changes nothing about your geometry or styles, and toggling it back off restores every fill, weight, and dash exactly as they were. This is the same reduction an SVG or DXF export makes when its hairline option is on: a cut file rather than a picture of the drawing.
+Selection still recolours a line, so you can pick and edit as normal with schematic on. It's a *view* — it changes nothing about your geometry or styles, and toggling it back off restores every fill, weight, and dash exactly as they were.
 
 ## Snapping while you draw
 

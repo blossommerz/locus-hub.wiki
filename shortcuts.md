@@ -35,7 +35,7 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 | `⌘N` / `⌘O` | New / Open a document |
 | `⌘S` / `⌘⇧S` | Save (in place) / Save As… |
 | `⌘D` | Duplicate the selection as a clean, detached copy |
-| `⌘Y` | Toggle [Outline mode](canvas#outline-mode) — hairline boundaries, no fills |
+| `⌘Y` | Toggle [Schematic mode](canvas#schematic-mode) — grey placeholder fills + hairline boundaries |
 | `⌘;` | Show / hide all guides |
 | `⌘⇧;` | Lock / unlock all guides |
 | `⌘0` / `⌘=` / `⌘-` | Zoom to fit / in / out |

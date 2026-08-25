@@ -31,7 +31,7 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](weld-seams)** — highlight every segment marked as a seam.
 
-**[Outline](canvas#outline-mode)** — a checkable toggle (**⌘Y**). Draws every shape as a plain constant-width hairline with no fills, dashes, or stored weight — a preview of the cut file rather than a picture of the drawing.
+**[Schematic](canvas#schematic-mode)** — a checkable toggle (**⌘Y**). Draws every shape as a flat grey placeholder with a constant-width hairline boundary — a simplified schematic that sets aside fills, dashes, and stored weight to show structure over styling.
 
 <img src="images/icons/cmd-view-command-descriptions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Command Descriptions](preferences)** — show or hide the one-line description under each palette row.
 
