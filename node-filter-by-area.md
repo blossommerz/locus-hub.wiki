@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Filter by Area
 
-‹ Previous: [Separate by Type](node-separate-by-type) | Next: [Filter by Index](node-filter-by-index) ›
+‹ Previous: [Separate by Type](node-separate-by-type) | Next: [Keep Every Nth](node-filter-by-index) ›
 
 # Node Library
 

@@ -35,6 +35,9 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 | `⌘N` / `⌘O` | New / Open a document |
 | `⌘S` / `⌘⇧S` | Save (in place) / Save As… |
 | `⌘D` | Duplicate the selection as a clean, detached copy |
+| `⌘Y` | Toggle [Outline mode](canvas#outline-mode) — hairline boundaries, no fills |
+| `⌘;` | Show / hide all guides |
+| `⌘⇧;` | Lock / unlock all guides |
 | `⌘0` / `⌘=` / `⌘-` | Zoom to fit / in / out |
 | `⌘⇧0` | Reset zoom to 100% |
 | `⇧2` | Zoom to the selection |

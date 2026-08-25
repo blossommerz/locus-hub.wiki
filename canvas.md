@@ -28,6 +28,19 @@ The background shows a world-space grid with light minor lines and emphasized ma
 > [!NOTE]
 > The grid and axes are reference guides only. They never appear in exports or affect your geometry.
 
+## Outline mode
+
+<p align="center"><a href="images/diagrams/outline-mode.png"><img src="images/diagrams/outline-mode.png" width="72%" alt="The same rosette shown twice. On the left, in normal mode: filled regions, coloured strokes of varying weight, and a dashed guide circle. On the right, in outline mode: no fills, every edge reduced to a single thin black hairline of one constant width, dashes gone — a clean line drawing of just the boundaries."></a></p>
+
+**Outline mode** (View ▸ Outline, **⌘Y**) strips the drawing down to its boundaries — a preview of what the laser actually cuts. While it's on:
+
+- **No fills.** Every filled region is drawn hollow, so you can see edges that a fill was hiding.
+- **One constant hairline.** Every stroke becomes a single thin line of the same width, ignoring each object's stored weight *and* the zoom level — so a 0.13 mm nib and a 2 mm nib read identically, and nothing thickens as you zoom in.
+- **No dashes.** Dashed styles draw solid; outline mode is about the path, not its decoration.
+- **Reads against the theme.** The hairline is black on a light canvas and white on a dark one, so it always stands out.
+
+Selection still recolours a line, so you can pick and edit as normal with outline on. It's a *view* — it changes nothing about your geometry or styles, and toggling it back off restores every fill, weight, and dash exactly as they were. This is the same reduction an SVG or DXF export makes when its hairline option is on: a cut file rather than a picture of the drawing.
+
 ## Snapping while you draw
 
 <p align="center"><a href="images/diagrams/node-edit-snap-points-effect.png"><img src="images/diagrams/node-edit-snap-points-effect.png" width="33%" alt="Snap to point: an orange dot marks where the new point will land on an existing point"></a><a href="images/diagrams/node-edit-snap-intersections-effect.png"><img src="images/diagrams/node-edit-snap-intersections-effect.png" width="33%" alt="Snap to intersection: a blue crosshair where two objects cross"></a><a href="images/diagrams/node-edit-snap-objects-effect.png"><img src="images/diagrams/node-edit-snap-objects-effect.png" width="33%" alt="Snap to object: a green ring binding the point to the object under it as a slider"></a></p>

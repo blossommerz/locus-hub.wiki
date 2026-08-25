@@ -21,7 +21,7 @@ The most direct circle: click a center, then click a second point that sits on t
 
 ## Circle by center and radius (the compass)
 
-The compass circle sets its radius from a **value** rather than a point on the rim. Click a center, then supply the radius in one of two ways:
+The compass circle sets its radius from a **value** rather than a point on the circle. Click a center, then supply the radius in one of two ways:
 
 - Type a **number**.
 - Pull the radius from an existing object — click a segment (its length becomes the radius) or another circle or arc (its radius becomes the radius).

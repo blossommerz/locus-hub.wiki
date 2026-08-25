@@ -182,7 +182,7 @@
   - [Explode Rectangle / Polygon](node-explode-polygon)
   - [Separate by Type](node-separate-by-type)
   - [Filter by Area](node-filter-by-area)
-  - [Filter by Index](node-filter-by-index)
+  - [Keep Every Nth](node-filter-by-index)
   - [Math](node-math)
   - [Separate XY](node-separate-xy)
   - [Distance](node-distance)

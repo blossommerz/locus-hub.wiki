@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Math
 
-‹ Previous: [Filter by Index](node-filter-by-index) | Next: [Separate XY](node-separate-xy) ›
+‹ Previous: [Keep Every Nth](node-filter-by-index) | Next: [Separate XY](node-separate-xy) ›
 
 # Node Library
 

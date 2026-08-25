@@ -22,7 +22,7 @@ Turn on rulers first (View ▸ Show Rulers), then drag inward from a ruler:
 - Press inside the **top** ruler band and drag down to pull out a **horizontal** guide.
 - Press inside the **left** ruler band and drag in to pull out a **vertical** guide.
 
-The guide follows your cursor and drops where you release. Release back over the ruler band and it's discarded. Guides draw as thin cyan lines over your geometry, and you can hide or show them all with View ▸ Show Guides (remembered between sessions).
+The guide follows your cursor and drops where you release. Release back over the ruler band and it's discarded. Guides draw as thin cyan lines over your geometry, and you can hide or show them all with View ▸ Show Guides (remembered between sessions) — or with **⌘;** without leaving the keyboard.
 
 You don't have to place a guide by eye. When you create one, you can **type an exact coordinate** for where it lands — the X for a vertical guide, the Y for a horizontal one, in your current unit — instead of dragging it off the ruler and nudging it into place. Handy when you already know the position you want.
 
@@ -30,6 +30,7 @@ You don't have to place a guide by eye. When you create one, you can **type an e
 
 - **Reposition:** select a guide and drag it to a new spot.
 - **Type an exact position:** open a guide in the Layers panel and edit its coordinate directly — X for a vertical guide, Y for a horizontal one, in your current unit. Since guides are hand-placed, this value is always editable.
+- **Lock them all:** press **⌘⇧;** to lock every guide at once (or unlock them all if any are already locked) — a quick way to freeze your alignment lines so you don't nudge one while working, then free them again. A locked guide still snaps; it just can't be dragged.
 - **Delete:** remove it like any other object.
 
 ### Snapping to guides

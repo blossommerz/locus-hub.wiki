@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Filter by Index
+[Home](Home) › [Data](nodes-data) › Keep Every Nth
 
 ‹ Previous: [Filter by Area](node-filter-by-area) | Next: [Math](node-math) ›
 
@@ -7,8 +7,9 @@
 
 <!-- /breadcrumb -->
 
-<h1>Filter by Index (node)</h1>
+<h1>Keep Every Nth (node)</h1>
 <!-- icon pending: images/icons/node-filter-by-index.png — Blossom to design + upload -->
+<!-- Renamed "Filter by Index" → "Keep Every Nth" (v0.1.33x). Page slug/filename kept as node-filter-by-index to preserve inbound links; type id is still filterByIndex. -->
 
 *Keep every Nth item and reject the rest — Every sets the step, Offset the phase. Both outputs are live.*
 
@@ -16,9 +17,9 @@
 
 <p align="center"><a href="images/diagrams/node-filter-by-index-grid-effect.png"><img src="images/diagrams/node-filter-by-index-grid-effect.png" width="520" alt="Two side-by-side 6 by 6 grids of 36 items, indexed 0 to 35 in reading order. With Every 4, the left grid highlights the Kept items (0, 4, 8, 12, …, 32) in accent; the right grid highlights their exact complement, the Rejected items, in neutral. Ghosted cells in each grid show what that output drops."></a></p>
 
-<p align="center"><a href="images/diagrams/node-filter-by-index.png"><img src="images/diagrams/node-filter-by-index.png" width="334" alt="Filter by Index node diagram"></a></p>
+<p align="center"><a href="images/diagrams/node-filter-by-index.png"><img src="images/diagrams/node-filter-by-index.png" width="334" alt="Keep Every Nth node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Filter by Index
+**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Keep Every Nth
 
 
 Routes each item to **Kept** or **Rejected** by its position in the list. **Every** sets the step — Every 2 keeps every other item, Every 3 keeps one in three. **Offset** shifts the phase, so the pattern can start on a different item; it wraps, so a negative Offset still lands in range. Because **Rejected** is a live output too, you can style the dropped items differently instead of losing them.

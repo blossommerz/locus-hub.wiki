@@ -25,6 +25,14 @@ kept in sync.
 
 The classic single-window layout is unchanged; two-window mode is purely additive.
 
+## Combining back into one window
+
+When you're done, choose **Combine Windows** from the **Window** menu to dock the node
+editor back into the main window and return to the single split-pane layout. The two
+views merge back into one window with the divider between them, right where you left off
+— nothing in the graph or the construction is lost in the round trip. (If the windows
+are already combined, the command just tells you so.)
+
 ## How the two windows stay in sync
 
 Each window runs the full app and computes its own geometry; only the compact
@@ -41,6 +49,9 @@ model window and the node graph sees it.
 
 - The **File** menu lives only on the model window — it owns the document, so there's
   one save owner.
+- **⌘S still works from the node window.** Even though only the model window carries the
+  File menu, pressing Save in the node window routes through to that one save owner and
+  writes the document — you don't have to click back to the model window first.
 - The native menu bar follows whichever window is focused.
 
 > [!CAUTION]

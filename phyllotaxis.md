@@ -22,7 +22,7 @@ This is the spiral a sunflower head makes — hundreds of florets packed so even
 Number the points `0, 1, 2, 3, …` and place point `i` using two values computed from its index:
 
 - **Angle** — `i × goldenAngle`, where `goldenAngle` is **137.50776°**. Each point sits one golden turn further around than the one before it. That angle is the reason the florets never line up into spokes: no whole number of turns ever repeats, so every new point lands in the widest remaining gap.
-- **Radius** — `spacing × √i`. The square root is what makes the disc pack **evenly**. Area grows with the square of the radius, so stepping the radius by √i gives each successive point the same slice of area — the florets stay the same size from the center out to the rim.
+- **Radius** — `spacing × √i`. The square root is what makes the disc pack **evenly**. Area grows with the square of the radius, so stepping the radius by √i gives each successive point the same slice of area — the florets stay the same size from the center out to the perimeter.
 
 `goldenAngle` is a named palette constant: you don't type the digits, you type its name and drop it as a Number. See [Constants & unit conversions](constants) for the full palette.
 
@@ -36,7 +36,7 @@ Everything below happens in the Nodes window. The [Math](node-math) node is **li
    - **[Math](node-math)** set to **^ (power)**, with **A = i** and **B = 0.5** — that's √i for every index.
    - **[Math](node-math)** set to **×**, with **B = spacing** (start around **8**). This scales √i into the **radii** list. Because Math maps over the list, both operations run across all 400 indices at once.
 4. **[Point: Polar](node-point-polar)** — wire **Angle = angles**, **Radius = radii**, and leave **Center** at the origin. It reads the two lists index-for-index and returns the **list of points** — the spiral itself.
-5. **[Place](node-place)** a small motif on those points to grow a floret at each one — or wire the **radii** list into a **[Circle: Center Radius](node-circle-center-radius)** (its Radius input is list-aware) so each circle grows outward toward the rim.
+5. **[Place](node-place)** a small motif on those points to grow a floret at each one — or wire the **radii** list into a **[Circle: Center Radius](node-circle-center-radius)** (its Radius input is list-aware) so each circle grows outward toward the perimeter.
 6. **Realize** to bake the ghosts into real geometry you can select and build on.
 
 ## Playing with it
