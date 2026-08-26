@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](menu-transform) › Scale & Rotate
 
-‹ Previous: [Rotate](transform-rotate) | Next: [Macro](menu-macro) ›
+‹ Previous: [Rotate](transform-rotate) | Next: [Mirror](transform-mirror) ›
 
 # Modeling Menus
 
