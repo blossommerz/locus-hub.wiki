@@ -15,20 +15,20 @@ Every connection in the Nodes window carries a specific **kind** of data. Socket
 
 ## The types
 
-<p align="center"><a href="images/diagrams/data-types-legend.png"><img src="images/diagrams/data-types-legend.png" width="72%" alt="The ten data types, each with its socket glyph and colour: number (grape circle), point (blue diamond), curve (green pentagon), region (orange square), boolean (pink right-triangle), color (yellow hexagon), image (cyan outline square), string (slate-grey ring), trigger (violet hollow diamond), any (neutral dot)"></a></p>
+<p align="center"><a href="images/diagrams/data-types-legend.png"><img src="images/diagrams/data-types-legend.png" width="72%" alt="The ten data types, each with its socket glyph and colour: number (grape open ring), point (blue filled circle), curve (green triangle), region (orange square), boolean (pink right-triangle), color (yellow hexagon), image (cyan outline square), string (slate-grey pentagon), trigger (violet hollow diamond), any (neutral filled dot, same size as point)"></a></p>
 
 *Each type has its own colour and socket shape — the same pairing everywhere sockets, wires, and legends appear.*
 
 | Type | Looks like | What it carries |
 |---|---|---|
-| **number** | grape circle | A single number — a count, a spacing, a radius, an angle |
-| **point** | blue diamond | One or more points in space |
-| **curve** | green pentagon | Lines and arcs — open paths |
+| **number** | grape open ring | A single number — a count, a spacing, a radius, an angle |
+| **point** | blue filled circle | One or more points in space |
+| **curve** | green triangle | Lines and arcs — open paths |
 | **region** | orange square | A filled, enclosed area |
 | **boolean** | pink right-triangle | An on/off value (true or false) |
 | **color** | yellow hexagon | A color, used for fills and strokes |
 | **image** | cyan outline square | A raster image, sampled into a field |
-| **string** | slate-grey ring | Text, such as a mask or a label |
+| **string** | slate-grey pentagon | Text, such as a mask or a label |
 | **trigger** | violet hollow diamond | A one-shot pulse (execution) — press a [Button](node-button), or wire one in, to run a manual node |
 | **any** | takes on the live type | A flexible socket that adopts whatever flows in |
 

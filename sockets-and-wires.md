@@ -21,16 +21,16 @@ Each data type has its own **colour** and its own **shape**, so you can tell typ
 
 | Type | Colour | Shape | What it carries |
 |---|---|---|---|
-| **Number** | `#cc5de8` grape | filled circle | a plain value |
-| **Point** | `#4dabf7` blue | filled diamond | a position |
-| **Curve** | `#40c057` green | filled pentagon | a line or contour |
+| **Number** | `#cc5de8` grape | open ring | a plain value |
+| **Point** | `#4dabf7` blue | filled circle | a position |
+| **Curve** | `#40c057` green | triangle | a line or contour |
 | **Region** | `#ff922b` orange | filled square | a filled area |
 | **Boolean** | `#f06595` pink | right-pointing triangle | an on/off flag |
 | **Color** | `#fcc419` yellow | filled hexagon | an RGBA colour |
 | **Image** | `#22b8cf` cyan | outline square | a raster image |
-| **String** | `#aeb6bf` slate grey | ring | text |
+| **String** | `#aeb6bf` slate grey | pentagon | text |
 | **Trigger** | `#845ef7` violet | hollow diamond | a pulse (execution) that runs a manual node |
-| **Any** | `#7c8a86` neutral grey | small dot | a flexible socket that adopts whatever you give it |
+| **Any** | `#7c8a86` neutral grey | filled circle (same as point) | a flexible socket that adopts whatever you give it |
 
 ## Wire colour follows the value
 
