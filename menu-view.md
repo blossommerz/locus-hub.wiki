@@ -21,7 +21,8 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-view-show-axes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Axes](canvas)** — draw the X and Y axes through the origin.
 
-<img src="images/icons/cmd-view-show-labels.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Point Labels](points)** — draw the name beside each point (on by default).
+<!-- icon pending: images/icons/cmd-view-show-labels.png — no "Show Point Labels" glyph in the app yet (Vera to design) -->
+**[Show Point Labels](points)** — draw the name beside each point (on by default).
 
 <img src="images/icons/cmd-view-show-dimensions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Dimensions](dimensions)** — draw dimension annotations.
 

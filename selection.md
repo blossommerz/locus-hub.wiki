@@ -59,7 +59,7 @@ reference-image handles, and the like). Hidden free points are included too.
 The usual reason to run it: grab all your free points at once, then scale, to
 resize an entire construction in a single move.
 
-<p align="center"><a href="images/diagrams/selection-free-points.png"><img src="images/diagrams/selection-free-points.png" width="72%" alt="A triangle and a circle. The three hand-placed corner points are selected (blue), while a derived intersection point and a glider on the circle stay grey — skipped."></a></p>
+<p align="center"><a href="images/diagrams/points-kinds.png"><img src="images/diagrams/points-kinds.png" width="100%" alt="The five point kinds. Select Free Points grabs only the Free kind — the dark, draggable points; the glider and the computed points (intersection, midpoint, divide, drawn blue) are skipped, since their positions are driven by whatever defines them."></a></p>
 
 ### Select Roots
 
@@ -73,7 +73,7 @@ selected.
 Where Select Free Points grabs every free point for scaling, Select Roots grabs
 only the roots reachable from the sub-tree you started with.
 
-<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="72%" alt="A small dependency graph: the object you selected on the right, its derived parents in the middle (grey), and the two foundational free points on the left selected as roots — the command walks back the history to reach them."></a></p>
+<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="72%" alt="A small dependency graph: the object you selected on the right (gold), its computed intermediate points in the middle (blue), and the two foundational free points on the left highlighted gold as the selected roots — the command walks back the history to reach them."></a></p>
 
 ### Select Outer Edges
 
