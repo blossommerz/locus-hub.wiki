@@ -29,7 +29,7 @@ The marquee behaves differently depending on which way you drag:
 - **Drag to the left** (crossing select, shown as a dashed box) — selects any
   object the box **touches**, even partially.
 
-<p align="center"><a href="images/diagrams/selection-marquee.png"><img src="images/diagrams/selection-marquee.png" width="100%" alt="Two panels with the same four shapes. Left, a solid window box dragged rightward selects only the two shapes fully inside it (two selected). Right, a dashed crossing box dragged leftward also catches the circle it only partly overlaps (three selected)."></a></p>
+<p align="center"><a href="images/diagrams/node-draw-select-effect.png"><img src="images/diagrams/node-draw-select-effect.png" width="100%" alt="Marquee selection: a solid blue window box (dragged left to right) grabs only fully-enclosed objects, versus a green dashed crossing box (dragged right to left) that grabs anything it touches."></a></p>
 
 > [!TIP]
 > Use a rightward window drag when you want just the things fully enclosed, and a
@@ -59,7 +59,7 @@ reference-image handles, and the like). Hidden free points are included too.
 The usual reason to run it: grab all your free points at once, then scale, to
 resize an entire construction in a single move.
 
-<p align="center"><a href="images/diagrams/points-kinds.png"><img src="images/diagrams/points-kinds.png" width="100%" alt="The five point kinds. Select Free Points grabs only the Free kind — the dark, draggable points; the glider and the computed points (intersection, midpoint, divide, drawn blue) are skipped, since their positions are driven by whatever defines them."></a></p>
+<p align="center"><a href="images/diagrams/node-select-free-points-effect.png"><img src="images/diagrams/node-select-free-points-effect.png" width="60%" alt="A triangle built from three free points, which Select Free Points grabs (blue); a derived point inside it stays grey and is skipped, because its position is driven by other objects."></a></p>
 
 ### Select Roots
 
@@ -73,7 +73,7 @@ selected.
 Where Select Free Points grabs every free point for scaling, Select Roots grabs
 only the roots reachable from the sub-tree you started with.
 
-<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="72%" alt="A small dependency graph: the object you selected on the right (gold), its computed intermediate points in the middle (blue), and the two foundational free points on the left highlighted gold as the selected roots — the command walks back the history to reach them."></a></p>
+<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="72%" alt="A circle (the selection, gold) built on its centre — a computed midpoint (blue) — of two free points A and B at the ends of its diameter. Select Roots walks that history back and selects the free points A and B (gold), the foundation the circle rests on."></a></p>
 
 ### Select Outer Edges
 
@@ -81,6 +81,8 @@ A node-graph operator that finds the **perimeter** of a tiled or arrayed field �
 the outline edges around the outside, ignoring every shared interior edge. It
 works after any replicator, so you can preview the outline or feed it straight
 into a seam command. See [Mark as Seam](weld-seams) for that follow-up step.
+
+<p align="center"><a href="images/diagrams/node-select-outer-edges-effect.png"><img src="images/diagrams/node-select-outer-edges-effect.png" width="60%" alt="A 2×2 tiled field: only the outer perimeter edges are highlighted green, while the shared interior edges between neighbouring tiles are left grey and ignored."></a></p>
 
 > [!NOTE]
 > Selection stays in sync everywhere. Whatever you pick on the canvas is reflected
