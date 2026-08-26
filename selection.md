@@ -73,7 +73,7 @@ selected.
 Where Select Free Points grabs every free point for scaling, Select Roots grabs
 only the roots reachable from the sub-tree you started with.
 
-<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="72%" alt="A circle (the selection, gold) built on its centre — a computed midpoint (blue) — of two free points A and B at the ends of its diameter. Select Roots walks that history back and selects the free points A and B (gold), the foundation the circle rests on."></a></p>
+<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="80%" alt="A construction that builds a square from two free points A and B — a large circle and perpendicular lines yield the computed points C, D, and E (blue). A smaller circle c2 (gold, the selection) sits at the end of that chain. Select Roots walks the whole history back and selects the only free points it rests on, A and B (gold); the computed points are skipped."></a></p>
 
 ### Select Outer Edges
 
