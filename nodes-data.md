@@ -13,33 +13,31 @@
 
 Add these from **Data** in the node menu. Each links to its own page.
 
-<!-- icons pending for the Explode / Separate / Filter family below — Blossom to design + upload images/icons/node-explode-*.png, node-separate-by-type.png, node-filter-by-area.png -->
+<img src="images/icons/node-explode-segment.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Segment](node-explode-segment)** — a segment's two endpoints (Start, End).
 
-**[Explode Segment](node-explode-segment)** — a segment's two endpoints (Start, End).
+<img src="images/icons/node-explode-line.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Line](node-explode-line)** — an infinite line's two defining points.
 
-**[Explode Line](node-explode-line)** — an infinite line's two defining points.
+<img src="images/icons/node-explode-ray.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Ray](node-explode-ray)** — a ray's origin and a point along it.
 
-**[Explode Ray](node-explode-ray)** — a ray's origin and a point along it.
+<img src="images/icons/node-explode-arc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Arc](node-explode-arc)** — an arc's center, endpoints, and radius.
 
-**[Explode Arc](node-explode-arc)** — an arc's center, endpoints, and radius.
+<img src="images/icons/node-explode-circle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Circle](node-explode-circle)** — a circle's center and radius.
 
-**[Explode Circle](node-explode-circle)** — a circle's center and radius.
+<img src="images/icons/node-explode-polygon.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Rectangle / Polygon](node-explode-polygon)** — a closed shape's corner points and edge segments.
 
-**[Explode Rectangle / Polygon](node-explode-polygon)** — a closed shape's corner points and edge segments.
+<img src="images/icons/node-vertices.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Vertices](node-vertices)** — the corner points of a region or curve, as points; wire to Preview to inspect corners or spot duplicates.
 
-**[Vertices](node-vertices)** — the corner points of a region or curve, as points; wire to Preview to inspect corners or spot duplicates.
+<img src="images/icons/node-control-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Control Points](node-control-points)** — the Bézier control points of any cubic edges, as points (empty for line/arc edges).
 
-**[Control Points](node-control-points)** — the Bézier control points of any cubic edges, as points (empty for line/arc edges).
+<img src="images/icons/node-separate-by-type.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate by Type](node-separate-by-type)** — split geometry into its loose points, open curves, and closed regions.
 
-**[Separate by Type](node-separate-by-type)** — split geometry into its loose points, open curves, and closed regions.
+<img src="images/icons/node-filter-by-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Filter by Area](node-filter-by-area)** — keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Kept.
 
-**[Filter by Area](node-filter-by-area)** — keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Kept.
+<img src="images/icons/node-filter-by-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Keep Every Nth](node-filter-by-index)** — keep every Nth item and reject the rest (Every sets the step, Offset the phase); both outputs live.
 
-**[Keep Every Nth](node-filter-by-index)** — keep every Nth item and reject the rest (Every sets the step, Offset the phase); both outputs live.
+<img src="images/icons/node-keep-range.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Keep Range](node-keep-range)** — keep a contiguous run of items (Start to Start+Count); the rest go to Rejected.
 
-**[Keep Range](node-keep-range)** — keep a contiguous run of items (Start to Start+Count); the rest go to Rejected.
-
-**[Keep by Pattern](node-keep-by-pattern)** — keep items by a text mask (0/1 or T/F) or an index list, wired from a Text node; the rest go to Rejected.
+<img src="images/icons/node-keep-by-pattern.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Keep by Pattern](node-keep-by-pattern)** — keep items by a text mask (0/1 or T/F) or an index list, wired from a Text node; the rest go to Rejected.
 <img src="images/icons/node-math.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Math](node-math)** — combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.
 
 <img src="images/icons/node-separate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate XY](node-separate-xy)** — split a point into its X and Y numbers (two number outputs).
@@ -52,7 +50,7 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-radius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Radius](node-radius)** — the radius of a circle or arc (exact), or a segment's length, pulled out as a number.
 
-**[Area](node-area)** — the total enclosed area of the input regions as a number (holes subtracted, arcs exact); the area twin of Length.
+<img src="images/icons/node-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Area](node-area)** — the total enclosed area of the input regions as a number (holes subtracted, arcs exact); the area twin of Length.
 
 <img src="images/icons/node-collect.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Collect](node-collect)** — gather inputs into one list; each item stays separate (grows a socket as you connect).
 

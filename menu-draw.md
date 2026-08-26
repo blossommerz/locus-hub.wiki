@@ -33,11 +33,11 @@ Each command has its own page — the tool in depth, its diagram, and links to t
 
 <!-- icons pending: cmd-tool-straightedge.png, cmd-tool-compass.png, cmd-tool-compassRadius.png — Blossom to design + upload -->
 
-**[Straightedge](draw-straightedge)** — draw a construction line, tick the crossings you want, then hide the line.
+<img src="images/icons/cmd-tool-straightedge.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Straightedge](draw-straightedge)** — draw a construction line, tick the crossings you want, then hide the line.
 
-**[Compass](draw-compass)** — draw a construction circle from a center and a point, tick its crossings, then hide the circle.
+<img src="images/icons/cmd-tool-compass.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Compass](draw-compass)** — draw a construction circle from a center and a point, tick its crossings, then hide the circle.
 
-**[Compass: Radius](draw-compass-radius)** — a construction circle whose radius is taken from an existing circle, arc, or segment.
+<img src="images/icons/cmd-tool-compassRadius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Compass: Radius](draw-compass-radius)** — a construction circle whose radius is taken from an existing circle, arc, or segment.
 
 <img src="images/icons/cmd-tool-ellipse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ellipse](draw-ellipse)** — an ellipse from center, a major-axis point, and a minor-axis point.
 

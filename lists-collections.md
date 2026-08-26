@@ -27,7 +27,7 @@ The visual cue is the **fat wire**: whenever a connection carries more than one 
 
 A list travels on a **thick wire**. Many node inputs are now **list-aware**: instead of taking one value, they map over a list, running once for each item in it.
 
-**[Series](node-series)** is the source of a bare number list — a run of numbers on one wire. **[Math](node-math)** maps its operation over a list: a list against a scalar **broadcasts** — the single value applies to every element — while two lists **pair up index-for-index**, matching element 0 to element 0, element 1 to element 1, and so on, down to the length of the shorter list.
+<img src="images/icons/node-series.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Series](node-series)** is the source of a bare number list — a run of numbers on one wire. **[Math](node-math)** maps its operation over a list: a list against a scalar **broadcasts** — the single value applies to every element — while two lists **pair up index-for-index**, matching element 0 to element 0, element 1 to element 1, and so on, down to the length of the shorter list.
 
 The per-item inputs across the transforms and shapes are list-aware too. Rotate, Scale, and Offset's amount; Place and PlaceVariant's Rotation, Scale, and Index; **[Circle: Center Radius](node-circle-center-radius)**'s Radius; **[Rectangle: Directed](node-rectangle-directed)**'s Width — each now accepts a **list** just as readily as a single number or a field. Feed a list of radii into a circle and you get a circle per radius; feed a list of angles into a rotation and each copy turns by its own amount.
 
