@@ -27,6 +27,32 @@ Locus has **two ways to make geometry**, and they're complementary:
 Neither replaces the other. You typically **draw a motif by construction** and then
 **repeat and vary it in the node graph**.
 
+<p align="center"><a href="images/diagrams/two-ways.png"><img src="images/diagrams/two-ways.png" width="100%" alt="Two panels side by side. Left, the Modeling window: a compass-and-straightedge construction — points A and B, the segment between them, two compass arcs crossing, and the perpendicular bisector through their midpoint, built by hand. Right, the Nodes window: a small node graph, a Segment node wired into a Rotate node, describing geometry as a flow of data."></a></p>
+
+## Colour tells you the type
+
+Locus colour-codes every **kind of data**, and the same colour means the same type
+*everywhere you look* — so once the palette clicks, you can read the whole interface at
+a glance.
+
+It starts in the **menus**. A tool's icon is tinted by what it *produces*: point tools
+are blue, curve tools (segments, lines, circles) are green, and the region tools (the
+booleans) are orange.
+
+<p align="center"><a href="images/diagrams/colour-menus.png"><img src="images/diagrams/colour-menus.png" width="80%" alt="Two open menus. In Draw, the Point and Midpoint tools have blue icons (they make points) while Segment, Circle, and Rectangle are green (they make curves). In Combine, Union, Intersect, Difference, and Fill are all orange (they make regions)."></a></p>
+
+Pick a tool and that colour carries straight through. The **node** it creates wears the
+colour on its **header**; its output **socket** is the same colour; and any **wire**
+leaving it is drawn in that colour too.
+
+<p align="center"><a href="images/diagrams/colour-headers.png"><img src="images/diagrams/colour-headers.png" width="88%" alt="Three mini nodes. A Point node has a blue header, a blue round output socket, and a blue wire; a Segment node is green with a green triangular socket and green wire; a Union node is orange with a square socket and orange wire — the same colour on the header, the socket, and the wire in each case."></a></p>
+
+So a green header, a green socket, and a green wire are all saying the same thing:
+*this is a curve*. Sockets add a **shape** on top of the colour — a colourblind-safe
+backup — so you can still tell types apart without relying on colour alone. See the
+full palette on [Data types](data-types), and how wires read on
+[Sockets & wires](sockets-and-wires).
+
 ## Everything is associative
 
 Objects remember how they were defined. A perpendicular bisector *knows* it bisects a
