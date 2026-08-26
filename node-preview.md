@@ -19,11 +19,10 @@
 ## Inputs
 
 - **Geometry** (any) — the shape to show as a ghost.
-- **On** (on/off) — enables the ghost; off draws nothing.
-- **Fill** (colour) — tints the ghost's region interiors.
-- **Stroke** (colour) — tints the ghost's outlines and points.
-- **Stroke W** (number) — the ghost's stroke width; 0 hides strokes.
+- **Visible** (on/off) — enables the ghost; off draws nothing (the input still passes through).
 - **Numbers** (on/off) — shows the per-item number badges.
+
+To tint the ghost, style the geometry *before* it reaches Preview with a [Style](node-style) node — Preview itself no longer carries Fill / Stroke inputs.
 
 ## Outputs
 
