@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Two-window mode
 
-‹ Previous: [Bake](bake) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
+‹ Previous: [Convert to Nodes](convert-to-nodes) | Next: [The 17 wallpaper groups](wallpaper-groups) ›
 
 # Bridging Modeling & Nodes
 

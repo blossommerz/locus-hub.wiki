@@ -226,6 +226,7 @@
 - [Realize](realize)
 - [Reference](reference)
 - [Bake](bake)
+- [Convert to Nodes](convert-to-nodes)
 - [Two-window mode](two-window)
 
 **Patterns & Symmetry**
