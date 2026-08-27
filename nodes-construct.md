@@ -26,3 +26,13 @@ Add these from **Construct** in the node menu. Each links to its own page.
 <img src="images/icons/node-midpoint.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Midpoint](node-midpoint)** — the point halfway between two points (pairs lists index-for-index).
 
 <img src="images/icons/node-divide.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Divide](node-divide)** — the n−1 points that split each A→B span into n equal pieces (Parts is editable; pairs lists index-for-index).
+
+<img src="images/icons/node-point-on-curve.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Point on Curve](node-point-on-curve)** — a point that rides along a curve; `t` is a fraction on a segment, an angle on a circle/arc, a distance along a ray/line.
+
+<img src="images/icons/node-point-on-ellipse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Point on Ellipse](node-point-on-ellipse)** — a point on an ellipse (centre + major + minor axis points) at a parametric angle.
+
+<img src="images/icons/node-nearest-point.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Nearest Point](node-nearest-point)** — the point in a set nearest a target location; picks the crossing you mean.
+
+<img src="images/icons/node-perpendicular-offset.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Perpendicular Offset](node-perpendicular-offset)** — a point offset perpendicular to an edge from a base point (a directed-rect / square corner).
+
+<img src="images/icons/node-tick.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Tick](node-tick)** — a tick mark on a line (short segment) or circle (short arc), centred on an anchor point.

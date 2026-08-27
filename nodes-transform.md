@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Transform
 
-‹ Previous: [Divide](node-divide) | Next: [Move](node-move) ›
+‹ Previous: [Tick](node-tick) | Next: [Move](node-move) ›
 
 # Node Library
 

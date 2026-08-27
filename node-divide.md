@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Construct](nodes-construct) › Divide
 
-‹ Previous: [Midpoint](node-midpoint) | Next: [Transform](nodes-transform) ›
+‹ Previous: [Midpoint](node-midpoint) | Next: [Point on Curve](node-point-on-curve) ›
 
 # Node Library
 

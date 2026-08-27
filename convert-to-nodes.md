@@ -35,7 +35,7 @@ The hand-drawn construction isn't destroyed. The objects you converted are **hid
 
 Convert to Nodes reproduces the **same** construction, not merely a working one. It preserves the choices your construction made — which crossing an intersection picked, an arc's winding direction, a tangent's side — so the rebuilt geometry lands exactly where the original did.
 
-It works on constructions built from the supported drawing and construction tools. If something upstream can't be converted yet, Locus tells you clearly rather than converting only part of it.
+It handles the full range of drawing and construction tools — points, lines, rays, circles, arcs, ellipses, rectangles and squares, regions and booleans, gliders, reflections, midpoints and divisions, tangents and bisectors, even tick marks and reference images. Annotations like dimensions and guides aren't part of a construction's geometry, so they're simply left in place; and in the rare case something upstream still can't be rebuilt, Locus tells you clearly rather than converting only part of it.
 
 ## Notes
 
