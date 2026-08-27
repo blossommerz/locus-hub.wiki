@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Transform](menu-transform) › Mirror
 
-‹ Previous: [Scale & Rotate](transform-scale-rotate) | Next: [Macro](menu-macro) ›
+‹ Previous: [Scale & Rotate](transform-scale-rotate) | Next: [Select](menu-select) ›
 
 # Modeling Menus
 

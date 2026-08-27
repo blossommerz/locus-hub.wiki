@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › The .locus file
 
-‹ Previous: [Construction macros](macros) | Next: [Saving & opening](save-open) ›
+‹ Previous: [Field-aware nodes](field-nodes) | Next: [Saving & opening](save-open) ›
 
 # Saving, Exporting & Files
 
@@ -22,9 +22,6 @@ A `.locus` file stores three things together:
 - **The bridge between them** — the links that record which node output produced which piece of geometry on the drawing.
 
 Because all three travel together, a saved design is complete on its own. You can move it, back it up, or hand it to another machine, and it reopens as one intact document.
-
-> [!NOTE]
-> If a design uses a macro, that macro is embedded in the file too. You don't need to carry macro definitions separately — opening the file gives you everything it depends on.
 
 ## Re-evaluation on open
 

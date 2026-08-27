@@ -100,7 +100,6 @@
   - [Rotate](transform-rotate)
   - [Scale & Rotate](transform-scale-rotate)
   - [Mirror](transform-mirror)
-- [Macro](menu-macro)
 - [Select](menu-select)
 - [Window](menu-window)
 
@@ -242,9 +241,6 @@
 **Image-Driven Fields**
 - [The halftone pipeline](pipeline)
 - [Field-aware nodes](field-nodes)
-
-**Macros**
-- [Construction macros](macros)
 
 **Saving, Exporting & Files**
 - [The .locus file](locus-format)

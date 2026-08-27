@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › Field-aware nodes
 
-‹ Previous: [The halftone pipeline](pipeline) | Next: [Construction macros](macros) ›
+‹ Previous: [The halftone pipeline](pipeline) | Next: [The .locus file](locus-format) ›
 
 # Image-Driven Fields
 

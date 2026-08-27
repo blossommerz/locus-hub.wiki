@@ -17,7 +17,7 @@ Locus uses a standard **native menu bar** — at the top of the screen on macOS,
 
 When the Modeling window is focused, the menu bar reads:
 
-**App · File · Edit · View · Draw · Construct · Combine · Transform · Macro · Select · Window**
+**App · File · Edit · View · Draw · Construct · Combine · Transform · Select · Window**
 
 A few things worth knowing:
 
@@ -25,7 +25,6 @@ A few things worth knowing:
 - **The App menu** (the "Locus Studio" menu) holds **Settings…** and, just below it, **Themes…** — the accent-colour picker. See [Preferences](preferences) and [Themes](themes).
 - **Open Recent** under File lets you jump back into designs you've worked on lately.
 - **Draw, Construct, and Combine** hold the drawing and geometry tools (points, lines, circles, arcs, rectangles; perpendiculars, midpoints, intersections; regions, fills, and booleans). Draw also holds the [compass & straightedge](compass-straightedge) construction tools.
-- **The Macro menu** defines a construction macro and replays saved ones from a Library submenu. See [Construction macros](macros) and the [Macro menu](menu-macro) reference.
 - **Select** gathers the selection commands — Select All, Deselect, Inverse, and the "Same" submenu for picking everything that shares a type, color, source, or radius.
 
 ## Nodes menus
@@ -56,4 +55,4 @@ Every window carries a **Help** menu, always the rightmost one. **Help ▸ Open*
 
 Each Modeling menu has its own page listing every command with its icon and a link into the guide that covers it:
 
-[File](menu-file) · [Edit](menu-edit) · [View](menu-view) · [Draw](menu-draw) · [Construct](menu-construct) · [Combine](menu-combine) · [Transform](menu-transform) · [Macro](menu-macro) · [Select](menu-select) · [Window](menu-window)
+[File](menu-file) · [Edit](menu-edit) · [View](menu-view) · [Draw](menu-draw) · [Construct](menu-construct) · [Combine](menu-combine) · [Transform](menu-transform) · [Select](menu-select) · [Window](menu-window)

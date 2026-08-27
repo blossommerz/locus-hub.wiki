@@ -37,8 +37,6 @@ The terms you'll run into most often across the modeling canvas, the node graph,
 
 - **Glider** — a point pinned to a curve so it slides along that host instead of moving freely. Drop a point on a segment, circle, or arc and it binds to it.
 
-- **Macro** — a saved, reusable sequence of steps you can replay to build the same thing again.
-
 - **Managed geometry** — shapes created for you by the bridge from the node graph. They're locked on the canvas and styled by their node, not edited by hand.
 
 - **Node** — a single block in the Nodes node graph. Each node takes inputs, does one job, and passes results on through its sockets. See the [data-type reference](data-types) for what flows between them.

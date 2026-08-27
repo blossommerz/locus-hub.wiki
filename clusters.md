@@ -57,13 +57,12 @@ The wallpaper-group clusters whose lattice is slanted — p1, p2, cm, cmm, p3, p
 > **Confirm against the build**
 > Which groups expose Upright, and the exact set of wallpaper-group clusters available, may differ in your version — check what's actually on the cluster in front of you.
 
-## Cluster vs. Group vs. Macro
+## Cluster vs. Group
 
-Three things sound similar but do different jobs:
+Two things sound similar but do different jobs:
 
 - A **cluster** is functional: it packages real nodes into one reusable node with its own sockets, editable inside and saveable to the library.
 - A **Group** is cosmetic: a coloured backdrop that tidies the canvas without collapsing anything. See [Keeping the node graph tidy](organizing).
-- A **Macro** is a construction-side recorded sequence, not a node bundle. See [Macros](macros).
 
 ## The cluster Input and Output nodes
 
