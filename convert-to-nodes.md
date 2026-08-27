@@ -13,7 +13,7 @@
 
 <p align="center"><a href="images/diagrams/convert-before-after.png"><img src="images/diagrams/convert-before-after.png" width="100%" alt="Left, the Modeling window: a hand construction — points, a faint compass circle, and a highlighted selected shape. An arrow labelled Convert to Nodes points right, to the Nodes window: two Reference nodes (A and B) and a Slider feed a Macro cluster, whose output runs into a Realize node."></a></p>
 
-You draw a motif by hand on the Modeling canvas — points, lines, circles, an entire construction. **Convert to Nodes** takes the object(s) you select, traces their *whole upstream construction*, and rebuilds it as a **node graph** you can drive with sliders and reference points. It's the parametric counterpart to drawing by hand: sketch it once, then repeat and vary it in the node system.
+You draw a motif by hand on the Modeling canvas — points, lines, circles, an entire construction. **Convert to Nodes** takes the object(s) you select and rebuilds *them* as a **node graph** you can drive with sliders and reference points. Whatever your selection leans on but you didn't select — the points, lines, or curves upstream of it — stays live on the canvas and feeds in as a **reference**. The selection is the boundary: select more to convert more; leave something unselected and it stays a live input. It's the parametric counterpart to drawing by hand: sketch it once, then repeat and vary it in the node system.
 
 ## What you get
 
@@ -21,7 +21,7 @@ You draw a motif by hand on the Modeling canvas — points, lines, circles, an e
 
 The result comes in three parts:
 
-- **Root points, sliders, and toggles, kept outside.** The free points your construction hangs off stay on the canvas and feed the graph through **Reference nodes** — so dragging a root point on the canvas drives the whole graph live. Free values that aren't points (a point's position along a curve, a divide count, an offset distance) come in as **Sliders**; and the either/or choices your construction made — an arc's winding, which side a tangent or angle bisector takes — come out as **Toggles**. Both sit outside the cluster, so you can adjust or flip them at any time.
+- **Root points, sliders, and toggles, kept outside.** The free points your construction hangs off stay on the canvas and feed the graph through **Reference nodes** — so dragging a root point on the canvas drives the whole graph live. Anything else upstream that you didn't select — a line or curve the selection leans on — is referenced the same way, staying live rather than rebuilt. Free values that aren't points (a point's position along a curve, a divide count, an offset distance) come in as **Sliders**; and the either/or choices your construction made — an arc's winding, which side a tangent or angle bisector takes — come out as **Toggles**. Both sit outside the cluster, so you can adjust or flip them at any time.
 - **The construction, packaged as a cluster.** Everything derived from those roots — the midpoints, tangents, intersections, booleans, and so on — is rebuilt as real nodes and wrapped into a single cluster named **Macro**. Open it to see or edit the inner wiring; leave it collapsed to keep the graph tidy.
 - **A Realize node per selected object.** Each object you picked gets its own **Realize** node that materialises it back into the model — a clear one-to-one mapping, each one individually nameable.
 
@@ -29,7 +29,7 @@ Read left to right, the graph is: **root points (+ sliders) → the Macro cluste
 
 ## Your original stays put
 
-The hand-drawn construction isn't destroyed. Everything except the root points is **hidden** — tucked into a group called **Converted Source**, recoverable whenever you need it. The root points stay visible and editable, because they're what drives the new graph.
+The hand-drawn construction isn't destroyed. The objects you converted are **hidden** — tucked into a group called **Converted Source**, recoverable whenever you need it. Everything that stayed a live input — the root points, and any upstream the selection only referenced — stays visible and editable on the canvas, because that's what drives the new graph.
 
 ## Faithful, not just valid
 
