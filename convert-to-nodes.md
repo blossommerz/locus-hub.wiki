@@ -17,11 +17,11 @@ You draw a motif by hand on the Modeling canvas — points, lines, circles, an e
 
 ## What you get
 
-<p align="center"><a href="images/diagrams/convert-anatomy.png"><img src="images/diagrams/convert-anatomy.png" width="100%" alt="The generated node graph. On the left, inside a dashed box labelled 'roots & sliders — kept on the canvas, drive the graph', two Reference nodes (A, B) and a Slider. They feed a stacked Macro cluster node in the middle ('the construction, packaged'), whose Pattern output runs to a Realize node on the right ('one Realize per selected object')."></a></p>
+<p align="center"><a href="images/diagrams/convert-anatomy.png"><img src="images/diagrams/convert-anatomy.png" width="100%" alt="The generated node graph. On the left, inside a dashed box labelled 'roots, sliders & toggles — kept on the canvas, drive the graph', two Reference nodes (A, B), a Slider, and a Toggle. They feed a stacked Macro cluster node in the middle ('the construction, packaged') — its inputs include a number t from the Slider and a boolean 'side' from the Toggle — whose Pattern output runs to a Realize node on the right ('one Realize per selected object')."></a></p>
 
 The result comes in three parts:
 
-- **Root points and sliders, kept outside.** The free points your construction hangs off stay on the canvas and feed the graph through **Reference nodes** — so dragging a root point on the canvas drives the whole graph live. Free values that aren't points (a point's position along a curve, a divide count, an offset distance) come in as **Sliders** you can adjust.
+- **Root points, sliders, and toggles, kept outside.** The free points your construction hangs off stay on the canvas and feed the graph through **Reference nodes** — so dragging a root point on the canvas drives the whole graph live. Free values that aren't points (a point's position along a curve, a divide count, an offset distance) come in as **Sliders**; and the either/or choices your construction made — an arc's winding, which side a tangent or angle bisector takes — come out as **Toggles**. Both sit outside the cluster, so you can adjust or flip them at any time.
 - **The construction, packaged as a cluster.** Everything derived from those roots — the midpoints, tangents, intersections, booleans, and so on — is rebuilt as real nodes and wrapped into a single cluster named **Macro**. Open it to see or edit the inner wiring; leave it collapsed to keep the graph tidy.
 - **A Realize node per selected object.** Each object you picked gets its own **Realize** node that materialises it back into the model — a clear one-to-one mapping, each one individually nameable.
 
