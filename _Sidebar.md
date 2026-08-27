@@ -175,7 +175,7 @@
   - [Union](node-union)
   - [Intersect](node-intersect)
   - [Difference](node-difference)
-  - [Split](node-split)
+  - [Split (Bake)](node-split)
   - [Split (Manual)](node-split-manual)
   - [Intersection Points](node-intersection-points)
 - [Data](nodes-data)

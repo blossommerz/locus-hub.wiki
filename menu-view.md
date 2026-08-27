@@ -13,7 +13,7 @@
 
 Each command links into the guide that covers it in depth.
 
-<img src="images/icons/cmd-view-extents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Extents](canvas)** — zoom and pan so all objects fit in the window.
+<img src="images/icons/cmd-view-extents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Zoom to Fit](canvas)** — zoom and pan so all objects fit in the window.
 
 <img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center in View](canvas)** — center the window on the selection without changing zoom.
 

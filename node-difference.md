@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Combine](nodes-combine) › Difference
 
-‹ Previous: [Intersect](node-intersect) | Next: [Split](node-split) ›
+‹ Previous: [Intersect](node-intersect) | Next: [Split (Bake)](node-split) ›
 
 # Node Library
 

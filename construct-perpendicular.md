@@ -17,6 +17,8 @@
 
 Pick the reference line (or segment/ray), then the point the perpendicular runs through. The result stays live — move either input and it re-orients.
 
+The tool **stays armed on the same base line** after each one, so you can drop several perpendiculars off the one reference in a row without re-picking it. Press **Esc** to release the base.
+
 ## Related
 
 - **In the node graph:** [Perpendicular](node-perpendicular) — build the same perpendicular as a node.

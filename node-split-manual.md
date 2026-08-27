@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Combine](nodes-combine) › Split (Manual)
 
-‹ Previous: [Split](node-split) | Next: [Intersection Points](node-intersection-points) ›
+‹ Previous: [Split (Bake)](node-split) | Next: [Intersection Points](node-intersection-points) ›
 
 # Node Library
 
@@ -35,6 +35,6 @@ For the picture of what the shatter produces, see [Split](node-split).
 
 ## Related
 
-- [Split](node-split) — the automatic version, and the effect diagram
+- [Split (Bake)](node-split) — the standard version, and the effect diagram
 - [Button](node-button) — the pulse source that drives Run
 - [Regions & booleans](regions-booleans) — the booleans overview

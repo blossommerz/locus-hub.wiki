@@ -49,7 +49,7 @@ A menu item greys out when there's nothing left to undo or redo on that side, so
 
 ## Help menu
 
-Every window carries a **Help** menu, always the rightmost one. **Help ▸ Open** (or **F1**) opens the built-in **offline docs viewer** — a searchable copy of this wiki, right inside the app, so you can look something up without a browser or a connection. Links that point outside the docs open in your system browser or mail client.
+Every window carries a **Help** menu, always the rightmost one. **Help ▸ Open** (or **F1**, or **⌘?** — ⌘⇧/ — the macOS-standard Help key) opens the built-in **offline docs viewer** — a searchable copy of this wiki, right inside the app, so you can look something up without a browser or a connection. Links that point outside the docs open in your system browser or mail client. You can also **right-click any tool button** to jump straight to that tool's help page.
 
 ## Per-menu reference
 
