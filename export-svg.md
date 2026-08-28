@@ -42,7 +42,16 @@ Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or re
 
 ## Groups and layers in the file
 
-Your structure carries into the export: a group becomes a nested `<g>` in the SVG, tucked inside its layer, so the file opens with the same hierarchy you built rather than a flat pile of paths. And it isn't only closed shapes — **points, infinite lines, and dimensions export too**.
+Your structure carries into the export: a group becomes a nested `<g>` in the SVG, tucked inside its layer, so the file opens with the same hierarchy you built rather than a flat pile of paths. And it isn't only closed shapes — **points** come across as small circle marks, and **dimensions export too** (see below).
+
+## Dimensions export as annotations
+
+Dimensions are exported as real, baked geometry — extension lines, the dimension line, the value text, and the arrowheads, all together — nested under a single top-level **`Annotations`** group. Two things make them portable:
+
+- **Arrowheads are baked as actual filled shapes**, not SVG `<marker>` elements. Markers are a web-only convenience that import lossily into Illustrator and don't survive DXF or laser importers; a baked filled triangle (or open arrow / tick) round-trips unchanged. The head style, per-end on/off, and size come from the dimension's **Heads** setting — see [Dimensions](dimensions).
+- **They sit on their own `Annotations` layer**, so a cutting or plotting toolchain can simply ignore them while your geometry cuts.
+
+A dashed dimension line is honoured in SVG; [DXF](export-dxf) collapses it to solid.
 
 ## Reference images don't export
 

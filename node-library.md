@@ -21,7 +21,7 @@ The node graph is built from **nodes** — boxes with typed input and output soc
 
 <img src="images/icons/nodes-primitives.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Primitives](nodes-primitives)** — points, segments, lines, circles, arcs, rectangles, grids.
 
-<img src="images/icons/nodes-construct.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Construct](nodes-construct)** — perpendiculars, bisectors, tangents, midpoints, divisions.
+<img src="images/icons/nodes-construct.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Construct](nodes-construct)** — perpendiculars, bisectors, tangents, midpoints, divisions, points-on-curves, and dimensions.
 
 <img src="images/icons/nodes-transform.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Transform](nodes-transform)** — move, rotate, mirror, scale, array, offset, fillet, chamfer, scatterers.
 

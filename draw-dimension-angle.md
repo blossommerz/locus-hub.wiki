@@ -20,4 +20,4 @@ Pick the angle one of two ways:
 
 Then click once more to set the **arc radius** — how far out the dimension arc is drawn. The value reads live in **degrees** and updates as the geometry moves.
 
-Angular dimensions are associative like the rest: change either edge and the number re-reads itself. Right-click any dimension to switch its type — see [Dimensions](dimensions) for what each one measures.
+Angular dimensions are associative like the rest: change either edge and the number re-reads itself. By default the dimension measures the **minor** angle (≤ 180°); **right-click it** to switch to the **reflex** angle (> 180°) and back. See [Dimensions](dimensions) for the full family, styling, and export.

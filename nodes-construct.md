@@ -36,3 +36,11 @@ Add these from **Construct** in the node menu. Each links to its own page.
 <img src="images/icons/node-perpendicular-offset.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Perpendicular Offset](node-perpendicular-offset)** — a point offset perpendicular to an edge from a base point (a directed-rect / square corner).
 
 <img src="images/icons/node-tick.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Tick](node-tick)** — a tick mark on a line (short segment) or circle (short arc), centred on an anchor point.
+
+<img src="images/icons/node-dimension-linear.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Linear](node-dimension-linear)** — a linear dimension between two points (aligned / horizontal / vertical); the offset comes from a point, number, or field.
+
+<img src="images/icons/node-dimension-angle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Angle](node-dimension-angle)** — an angular dimension from a vertex and two arms; a Reflex toggle for the > 180° angle.
+
+<img src="images/icons/node-dimension-radial.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Radial](node-dimension-radial)** — a radius (or diameter) dimension from a centre point and a rim point.
+
+<img src="images/icons/node-arrow-style.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Arrow Style](node-arrow-style)** — put arrowheads on a dimension, or bake them onto any open curve's ends; the dimension twin of Style.

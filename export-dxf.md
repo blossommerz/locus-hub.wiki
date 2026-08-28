@@ -31,7 +31,9 @@ Each object's top-level group name becomes its **layer** in the DXF file. Organi
 
 ## Groups, colour, and coverage
 
-Groups export as DXF **blocks** inside their layer, so the file keeps the hierarchy you built. Each entity carries its own **colour**, and angular values use a proper degree glyph. As with SVG, **points, infinite lines, and dimensions** come across too — not just closed shapes.
+Groups export as DXF **blocks** inside their layer, so the file keeps the hierarchy you built. Each entity carries its own **colour**, and angular values use a proper degree glyph. As with SVG, **points** and **dimensions** come across too — not just closed shapes.
+
+**Dimensions** export as baked geometry — extension lines, dimension line, value text, and filled arrowheads — all placed on a dedicated **`Annotations`** layer, so the machine can ignore that layer while cutting. Arrowheads are real filled shapes (not markers), matching the SVG export; a dashed dimension line collapses to solid in DXF (the form LightBurn and Illustrator read), so keep dashes for SVG if you need them.
 
 ## When to choose DXF over SVG
 

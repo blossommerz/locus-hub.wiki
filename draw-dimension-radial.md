@@ -13,6 +13,8 @@
 
 **Menu:** Draw ▸ Dimension: Radial  ·  **In depth:** [Dimensions](dimensions)
 
-Click a **circle or arc** and Locus drops a radial dimension in a single click — the leader line points to exactly where you clicked on the curve. The value reads the true radius in **millimetres** and tracks the circle as it resizes.
+Click a **circle or arc**, then click again to **place the label** — the leader points to the arc, and a centre mark with a dashed radial guide shows what the radius is read from. The value reads the true radius in **millimetres** and tracks the circle as it resizes.
 
-**Right-click the dimension** afterwards to switch it between **radius** and **diameter**. See [Dimensions](dimensions) for the full family of dimension types.
+Where you place the label picks the standard drafting placement: drop it **inside** the arc and the dimension line runs centre → arc with the arrowhead pointing outward and the text inside; drop it **outside** and a leader runs in to the arc with the arrowhead pointing inward and the text outside. Drag the label across that boundary later to flip between them.
+
+**Right-click the dimension** afterwards to switch it between **radius** and **diameter**. See [Dimensions](dimensions) for the full family, styling, and export.
