@@ -8,6 +8,7 @@
 - [Community & support](community)
 - [Installing & launching](install)
 - [Licensing & activation](licensing)
+- [Beta License Agreement](license-agreement)
 - [Core concepts](core-concepts)
 - [Interface tour](interface-tour)
 - [Your first pattern](first-pattern)
