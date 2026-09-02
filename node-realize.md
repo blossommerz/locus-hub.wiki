@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Display](nodes-display) › Realize
 
-‹ Previous: [Preview](node-preview) | Next: [Data Box](node-data-box) ›
+‹ Previous: [Preview](node-preview) | Next: [Inspect](node-data-box) ›
 
 # Node Library
 

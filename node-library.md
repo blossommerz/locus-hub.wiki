@@ -31,7 +31,7 @@ The node graph is built from **nodes** — boxes with typed input and output soc
 
 <img src="images/icons/nodes-data.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Data](nodes-data)** — math, measurements, lists, cleanup helpers.
 
-<img src="images/icons/nodes-display.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Display](nodes-display)** — Style, Preview, Realize, Data Box.
+<img src="images/icons/nodes-display.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Display](nodes-display)** — Style, Preview, Realize, Inspect.
 
 ## Clusters
 

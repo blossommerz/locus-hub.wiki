@@ -225,7 +225,7 @@
   - [Style](node-style)
   - [Preview](node-preview)
   - [Realize](node-realize)
-  - [Data Box](node-data-box)
+  - [Inspect](node-data-box)
 
 **Clusters**
 - [Working with clusters](clusters)
