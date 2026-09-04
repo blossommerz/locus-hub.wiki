@@ -27,6 +27,10 @@ Déplier la ligne d'un point libre dans le panneau Calques et on trouve des cham
 > [!NOTE]
 > Seuls les points libres faits à la main sont modifiables de cette façon. Les points qu'un nœud a créés, ou qui sont dérivés (curseurs, intersections, milieux), montrent leurs coordonnées en lecture seule — ils sont pilotés par leurs parents, donc on les change en changeant ce qui les définit.
 
+### Choisir parmi des points empilés
+
+Quand deux points réels et cliquables ou plus atterrissent au même endroit — un point placé à la main posé exactement sur un point de nœud réalisé, par exemple — cliquer là avec l'outil Point ne saisit pas silencieusement celui qui se trouve dessus par hasard. Un petit sélecteur apparaît, listant chaque candidat, pour que vous choisissiez celui que vous voulez vraiment — le même sélecteur de désambiguïsation utilisé ailleurs pour une sélection qui se chevauche (voir [Se déplacer dans le canevas](canvas#selecting-objects)). Un point unique, un simple croisement, ou un espace vide n'est pas affecté — le sélecteur n'apparaît qu'une fois qu'il y a une véritable pile parmi laquelle choisir.
+
 ## Points sur un objet (curseurs)
 
 Déposer un point sur un segment, une demi-droite, une ligne, un cercle, un arc ou une ellipse et il se lie à cette courbe, libre de glisser **le long** d'elle mais jamais d'en sortir. On les appelle souvent des points mobiles. Quand on en glisse un, il reste projeté sur son hôte ; sur un arc ou un arc elliptique il se bloque au balayage, et sur un cercle ou une ellipse complète il en fait le tour.

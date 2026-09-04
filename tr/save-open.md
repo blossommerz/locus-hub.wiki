@@ -24,7 +24,17 @@ Masaüstü uygulamasında bunlar standart yerel dosya panellerini açar — macO
 
 ## Kaydedilmemiş değişiklikler koruması
 
-Mevcut tasarımda kaydedilmemiş değişiklikler varken bir pencereyi kapatırsanız veya uygulamadan çıkarsanız (**⌘Q**), Locus durur ve önce sorar — bir **Kaydet / At / İptal** istemi. **Kaydet** kapatmadan önce çalışmanızı yazar, **At** kaydetmeden kapatır ve **İptal** hiçbir şeyin kaybolmaması için geri çekilir. Kaçamak bir tuş vuruşuna asla değişiklik kaybetmezsiniz.
+Locus, **Yeni**, **Aç**, bir pencereyi kapatma veya uygulamadan çıkma (**⌘Q**) işlemlerinin kaydedilmemiş çalışmayı asla sessizce atmasına izin vermez — her biri, mevcut tasarımda kaydedilmemiş değişiklikler varsa önce durur ve sorar:
+
+- **Yeni**, tam **Kaydet / At / İptal** seçeneğini sunar: **Kaydet** önce çalışmanızı yazar, **At** kaydetmeden tasarımı temizler ve **İptal** geri çekilip her şeyi olduğu gibi bırakır.
+- **Aç** daha basit bir evet/hayır sorar — kaydedilmemiş değişiklikleri atıp devam edin ya da iptal edip mevcut tasarımda kalın — çünkü onların üzerine farklı bir dosya yükleyeceksiniz.
+- Bir pencereyi kapatmak veya uygulamadan çıkmak da yukarıda açıklanan tam **Kaydet / At / İptal** istemini çalıştırır.
+
+Ayrık Düğümler penceresinde (kendine ait kaydedilecek bir dosyası olmayan), **Yeni** sade bir atma onayına döner — tam Kaydet seçeneği belgeye sahip olan Modelleme/ana pencerede yaşar.
+
+## Dosya işlemleri geri alma yığınını kirletmez
+
+Yeni bir tasarıma başlamak veya birini açmak, geri alma geçmişine eklemek yerine onu sıfırlar — böylece bir Aç veya Yeni'den sonra **Geri al**, asla *önceki* tasarıma kısmen geri dönmez. Açtığınız her dosya, hem Modelleme hem de Düğümler geri alma geçmişlerinde temiz bir sayfayla başlar.
 
 ## Otomatik kaydetme ve kurtarma
 

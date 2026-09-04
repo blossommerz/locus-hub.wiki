@@ -49,13 +49,28 @@ Speichere einen fertigen Cluster einmal und füge ihn in jede Datei ein. **Recht
 
 Eingefügte Instanzen sind vollständig eigenständig — das Rezept reist im Cluster mit, sodass eine gespeicherte Datei alles Nötige mitbringt, ohne äußere Abhängigkeit.
 
+### Benutzer vs. Bibliothek
+
+Das Bibliotheks-Flyout des Cluster-Menüs ist in zwei beschriftete Abschnitte geteilt:
+
+- **Benutzer** — Cluster, die du selbst gespeichert hast, oben.
+- **Bibliothek** — die eingebauten Cluster, mit denen Locus ausgeliefert wird (die 17 Tapetengruppen-Cluster und ihre `rand`-Varianten, plus die Zirkel-und-Lineal-Konstruktionscluster), darunter.
+
+Ein Abschnitt wird nur angezeigt, wenn er etwas enthält. Speicherst du deinen eigenen Cluster unter einem Namen, der mit einem eingebauten übereinstimmt, überschreibt das den eingebauten nicht — dein Speicherstand wird still als dein eigener behalten (Locus benennt ihn um und fügt bei Bedarf „Kopie" hinzu), sodass ein mitgelieferter Standard nie von einem veralteten Speicherstand überdeckt werden kann und ein Locus-Update eines eingebauten Clusters dich immer erreicht.
+
 ## Aufrecht bei Tapetengruppen-Clustern
 
 Die Tapetengruppen-Cluster mit schrägem Gitter — p1, p2, cm, cmm, p3, p6, p3m1, p31m und p6m — legen einen Eingang **Aufrecht** offen. Schalte ihn ein, um den Wiederholblock zu entschrägen, sodass er quadratisch zur Seite sitzt statt dem schiefen oder hexagonalen Gitterwinkel zu folgen. Die acht immer-rechteckigen Gruppen bieten ihn nicht an, da ihr Block schon aufrecht ist.
 
+## Tapetengruppen-Cluster verschweißen ihre Kachelkanten
+
+Jeder Tapetengruppen-Cluster (alle 17 Gruppen, einfach und `rand`) **verschweißt zusammenfallende Kachelkanten standardmäßig** — die Nähte, an denen eine wiederholte Kopie auf die nächste trifft, werden zu einer einzigen Kante aufgelöst, statt als zwei übereinanderliegende Kanten stehen zu bleiben. Das hält einen laser-geschnittenen oder linienbasierten Export sauber: keine doppelten Linien, die zweimal nachgefahren werden müssten, keine Lücke, wo Fließkomma-Rundung einen Haarriss zwischen Kacheln hinterlässt.
+
+Die Verschweißung wird nicht auf der Vorderseite des Clusters angeboten — sie ist am internen Kachelungsknoten gesetzt. Brauchst du die unverschweißten Nähte (etwa um einzelne Kachelkanten auszuwählen und zu prüfen), gehe per Doppelklick in den Cluster hinein und schalte Verschweißen an diesem Knoten direkt aus.
+
 > [!CAUTION]
 > **Gegen den Build prüfen**
-> Welche Gruppen Aufrecht anbieten und die genaue Menge verfügbarer Tapetengruppen-Cluster können sich in deiner Version unterscheiden — prüfe, was tatsächlich auf dem Cluster vor dir liegt.
+> Welche Gruppen Aufrecht anbieten, ob Verschweißen standardmäßig aktiviert ist und die genaue Menge verfügbarer Tapetengruppen-Cluster können sich in deiner Version unterscheiden — prüfe, was tatsächlich auf dem Cluster vor dir liegt.
 
 ## Cluster vs. Gruppe
 

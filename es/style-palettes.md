@@ -17,6 +17,10 @@ Cada objeto que dibujas lleva un **trazo**: un color, un ancho y un discontinuo 
 
 El ancho de un trazo se mide en **milímetros**, no en píxeles de pantalla — los mismos grosores que usaría un delineante (la serie ISO 128 recorre 0,13, 0,18, 0,25, 0,35, 0,50, 0,70, 1,00, 1,40 mm). Los anchos escalan con el zoom, así que una línea fina de 0,13 mm y una línea gruesa de 1,4 mm mantienen su relación real mientras haces zoom, y se exportan a esos tamaños reales.
 
+## Las muestras pueden ser translúcidas
+
+El color de una muestra puede llevar su propia opacidad — los ocho pigmentos de la paleta **Colored Pencil** están todos entintados a opacidad parcial, por lo que se leen translúcidos en vez de planos. Rellena o entinta con una muestra de opacidad por debajo del 100% y la geometría a la que se aplica se representa translúcida en esa medida, igual que el Alfa de un nodo Color.
+
 ## Las ocho paletas
 
 <p align="center"><a href="../images/es/diagrams/style-palettes.png"><img src="../images/es/diagrams/style-palettes.png" width="100%" alt="Las ocho paletas de estilo en una cuadrícula — cada paleta como una fila de sus ocho ranuras de trazo ordenadas (Graphite de 4H a 6B, plumillas ISO de Rapidograph, anillo de tono de Colored Pencil, Sepia, ISO 128 codificado por discontinuo, Blueprint, AutoCAD, Fusion), con las ranuras alineadas en columnas a través de cada paleta"></a></p>

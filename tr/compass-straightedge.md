@@ -23,7 +23,7 @@ Fikir şu: bir yapı doğrusu veya çemberi çizin, tutmaya değer kesişimlere 
 
 - **Cetvel** — iki noktadan geçen bir yapı **doğrusu**.
 - **Pergel** — bir merkezden ve üzerindeki bir noktadan bir yapı **çemberi**.
-- **Pergel: Yarıçap** — bir merkezden ve bir **boyut kaynağından** (mevcut bir çember, yay veya doğru parçası yarıçapı belirler) bir yapı çemberi.
+- **Pergel: Yarıçap** — bir merkezden ve bir **boyut kaynağından** (mevcut bir çember, yay veya doğru parçası yarıçapı belirler) bir yapı çemberi. Bitmiş çemberi seçin, durum çubuğu kaynağını adlandırır ve o nesneyi hafifçe vurgular — bkz. [Pergel: Yarıçap](draw-compass-radius).
 
 ## Akış
 
@@ -46,7 +46,7 @@ Fikir şu: bir yapı doğrusu veya çemberi çizin, tutmaya değer kesişimlere 
 Kağıt üzerinde, pergel ucu yerleştirildikten sonra araç değiştirmek için durmazsınız — istediğiniz işaretleri düşürür ve istediğiniz tam yayları aynı geçişte, pergelin o tek ayarından çizersiniz. Locus bunları tam olarak bu nedenle birleştirir: işaretlemek ve çizmek ayrı modlar veya ayrı adımlar değil, aynı canlı taşıyıcı üzerinde yalnızca bir **tıklama** ile bir **sürükleme** arasındaki farktır.
 
 1. Tıklamak yerine **taşıyıcı boyunca sürükleyin**. Önizleme taşıyıcı üzerinde gezinir — pergel çemberi boyunca kavis alan bir yay, cetvel üzerinde yatan bir doğru parçası — nereye demirleyeceğini işaretleyen her uçta bir nokta ile.
-2. **Uçlar zaten orada olana yapışır.** Her uç sırayla şunu tercih eder: taşıyıcı üzerinde zaten bir nokta, sonra taşıyıcının başka geometriyle bir geçişi, sonra onun boyunca kayan yeni bir nokta. Böylece çizilmiş bir yay bir kesişimden diğerine uzanabilir ve yapı hareket ettikçe orada tutturulmuş kalır.
+2. **Uçlar zaten orada olana yapışır.** Her uç sırayla şunu tercih eder: taşıyıcı üzerinde zaten bir nokta, sonra taşıyıcının başka geometriyle bir geçişi, sonra onun boyunca kayan yeni bir nokta — ve her iki uç da aynı muameleyi görür. **İlk** uç (bastığınız yer), ikincisiyle (bıraktığınız yer) tam olarak aynı şekilde yapışır, böylece mevcut bir nokta veya geçişin tam üzerinden başlayan bir çizim, yalnızca bittiğinde değil, ilk pikselden itibaren buna dair dürüsttür.
 3. **Pergel yarıçapını korur.** Çizilmiş bir yay, taşıyıcı çemberin kendi merkezini alır, böylece yarıçapı *pergel yarıçapıdır* — ayarlanacak, senkronda tutulacak hiçbir şey yok. Her zaman kısa yoldan değil, sürüklediğiniz şekilde döner.
 
 Sürükleyerek **oluşturduğunuz** bir uç, taşıyıcı üzerinde bir kayan noktadır — atılabilir iskele değil, gerçek, düzenlenebilir bir nokta. Çizdiğinizde yerinde gizlenir, yapının geri kalanıyla birlikte derli toplu hâle gelir, ama onu Katmanlar panelinden ortaya çıkarabilir ve çizimi daha sonra yeniden yerleştirmek için taşıyıcısı boyunca sürükleyebilirsiniz. **Yeniden kullandığınız** bir uç — mevcut bir nokta veya geçiş — görünür kalır. Çizilmiş bir nesne sıradan geometridir: stillendirilir, katmanlanır (**çizilmiş yay** / **çizilmiş doğru** olarak okunur) ve herhangi bir yay veya doğru parçası gibi dışa aktarılır, kendisi de işaretlenebilir ve onu seçmek tıpkı bir işaret gibi tüm taşıyıcı sistemini aydınlatır.

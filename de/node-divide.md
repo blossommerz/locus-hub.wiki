@@ -9,7 +9,7 @@
 
 <h1><img src="../images/icons/node-divide.png" width="60" alt="Teilen – Knotensymbol">&nbsp;&nbsp;&nbsp;Teilen (Knoten)</h1>
 
-*Die n−1 Punkte, die jede A→B-Spanne in n gleiche Teile teilen (Teile ist editierbar; paart Listen index-für-index).*
+*Die n−1 Punkte, die jede A→B-Spanne in n gleiche Teile teilen (Teile ist editierbar; paart Listen index-für-index). Funktioniert auch mit einem Bogen oder Kreis, der in Segment verdrahtet ist.*
 
 <p align="center"><a href="../images/de/diagrams/node-divide-effect.png"><img src="../images/de/diagrams/node-divide-effect.png" width="600" alt="Teilen-Effekt: ein Segment von Punkt A zu Punkt B, geteilt in fünf gleiche Teile durch vier gleichmäßig verteilte Punkte."></a></p>
 
@@ -20,7 +20,7 @@
 
 ## Eingänge
 
-- **Segment** (Kurve) — ein Segment, dessen zwei Endpunkte die zu teilende Spanne festlegen; verdrahte dieses *oder* die beiden Punkte unten. Ein verdrahtetes Segment hat Vorrang vor Punkt A / Punkt B, und jedes verdrahtete gerade Segment wird geteilt.
+- **Segment** (Kurve) — ein Segment, Bogen oder Kreis, dessen Spanne geteilt wird; verdrahte dieses *oder* die beiden Punkte unten. Ein verdrahtetes Segment/Bogen/Kreis hat Vorrang vor Punkt A / Punkt B, und jedes verdrahtete gerade Segment, jeder Bogen und jeder Kreis wird geteilt. Ein offener Bogen legt seine n−1 inneren Punkte ab, genau wie eine gerade Spanne; ein voller Kreis hat keine Endpunkte, also bekommt er alle n Punkte, gleichmäßig verteilt ab seinem Startwinkel gegen den Uhrzeigersinn.
 - **Punkt A** (Punkt) / **Punkt B** (Punkt) — die Endpunkte der Spanne, verwendet, wenn kein Segment verdrahtet ist. Punktlisten werden index-für-index gepaart; ein einzelner Punkt auf einer Seite wird mit jedem Punkt auf der anderen geteilt.
 - **Teile** (beliebig) — in wie viele gleiche Teile jede Spanne geteilt wird (editierbar, Vorgabe 4 → 3 innere Punkte). Nimmt eine Zahl oder ein Wert-Feld.
 

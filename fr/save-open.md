@@ -24,7 +24,17 @@ Dans l'application de bureau, ces commandes ouvrent les panneaux de fichiers nat
 
 ## Garde-fou des modifications non enregistrées
 
-Si vous fermez une fenêtre ou quittez l'application (**⌘Q**) alors que le design actuel a des modifications non enregistrées, Locus s'arrête et demande d'abord — une invite **Enregistrer / Ignorer / Annuler**. **Enregistrer** écrit votre travail avant de fermer, **Ignorer** ferme sans enregistrer, et **Annuler** fait marche arrière pour que rien ne soit perdu. Vous ne perdez jamais de modifications à cause d'une frappe égarée.
+Locus ne laisse jamais **Nouveau**, **Ouvrir**, la fermeture d'une fenêtre, ou quitter (**⌘Q**) jeter du travail non enregistré en silence — chacun s'arrête et demande d'abord si le design actuel a des modifications non enregistrées :
+
+- **Nouveau** offre le choix complet **Enregistrer / Ignorer / Annuler** : **Enregistrer** écrit d'abord votre travail, **Ignorer** efface le design sans enregistrer, et **Annuler** fait marche arrière et laisse tout comme c'était.
+- **Ouvrir** pose une question oui/non plus simple — continuer et ignorer les modifications non enregistrées, ou annuler et rester sur le design actuel — puisque vous êtes sur le point de charger un fichier différent par-dessus.
+- Fermer une fenêtre ou quitter l'application déclenche aussi l'invite complète **Enregistrer / Ignorer / Annuler** décrite ci-dessus.
+
+Dans la fenêtre Nœuds détachée (qui n'a pas de fichier propre à enregistrer), **Nouveau** retombe sur une simple confirmation d'abandon — l'option Enregistrer complète se trouve sur la fenêtre Modélisation/principale, qui possède le document.
+
+## Les opérations de fichier n'encombrent pas la pile d'annulation
+
+Démarrer un nouveau design ou en ouvrir un réinitialise l'historique d'annulation plutôt que de s'y ajouter — donc **Annuler** après un Ouvrir ou un Nouveau ne revient jamais partiellement dans le design *précédent*. Chaque fichier que vous ouvrez démarre avec une ardoise propre, à la fois dans les historiques d'annulation de Modélisation et de Nœuds.
 
 ## Enregistrement automatique et récupération
 

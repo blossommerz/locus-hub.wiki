@@ -17,6 +17,10 @@ Jedes Objekt, das du zeichnest, trägt eine **Kontur**: eine Farbe, eine Breite 
 
 Die Breite einer Kontur wird in **Millimetern** gemessen, nicht in Bildschirmpixeln — dieselben Stärken, zu denen ein Zeichner greift (die ISO-128-Reihe läuft 0,13, 0,18, 0,25, 0,35, 0,50, 0,70, 1,00, 1,40 mm). Breiten skalieren mit dem Zoom, sodass eine 0,13-mm-Haarlinie und eine 1,4-mm-Starklinie ihr echtes Verhältnis beim Zoomen behalten, und sie exportieren in diesen echten Größen.
 
+## Farbproben können durchscheinend sein
+
+Die Farbe einer Farbprobe kann ihre eigene Deckkraft tragen — die acht Pigmente der Palette **Buntstift** sind alle mit teilweiser Deckkraft eingefärbt, weshalb sie durchscheinend statt flach wirken. Fülle oder umrande mit einer Farbprobe mit einer Deckkraft unter 100 %, und die Geometrie, auf die sie angewendet wird, rendert um diesen Betrag durchsichtig, genau wie das Alpha eines Farbe-Knotens.
+
 ## Die acht Paletten
 
 <p align="center"><a href="../images/de/diagrams/style-palettes.png"><img src="../images/de/diagrams/style-palettes.png" width="100%" alt="Die acht Stilpaletten als Raster — jede Palette eine Reihe ihrer acht geordneten Konturplätze (Graphit 4H bis 6B, Rapidograph-ISO-Federn, Buntstift-Farbring, Sepia, ISO-128-strichcodiert, Blaupause, AutoCAD, Fusion), mit den Plätzen in Spalten über alle Paletten hinweg ausgerichtet"></a></p>

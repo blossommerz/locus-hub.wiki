@@ -53,9 +53,15 @@ Las instancias soltadas son totalmente autocontenidas — la receta viaja dentro
 
 Los clústeres de grupo de papel tapiz cuya retícula es oblicua — p1, p2, cm, cmm, p3, p6, p3m1, p31m y p6m — exponen una entrada **Enderezar**. Actívala para desalinear el bloque de repetición para que quede cuadrado a la página en vez de seguir el ángulo de la retícula oblicua o hexagonal. Los ocho grupos siempre rectangulares no la ofrecen, porque su bloque ya está enderezado.
 
+## Los clústeres de grupo de papel tapiz sueldan las aristas de sus teselas
+
+Todo clúster de grupo de papel tapiz (los 17 grupos, normales y `rand`) **suelda las aristas de tesela coincidentes por defecto** — las costuras donde una copia repetida se encuentra con la siguiente se disuelven en una única arista en vez de dejarse como dos aristas superpuestas una encima de la otra. Eso es lo que mantiene limpia una exportación para corte láser o basada en líneas: sin líneas duplicadas que trazar dos veces, sin hueco donde el redondeo de coma flotante deja una grieta capilar entre teselas.
+
+La soldadura no está expuesta en la cara del clúster — se fija en el nodo de teselado interno. Si necesitas las costuras sin soldar (por ejemplo, para seleccionar e inspeccionar aristas de tesela individuales), haz doble clic para entrar en el clúster y desactiva Soldar directamente en ese nodo.
+
 > [!CAUTION]
 > **Confirmar contra la build**
-> Qué grupos exponen Enderezar, y el conjunto exacto de clústeres de grupo de papel tapiz disponibles, puede diferir en tu versión — comprueba lo que realmente hay en el clúster que tienes delante.
+> Qué grupos exponen Enderezar, si la soldadura está activada por defecto, y el conjunto exacto de clústeres de grupo de papel tapiz disponibles, puede diferir en tu versión — comprueba lo que realmente hay en el clúster que tienes delante.
 
 ## Clúster frente a Grupo
 

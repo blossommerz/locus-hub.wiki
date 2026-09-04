@@ -33,7 +33,7 @@ Con **Dimensión: Lineal**, trabaja en tres clics:
 2. Haz clic en el final del tramo, de la misma manera.
 3. Haz clic donde quieres que se sitúe la línea de cota — esto fija a qué distancia flota hacia el lado de lo que mide.
 
-Una vista previa en vivo sigue tu cursor mientras avanzas. La dimensión terminada muestra líneas de extensión, la línea de cota con puntas de flecha, y el valor en una pequeña ficha, en posición vertical a lo largo de la línea. El número se lee en tu unidad de trabajo actual (**milímetros**) con la precisión de esa unidad.
+Una vista previa en vivo sigue tu cursor mientras avanzas. La dimensión terminada muestra líneas de extensión, la línea de cota con puntas de flecha, y el valor en una pequeña ficha, en posición vertical a lo largo de la línea. El número se lee en tu unidad de trabajo actual (**milímetros**), redondeado a **hasta cuatro decimales, recortando los ceros finales** — así que un 25 mm limpio se lee como `25`, no `25.0000`, mientras que un valor que necesita la precisión la muestra. La misma regla aplica al radio/diámetro de una dimensión radial y a la lectura en grados de una dimensión angular.
 
 **Radial** y **Angular** tienen cada una su propia secuencia de clics — ver sus páginas.
 

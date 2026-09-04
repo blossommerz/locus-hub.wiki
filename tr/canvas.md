@@ -72,3 +72,9 @@ Boş alan üzerinde sürükleyerek bir kutu çizin, sürükleme yönünüz kural
 
 > [!TIP]
 > Seçtiğiniz her şey vurgulu kalır, ve seçtiğiniz gizli bir nesne, neyi seçtiğinizi görebilmeniz için yine de gösterilir. Aynı nesneleri seçmek çoğu yapı aracı için de başlangıç noktasıdır — bkz. [Noktalar](points) ve [Doğrular, ışınlar ve doğru parçaları](lines).
+
+## Son komutu tekrarlama
+
+En son kullandığınız çizim aracını yeniden başlatmak için **boş tuvale sağ tıklayın** — hiçbir şey seçili değilken sağ tıklamadan beklediğiniz aynı AutoCAD tarzı tekrar. Bu yalnızca boş alanın üzerinde tetiklenir: bir nesneye sağ tıklarsanız bunun yerine o nesnenin kendi bağlam menüsünü alırsınız (örneğin bir ölçü, türünü değiştirmeyi önerir).
+
+**Return / Enter** klavyeden aynı şeyi yapar ve önce **Esc**'e basmaya da dayanır — Locus, Escape sizi Seç'e geri döndürdükten sonra bile en son çizdiğiniz aracı hatırlar, böylece Return onu hemen geri getirir. Her iki durumda da, bir komut yarım bir hareketin ortasındayken (çok tıklamalı bir seçim, bir işaret oturumu, kısmen yerleştirilmiş bir ölçü) tekrar engellenir, böylece asla yarım kalmış geometri bırakılmaz. Tam liste için bkz. [Klavye kısayolları](shortcuts).

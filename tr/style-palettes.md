@@ -17,6 +17,10 @@
 
 Bir konturun genişliği ekran pikseli değil, **milimetre** cinsinden ölçülür — bir çizimcinin uzandığı aynı ağırlıklar (ISO 128 serisi 0,13, 0,18, 0,25, 0,35, 0,50, 0,70, 1,00, 1,40 mm'yi kapsar). Genişlikler yakınlaştırmayla ölçeklenir, bu yüzden 0,13 mm'lik bir ince çizgi ile 1,4 mm'lik ağır bir çizgi, yakınlaştırdıkça gerçek ilişkilerini korur ve o gerçek boyutlarda dışa aktarılır.
 
+## Renk örnekleri yarı saydam olabilir
+
+Bir renk örneğinin rengi kendi opaklığını taşıyabilir — **Renkli Kalem** paletinin sekiz pigmenti hepsi kısmi opaklıkta mürekkeplenmiştir, bu yüzden düz değil yarı saydam okunurlar. %100'ün altında opaklığa sahip bir renk örneğiyle dolgulayın veya konturlayın, uygulandığı geometri, tıpkı bir Renk düğümünün Alfa'sı gibi, o miktar kadar saydam görünür.
+
 ## Sekiz palet
 
 <p align="center"><a href="../images/tr/diagrams/style-palettes.png"><img src="../images/tr/diagrams/style-palettes.png" width="100%" alt="Bir ızgara olarak sekiz stil paleti — her palet kendi sekiz sıralı kontur yuvasının bir sırası (4H'den 6B'ye Grafit, Rapidograph ISO uçları, Renkli Kalem renk halkası, Sepya, ISO 128 kesik-çizgi-kodlu, Mavi Baskı, AutoCAD, Fusion), yuvalar her palette sütunlar halinde hizalanmış"></a></p>

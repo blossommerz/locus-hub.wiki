@@ -16,3 +16,5 @@
 **Menu :** Dessiner ▸ Compas : rayon  ·  **En détail :** [Compas et règle](compass-straightedge)
 
 Placer le centre, puis choisir un cercle, un arc ou un segment existant pour définir le rayon — le cercle de construction reprend la taille de cet objet. Marquer ses croisements, puis le masquer comme toute construction.
+
+Sélectionnez ensuite un cercle compas-rayon et la barre d'état nomme sa source — **« Rayon depuis … »** suivi du nom de cet objet — avec l'objet source lui-même légèrement surligné sur le canevas, pour que le lien entre les deux reste visible même une fois le cercle terminé et son hôte rangé.

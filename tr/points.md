@@ -27,6 +27,10 @@ Katmanlar panelinde serbest bir noktanın satırını genişletin, düzenlenebil
 > [!NOTE]
 > Yalnızca elle yapılmış serbest noktalar bu şekilde düzenlenebilir. Bir düğümün oluşturduğu ya da türetilmiş (kaydırıcılar, kesişimler, orta noktalar) noktalar koordinatlarını salt okunur gösterir — onlar ebeveynleri tarafından yönlendirilir, bu yüzden onları tanımlayan şeyi değiştirerek değiştirirsiniz.
 
+### Üst üste binen noktalar arasında seçim yapmak
+
+İki veya daha fazla gerçek, seçilebilir nokta aynı noktaya düştüğünde — örneğin gerçekleştirilmiş bir düğüm noktasının tam üzerine oturan elle yerleştirilmiş bir nokta — Nokta aracıyla oraya tıklamak, sessizce üstte olan hangisiyse onu kapmaz. Gerçekte kastettiğinizi seçebilmeniz için her adayı listeleyen küçük bir seçici belirir; bu, başka yerlerde üst üste binen bir seçim için kullanılan aynı belirsizlik giderme seçicisidir (bkz. [Tuvalde gezinmek](canvas#selecting-objects)). Tek bir nokta, sade bir kesişim veya boş alan bundan etkilenmez — seçici yalnızca seçilecek gerçek bir yığın olduğunda belirir.
+
 ## Bir nesne üzerindeki noktalar (kaydırıcılar)
 
 Bir doğru parçası, ışın, doğru, çember, yay veya elipse bir nokta bırakın; o eğriye bağlanır, **boyunca** kaymakta serbesttir ama asla dışına çıkamaz. Bunlara sık sık kayan noktalar denir. Birini sürüklediğinizde, sahibinin üzerine izdüşümlü kalır; bir yay veya eliptik yay üzerinde taramaya sıkışır, tam bir çember veya elips üzerinde ise etrafını sarar.
@@ -61,6 +65,12 @@ Kayan noktalar da hareket eder, ama serbest X/Y yerine **sahiplerinin boyunca** 
 
 > [!NOTE]
 > Ok tuşuyla hareket ettirme, serbest noktalara ve kayan noktalara uygulanır. Hesaplanmış noktalar — kesişimler, orta noktalar, böl noktaları — ve kilitli noktalar hareket ettirilmez, çünkü konumları ebeveynlerinden gelir.
+
+## Otomatik gizleme
+
+[Ayarlar](preferences#auto-hide-points)'da **Noktaları otomatik gizle**'yi açın; bir yapının bıraktığı iskele noktaları tamamlanır tamamlanmaz kendilerini derli toplu hâle getirir — oldukları yerde gizlenirler, silinmezler ve Katmanlar panelindeki kendi göz anahtarlarından her zaman yeniden erişilebilirler.
+
+Buna, yanında başka bir şey inşa edilmeden tek başına oluşturulmuş bir **Orta Nokta veya Kesişim noktası** da dahildir — bunlar çizimin kendisi değil, çizime hizmet eden yapı yardımcılarıdır, bu yüzden ayar onları, bir eğri çizmekten arta kalan bir noktayı gizlediği gibi gizler. Otomatik gizlemenin ne olursa olsun dokunmadığı tek nokta türü, Nokta aracıyla bırakılan sade bir **serbest nokta**dır — çünkü serbest bir nokta yerleştirmek zaten *tüm* eylemdir, derlenecek bir şey yoktur. Böl noktaları ve işlemden önce zaten sahip olduğunuz noktalara her iki durumda da hiç dokunulmaz.
 
 ## İlgili
 

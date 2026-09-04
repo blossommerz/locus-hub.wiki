@@ -9,43 +9,56 @@
 
 # Dil ve uluslararasılaştırma
 
-*Locus'un arayüzünün dilinin nasıl değiştirileceği ve çeviri kapsamından ne beklenmesi gerektiği.*
+*Locus arayüzünün dilinin nasıl değiştirileceği ve çeviri kapsamından ne beklenmesi gerektiği.*
 
-Locus, arayüzünü birden fazla dilde gösterebilir. Menüler, komut paleti, ipuçları ve Katmanlar paneli metinlerinin hepsini sabit kodlanmış olmak yerine çevrilmiş kataloglardan çeker, böylece tüm uygulama diller arasında birlikte geçiş yapabilir.
+Locus, arayüzünü birden fazla dilde gösterebilir. Menüler, komut paleti, ipuçları, Katmanlar paneli ve uygulama içi Yardım penceresi, metinlerinin tümünü sabit kodlanmış olmak yerine çevrilmiş kataloglardan çeker, böylece tüm uygulama diller arasında birlikte geçiş yapabilir.
 
-Şu anda Locus şunları sunar:
+Locus **beş dil** ile birlikte gelir:
 
 - İngilizce
-- İspanyolca
-- Test için kullanılan bir QA "sahte dili" (günlük kullanım için değil)
+- Español (İspanyolca)
+- Deutsch (Almanca)
+- Français (Fransızca)
+- Türkçe
 
-## Dilini seçmek
+Ayrıca Locus ekibinin test için kullandığı bir QA "sahte dili" de vardır — günlük kullanım için tasarlanmadığından seçicide sunulmaz.
 
-1. Uygulama menüsünden **Ayarlar…**'ı aç (ya da **⌘,** — Windows'ta **Ctrl+,** — tuşuna bas).
-2. Dil satırını bul ve açılır menüyü aç.
-3. Bir dil seç, ya da bilgisayarının ayarlı olduğu her hangi bir dili izlemek için **Sistem varsayılanı**'nı seç.
+## Dilinizi seçmek
 
-Dili değiştirdiğinde, Locus her menü, etiket ve ipucunun yeni dilde yeniden kurulması için pencereyi yeniden yükler. Bu, bilinçli, tek seferlik bir yenilemedir — bir hata değil.
+1. Uygulama menüsünden **Ayarlar…**'ı açın (ya da **⌘,** — Windows'ta **Ctrl+,** — tuşuna basın).
+2. **Genel** bölümündeki **Dil** satırını bulun ve açılır menüyü açın.
+3. Beş dilden birini seçin.
+
+Listede ayrı bir "Sistem varsayılanı" girdisi yoktur — açılır menü her zaman şu anda geçerli olan dili gösterir, bu da ilk açılışta sistem dilinizdir (aşağıya bakın).
+
+Dili değiştirdiğinizde, Locus yeniden yüklenir — Modelleme ve Düğümleri ayrı çalıştırıyorsanız **her iki pencere de** — böylece her menü, etiket ve ipucu yeni dilde birlikte yeniden kurulur. Bu bilinçli, tek seferlik bir yenilemedir — bir hata değil.
 
 ## Varsayılan nasıl seçilir
 
-Kendin bir dil seçmediysen, Locus sistem dilini izler. O dil için bir çeviri yoksa, İngilizce'ye döner. Ayarlar'da açık bir seçim yaptığında, o seçim onu değiştirene (ya da Sistem varsayılanına geri dönene) kadar kalıcı olur.
+Kendiniz bir dil seçmediyseniz, Locus ilk açılışta sistem dilinizi izler. O dil için bir çevirisi yoksa, İngilizce'ye döner. Ayarlar'da açık bir seçim yaptığınızda, o seçim siz değiştirene kadar kalıcı olur.
 
 ## Ne çevrilir
 
-Dilleri değiştirdiğinde, değişiklik en çok etkileşimde bulunduğun yüzeylere ulaşır:
+Dilleri değiştirdiğinizde, değişiklik en çok etkileşimde bulunduğunuz yüzeylere ulaşır:
 
 - Menü çubuğu ve öğeleri
 - Komut paleti
 - Araç çubuğundaki ipuçları
 - Katmanlar panelindeki nesne türü etiketleri
 - İletişim kutuları ve durum mesajları
+- Uygulama içi **Yardım** penceresinin kendisi (aşağıya bakın)
 
 Bunların hepsi aynı çevrilmiş kataloglardan çekildiğinden, birer birer değil birlikte geçiş yaparlar.
+
+## Yardım da yerelleştirilmiştir
+
+**Yardım** penceresi (**F1**, ya da bir düğüme/araca sağ tıklayıp ▸ Yardım) dil seçiminizi izler. Español, Deutsch, Français veya Türkçe'ye geçtikten sonra açın — sayfaları, kenar çubuğu gezinmesi ve aramanın tümü o dilde gelir, Yardım penceresinin kendi içindeki küçük bir dil seçici de dahil.
+
+Belirli bir Yardım sayfası henüz çevrilmediyse, o sayfa bir hata veya boş bir sayfa göstermek yerine İngilizce özgün metnine döner — sağ tıklamadan gelen derin bağlantılar dilden bağımsız kalır ve dilinizde var olan hangi sayfaysa ona çözümlenir.
 
 > [!NOTE]
 > Yeni bir dil eklemek, Locus ekibi için yalnızca içerik gerektiren bir iştir — uygulamanın yeniden derlenmesi gerekmez — bu yüzden kullanılabilir diller listesi zamanla büyüyebilir.
 
 > [!CAUTION]
-> **Sürümle karşılaştırarak doğrula**
-> Uluslararasılaştırma gelişmekte olan bir sistemdir ve uygulamadaki her dize henüz çevrilmemiştir. Daha yeni veya daha az yaygın bazı metinler, dil seçiminden bağımsız olarak hâlâ İngilizce görünebilir. Kapsamı çalıştırdığın sürümle karşılaştırarak doğrula.
+> **Sürüme karşı doğrulayın**
+> Uluslararasılaştırma gelişmekte olan bir sistemdir ve uygulamadaki her dize henüz çevrilmemiştir. Daha yeni veya daha az yaygın bazı metinler, dil seçiminizden bağımsız olarak hâlâ İngilizce görünebilir. Kapsamı çalıştırdığınız sürümle karşılaştırarak doğrulayın.

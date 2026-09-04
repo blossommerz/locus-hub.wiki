@@ -21,8 +21,8 @@
 ## Entradas
 
 - **Geometría** (cualquiera) — la forma sobre la que estampar el estilo.
-- **Relleno** (color) — tiñe el interior de la región.
-- **Trazo** (color) — colorea el contorno o la curva abierta.
+- **Relleno** (color) — tiñe el interior de la región. Un color con menos de opacidad completa (su Alfa en el selector del nodo [Color](node-color)) se representa translúcido.
+- **Trazo** (color) — colorea el contorno o la curva abierta. Mismo comportamiento de alfa que Relleno: un color de trazo translúcido se representa translúcido.
 - **Ancho de trazo** (número) — el ancho del trazo en mm; 0 = sin trazo.
 - **Guion** (número) — la longitud del guion en mm; 0 lo deja sin discontinuar.
 - **Espacio** (número) — la longitud del espacio en mm entre guiones.

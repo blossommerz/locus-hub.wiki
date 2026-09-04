@@ -23,7 +23,7 @@ Alle drei leben im **[Zeichnen-Menü](menu-draw)** (und der Befehlspalette):
 
 - **Lineal** — eine Konstruktions**linie** durch zwei Punkte.
 - **Zirkel** — ein Konstruktions**kreis** aus einem Zentrum und einem Punkt darauf.
-- **Zirkel: Radius** — ein Konstruktionskreis aus einem Zentrum und einer **Größenquelle** (ein bestehender Kreis, Bogen oder Segment legt den Radius fest).
+- **Zirkel: Radius** — ein Konstruktionskreis aus einem Zentrum und einer **Größenquelle** (ein bestehender Kreis, Bogen oder Segment legt den Radius fest). Wähle den fertigen Kreis aus, und die Statusleiste nennt seine Quelle, wobei dieses Objekt schwach hervorgehoben wird — siehe [Zirkel: Radius](draw-compass-radius).
 
 ## Der Ablauf
 
@@ -46,7 +46,7 @@ Markieren kennzeichnet eine Kreuzung; **Ziehen** legt den tatsächlichen Bogen o
 Auf Papier hältst du, sobald die Zirkelspitze steht, nicht an, um Werkzeuge zu wechseln — du legst die Markierungen ab, die du willst, und ziehst die vollständigen Bögen, die du willst, in derselben Passage, alles bei dieser einen Zirkeleinstellung. Locus vereint sie genau deshalb: Markieren und Ziehen sind keine getrennten Modi oder getrennten Schritte, nur ein **Klick** gegenüber einem **Ziehen** auf demselben lebenden Träger.
 
 1. **Ziehe entlang des Trägers** statt zu klicken. Die Vorschau reitet auf dem Träger — ein Bogen, der sich entlang des Zirkelkreises biegt, ein Segment, das auf der Lineal-Linie liegt — mit einem Punkt an jedem Ende, der markiert, wo er verankert wird.
-2. **Enden rasten an dem ein, was schon da ist.** Jedes Ende bevorzugt, in dieser Reihenfolge: einen bereits auf dem Träger sitzenden Punkt, dann eine Kreuzung des Trägers mit anderer Geometrie, dann einen frischen Punkt, der daran entlanggleitet. So kann ein gezogener Bogen von einem Schnittpunkt zum anderen laufen und dort verankert bleiben, während sich die Konstruktion bewegt.
+2. **Enden rasten an dem ein, was schon da ist.** Jedes Ende bevorzugt, in dieser Reihenfolge: einen bereits auf dem Träger sitzenden Punkt, dann eine Kreuzung des Trägers mit anderer Geometrie, dann einen frischen Punkt, der daran entlanggleitet — und beide Enden erhalten dieselbe Behandlung. Das **erste** Ende (wo du drückst) rastet genau wie das zweite (wo du loslässt), sodass ein Zug, der direkt auf einem bestehenden Punkt oder einer Kreuzung beginnt, das schon ab dem ersten Pixel zeigt, nicht erst wenn er fertig ist.
 3. **Der Zirkel behält seinen Radius.** Ein gezogener Bogen übernimmt das eigene Zentrum des Träger-Kreises, sodass sein Radius *der* Zirkelradius ist — nichts einzustellen, nichts synchron zu halten. Er wickelt sich, wie du ziehst, nicht immer den kurzen Weg herum.
 
 Ein Ende, das du durch Ziehen **erschaffst**, ist ein Gleiter auf dem Träger — ein echter, bearbeitbarer Punkt, kein Wegwerf-Gerüst. Er versteckt sich beim Ziehen an Ort und Stelle und wird mit dem Rest der Konstruktion weggeräumt, aber du kannst ihn aus dem Ebenen-Bedienfeld wieder einblenden und entlang seines Trägers ziehen, um den Zug später neu zu platzieren. Ein Ende, das du **wiederverwendest** — ein bestehender Punkt oder eine Kreuzung — bleibt sichtbar. Ein gezogenes Objekt ist gewöhnliche Geometrie: es wird gestylt, geschichtet (liest als **gezogener Bogen** / **gezogener Strich**) und exportiert wie jeder andere Bogen oder jedes andere Segment, es kann selbst markiert werden, und es auszuwählen lässt sein ganzes Trägersystem aufleuchten, genauso wie eine Markierung es tut.

@@ -33,7 +33,7 @@ Avec **Cote : linéaire**, travaillez en trois clics :
 2. Cliquez sur la fin de l'intervalle, de la même façon.
 3. Cliquez où vous voulez que la ligne de cote se place — cela fixe à quelle distance elle flotte sur le côté de ce qu'elle mesure.
 
-Un aperçu en direct suit votre curseur pendant que vous procédez. La cote terminée montre des lignes d'attache, la ligne de cote avec des flèches, et la valeur sur une petite étiquette, droite le long de la ligne. Le nombre se lit dans votre unité de travail actuelle (**millimètres**) à la précision de cette unité.
+Un aperçu en direct suit votre curseur pendant que vous procédez. La cote terminée montre des lignes d'attache, la ligne de cote avec des flèches, et la valeur sur une petite étiquette, droite le long de la ligne. Le nombre se lit dans votre unité de travail actuelle (**millimètres**), arrondi à **jusqu'à quatre décimales avec les zéros de fin supprimés** — donc un 25 mm net se lit `25`, pas `25.0000`, tandis qu'une valeur qui a besoin de précision l'affiche. La même règle s'applique au rayon/diamètre d'une cote radiale et à la lecture en degrés d'une cote angulaire.
 
 **Radiale** et **Angulaire** ont chacune leur propre séquence de clics — voir leurs pages.
 

@@ -72,3 +72,9 @@ Halte Umschalt beim Ziehen, um den Fang des Auswahlrahmens zu deiner aktuellen A
 
 > [!TIP]
 > Alles, was du auswählst, bleibt hervorgehoben, und ein ausgeblendetes Objekt, das du ausgewählt hast, wird trotzdem angezeigt, damit du siehst, was du ausgewählt hast. Dieselben Objekte auszuwählen ist auch der Ausgangspunkt für die meisten Konstruktionswerkzeuge — siehe [Punkte](points) und [Linien, Strahlen & Segmente](lines).
+
+## Den letzten Befehl wiederholen
+
+**Rechtsklick auf die leere Zeichenfläche**, um das zuletzt verwendete Zeichenwerkzeug erneut zu starten — dieselbe AutoCAD-artige Wiederholung, die du von einem Rechtsklick ohne Auswahl erwartest. Das feuert nur über leerem Raum: Rechtsklick auf ein Objekt öffnet stattdessen dessen eigenes Kontextmenü (ein Maß bietet zum Beispiel an, seinen Typ zu wechseln).
+
+**Eingabetaste (Return/Enter)** macht dasselbe über die Tastatur, und das übersteht auch ein vorheriges Drücken von **Esc** — Locus merkt sich das zuletzt verwendete Zeichenwerkzeug selbst dann, wenn Esc dich zurück zu Auswählen bringt, sodass Eingabetaste es sofort zurückholt. So oder so wird die Wiederholung blockiert, während ein Befehl mitten in einer Geste steckt (eine Mehrfachklick-Auswahl, eine Markierungssitzung, ein teilweise platziertes Maß), damit nie halb gebaute Geometrie zurückbleibt. Die vollständige Tastenübersicht findest du unter [Tastaturkürzel](shortcuts).

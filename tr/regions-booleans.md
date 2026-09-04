@@ -17,7 +17,7 @@ Bir bölge, kapalı, dolu bir şekildir — bir deseni oluşturmak için birleş
 
 Bir tane yapmanın üç yolu vardır.
 
-- **Noktalardan.** Üç veya daha fazla nokta seçin, Locus çevreledikleri çokgeni doldurur.
+- **Noktalardan.** Üç veya daha fazla nokta seçin, Locus çevreledikleri çokgeni doldurur. Bir köşede aynı noktaya üst üste binen iki veya daha fazla gerçek nokta varsa, o köşenin hangisi olduğunu seçebilmeniz için bir seçici belirir — başka yerlerde çakışan bir yığın için kullanılan aynı belirsizlik giderme (bkz. [Noktalar](points#picking-among-stacked-points)). İlk köşenize geri tıklamak döngüyü, hangi tam nokta nesnesini seçtiğinize göre değil, **konuma göre** kapatır, böylece başlangıcı ve bitişi farklı ama çakışan noktalara çözümlense bile bölge güvenilir bir şekilde kapanmaya devam eder.
 - **Çevreleyen kenarlardan.** Zaten bir döngüyü kapatan eğrileri seçin ve onları dolu bir bölgeye dönüştürün. Uç noktalar neredeyse dokunuyorsa, Locus sınırın temizce kapanması için onları kaynaklar (bunu yaptığınızda kısa bir onay alırsınız).
 - **Kapalı bir alanı doldurarak.** Dolgu'ya (boya kovası) uzanın ve eğrilerin zaten çevrelediği herhangi bir alanın içine tıklayın. Locus çevredeki eğrileri izler, sınırı onlardan keser ve size gerçek bir bölge verir — kesildiği geometriyle birlikte hareket eden ve güncellenen, onu kaldırdığınızda temizce silinen bir bölge. Dolgu, düz doğru parçalarına, yaylara ve çemberlere karşı çalışır, ayrıca **sonsuz doğrulara ve ışınlara** karşı da — üç doğrudan yapılmış bir üçgen, ya da iki doğru parçası ve bir ışın, her biri temiz bir döngüye taşar.
 
@@ -25,7 +25,7 @@ Bir tane yapmanın üç yolu vardır.
 > Dolgu, gerçekten kapalı bir alan gerektirir. Açık alana tıklayın ve hiçbir şey olmaz. Tam olarak bir sınır doğrusunun üzerine tıklamak belirsizdir — bunun yerine bölgenin içine biraz kaydırın.
 
 > [!CAUTION]
-> **Yapıya karşı doğrula**
+> **Sürüme karşı doğrulayın**
 > Dolgu henüz bir elips veya eliptik yay sınırına karşı taşamıyor — yalnızca düz kenarlar, dairesel yaylar ve çemberler duvar olarak tanınır.
 
 ## Birleşim, Kesişim, Fark

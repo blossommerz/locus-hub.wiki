@@ -24,7 +24,17 @@ En la app de escritorio estos abren los paneles de archivo nativos habituales �
 
 ## Protección de cambios sin guardar
 
-Si cierras una ventana o sales de la app (**⌘Q**) mientras el diseño actual tiene cambios sin guardar, Locus se detiene y pregunta primero — un aviso de **Guardar / Descartar / Cancelar**. **Guardar** escribe tu trabajo antes de cerrar, **Descartar** cierra sin guardar, y **Cancelar** da marcha atrás para que no se pierda nada. Nunca pierdes cambios por una tecla pulsada por error.
+Locus nunca deja que **Nuevo**, **Abrir**, cerrar una ventana, o salir (**⌘Q**) descarten trabajo sin guardar en silencio — cada uno se detiene y pregunta primero si el diseño actual tiene cambios sin guardar:
+
+- **Nuevo** ofrece la elección completa **Guardar / Descartar / Cancelar**: **Guardar** escribe tu trabajo primero, **Descartar** vacía el diseño sin guardar, y **Cancelar** da marcha atrás y deja todo como estaba.
+- **Abrir** pregunta un sí/no más simple — seguir adelante y descartar los cambios sin guardar, o cancelar y quedarte en el diseño actual — ya que estás a punto de cargar otro archivo encima de ellos.
+- Cerrar una ventana o salir de la app también ejecuta el aviso completo de **Guardar / Descartar / Cancelar** descrito arriba.
+
+En la ventana de Nodos separada (que no tiene su propio archivo que guardar), **Nuevo** recurre a una simple confirmación de descarte — la opción completa de Guardar vive en la ventana de Modelado/principal, que es la dueña del documento.
+
+## Las operaciones de archivo no saturan la pila de deshacer
+
+Empezar un diseño nuevo o abrir uno reinicia el historial de deshacer en vez de añadirse a él — así que **Deshacer** después de un Abrir o Nuevo nunca revierte parcialmente al diseño *anterior*. Cada archivo que abres empieza con una pizarra limpia tanto en el historial de deshacer de Modelado como en el de Nodos.
 
 ## Autoguardado y recuperación
 

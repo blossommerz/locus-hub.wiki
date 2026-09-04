@@ -27,6 +27,10 @@ Klappe die Zeile eines freien Punktes im Ebenen-Bedienfeld auf, und du findest e
 > [!NOTE]
 > Nur von Hand erstellte freie Punkte sind auf diese Weise editierbar. Punkte, die ein Knoten erzeugt hat, oder die abgeleitet sind (Gleiter, Schnittpunkte, Mittelpunkte), zeigen ihre Koordinaten schreibgeschützt — sie werden von ihren übergeordneten Objekten gesteuert, also änderst du sie, indem du das änderst, was sie definiert.
 
+### Auswählen unter gestapelten Punkten
+
+Wenn zwei oder mehr echte, anklickbare Punkte auf derselben Stelle landen — etwa ein von Hand platzierter Punkt, der genau auf einem realisierten Knotenpunkt sitzt —, greift ein Klick dort mit dem Werkzeug Punkt nicht stillschweigend nach dem, der zufällig obenauf liegt. Eine kleine Auswahlliste erscheint mit jedem Kandidaten, sodass du genau den auswählst, den du meinst — dieselbe Unterscheidungsliste, die auch anderswo für eine überlappende Auswahl verwendet wird (siehe [Sich auf der Zeichenfläche bewegen](canvas#selecting-objects)). Ein einzelner Punkt, eine bloße Kreuzung oder leerer Raum sind davon nicht betroffen — die Auswahlliste erscheint erst, wenn es einen echten Stapel zur Auswahl gibt.
+
 ## Punkte auf einem Objekt (Gleiter)
 
 Lass einen Punkt auf ein Segment, einen Strahl, eine Linie, einen Kreis, einen Bogen oder eine Ellipse fallen, und er bindet sich an diese Kurve — frei, **entlang** ihr zu gleiten, aber nie davon herunter. Diese werden oft Gleiter genannt. Wenn du einen ziehst, bleibt er auf sein Wirtsobjekt projiziert; auf einem Bogen oder elliptischen Bogen klemmt er auf den Schwenkbereich fest, und auf einem vollen Kreis oder einer Ellipse wickelt er sich herum.
@@ -61,6 +65,12 @@ Gleiter bewegen sich auch, aber **entlang ihres Wirtsobjekts** statt in freiem X
 
 > [!NOTE]
 > Das Bewegen mit den Pfeiltasten gilt für freie Punkte und Gleiter. Berechnete Punkte — Schnittpunkte, Mittelpunkte, Teilungspunkte — und gesperrte Punkte werden nicht bewegt, weil ihre Position von ihren übergeordneten Objekten kommt.
+
+## Automatisches Ausblenden
+
+Schalte **Punkte automatisch ausblenden** in den [Einstellungen](preferences#auto-hide-points) ein, und die Gerüstpunkte, die eine Konstruktion hinterlässt, räumen sich in dem Moment weg, in dem sie fertig ist — an Ort und Stelle ausgeblendet, nicht gelöscht, und über ihren eigenen Auge-Schalter im Ebenen-Bedienfeld immer wieder erreichbar.
+
+Das schließt einen **Mittelpunkt oder Schnittpunkt ein, der für sich allein erstellt wurde**, ohne dass sonst etwas daneben gebaut wurde — sie sind Konstruktionshilfen im Dienst der Zeichnung, nicht die Zeichnung selbst, also blendet die Einstellung sie genauso aus, wie sie einen Punkt ausblendet, der beim Zeichnen einer Kurve übrig bleibt. Die eine Punktart, die automatisches Ausblenden in jedem Fall in Ruhe lässt, ist ein bloßer **freier Punkt**, der mit dem Werkzeug Punkt abgelegt wurde — da das Platzieren eines freien Punktes die ganze Aktion *ist*, gibt es nichts wegzuräumen. Teilungspunkte und Punkte, die du schon vor der Operation hattest, werden in keinem Fall angetastet.
 
 ## Verwandte Themen
 

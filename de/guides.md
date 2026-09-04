@@ -33,6 +33,10 @@ Du musst eine Hilfslinie nicht nach Augenmaß platzieren. Beim Erstellen kannst 
 - **Alle sperren:** Drücke **⌘⇧;**, um alle Hilfslinien auf einmal zu sperren (oder alle zu entsperren, falls schon welche gesperrt sind) — eine schnelle Möglichkeit, deine Ausrichtungslinien einzufrieren, damit du beim Arbeiten keine versehentlich verschiebst, und sie später wieder freizugeben. Eine gesperrte Hilfslinie rastet weiterhin ein — sie lässt sich nur nicht ziehen.
 - **Löschen:** Entferne sie wie jedes andere Objekt.
 
+### Hilfslinien sperren sich beim Platzieren automatisch
+
+„Gesperrt" ist eine dauerhafte Einstellung, nicht nur ein einmaliger Schalter für die Hilfslinien, die du gerade hast: **⌘⇧;** kehrt auch um, ob *neue* Hilfslinien gesperrt herauskommen. Hast du also einmal deine Hilfslinien gesperrt, um sie einzufrieren, sperrt sich die nächste Hilfslinie, die du von einem Lineal ziehst, in dem Moment selbst, in dem du sie fertig platziert hast — egal, ob du sie nach Augenmaß ablegst oder ihre exakte Koordinate eingibst — statt entsperrt zu landen und darauf zu warten, vom nächsten ⌘⇧; eingesammelt zu werden. Entsperre, und neue Hilfslinien landen wieder frei. So oder so bleibt es derselbe eine Kurzbefehl.
+
 ### An Hilfslinien einrasten
 
 Schalte Bearbeiten ▸ An Hilfslinien einrasten ein (es sitzt neben An Punkten einrasten und An Schnittpunkten einrasten), und neue Punkte docken beim Platzieren oder Ziehen an nahen Hilfslinien an — das x zieht zur nächsten vertikalen, das y zur nächsten horizontalen Hilfslinie, jeweils unabhängig. Es funktioniert sowohl beim Platzieren eines Objekts als auch beim Ziehen eines freien Punkts. Punkt- und Schnittpunkt-Einrastungen haben Vorrang vor Hilfslinien-Einrastungen, wenn mehrere in Reichweite sind. Hilfslinien anzeigen muss eingeschaltet sein, damit das Einrasten an Hilfslinien greift, und der Schalter wird bei jeder Sitzung zurückgesetzt.
@@ -44,6 +48,8 @@ Du bekommst eine visuelle Bestätigung, wenn eine Einrastung greift:
 
 > [!TIP]
 > Da die Linie einer Hilfslinie als unendlich behandelt wird, kannst du dort einrasten, wo sie eine deiner Kurven kreuzt, und einen echten Punkt dort platzieren — eine schnelle Möglichkeit, eine Ausrichtung zu markieren, ohne zusätzliche Konstruktion aufzubauen.
+
+Hilfslinien zählen auch bei der allgemeinen Schnittpunkt-Erkennung, nicht nur bei dieser Vorschau: Klicke mit dem Werkzeug Punkt nahe der Stelle, an der eine Hilfslinie deine Geometrie kreuzt (oder beim Wählen eines Punktes für ein anderes Zeichenwerkzeug), und du landest exakt auf dieser Kreuzung, genau wie beim Klicken auf eine Kreuzung zweier gewöhnlicher Objekte. Eine Hilfslinie kann nicht auf dieselbe Weise ein *Elternteil* sein wie ein echtes Objekt — der Punkt, den sie dir gibt, ist ein einfacher freier Punkt, keiner, der der Hilfslinie folgt —, aber sie ist für den Zweck des präzisen Klick-Landens eine vollwertige Kreuzung.
 
 > [!NOTE]
 > Um Hilfslinien herauszuziehen, müssen die Lineale sichtbar sein. Wenn du keine herausziehen kannst, prüfe, ob Ansicht ▸ Lineale anzeigen eingeschaltet ist. Siehe [Lineale](rulers).

@@ -9,9 +9,9 @@
 
 <h1><img src="images/icons/node-line.png" width="60" alt="Line node icon">&nbsp;&nbsp;&nbsp;Line (node)</h1>
 
-*The infinite line through two points (a long line, not a finite segment).*
+*The infinite line through two points (a long line, not a finite segment) — wire a list of points against a single point for a list of lines.*
 
-<p align="center"><a href="images/diagrams/node-line-effect.png"><img src="images/diagrams/node-line-effect.png" width="480" alt="An infinite line through two input points, drawn in accent with arrowheads at both ends."></a></p>
+<p align="center"><a href="images/diagrams/node-line-effect.png"><img src="images/diagrams/node-line-effect.png" width="480" alt="A single shared point with a list of three points; an infinite line runs through the shared point and each list point — a pencil of three lines."></a></p>
 
 <p align="center"><a href="images/diagrams/node-line.png"><img src="images/diagrams/node-line.png" width="334" alt="Line node diagram"></a></p>
 

@@ -21,8 +21,8 @@
 ## Entrées
 
 - **Géométrie** (any) — la forme sur laquelle apposer le style.
-- **Remplissage** (colour) — teinte l'intérieur de la région.
-- **Contour** (colour) — colore le contour ou la courbe ouverte.
+- **Remplissage** (colour) — teinte l'intérieur de la région. Une couleur avec une opacité inférieure à 100 % (son Alpha dans le sélecteur du nœud [Couleur](node-color)) se rend translucide.
+- **Contour** (colour) — colore le contour ou la courbe ouverte. Même comportement d'alpha que Remplissage : une couleur de contour translucide se rend translucide.
 - **Épaisseur du contour** (number) — l'épaisseur du contour en mm ; 0 = pas de contour.
 - **Tiret** (number) — la longueur du tiret en mm ; 0 laisse le trait continu.
 - **Espace** (number) — la longueur de l'espace en mm entre les tirets.

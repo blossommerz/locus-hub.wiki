@@ -21,8 +21,8 @@
 ## Girişler
 
 - **Geometri** (herhangi) — stilin basılacağı şekil.
-- **Dolgu** (renk) — bölgenin iç kısmını tonlar.
-- **Kontur** (renk) — dış hattı veya açık eğriyi renklendirir.
+- **Dolgu** (renk) — bölgenin iç kısmını tonlar. Tam opak olmayan bir renk (Alfa değeri [Renk](node-color) düğümünün seçicisinde ayarlanır) yarı saydam görünür.
+- **Kontur** (renk) — dış hattı veya açık eğriyi renklendirir. Dolgu'yla aynı alfa davranışı: yarı saydam bir kontur rengi yarı saydam görünür.
 - **Kontur K.** (sayı) — mm cinsinden kontur kalınlığı; 0 = kontur yok.
 - **Kesik çizgi** (sayı) — mm cinsinden kesik çizgi uzunluğu; 0, kesiksiz bırakır.
 - **Boşluk** (sayı) — kesik çizgiler arasındaki mm cinsinden boşluk uzunluğu.

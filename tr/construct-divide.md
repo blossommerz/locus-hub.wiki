@@ -9,13 +9,13 @@
 
 <h1><img src="../images/icons/cmd-tool-divide.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Böl (araç)</h1>
 
-*Bir aralığı veya doğru parçasını eşit parçalara ayır.*
+*Bir aralığı, doğru parçasını, yayı veya çemberi eşit parçalara bölün.*
 
 <p align="center"><a href="../images/tr/diagrams/node-divide-effect.png"><img src="../images/tr/diagrams/node-divide-effect.png" width="600" alt="A Noktasından B Noktasına bir doğru parçası, boyunca eşit parçaları işaretleyen vurgulu bölme noktalarıyla."></a></p>
 
 **Menü:** Yapı ▸ Böl  ·  **Düğüm:** [Böl](node-divide)  ·  **Ayrıntılı:** [Noktalar](points)
 
-İki uç noktayı (ya da bir doğru parçasını) seç ve parça sayısını ayarla; Locus aralarına eşit aralıklı noktalar düşürür.
+İki uç noktayı (ya da bir doğru parçası, yay veya çemberi) seçin ve parça sayısını ayarlayın; Locus aralarına eşit aralıklı noktalar düşürür. Açık bir yayı bölün, düz bir aralıkla aynı şekilde iç noktalarını düşürür. Tam bir çemberi bölün ve — bir çemberin uç noktası olmadığından — çemberin başlangıç açısından başlayarak eşit aralıklı tüm n noktasını alır.
 
 ## İlgili
 

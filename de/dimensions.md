@@ -33,7 +33,7 @@ Mit **Maß: Linear** arbeitest du in drei Klicks:
 2. Klicke das Ende der Spanne auf dieselbe Weise an.
 3. Klicke, wo die Maßlinie sitzen soll — das legt fest, wie weit sie zur Seite dessen schwebt, was sie misst.
 
-Eine live Vorschau folgt deinem Cursor, während du fortschreitest. Das fertige Maß zeigt Hilfslinien, die Maßlinie mit Pfeilspitzen und den Wert auf einem kleinen Chip, aufrecht entlang der Linie. Die Zahl liest sich in deiner aktuellen Arbeitseinheit (**Millimeter**) mit deren Genauigkeit.
+Eine live Vorschau folgt deinem Cursor, während du fortschreitest. Das fertige Maß zeigt Hilfslinien, die Maßlinie mit Pfeilspitzen und den Wert auf einem kleinen Chip, aufrecht entlang der Linie. Die Zahl liest sich in deiner aktuellen Arbeitseinheit (**Millimeter**), gerundet auf **bis zu vier Nachkommastellen mit gekürzten Nullen** — sodass ein glattes 25 mm als `25` erscheint, nicht als `25.0000`, während ein Wert, der die Genauigkeit braucht, sie zeigt. Dieselbe Regel gilt für den Radius/Durchmesser eines radialen Maßes und die Grad-Anzeige eines Winkel-Maßes.
 
 **Radial** und **Winkel** haben jeweils ihre eigene Klickfolge — siehe ihre Seiten.
 

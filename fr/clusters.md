@@ -53,6 +53,12 @@ Les instances déposées sont entièrement autonomes — la recette voyage à l'
 
 Les clusters de groupes de papier peint dont le réseau est oblique — p1, p2, cm, cmm, p3, p6, p3m1, p31m et p6m — exposent une entrée **Redressé**. Activez-la pour désincliner le bloc de répétition afin qu'il s'aligne carré sur la page plutôt que de suivre l'angle du réseau oblique ou hexagonal. Les huit groupes toujours rectangulaires ne l'offrent pas, car leur bloc est déjà droit.
 
+## Les clusters de groupes de symétrie soudent leurs arêtes de tuile
+
+Chaque cluster de groupe de papier peint (les 17 groupes, ordinaires et `rand`) **soude par défaut les arêtes de tuile coïncidentes** — les coutures où une copie répétée rejoint la suivante sont dissoutes en une seule arête plutôt que laissées comme deux arêtes superposées l'une sur l'autre. C'est ce qui garde un export en découpe laser ou basé sur des lignes propre : pas de lignes doublées à tracer deux fois, pas d'espace où l'arrondi en virgule flottante laisse une fissure capillaire entre les tuiles.
+
+La soudure n'est pas exposée sur la face du cluster — elle est réglée sur le nœud de pavage interne. Si vous avez besoin des coutures non soudées (par exemple pour sélectionner et inspecter des arêtes de tuile individuelles), double-cliquez à l'intérieur du cluster et désactivez Souder directement sur ce nœud.
+
 > [!CAUTION]
 > **À confirmer avec la version**
 > Quels groupes exposent Redressé, et l'ensemble exact de clusters de groupes de papier peint disponibles, peuvent différer dans votre version — vérifiez ce qui se trouve réellement sur le cluster devant vous.

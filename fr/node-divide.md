@@ -9,7 +9,7 @@
 
 <h1><img src="../images/icons/node-divide.png" width="60" alt="Icône du nœud Diviser">&nbsp;&nbsp;&nbsp;Diviser (nœud)</h1>
 
-*Les n−1 points qui divisent chaque intervalle A→B en n parties égales (Parties est modifiable ; apparie les listes index par index).*
+*Les n−1 points qui divisent chaque intervalle A→B en n parties égales (Parties est modifiable ; apparie les listes index par index). Fonctionne aussi sur un arc ou un cercle connecté à Segment.*
 
 <p align="center"><a href="../images/fr/diagrams/node-divide-effect.png"><img src="../images/fr/diagrams/node-divide-effect.png" width="600" alt="Effet de Diviser : un segment de Point A à Point B divisé en cinq parties égales par quatre points également espacés."></a></p>
 
@@ -20,7 +20,7 @@
 
 ## Entrées
 
-- **Segment** (curve) — un segment dont les deux extrémités définissent l'intervalle à diviser ; connecter celui-ci *ou* les deux points ci-dessous. Un segment connecté prend le pas sur Point A / Point B, et chaque segment droit connecté est divisé.
+- **Segment** (curve) — un segment, un arc ou un cercle dont l'intervalle est divisé ; connecter celui-ci *ou* les deux points ci-dessous. Un segment/arc/cercle connecté prend le pas sur Point A / Point B, et chaque segment droit, arc et cercle connecté est divisé. Un arc ouvert dépose ses n−1 points intérieurs, comme un intervalle droit ; un cercle complet n'a pas d'extrémités, donc il obtient les n points, également espacés à partir de son angle de départ dans le sens antihoraire.
 - **Point A** (point) / **Point B** (point) — les extrémités de l'intervalle, utilisées quand aucun segment n'est connecté. Les listes de points s'apparient index par index ; un point isolé d'un côté est partagé avec tous les points de l'autre.
 - **Parties** (any) — en combien de parties égales diviser chaque intervalle (modifiable, par défaut 4 → 3 points intérieurs). Accepte un nombre ou un champ de valeurs.
 

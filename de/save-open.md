@@ -24,7 +24,17 @@ In der Desktop-App öffnen diese die nativen Standard-Dateipanels — Finder unt
 
 ## Schutz vor ungespeicherten Änderungen
 
-Wenn du ein Fenster schließt oder die App beendest (**⌘Q**), während das aktuelle Design ungespeicherte Änderungen hat, hält Locus an und fragt zuerst — eine **Speichern / Verwerfen / Abbrechen**-Aufforderung. **Speichern** schreibt deine Arbeit vor dem Schließen, **Verwerfen** schließt ohne zu speichern, und **Abbrechen** bricht ab, sodass nichts verloren geht. Du verlierst nie Änderungen durch einen versehentlichen Tastendruck.
+Locus lässt **Neu**, **Öffnen**, das Schließen eines Fensters oder das Beenden (**⌘Q**) nie still ungespeicherte Arbeit verwerfen — jedes hält an und fragt zuerst nach, wenn das aktuelle Design ungespeicherte Änderungen hat:
+
+- **Neu** bietet die volle **Speichern / Verwerfen / Abbrechen**-Auswahl: **Speichern** schreibt deine Arbeit zuerst, **Verwerfen** löscht das Design ohne zu speichern, und **Abbrechen** bricht ab und lässt alles, wie es war.
+- **Öffnen** fragt ein einfacheres Ja/Nein — fortfahren und die ungespeicherten Änderungen verwerfen, oder abbrechen und beim aktuellen Design bleiben — da du dabei bist, eine andere Datei über sie zu laden.
+- Das Schließen eines Fensters oder das Beenden der App führt ebenfalls die oben beschriebene volle **Speichern / Verwerfen / Abbrechen**-Aufforderung aus.
+
+Im abgekoppelten Knoten-Fenster (das keine eigene Datei zum Speichern hat) fällt **Neu** auf eine einfache Verwerfen-Bestätigung zurück — die volle Speichern-Option lebt im Modellier-/Hauptfenster, dem das Dokument gehört.
+
+## Dateioperationen häufen den Rückgängig-Verlauf nicht an
+
+Ein neues Design zu starten oder eines zu öffnen setzt den Rückgängig-Verlauf zurück, statt ihn zu ergänzen — sodass **Rückgängig** nach einem Öffnen oder Neu nie teilweise ins *vorherige* Design zurückwirkt. Jede Datei, die du öffnest, beginnt mit einer sauberen Weste sowohl im Modellier- als auch im Knoten-Rückgängig-Verlauf.
 
 ## Autospeichern & Wiederherstellung
 

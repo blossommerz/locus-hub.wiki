@@ -16,3 +16,5 @@
 **Menü:** Zeichnen ▸ Zirkel: Radius  ·  **Vertiefung:** [Zirkel & Lineal](compass-straightedge)
 
 Setze das Zentrum, dann wähle einen vorhandenen Kreis, Bogen oder ein Segment, um den Radius festzulegen — der Konstruktionskreis übernimmt die Größe dieses Objekts. Markiere seine Kreuzungen, dann blende ihn wie jede Konstruktion aus.
+
+Wähle einen Zirkel-Radius-Kreis danach aus, und die Statusleiste nennt seine Quelle — **„Radius von …"** gefolgt vom Namen dieses Objekts —, wobei das Quellobjekt selbst schwach auf der Zeichenfläche hervorgehoben wird, sodass die Verbindung zwischen beiden sichtbar bleibt, auch nachdem der Kreis fertiggestellt und sein Träger weggesteckt wurde.

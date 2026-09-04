@@ -53,9 +53,15 @@ Bırakılan örnekler tamamen kendi kendine yeterlidir — tarif cluster'ın iç
 
 Kafesi eğik olan duvar kağıdı grubu cluster'ları — p1, p2, cm, cmm, p3, p6, p3m1, p31m ve p6m — bir **Düzelt** girişi gösterir. Tekrar bloğunu eğik veya altıgen kafes açısını izlemek yerine sayfaya kare oturması için düzeltmek üzere açın. Her zaman dikdörtgen olan sekiz grup bunu sunmaz, çünkü bloğu zaten düzdür.
 
+## Simetri grubu cluster'ları döşeme kenarlarını kaynaklar
+
+Her duvar kağıdı grubu cluster'ı (17 grubun tümü, düz ve `rand`) **çakışan döşeme kenarlarını varsayılan olarak kaynaklar** — bir tekrarlanan kopyanın bir sonrakiyle buluştuğu dikişler, üst üste binen iki ayrı kenar olarak bırakılmak yerine tek bir kenarda eritilir. Bir lazer kesim veya çizgi tabanlı dışa aktarımı temiz tutan şey budur: iki kez izlenecek çift çizgi yok, kayan noktalı sayı yuvarlamasının döşemeler arasında bıraktığı kıl payı çatlak yok.
+
+Kaynak, cluster'ın yüzünde gösterilmez — dahili döşeme düğümünde ayarlanır. Kaynaksız dikişlere ihtiyacınız varsa (örneğin, tek tek döşeme kenarlarını seçip incelemek için), cluster'ın içine çift tıklayın ve Kaynak'ı doğrudan o düğümde kapatın.
+
 > [!CAUTION]
-> **Sürüme karşı doğrula**
-> Hangi grupların Düzelt'i sunduğu ve mevcut duvar kağıdı grubu cluster'larının tam kümesi sürümünde farklı olabilir — önündeki cluster'da gerçekte ne olduğunu kontrol et.
+> **Sürüme karşı doğrulayın**
+> Hangi grupların Düzelt'i sunduğu, kaynağın varsayılan olarak açık olup olmadığı ve mevcut duvar kağıdı grubu cluster'larının tam kümesi sürümünüzde farklı olabilir — önünüzdeki cluster'da gerçekte ne olduğunu kontrol edin.
 
 ## Cluster'a karşı Grup
 

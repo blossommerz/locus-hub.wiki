@@ -33,6 +33,10 @@ Bir kılavuzu göz kararı yerleştirmek zorunda değilsiniz. Bir kılavuz oluş
 - **Hepsini kilitleme:** tüm kılavuzları aynı anda kilitlemek için **⌘⇧;** tuşlarına basın (zaten kilitli olanlar varsa hepsinin kilidini açar) — çalışırken birini yanlışlıkla itmemeniz için hizalama çizgilerinizi dondurmanın hızlı bir yolu, sonra tekrar serbest bırakabilirsiniz. Kilitli bir kılavuz yine de yapıştırma yapar; sadece sürüklenemez.
 - **Silme:** diğer nesneler gibi kaldırın.
 
+### Kılavuzlar yerleştirildiğinde otomatik kilitlenir
+
+"Kilitli" kalıcı bir ayardır, yalnızca şu anki kılavuzlarınız üzerinde tek seferlik bir anahtar değildir: **⌘⇧;** ayrıca *yeni* kılavuzların kilitli çıkıp çıkmayacağını da değiştirir. Yani kılavuzlarınızı yerlerinde dondurmak için bir kez kilitledikten sonra, bir cetvelden çektiğiniz bir sonraki kılavuz — göz kararı bıraksanız da tam koordinatını yazsanız da — yerleştirmeyi bitirdiği anda kendini kilitler, kilitsiz inip bir sonraki ⌘⇧; tarafından toplanmayı beklemek yerine. Kilidi açın, yeni kılavuzlar yine serbest inmeye döner. Her iki durumda da yine tek bir kısayoldur.
+
 ### Kılavuzlara yapıştırma
 
 Düzen ▸ Kılavuzlara Yapış'ı açın (Noktalara Yapış ve Kesişimlere Yapış'ın yanında yer alır); yeni noktalar, siz onları yerleştirirken veya sürüklerken yakındaki kılavuzlara tutunur — x en yakın dikey kılavuza, y en yakın yatay kılavuza, her biri bağımsız olarak çekilir. Bu, hem bir nesne yerleştirirken hem de serbest bir noktayı sürüklerken çalışır. Birden fazlası menzildeyken nokta ve kesişim yapıştırmaları kılavuz yapıştırmalarına göre önceliklidir. Kılavuz yapıştırmasının uygulanması için Kılavuzları Göster'in açık olması gerekir ve bu anahtar her oturumda sıfırlanır.
@@ -44,6 +48,8 @@ Bir yapıştırma gerçekleştiğinde görsel bir onay alırsınız:
 
 > [!TIP]
 > Bir kılavuzun çizgisi sonsuz kabul edildiğinden, eğrilerinizden birini kestiği yere yapıştırabilir ve oraya gerçek bir nokta bırakabilirsiniz — fazladan yapı kurmadan bir hizalamayı işaretlemenin hızlı bir yolu.
+
+Kılavuzlar yalnızca bu önizlemede değil, genel kesişim testinde de sayılır: Nokta aracıyla (ya da başka herhangi bir çizim aracı için bir nokta seçerken) bir kılavuzun geometrinizi kestiği yerin yakınına tıklayın, tam olarak o kesişime inersiniz — iki sıradan nesnenin kesişimine tıklamakla aynı şekilde. Bir kılavuz, gerçek bir nesnenin yapabildiği gibi bir *ebeveyn* olamaz — size verdiği nokta kılavuzu izleyen değil, sade bir serbest noktadır — ama bir tıklamayı hassas bir şekilde indirmek açısından tam teşekküllü bir kesişimdir.
 
 > [!NOTE]
 > Kılavuzları içeri sürüklemek, cetvellerin görünür olmasını gerektirir. Birini çıkaramıyorsanız Görünüm ▸ Cetvelleri Göster'in açık olduğunu kontrol edin. Bkz. [Cetveller](rulers).

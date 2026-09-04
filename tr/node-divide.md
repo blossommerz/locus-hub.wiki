@@ -9,7 +9,7 @@
 
 <h1><img src="../images/icons/node-divide.png" width="60" alt="Böl düğümü simgesi">&nbsp;&nbsp;&nbsp;Böl (düğüm)</h1>
 
-*Her A→B aralığını n eşit parçaya bölen n−1 nokta (Parçalar düzenlenebilir; listeleri dizin dizine eşler).*
+*Her A→B aralığını n eşit parçaya bölen n−1 nokta (Parçalar düzenlenebilir; listeleri dizin dizine eşler). Doğru Parçası'na kablolanan bir yay veya çember üzerinde de çalışır.*
 
 <p align="center"><a href="../images/tr/diagrams/node-divide-effect.png"><img src="../images/tr/diagrams/node-divide-effect.png" width="600" alt="Böl etkisi: Nokta A'dan Nokta B'ye bir doğru parçası, dört eşit aralıklı noktayla beş eşit parçaya bölünüyor."></a></p>
 
@@ -20,7 +20,7 @@
 
 ## Girişler
 
-- **Doğru Parçası** (eğri) — bölünecek aralığı iki ucuyla belirleyen bir doğru parçası; bunu *ya da* aşağıdaki iki noktayı kablayın. Kablolu bir doğru parçası, Nokta A / Nokta B'ye göre önceliklidir ve kablolanan her düz doğru parçası bölünür.
+- **Doğru Parçası** (eğri) — aralığı bölünecek bir doğru parçası, yay veya çember; bunu *ya da* aşağıdaki iki noktayı kablayın. Kablolu bir doğru parçası/yay/çember, Nokta A / Nokta B'ye göre önceliklidir ve kablolanan her düz doğru parçası, yay ve çember bölünür. Açık bir yay, düz bir aralıkla aynı şekilde n−1 iç noktasını düşürür; tam bir çemberin uç noktası olmadığından, başlangıç açısından saat yönünün tersine giderek eşit aralıklı tüm n noktasını alır.
 - **Nokta A** (nokta) / **Nokta B** (nokta) — hiçbir doğru parçası kablolu değilken kullanılan aralık uçları. Nokta listeleri dizin dizine eşleşir; bir taraftaki tek bir nokta, diğer taraftaki her noktayla paylaşılır.
 - **Parçalar** (herhangi) — her aralığın kaç eşit parçaya bölüneceği (düzenlenebilir, varsayılan 4 → 3 iç nokta). Bir sayı ya da bir değer alanı alır.
 

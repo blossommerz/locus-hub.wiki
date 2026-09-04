@@ -17,7 +17,7 @@ Une région est une forme fermée et remplie — le bloc de construction qu'on u
 
 Il y a trois façons d'en faire une.
 
-- **À partir de points.** Choisir trois points ou plus et Locus remplit le polygone qu'ils enferment.
+- **À partir de points.** Choisir trois points ou plus et Locus remplit le polygone qu'ils enferment. Si un coin a deux points réels ou plus empilés au même endroit, un sélecteur apparaît pour que vous choisissiez lequel est ce coin — la même désambiguïsation utilisée ailleurs pour une pile de points coïncidents (voir [Points](points#picking-among-stacked-points)). Cliquer à nouveau sur votre premier coin ferme la boucle **par position**, pas selon l'objet point exact que vous avez choisi, donc la région se ferme quand même de façon fiable même quand son début et sa fin résolvent vers des points différents mais coïncidents.
 - **À partir d'arêtes qui enferment.** Sélectionner des courbes qui ferment déjà une boucle et les transformer en région remplie. Quand les extrémités se touchent presque, Locus les soude pour que la limite se ferme proprement (une courte confirmation apparaît quand c'est le cas).
 - **En remplissant un espace clos.** Utiliser Remplissage (le pot de peinture) et cliquer à l'intérieur de toute zone que des courbes enferment déjà. Locus trace les courbes environnantes, découpe la limite dedans, et donne une vraie région — une qui bouge et se met à jour avec la géométrie dont elle a été découpée, et se supprime proprement quand on la retire. Remplissage fonctionne contre des segments droits, des arcs et des cercles, et aussi contre des **lignes et demi-droites infinies** — un triangle fait de trois lignes, ou deux segments et une demi-droite, chacun se remplit en une boucle propre.
 

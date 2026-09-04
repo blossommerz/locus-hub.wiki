@@ -33,6 +33,10 @@ No tienes que colocar una guía a ojo. Al crear una, puedes **escribir una coord
 - **Bloquearlas todas:** pulsa **⌘⇧;** para bloquear todas las guías a la vez (o desbloquearlas todas si alguna ya está bloqueada) — una forma rápida de congelar tus líneas de alineación para no mover una por accidente mientras trabajas, y luego liberarlas de nuevo. Una guía bloqueada sigue ajustando; simplemente no se puede arrastrar.
 - **Eliminar:** quítala como cualquier otro objeto.
 
+### Las guías se autobloquean al colocarse
+
+"Bloqueado" es un ajuste persistente, no solo un interruptor puntual sobre las guías que tienes ahora: **⌘⇧;** también cambia si las guías *nuevas* salen bloqueadas. Así que una vez que has bloqueado tus guías para congelarlas en su sitio, la siguiente guía que saques de una regla se bloquea sola en el momento en que terminas de colocarla — ya sea que la sueltes a ojo o escribas su coordenada exacta — en vez de caer desbloqueada y esperar a que la recoja el siguiente ⌘⇧;. Desbloquea, y las guías nuevas vuelven a caer libres. De cualquier forma sigue siendo el mismo atajo.
+
 ### Ajustar a guías
 
 Activa Editar ▸ Ajustar a guías (está junto a Ajustar a puntos y Ajustar a intersecciones) y los puntos nuevos se engancharán a las guías cercanas al colocarlos o arrastrarlos — la x se ajusta a la guía vertical más cercana, la y a la horizontal más cercana, cada una de forma independiente. Funciona tanto al colocar un objeto como al arrastrar un punto libre. Los ajustes a puntos e intersecciones tienen prioridad sobre los ajustes a guías cuando varios están dentro del rango. Mostrar guías tiene que estar activado para que el ajuste a guías se aplique, y el interruptor se reinicia en cada sesión.
@@ -44,6 +48,8 @@ Obtienes confirmación visual cuando un ajuste se activa:
 
 > [!TIP]
 > Como la línea de una guía se trata como infinita, puedes ajustar al punto donde cruza una de tus curvas y soltar ahí un punto real — una forma rápida de marcar una alineación sin construir geometría extra.
+
+Las guías también cuentan en las pruebas generales de intersección, no solo en esta vista previa: haz clic cerca de donde una guía cruza tu geometría con la herramienta Punto (o mientras eliges un punto para cualquier otra herramienta de dibujo) y caes exactamente en ese cruce, igual que al hacer clic en un cruce de dos objetos ordinarios. Una guía no puede ser un *padre* de la forma en que lo es un objeto real — el punto que te da es un punto libre normal, no uno que siga a la guía — pero es un cruce de primera clase para efectos de hacer aterrizar un clic con precisión.
 
 > [!NOTE]
 > Arrastrar guías requiere que las reglas estén visibles. Si no puedes sacar una, comprueba que Ver ▸ Mostrar reglas esté activado. Consulta [Reglas](rulers).

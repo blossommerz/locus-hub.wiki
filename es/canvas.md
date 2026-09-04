@@ -72,3 +72,9 @@ Mantén Mayús mientras arrastras para añadir la captura del marco a tu selecci
 
 > [!TIP]
 > Todo lo que seleccionas se mantiene resaltado, y un objeto oculto que hayas seleccionado igual se muestra para que veas lo que elegiste. Seleccionar los mismos objetos también es el punto de partida de la mayoría de las herramientas de construcción — ver [Puntos](points) y [Líneas, rayos y segmentos](lines).
+
+## Repetir el último comando
+
+**Clic derecho en el lienzo vacío** para relanzar la herramienta de dibujo que usaste más recientemente — la misma repetición al estilo AutoCAD que esperarías de un clic derecho sin nada seleccionado. Solo se activa sobre espacio vacío: haz clic derecho en un objeto y obtienes el menú contextual propio de ese objeto (una cota, por ejemplo, ofrece cambiar su tipo) en su lugar.
+
+**Return / Enter** hace lo mismo desde el teclado, y sobrevive a pulsar **Esc** antes — Locus recuerda la última herramienta con la que dibujaste incluso después de que Escape te devuelva a Seleccionar, así que Return la trae de vuelta al instante. En cualquier caso, la repetición se bloquea mientras un comando está a mitad de gesto (una selección de varios clics, una sesión de marcas, una cota parcialmente colocada), así que nunca puede dejar geometría a medio construir. Ver [Atajos de teclado](shortcuts) para la lista completa.

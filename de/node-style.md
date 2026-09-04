@@ -21,8 +21,8 @@
 ## Eingänge
 
 - **Geometrie** (beliebig) — die Form, auf die der Stil gestempelt wird.
-- **Füllung** (Farbe) — tönt das Innere der Region.
-- **Kontur** (Farbe) — färbt den Umriss oder die offene Kurve.
+- **Füllung** (Farbe) — tönt das Innere der Region. Eine Farbe mit weniger als voller Deckkraft (ihr Alpha im Farbwähler des [Farbe](node-color)-Knotens) wird durchscheinend gerendert.
+- **Kontur** (Farbe) — färbt den Umriss oder die offene Kurve. Dasselbe Alpha-Verhalten wie Füllung: eine durchscheinende Konturfarbe wird durchscheinend gerendert.
 - **Konturbreite** (Zahl) — die Konturbreite in mm; 0 = keine Kontur.
 - **Strich** (Zahl) — die Strichlänge in mm; 0 lässt es ungestrichelt.
 - **Lücke** (Zahl) — die Lückenlänge in mm zwischen den Strichen.

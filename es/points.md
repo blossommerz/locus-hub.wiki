@@ -27,6 +27,10 @@ Expande la fila de un punto libre en el panel de Capas y encontrarás campos edi
 > [!NOTE]
 > Solo los puntos libres hechos a mano son editables de esta forma. Los puntos que crea un nodo, o que son derivados (deslizadores, intersecciones, puntos medios), muestran sus coordenadas de solo lectura — están gobernados por sus padres, así que los cambias cambiando lo que los define.
 
+### Elegir entre puntos apilados
+
+Cuando dos o más puntos reales y seleccionables caen en el mismo sitio — un punto colocado a mano que se sitúa exactamente sobre un punto de nodo realizado, por ejemplo — hacer clic ahí con la herramienta Punto no agarra en silencio el que esté encima por casualidad. Aparece un pequeño selector que lista cada candidato para que elijas exactamente el que quieres, el mismo selector de desambiguación que se usa en otros sitios para una selección superpuesta (consulta [Moverse por el lienzo](canvas#selecting-objects)). Un punto único, un cruce simple, o un espacio vacío no se ven afectados — el selector solo aparece cuando hay una pila real entre la que elegir.
+
 ## Puntos sobre un objeto (deslizadores)
 
 Suelta un punto sobre un segmento, rayo, línea, círculo, arco o elipse y se une a esa curva, libre de deslizarse **a lo largo de ella** pero nunca de salirse. A menudo se llaman deslizadores. Cuando arrastras uno, se mantiene proyectado sobre su anfitrión; en un arco o arco elíptico se limita al barrido, y en un círculo o elipse completos da la vuelta.
@@ -61,6 +65,12 @@ Los deslizadores también responden al ajuste fino, pero se mueven **a lo largo 
 
 > [!NOTE]
 > El ajuste fino con flechas se aplica a puntos libres y deslizadores. Los puntos calculados — intersecciones, puntos medios, puntos de dividir — y los puntos bloqueados no responden al ajuste fino, porque su posición proviene de sus padres.
+
+## Ocultar automáticamente
+
+Activa **Ocultar puntos automáticamente** en [Preferencias](preferences#auto-hide-points) y los puntos de andamiaje que deja una construcción se ordenan solos en cuanto termina — ocultos en su sitio, no eliminados, y siempre accesibles de nuevo desde su propio interruptor de ojo en el panel de Capas.
+
+Eso incluye un **punto medio o de intersección creado por sí solo**, sin nada más construido junto a él — son ayudas de construcción al servicio del dibujo, no el dibujo en sí, así que la preferencia los oculta igual que oculta un punto sobrante de dibujar una curva. El único tipo de punto que Ocultar automáticamente deja siempre en paz es un **punto libre** simple soltado con la herramienta Punto — ya que colocar un punto libre *es* la acción completa, no hay nada que ordenar. Los puntos de dividir y los puntos que ya tenías antes de la operación tampoco se tocan nunca.
 
 ## Relacionado
 

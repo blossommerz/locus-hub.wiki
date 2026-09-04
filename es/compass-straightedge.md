@@ -23,7 +23,7 @@ Las tres viven en el **[menú Dibujar](menu-draw)** (y en la paleta de comandos)
 
 - **Regla** — una **línea** de construcción por dos puntos.
 - **Compás** — un **círculo** de construcción desde un centro y un punto sobre él.
-- **Compás: Radio** — un círculo de construcción desde un centro y una **fuente de tamaño** (un círculo, arco o segmento existente fija el radio).
+- **Compás: Radio** — un círculo de construcción desde un centro y una **fuente de tamaño** (un círculo, arco o segmento existente fija el radio). Selecciona el círculo terminado y la barra de estado nombra su fuente, con ese objeto resaltado tenuemente — ver [Compás: radio](draw-compass-radius).
 
 ## El flujo
 
@@ -46,7 +46,7 @@ Marcar señala un cruce; **trazar** dibuja el arco o segmento real que estás co
 En papel, una vez que la punta del compás está plantada no te detienes a cambiar de herramienta — sueltas las marcas que quieres y trazas los arcos completos que quieres en el mismo pase, todo desde ese único ajuste del compás. Locus los mantiene unificados exactamente por esa razón: marcar y trazar no son modos separados ni pasos separados, solo un **clic** frente a un **arrastre** sobre el mismo anfitrión en vivo.
 
 1. **Arrastra a lo largo del anfitrión** en vez de hacer clic. La vista previa cabalga sobre el anfitrión — un arco curvándose a lo largo del círculo de compás, un segmento tendido sobre la regla — con un punto en cada extremo marcando dónde se anclará.
-2. **Los extremos se ajustan a lo que ya está ahí.** Cada extremo prefiere, en orden: un punto ya sobre el anfitrión, luego un cruce del anfitrión con otra geometría, luego un punto nuevo que se desliza a lo largo de él. Así un arco trazado puede correr de una intersección a otra y quedarse anclado ahí mientras la construcción se mueve.
+2. **Los extremos se ajustan a lo que ya está ahí.** Cada extremo prefiere, en orden: un punto ya sobre el anfitrión, luego un cruce del anfitrión con otra geometría, luego un punto nuevo que se desliza a lo largo de él — y ambos extremos reciben el mismo trato. El **primer** extremo (donde presionas) se ajusta exactamente igual que el segundo (donde sueltas), así que un trazo que empieza justo sobre un punto o cruce existente lo refleja desde el primer píxel, no solo una vez terminado.
 3. **El compás conserva su radio.** Un arco trazado toma el propio centro del círculo anfitrión, así que su radio *es* el radio del compás — nada que fijar, nada que mantener sincronizado. Gira como arrastres, no siempre por el camino corto.
 
 Un extremo que **creas** arrastrando es un deslizador sobre el anfitrión — un punto real y editable, no andamiaje desechable. Se oculta en su lugar cuando trazas, ordenándose junto con el resto de la construcción, pero puedes revelarlo desde el panel de Capas y arrastrarlo a lo largo de su anfitrión para reubicar el trazo después. Un extremo que **reutilizas** — un punto o cruce existente — permanece visible. Un objeto trazado es geometría ordinaria: se estiliza, se organiza en capas (leyéndose como **arco trazado** / **recta trazada**) y exporta como cualquier arco o segmento, se puede marcar él mismo, y seleccionarlo ilumina todo su sistema anfitrión igual que hace una marca.
@@ -68,6 +68,8 @@ En el panel de Capas una marca se lee como **marca (segmento)** o **marca (arco)
 </p>
 
 Haz clic en cualquier pieza de una construcción — una marca, un arco trazado, incluso el anfitrión retirado — y Locus ilumina todo el sistema al que pertenece. El círculo anfitrión (o línea) se revela y se dibuja en **azul**, junto con las marcas y trazos construidos sobre él, mientras que la pieza exacta que hiciste clic se dibuja en **rojo** encima. Responde dos preguntas de un vistazo: qué se mueve todo junto como una construcción, y qué marca tienes agarrada exactamente.
+
+Esto sigue funcionando cuando los extremos de un objeto trazado no son andamiaje propio — un trazo que **reutilizó** un punto existente, o que cayó en un cruce que también es el anclaje de otra marca o trazo, ilumina la misma cadena completa de cualquier forma. No pierdes la vista del sistema solo porque dos construcciones compartan un punto.
 
 ## Añadir a un sistema de compás o regla
 

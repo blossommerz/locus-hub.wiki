@@ -9,9 +9,9 @@
 
 <h1><img src="images/icons/node-segment.png" width="60" alt="Segment node icon">&nbsp;&nbsp;&nbsp;Segment (node)</h1>
 
-*A finite edge between two points.*
+*A finite edge between two points — wire a list of points against a single point for a list of segments.*
 
-<p align="center"><a href="images/diagrams/node-segment-effect.png"><img src="images/diagrams/node-segment-effect.png" width="460" alt="A segment produced between two input points, A and B; the segment is accent."></a></p>
+<p align="center"><a href="images/diagrams/node-segment-effect.png"><img src="images/diagrams/node-segment-effect.png" width="460" alt="A single shared point with a list of three points; a segment runs from the shared point to each list point — a fan of three segments."></a></p>
 
 <p align="center"><a href="images/diagrams/node-segment.png"><img src="images/diagrams/node-segment.png" width="334" alt="Segment node diagram"></a></p>
 

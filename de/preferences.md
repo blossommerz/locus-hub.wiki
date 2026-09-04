@@ -20,7 +20,19 @@ Locus führt einen kleinen Satz von Einstellungen, die prägen, wie die App auss
 > **Gegen den Build prüfen**
 > Das Einstellungssystem befindet sich noch im Aufbau. Erwarte, dass die Liste der Einstellungen wächst, und prüfe die genauen Optionen gegen die Version, die du ausführst.
 
-## Arbeitseinheit
+## Einstellungen ist in Abschnitte gegliedert
+
+Der Einstellungen-Dialog gruppiert seine Zeilen in benannte Abschnitte, links aufgelistet — klicke einen an, um nur seine Zeilen zu sehen, sodass nichts auf dieser Seite eine lange Scrollstrecke ist:
+
+- **Allgemein** — Sprache, Arbeitseinheit, Autospeicher-Intervall
+- **Oberfläche** — Cursor-Stil, Kurzinfos, Befehlsbeschreibungen, Auswahlnummern
+- **Zeichnen** — Bewegungsschritt, Befehls-Sortiergrenze, Markierungslängen, Punkte automatisch ausblenden, gesperrtes Objekt sperrt Wurzeln
+- **Export** — Haarlinien-Export für SVG/DXF
+- **Video** — Videoaufnahmemodus, Maus-Visualisierung
+
+Einstellungen merkt sich, welchen Abschnitt du zuletzt geöffnet hattest, auf diesem Rechner. Alles unten ist genauso gruppiert; die Überschrift jeder Einstellung nennt ihren Abschnitt.
+
+## Arbeitseinheit *(Allgemein)*
 
 Geometrie wird in Locus immer in Millimetern gespeichert, aber du wählst die Einheiten, die du *siehst und eintippst*. Wähle aus:
 
@@ -43,21 +55,27 @@ Das ist in Ordnung, solange du in mm arbeitest. Aber sobald deine Arbeitseinheit
 
 gezeichnet in der Auswahl-Hervorhebung deines Themas, sodass er kaum zu übersehen ist. Er erscheint nur, solange die Arbeitseinheit nicht mm ist — wechsle zurück zu Millimetern, und er verschwindet von selbst. Du kannst ihn auch mit dem **×** auf dem Streifen wegklicken; er bleibt für den Rest dieses App-Laufs weggeklickt (das Schließen und erneute Öffnen des Knotenfensters bringt ihn nicht zurück) und wird bei einem echten Neustart oder wenn du das nächste Mal mm verlässt, wieder scharf gemacht.
 
-## Bewegungsschritt
+## Auswahlnummern *(Oberfläche)*
+
+Standardmäßig an. Wähle zwei oder mehr Objekte aus, und Locus zeichnet über jedes ein kleines Abzeichen — 0, 1, 2, … — in der Reihenfolge, in der du sie ausgewählt hast. Das ist dieselbe Reihenfolge, die der Knoten **Element bei Index** und boolesche Operanden verwenden, sodass du auf einen Blick siehst, welches ausgewählte Objekt welches ist, ohne raten zu müssen.
+
+Schalte es in den Einstellungen aus, wenn du die Zeichenfläche lieber frei von Abzeichen hältst — es ändert nicht, wie die Auswahlreihenfolge funktioniert, nur ob du sie siehst.
+
+## Bewegungsschritt *(Zeichnen)*
 
 Wenn der Modellierbereich fokussiert ist und du nicht in ein Feld tippst, bewegen die Pfeiltasten ausgewählte freie Punkte um einen kleinen Schritt. Halte **Shift**, um den zehnfachen Weg zurückzulegen. Du legst den Grundschritt in den Einstellungen fest, ausgedrückt in deiner aktuellen Arbeitseinheit (Standard 0,1).
 
-## Autospeicher-Intervall
+## Autospeicher-Intervall *(Allgemein)*
 
 Wie oft Locus im Hintergrund einen **Wiederherstellungs-Schnappschuss** deiner Arbeit schreibt, in Sekunden — **Standard 120**. Der Schnappschuss ist ein Sicherheitsnetz abseits des Hauptwegs; er berührt nie deine gespeicherte `.locus`-Datei, und wenn die App unerwartet beendet wird, bietet der nächste Start an, die wiederhergestellte Arbeit zurückzuholen. Siehe [Speichern & Öffnen](save-open) für das ganze Bild.
 
 Autospeichern ist eine **lizenzierte Funktion** — das Intervall gilt, wenn deine Kopie von Locus lizenziert ist.
 
-## Markierungslänge
+## Markierungslänge *(Zeichnen)*
 
 Zwei Einstellungen, in Millimetern, legen die Standardlänge der Markierungen fest, die die Werkzeuge [Zirkel & Lineal](compass-straightedge) hinterlassen — eine für **Zirkel**-Markierungen (Bogen) und eine für **Lineal**-Markierungen (Linie). Das ist nur die Startlänge; du kannst jede Markierung danach mit den Pfeiltasten Auf/Ab in der Größe ändern.
 
-## Befehls-Sortiergrenze
+## Befehls-Sortiergrenze *(Zeichnen)*
 
 Die Befehlspalette lernt, welche Befehle du am meisten nutzt, und lässt sie nach oben schweben. Unkontrolliert könnte ein Befehl, den du einmal Dutzende Male ausgeführt hast, für immer oben angepinnt bleiben — selbst nachdem du den Arbeitsmodus wechselst.
 
@@ -69,7 +87,7 @@ Die **Befehls-Sortiergrenze** begrenzt, wie stark der Verlauf eines einzelnen Be
 
 Wenn du einen Befehl mit einer sehr hohen historischen Zahl von vorher hattest, gilt die Grenze auch beim Lesen — sodass er nach einem Moduswechsel nicht oben festhängen bleibt.
 
-## Punkte automatisch ausblenden
+## Punkte automatisch ausblenden *(Zeichnen)*
 
 Standardmäßig aus. Wenn aktiviert, werden die Punkte, die eine Operation *als Nebenprodukt erzeugt* — die zusätzlichen Punkte, die sich beim Zeichnen von Kurven ansammeln — in dem Moment ausgeblendet, in dem die Operation abgeschlossen ist, um eine geschäftige Konstruktion lesbar zu halten. Sie werden nicht verschoben oder gruppiert: Sie bleiben genau dort, wo sie sind, lösen und rasten weiterhin ein, behalten ihre Zeile im Ebenen-Bedienfeld und kommen mit ihrem eigenen Auge-Schalter zurück.
 
@@ -77,11 +95,17 @@ Drei Regeln verhindern, dass etwas ausgeblendet wird, das du behalten wolltest:
 
 - Punkte, die bereits vor der Operation da waren, werden nie berührt.
 - Ein erzeugter Punkt, von dem etwas *außerhalb* der Operation abhängt, bleibt sichtbar — er ist jetzt Teil der Zeichnung, nicht Gerüst.
-- Eine Operation, deren gesamter Zweck Punkte sind — Punkt, Mittelpunkt, Schnittpunkt — lässt sie in Ruhe.
+- Ein bloßer **freier Punkt** — nur das Werkzeug Punkt — wird in Ruhe gelassen, da sein Platzieren die ganze Aktion *ist*. Ein **Mittelpunkt** oder **Schnittpunkt** hingegen wird ausgeblendet, selbst wenn er das Einzige ist, was die Operation erzeugt hat — sie sind Konstruktionshilfen, nicht die Zeichnung selbst. Siehe [Punkte](points#auto-hide).
 
 ## Raster- und Achsenanzeige
 
-Locus merkt sich deine Ansichtseinstellungen — etwa ob Raster und Achsen angezeigt werden, ob Raster, Achsen und Punktbeschriftungen angezeigt werden — sodass dein Arbeitsbereich zwischen Sitzungen so zurückkommt, wie du ihn verlassen hast.
+Locus merkt sich deine Ansichtseinstellungen — etwa ob Raster, Achsen und Punktbeschriftungen angezeigt werden — sodass dein Arbeitsbereich zwischen Sitzungen so zurückkommt, wie du ihn verlassen hast.
+
+## Video
+
+Standardmäßig aus. Schalte den **Videoaufnahmemodus** ein, und Locus legt einen kleinen **Tastendruck-Chip** — Tastenkappen plus Befehlsname — nahe dem unteren Fensterrand darüber, jedes Mal, wenn du eine Modifikator-Tastenkombination drückst, zum Aufnehmen von Screencasts und Tutorials. Es ist eine passive Überlagerung: Sie fängt den Tastendruck nie ab, also verhält sich die App identisch, egal ob sie ein- oder ausgeschaltet ist. Siehe [Tastaturkürzel](shortcuts#keystroke-overlay-video-recording-mode), um zu sehen, wie das aussieht.
+
+Ein zweiter Schalter, **Vollständige Maus-Visualisierung**, zählt nur, während der Videoaufnahmemodus an ist: Er fixiert eine Maustasten-Anzeige am unteren Fensterrand neben den Tastendruck-Chips. Schalte ihn aus, und Scrollen zeigt stattdessen ein kleines Rad-Symbol am Cursor, und die Tastendruck-Chips rücken herunter, um seinen Platz einzunehmen.
 
 > [!TIP]
 > Die meisten Einstellungen gelten in dem Moment, in dem du sie änderst. Die einzige Ausnahme ist die Sprache, die das Fenster neu lädt, damit sich jedes Menü und jede Beschriftung neu aufbaut — siehe [Sprache & Internationalisierung](internationalization).

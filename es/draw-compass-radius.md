@@ -16,3 +16,5 @@
 **Menú:** Dibujar ▸ Compás: radio  ·  **En profundidad:** [Compás y regla](compass-straightedge)
 
 Coloca el centro y luego elige un círculo, arco o segmento existente para fijar el radio — el círculo de construcción iguala el tamaño de ese objeto. Marca sus cruces y luego ocúltalo como cualquier construcción.
+
+Selecciona después un círculo de compás-radio y la barra de estado nombra su fuente — **«Radio desde …»** seguido del nombre de ese objeto — con el propio objeto fuente resaltado tenuemente en el lienzo, así que el vínculo entre ambos se mantiene visible incluso después de que el círculo esté terminado y su anfitrión guardado.

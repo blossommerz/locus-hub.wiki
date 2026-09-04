@@ -26,6 +26,7 @@ Locus a deux fenêtres — Modélisation (le canevas de dessin) et Nœuds (l'éd
 |---|---|
 | `V` / `P` / `L` / `C` | Changer d'outil (sélectionner, point, ligne, cercle) |
 | `Échap` | Annuler l'action en cours, ou désélectionner |
+| `Retour` / `Entrée` | Répéter la dernière commande de dessin — survit à Échap. Un clic droit sur le canevas vide fait la même chose. Voir [Répéter la dernière commande](canvas#repeating-the-last-command) |
 | `Suppr` / `Retour arrière` | Supprimer la sélection |
 | `⌘A` | Tout sélectionner |
 | `⌘I` | Sélection inverse |
@@ -38,15 +39,19 @@ Locus a deux fenêtres — Modélisation (le canevas de dessin) et Nœuds (l'éd
 | `⌘Y` | Basculer le [mode Schématique](canvas#schematic-mode) — remplissages gris de substitution + limites en trait fin |
 | `⌘;` | Afficher / masquer tous les repères |
 | `⌘⇧;` | Verrouiller / déverrouiller tous les repères |
-| `⌘0` / `⌘=` / `⌘-` | Zoom pour ajuster / zoom avant / zoom arrière |
-| `⌘⇧0` | Réinitialiser le zoom à 100 % |
-| `⇧2` | Zoomer sur la sélection |
+| `⌘9` | Zoom pour ajuster — cadrer toute la géométrie dans la vue |
+| `⌘0` | Réinitialiser le zoom à 100 % |
+| `⌘8` | Zoom pour ajuster la sélection |
+| `⌘=` / `⌘-` | Zoom avant / arrière |
 | Touches fléchées | Déplacer finement les points libres sélectionnés |
 | Maj + flèche | Déplacer dix fois plus loin |
 | Maj (en dessinant) | Contraindre la forme en cours de dessin |
 
 > [!NOTE]
 > Tout sélectionner et sélection inverse sont suspendus pendant qu'on tape dans un champ de valeur, pour qu'ils ne se déclenchent pas en pleine édition.
+
+> [!NOTE]
+> **Remarque Windows :** le zoom pour ajuster se trouvait auparavant sur Ctrl+Maj+0, mais Windows réserve cette combinaison au niveau du système d'exploitation. Il se trouve maintenant sur **Ctrl+9** sur toutes les plateformes, donc il fonctionne toujours.
 
 ## Fenêtre de Nœuds
 
@@ -60,8 +65,15 @@ Locus a deux fenêtres — Modélisation (le canevas de dessin) et Nœuds (l'éd
 | `⌘D` | Dupliquer les nœuds sélectionnés |
 | `⌘F` | Trouver un nœud (ouvre la palette de recherche) |
 | `⌘Z` / `⌘⇧Z` | Annuler / Rétablir (un historique séparé de celui de Modélisation) |
+| `⌘9` | Zoom pour ajuster — cadrer tout le graphe de nœuds |
+| `⌘0` | Réinitialiser le zoom à 100 % |
+| `⌘=` / `⌘-` | Zoom avant / arrière |
 | `Tab` / `⇧Tab` | Avancer / reculer dans les champs de valeur modifiables |
 | Alt-clic sur un câble | Ajouter un point de passage pour reformer le câble |
 
 > [!TIP]
 > La fenêtre de Nœuds garde son propre historique d'annulation, indépendant de la fenêtre de Modélisation. Annuler dans un panneau ne touche jamais l'autre.
+
+## Puce de touche à l'écran (mode d'enregistrement vidéo)
+
+Activez le **mode d'enregistrement vidéo** dans [Réglages…](preferences#video) et Locus affiche chaque raccourci avec modificateur que vous appuyez — capuchons de touche plus nom de la commande — sous forme de puce près du bas de la fenêtre, pour les captures d'écran vidéo et les tutoriels. C'est une pure superposition : elle n'intercepte jamais la frappe, donc tout ce qui précède fonctionne exactement de la même façon qu'elle soit activée ou non. Voir [Préférences](preferences#video) pour l'interrupteur et l'indicateur de bouton de souris associé.

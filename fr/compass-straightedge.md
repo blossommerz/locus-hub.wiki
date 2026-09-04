@@ -23,7 +23,7 @@ Les trois se trouvent dans le **[menu Dessiner](menu-draw)** (et la palette de c
 
 - **Règle** — une **ligne** de construction passant par deux points.
 - **Compas** — un **cercle** de construction à partir d'un centre et d'un point dessus.
-- **Compas : rayon** — un cercle de construction à partir d'un centre et d'une **source de taille** (un cercle, un arc ou un segment existant fixe le rayon).
+- **Compas : rayon** — un cercle de construction à partir d'un centre et d'une **source de taille** (un cercle, un arc ou un segment existant fixe le rayon). Sélectionnez le cercle terminé et la barre d'état nomme sa source, avec cet objet légèrement surligné — voir [Compas : rayon](draw-compass-radius).
 
 ## Le déroulement
 
@@ -46,10 +46,10 @@ Marquer note un croisement ; **tracer** dépose l'arc ou le segment réel que vo
 Sur papier, une fois la pointe du compas plantée, vous ne vous arrêtez pas pour changer d'outil — vous déposez les marques que vous voulez et tracez les arcs complets que vous voulez dans la même passe, tout cela depuis ce seul réglage du compas. Locus les garde unifiés exactement pour cette raison : marquer et tracer ne sont pas des modes ou des étapes séparés, juste un **clic** contre un **glissement** sur le même hôte en direct.
 
 1. **Glissez le long de l'hôte** au lieu de cliquer. L'aperçu suit l'hôte — un arc qui s'incurve le long du cercle de compas, un segment posé sur la règle — avec un point à chaque extrémité marquant où il s'ancrera.
-2. **Les extrémités s'aimantent sur ce qui existe déjà.** Chaque extrémité préfère, dans l'ordre : un point déjà sur l'hôte, puis un croisement de l'hôte avec une autre géométrie, puis un nouveau point qui glisse le long de lui. Ainsi un arc tracé peut courir d'une intersection à une autre et y rester épinglé pendant que la construction bouge.
+2. **Les extrémités s'aimantent sur ce qui existe déjà.** Chaque extrémité préfère, dans l'ordre : un point déjà sur l'hôte, puis un croisement de l'hôte avec une autre géométrie, puis un nouveau point qui glisse le long de lui — et les deux extrémités reçoivent le même traitement. La **première** extrémité (là où vous appuyez) s'aimante exactement comme la seconde (là où vous relâchez), donc un tracé qui commence pile sur un point ou un croisement existant l'affiche honnêtement dès le premier pixel, pas seulement une fois terminé.
 3. **Le compas garde son rayon.** Un arc tracé prend le centre du cercle hôte lui-même, donc son rayon *est* le rayon du compas — rien à régler, rien à garder synchronisé. Il s'enroule dans le sens où vous glissez, pas toujours dans le sens court.
 
-Une extrémité que vous **créez** en glissant est un point mobile sur l'hôte — un vrai point modifiable, pas un échafaudage jetable. Elle se masque en place quand vous tracez, se rangeant avec le reste de la construction, mais vous pouvez la révéler depuis le panneau Calques et la faire glisser le long de son hôte pour replacer le tracé plus tard. Une extrémité que vous **réutilisez** — un point ou un croisement existant — reste visible. Un objet tracé est une géométrie ordinaire : il se stylise, se range en calques (se lisant comme **marque droite** / **marque d'arc**) et s'exporte comme n'importe quel arc ou segment, il peut lui-même être marqué, et le sélectionner illumine tout son système hôte, exactement comme une marque.
+Une extrémité que vous **créez** en glissant est un point mobile sur l'hôte — un vrai point modifiable, pas un échafaudage jetable. Elle se masque en place quand vous tracez, se rangeant avec le reste de la construction, mais vous pouvez la révéler depuis le panneau Calques et la faire glisser le long de son hôte pour replacer le tracé plus tard. Une extrémité que vous **réutilisez** — un point ou un croisement existant — reste visible. Un objet tracé est une géométrie ordinaire : il se stylise, se range en calques (se lisant comme **arc tracé** / **droite tracée**) et s'exporte comme n'importe quel arc ou segment, il peut lui-même être marqué, et le sélectionner illumine tout son système hôte, exactement comme une marque.
 
 Un clic et un glissement sont distingués au relâchement, donc un petit tremblement compte quand même comme un clic — et un simple clic ne fait toujours que marquer.
 

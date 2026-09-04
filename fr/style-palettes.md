@@ -17,6 +17,10 @@ Chaque objet dessiné porte un **trait** : une couleur, une largeur, et un point
 
 L'épaisseur d'un trait se mesure en **millimètres**, pas en pixels d'écran — les mêmes poids qu'un dessinateur technique utilise (la série ISO 128 va de 0,13, 0,18, 0,25, 0,35, 0,50, 0,70, 1,00, 1,40 mm). Les épaisseurs s'échelonnent avec le zoom, donc un trait fin de 0,13 mm et un trait lourd de 1,4 mm gardent leur vrai rapport en zoomant, et ils s'exportent à ces tailles réelles.
 
+## Les échantillons peuvent être translucides
+
+La couleur d'un échantillon peut porter sa propre opacité — les huit pigments de la palette **Crayon de couleur** sont tous encrés à opacité partielle, ce qui explique pourquoi ils se lisent comme translucides plutôt que plats. Remplissez ou tracez un contour avec un échantillon dont l'opacité est inférieure à 100 % et la géométrie à laquelle il s'applique se rend transparente d'autant, comme l'Alpha d'un nœud Couleur.
+
 ## Les huit palettes
 
 <p align="center"><a href="../images/fr/diagrams/style-palettes.png"><img src="../images/fr/diagrams/style-palettes.png" width="100%" alt="Les huit palettes de style en grille — chaque palette une rangée de ses huit emplacements de trait ordonnés (Graphite 4H à 6B, plumes ISO Rapidograph, cercle chromatique Crayon de couleur, Sépia, ISO 128 codé par pointillés, Blueprint, AutoCAD, Fusion), les emplacements alignés en colonnes à travers toutes les palettes"></a></p>

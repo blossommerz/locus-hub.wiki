@@ -15,4 +15,6 @@
 
 **Menü:** Çiz ▸ Pergel: Yarıçap  ·  **Ayrıntılı:** [Pergel ve cetvel](compass-straightedge)
 
-Merkezi yerleştir, sonra yarıçapı belirlemek için mevcut bir çember, yay veya doğru parçası seç — yapı çemberi o nesnenin boyutuyla eşleşir. Kesişimlerini işaretle, sonra herhangi bir yapı gibi gizle.
+Merkezi yerleştirin, sonra yarıçapı belirlemek için mevcut bir çember, yay veya doğru parçası seçin — yapı çemberi o nesnenin boyutuyla eşleşir. Kesişimlerini işaretleyin, sonra herhangi bir yapı gibi gizleyin.
+
+Daha sonra bir pergel-yarıçap çemberini seçin, durum çubuğu kaynağını adlandırır — o nesnenin adının izlediği **"Şuradan yarıçap: …"** — kaynak nesnenin kendisi de tuval üzerinde hafifçe vurgulanır, böylece çember bittikten ve taşıyıcısı derli toplu kaldırıldıktan sonra bile ikisi arasındaki bağlantı görünür kalır.

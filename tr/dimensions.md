@@ -33,7 +33,7 @@ Bir ölçüyü **düğüm grafiğinde** de inşa edebilirsiniz — bkz. [Ölçü
 2. Aynı şekilde aralığın bitişine tıklayın.
 3. Ölçü çizgisinin nerede oturmasını istediğinize tıklayın — bu, ölçtüğü şeyin yanında ne kadar uzağa yüzeceğini ayarlar.
 
-Ilerledikçe imlecinizi canlı bir önizleme izler. Bitmiş ölçü, uzatma çizgilerini, ok başlı ölçü çizgisini ve değeri doğru boyunca dik küçük bir çip üzerinde gösterir. Sayı, o birimin hassasiyetinde geçerli çalışma biriminde (**milimetre**) okunur.
+Ilerledikçe imlecinizi canlı bir önizleme izler. Bitmiş ölçü, uzatma çizgilerini, ok başlı ölçü çizgisini ve değeri doğru boyunca dik küçük bir çip üzerinde gösterir. Sayı, geçerli çalışma biriminizde (**milimetre**), **sondaki sıfırlar kırpılarak en fazla dört ondalık basamağa** yuvarlanarak okunur — böylece tam 25 mm `25` olarak okunur, `25.0000` olarak değil, hassasiyete ihtiyaç duyan bir değer ise onu gösterir. Aynı kural bir radyal ölçünün yarıçap/çap okumasına ve bir açısal ölçünün derece okumasına da uygulanır.
 
 **Radyal** ve **Açısal**'ın her birinin kendi tıklama sırası vardır — sayfalarına bakın.
 

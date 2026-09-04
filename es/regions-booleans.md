@@ -17,7 +17,7 @@ Una región es una forma cerrada y rellena — el elemento constructivo que unes
 
 Hay tres formas de hacer una.
 
-- **A partir de puntos.** Elige tres o más puntos y Locus rellena el polígono que encierran.
+- **A partir de puntos.** Elige tres o más puntos y Locus rellena el polígono que encierran. Si una esquina tiene dos o más puntos reales apilados en el mismo sitio, aparece un selector para que elijas cuál es esa esquina — la misma desambiguación que se usa en otros sitios para una pila de puntos coincidentes (consulta [Puntos](points#picking-among-stacked-points)). Volver a hacer clic en tu primera esquina cierra el bucle **por posición**, no por el objeto de punto exacto que elegiste, así que la región sigue cerrando de forma fiable incluso cuando su inicio y su fin resuelven a puntos distintos pero coincidentes.
 - **A partir de bordes que encierran.** Selecciona curvas que ya cierran un bucle y conviértelas en una región rellena. Cuando los extremos están casi tocándose, Locus los suelda para que el borde cierre limpiamente (recibirás una breve confirmación cuando ocurra).
 - **Rellenando un espacio encerrado.** Recurre a Relleno (el bote de pintura) y haz clic dentro de cualquier área que las curvas ya encierren. Locus traza las curvas circundantes, recorta el borde de ellas, y te entrega una región real — una que se mueve y se actualiza con la geometría de la que se recortó, y que se borra limpiamente cuando la eliminas. Relleno funciona contra segmentos rectos, arcos y círculos, y también contra **líneas infinitas y rayos** — un triángulo hecho de tres líneas, o dos segmentos y un rayo, cada uno inunda hasta un bucle limpio.
 
