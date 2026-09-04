@@ -11,7 +11,7 @@
 
 *Divide un tramo, segmento, arco o círculo en partes iguales.*
 
-<p align="center"><a href="../images/es/diagrams/node-divide-effect.png"><img src="../images/es/diagrams/node-divide-effect.png" width="600" alt="Un segmento del Punto A al Punto B con puntos de división acentuados marcando partes iguales a lo largo de él."></a></p>
+<p align="center"><a href="../images/es/diagrams/node-divide-effect.png"><img src="../images/es/diagrams/node-divide-effect.png" width="100%" alt="Un segmento del Punto A al Punto B con puntos de división acentuados marcando partes iguales a lo largo de él."></a></p>
 
 **Menú:** Construir ▸ Dividir  ·  **Nodo:** [Dividir](node-divide)  ·  **En profundidad:** [Puntos](points)
 

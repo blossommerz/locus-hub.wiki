@@ -11,7 +11,7 @@
 
 *Her A→B aralığını n eşit parçaya bölen n−1 nokta (Parçalar düzenlenebilir; listeleri dizin dizine eşler). Doğru Parçası'na kablolanan bir yay veya çember üzerinde de çalışır.*
 
-<p align="center"><a href="../images/tr/diagrams/node-divide-effect.png"><img src="../images/tr/diagrams/node-divide-effect.png" width="600" alt="Böl etkisi: Nokta A'dan Nokta B'ye bir doğru parçası, dört eşit aralıklı noktayla beş eşit parçaya bölünüyor."></a></p>
+<p align="center"><a href="../images/tr/diagrams/node-divide-effect.png"><img src="../images/tr/diagrams/node-divide-effect.png" width="100%" alt="Böl etkisi: Nokta A'dan Nokta B'ye bir doğru parçası, dört eşit aralıklı noktayla beş eşit parçaya bölünüyor."></a></p>
 
 <p align="center"><a href="../images/tr/diagrams/node-divide.png"><img src="../images/tr/diagrams/node-divide.png" width="334" alt="Böl düğümü şeması"></a></p>
 

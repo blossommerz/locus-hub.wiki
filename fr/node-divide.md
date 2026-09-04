@@ -11,7 +11,7 @@
 
 *Les n−1 points qui divisent chaque intervalle A→B en n parties égales (Parties est modifiable ; apparie les listes index par index). Fonctionne aussi sur un arc ou un cercle connecté à Segment.*
 
-<p align="center"><a href="../images/fr/diagrams/node-divide-effect.png"><img src="../images/fr/diagrams/node-divide-effect.png" width="600" alt="Effet de Diviser : un segment de Point A à Point B divisé en cinq parties égales par quatre points également espacés."></a></p>
+<p align="center"><a href="../images/fr/diagrams/node-divide-effect.png"><img src="../images/fr/diagrams/node-divide-effect.png" width="100%" alt="Effet de Diviser : un segment de Point A à Point B divisé en cinq parties égales par quatre points également espacés."></a></p>
 
 <p align="center"><a href="../images/fr/diagrams/node-divide.png"><img src="../images/fr/diagrams/node-divide.png" width="334" alt="Diagramme du nœud Diviser"></a></p>
 

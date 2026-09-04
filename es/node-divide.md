@@ -11,7 +11,7 @@
 
 *Los n−1 puntos que dividen cada tramo A→B en n partes iguales (Partes es editable; empareja listas índice a índice). También funciona con un arco o círculo conectado a Segmento.*
 
-<p align="center"><a href="../images/es/diagrams/node-divide-effect.png"><img src="../images/es/diagrams/node-divide-effect.png" width="600" alt="Efecto de Dividir: un segmento del Punto A al Punto B dividido en cinco partes iguales por cuatro puntos espaciados uniformemente."></a></p>
+<p align="center"><a href="../images/es/diagrams/node-divide-effect.png"><img src="../images/es/diagrams/node-divide-effect.png" width="100%" alt="Efecto de Dividir: un segmento del Punto A al Punto B dividido en cinco partes iguales por cuatro puntos espaciados uniformemente."></a></p>
 
 <p align="center"><a href="../images/es/diagrams/node-divide.png"><img src="../images/es/diagrams/node-divide.png" width="334" alt="Diagrama del nodo Dividir"></a></p>
 

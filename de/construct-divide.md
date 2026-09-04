@@ -11,7 +11,7 @@
 
 *Eine Spanne, ein Segment, einen Bogen oder einen Kreis in gleiche Teile aufteilen.*
 
-<p align="center"><a href="../images/de/diagrams/node-divide-effect.png"><img src="../images/de/diagrams/node-divide-effect.png" width="600" alt="Ein Segment von Punkt A zu Punkt B mit Akzent-Teilungspunkten, die gleiche Teile entlang markieren."></a></p>
+<p align="center"><a href="../images/de/diagrams/node-divide-effect.png"><img src="../images/de/diagrams/node-divide-effect.png" width="100%" alt="Ein Segment von Punkt A zu Punkt B mit Akzent-Teilungspunkten, die gleiche Teile entlang markieren."></a></p>
 
 **Menü:** Konstruieren ▸ Teilen  ·  **Knoten:** [Teilen](node-divide)  ·  **Vertiefung:** [Punkte](points)
 

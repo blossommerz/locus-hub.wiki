@@ -11,7 +11,7 @@
 
 *Bir aralığı, doğru parçasını, yayı veya çemberi eşit parçalara bölün.*
 
-<p align="center"><a href="../images/tr/diagrams/node-divide-effect.png"><img src="../images/tr/diagrams/node-divide-effect.png" width="600" alt="A Noktasından B Noktasına bir doğru parçası, boyunca eşit parçaları işaretleyen vurgulu bölme noktalarıyla."></a></p>
+<p align="center"><a href="../images/tr/diagrams/node-divide-effect.png"><img src="../images/tr/diagrams/node-divide-effect.png" width="100%" alt="A Noktasından B Noktasına bir doğru parçası, boyunca eşit parçaları işaretleyen vurgulu bölme noktalarıyla."></a></p>
 
 **Menü:** Yapı ▸ Böl  ·  **Düğüm:** [Böl](node-divide)  ·  **Ayrıntılı:** [Noktalar](points)
 

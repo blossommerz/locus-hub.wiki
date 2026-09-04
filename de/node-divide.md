@@ -11,7 +11,7 @@
 
 *Die n−1 Punkte, die jede A→B-Spanne in n gleiche Teile teilen (Teile ist editierbar; paart Listen index-für-index). Funktioniert auch mit einem Bogen oder Kreis, der in Segment verdrahtet ist.*
 
-<p align="center"><a href="../images/de/diagrams/node-divide-effect.png"><img src="../images/de/diagrams/node-divide-effect.png" width="600" alt="Teilen-Effekt: ein Segment von Punkt A zu Punkt B, geteilt in fünf gleiche Teile durch vier gleichmäßig verteilte Punkte."></a></p>
+<p align="center"><a href="../images/de/diagrams/node-divide-effect.png"><img src="../images/de/diagrams/node-divide-effect.png" width="100%" alt="Teilen-Effekt: ein Segment von Punkt A zu Punkt B, geteilt in fünf gleiche Teile durch vier gleichmäßig verteilte Punkte."></a></p>
 
 <p align="center"><a href="../images/de/diagrams/node-divide.png"><img src="../images/de/diagrams/node-divide.png" width="334" alt="Teilen – Knotendiagramm"></a></p>
 

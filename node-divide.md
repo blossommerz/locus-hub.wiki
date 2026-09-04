@@ -11,7 +11,7 @@
 
 *The n−1 points that split each A→B span into n equal pieces (Parts is editable; pairs lists index-for-index). Also works on an arc or circle wired into Segment.*
 
-<p align="center"><a href="images/diagrams/node-divide-effect.png"><img src="images/diagrams/node-divide-effect.png" width="600" alt="Divide effect: a segment from Point A to Point B split into five equal parts by four evenly spaced points."></a></p>
+<p align="center"><a href="images/diagrams/node-divide-effect.png"><img src="images/diagrams/node-divide-effect.png" width="100%" alt="Divide effect: a segment from Point A to Point B split into five equal parts by four evenly spaced points."></a></p>
 
 <p align="center"><a href="images/diagrams/node-divide.png"><img src="images/diagrams/node-divide.png" width="334" alt="Divide node diagram"></a></p>
 

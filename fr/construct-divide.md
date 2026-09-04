@@ -11,7 +11,7 @@
 
 *Diviser un intervalle, un segment, un arc ou un cercle en parties égales.*
 
-<p align="center"><a href="../images/fr/diagrams/node-divide-effect.png"><img src="../images/fr/diagrams/node-divide-effect.png" width="600" alt="Un segment du point A au point B avec des points de division en couleur d'accent marquant des parties égales le long de lui."></a></p>
+<p align="center"><a href="../images/fr/diagrams/node-divide-effect.png"><img src="../images/fr/diagrams/node-divide-effect.png" width="100%" alt="Un segment du point A au point B avec des points de division en couleur d'accent marquant des parties égales le long de lui."></a></p>
 
 **Menu :** Construire ▸ Diviser  ·  **Nœud :** [Diviser](node-divide)  ·  **Pour aller plus loin :** [Points](points)
 
