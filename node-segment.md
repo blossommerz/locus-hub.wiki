@@ -23,9 +23,11 @@
 - **Start** (point) — the point the segment begins at.
 - **End** (point) — the point the segment ends at.
 
+Point lists pair index-for-index. Wire a *list* of points into one side and a *single* point into the other, and that single point is shared with every point on the list — one segment per list entry.
+
 ## Outputs
 
-- **Segment** (curve) — the finite straight edge between the two points.
+- **Segment** (curve) — the finite straight edge between the two points — a single segment, or a list of segments when a list is wired in.
 
 ## Related
 

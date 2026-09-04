@@ -33,7 +33,7 @@ With **Dimension: Linear**, work in three clicks:
 2. Click the end of the span, the same way.
 3. Click where you want the dimension line to sit — this sets how far it floats off to the side of what it measures.
 
-A live preview follows your cursor as you go. The finished dimension shows extension lines, the dimension line with arrowheads, and the value on a small chip, upright along the line. The number reads in your current working unit (**millimetres**) at that unit's precision.
+A live preview follows your cursor as you go. The finished dimension shows extension lines, the dimension line with arrowheads, and the value on a small chip, upright along the line. The number reads in your current working unit (**millimetres**), rounded to **up to four decimal places with trailing zeros trimmed** — so a clean 25 mm reads as `25`, not `25.0000`, while a value that needs the precision shows it. The same rule applies to a radial dimension's radius/diameter and an angular dimension's degree read-out.
 
 **Radial** and **Angular** each have their own click sequence — see their pages.
 

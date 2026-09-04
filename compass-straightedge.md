@@ -23,7 +23,7 @@ All three live in the **[Draw menu](menu-draw)** (and the command palette):
 
 - **Straightedge** — a construction **line** through two points.
 - **Compass** — a construction **circle** from a center and a point on it.
-- **Compass: Radius** — a construction circle from a center and a **size source** (an existing circle, arc, or segment sets the radius).
+- **Compass: Radius** — a construction circle from a center and a **size source** (an existing circle, arc, or segment sets the radius). Select the finished circle and the status bar names its source, with that object faintly highlighted — see [Compass: Radius](draw-compass-radius).
 
 ## The flow
 
@@ -46,7 +46,7 @@ Ticking marks a crossing; **striking** lays down the actual arc or segment you'r
 On paper, once the compass point is planted you don't stop to switch tools — you drop the ticks you want and strike the full arcs you want in the same pass, all off that one setting of the compass. Locus keeps them unified for exactly that reason: ticking and striking aren't separate modes or separate steps, just a **click** versus a **drag** on the same live host.
 
 1. **Drag along the host** instead of clicking. The preview rides the host — an arc bowing along the compass circle, a segment lying on the straightedge — with a dot at each end marking where it will anchor.
-2. **Ends snap to what's already there.** Each end prefers, in order: a point already on the host, then a crossing of the host with other geometry, then a fresh point that slides along it. So a struck arc can run from one intersection to another and stay pinned there as the construction moves.
+2. **Ends snap to what's already there.** Each end prefers, in order: a point already on the host, then a crossing of the host with other geometry, then a fresh point that slides along it — and both ends get the same treatment. The **first** end (where you press down) snaps exactly like the second (where you release), so a strike that starts right on an existing point or crossing is honest about it from the first pixel, not just once it's finished.
 3. **The compass keeps its radius.** A struck arc takes the host circle's own center, so its radius *is* the compass radius — nothing to set, nothing to keep in sync. It winds the way you drag, not always the short way around.
 
 An end you **create** by dragging is a glider on the host — a real, editable point, not throwaway scaffolding. It hides in place when you strike, tidying away with the rest of the construction, but you can reveal it from the Layers panel and drag it along its host to re-place the strike later. An end you **reuse** — an existing point or crossing — stays visible. A struck object is ordinary geometry: it styles, layers (reading as **struck arc** / **struck seg**), and exports like any arc or segment, it can itself be ticked, and selecting it lights up its whole host system just as a tick does.
@@ -68,6 +68,8 @@ In the Layers panel a tick reads as **tick (segment)** or **tick (arc)** so you 
 </p>
 
 Click any one piece of a construction — a tick, a struck arc, even the retired host — and Locus lights up the whole system it belongs to. The host circle (or line) is revealed and drawn in **blue**, together with the ticks and strikes built on it, while the exact piece you clicked is drawn in **red** on top. It answers two questions at a glance: what all moves together as one construction, and which mark you actually have hold of.
+
+This still works when a struck object's ends aren't scaffolding of its own — a strike that **reused** an existing point, or landed on a crossing that's also the anchor of some other tick or strike, lights up the same whole chain either way. You don't lose the system view just because two constructions happen to share a point.
 
 ## Adding to a compass or straightedge system
 

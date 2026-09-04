@@ -17,6 +17,10 @@ Every object you draw carries a **stroke**: a colour, a width, and an optional d
 
 A stroke's width is measured in **millimetres**, not screen pixels — the same weights a draftsperson reaches for (the ISO 128 series runs 0.13, 0.18, 0.25, 0.35, 0.50, 0.70, 1.00, 1.40 mm). Widths scale with zoom, so a 0.13 mm hairline and a 1.4 mm heavy line keep their true relationship as you zoom, and they export at those real sizes.
 
+## Swatches can be translucent
+
+A swatch's colour can carry its own opacity — the **Colored Pencil** palette's eight pigments are all inked at partial opacity, which is why they read as translucent rather than flat. Fill or stroke a swatch with opacity below 100% and the geometry it's applied to renders see-through by that amount, same as a Color node's Alpha.
+
 ## The eight palettes
 
 <p align="center"><a href="images/diagrams/style-palettes.png"><img src="images/diagrams/style-palettes.png" width="100%" alt="The eight style palettes as a grid — each palette a row of its eight ordered stroke slots (Graphite 4H to 6B, Rapidograph ISO nibs, Colored Pencil hue ring, Sepia, ISO 128 dash-coded, Blueprint, AutoCAD, Fusion), with the slots aligned in columns across every palette"></a></p>

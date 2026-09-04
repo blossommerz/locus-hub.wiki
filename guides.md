@@ -33,6 +33,10 @@ You don't have to place a guide by eye. When you create one, you can **type an e
 - **Lock them all:** press **⌘⇧;** to lock every guide at once (or unlock them all if any are already locked) — a quick way to freeze your alignment lines so you don't nudge one while working, then free them again. A locked guide still snaps; it just can't be dragged.
 - **Delete:** remove it like any other object.
 
+### Guides auto-lock when placed
+
+"Locked" is a persistent setting, not just a one-off toggle on the guides you have now: **⌘⇧;** also flips whether *new* guides come out locked. So once you've locked your guides to freeze them in place, the next guide you pull off a ruler locks itself the moment you finish placing it — whether you drop it by eye or type its exact coordinate — instead of landing unlocked and waiting to be swept up by the next ⌘⇧;. Unlock, and new guides go back to landing free. Either way it's still just the one shortcut.
+
 ### Snapping to guides
 
 Turn on Edit ▸ Snap to Guides (it sits alongside Snap to Points and Snap to Intersections) and new points will latch onto nearby guides as you place or drag them — the x pulls onto the nearest vertical guide, the y onto the nearest horizontal one, each independently. It works both while placing an object and while dragging a free point. Point and intersection snaps take priority over guide snaps when several are in range. Show Guides has to be on for guide-snapping to apply, and the toggle resets each session.
@@ -44,6 +48,8 @@ You get visual confirmation when a snap catches:
 
 > [!TIP]
 > Because a guide's line is treated as infinite, you can snap to where it crosses one of your curves and drop a real point there — a quick way to mark an alignment without building extra construction.
+
+Guides count in general intersection testing too, not just this preview: click near where a guide crosses your geometry with the Point tool (or while picking a point for any other drawing tool) and you land exactly on that crossing, the same as clicking a crossing of two ordinary objects. A guide can't be a *parent* the way a real object can — the point it gives you is a plain free point, not one that tracks the guide — but it's a first-class crossing for the purpose of landing a click precisely.
 
 > [!NOTE]
 > Dragging guides in requires rulers to be visible. If you can't pull one out, check that View ▸ Show Rulers is on. See [Rulers](rulers).

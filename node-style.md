@@ -21,8 +21,8 @@
 ## Inputs
 
 - **Geometry** (any) — the shape to stamp the style onto.
-- **Fill** (colour) — tints the region's interior.
-- **Stroke** (colour) — colours the outline or open curve.
+- **Fill** (colour) — tints the region's interior. A colour with less than full opacity (its Alpha in the [Color](node-color) node's picker) renders translucent.
+- **Stroke** (colour) — colours the outline or open curve. Same alpha behaviour as Fill: a translucent stroke colour renders translucent.
 - **Stroke W** (number) — the stroke width in mm; 0 = no stroke.
 - **Dash** (number) — the dash length in mm; 0 leaves it undashed.
 - **Gap** (number) — the gap length in mm between dashes.

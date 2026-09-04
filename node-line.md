@@ -20,12 +20,14 @@
 
 ## Inputs
 
-- **Point 1** (point) — the first point the line passes through.
-- **Point 2** (point) — the second point the line passes through.
+- **Point 1** (point) — the first point each line passes through.
+- **Point 2** (point) — the second point each line passes through.
+
+Point lists pair index-for-index. Wire a *list* of points into one side and a *single* point into the other, and that single point is shared with every point on the list — one line per list entry. Unequal lists that are both longer than one pair to the shorter list's length.
 
 ## Outputs
 
-- **Line** (curve) — the infinite line through the two points.
+- **Line** (curve) — the infinite line through each pair of points — a single line, or a list of lines when a list is wired in.
 
 ## Related
 

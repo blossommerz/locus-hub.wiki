@@ -9,13 +9,13 @@
 
 <h1><img src="images/icons/cmd-tool-divide.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Divide (tool)</h1>
 
-*Split a span or segment into equal parts.*
+*Split a span, segment, arc, or circle into equal parts.*
 
 <p align="center"><a href="images/diagrams/node-divide-effect.png"><img src="images/diagrams/node-divide-effect.png" width="600" alt="A segment from Point A to Point B with accent division points marking equal parts along it."></a></p>
 
 **Menu:** Construct ▸ Divide  ·  **Node:** [Divide](node-divide)  ·  **In depth:** [Points](points)
 
-Pick the two endpoints (or a segment) and set the number of parts; Locus drops evenly-spaced points between them.
+Pick the two endpoints (or a segment, arc, or circle) and set the number of parts; Locus drops evenly-spaced points between them. Divide an open arc and it drops its interior points, same as a straight span. Divide a full circle and — since a circle has no endpoints — it gets all n points, evenly spaced starting from the circle's start angle.
 
 ## Related
 

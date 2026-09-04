@@ -17,7 +17,7 @@ A region is a closed, filled shape — the building block you union, subtract, a
 
 There are three ways to make one.
 
-- **From points.** Pick three or more points and Locus fills the polygon they enclose.
+- **From points.** Pick three or more points and Locus fills the polygon they enclose. If a corner has two or more real points stacked on the same spot, a chooser pops up so you pick which one that corner is — the same disambiguation used elsewhere for a coincident stack (see [Points](points#picking-among-stacked-points)). Clicking back on your first corner closes the loop **by position**, not by which exact point object you picked, so the region still closes reliably even when its start and end resolve to different-but-coincident points.
 - **From enclosing edges.** Select curves that already close a loop and turn them into a filled region. When the endpoints are almost touching, Locus welds them so the boundary closes cleanly (you'll get a short confirmation when it does).
 - **By filling an enclosed space.** Reach for Fill (the paint-bucket) and click inside any area that curves already enclose. Locus traces the surrounding curves, cuts the boundary out of them, and hands you a real region — one that moves and updates with the geometry it was cut from, and deletes cleanly when you remove it. Fill works against straight segments, arcs, and circles, and also against **infinite lines and rays** — a triangle made of three lines, or two segments and a ray, each floods to a clean loop.
 

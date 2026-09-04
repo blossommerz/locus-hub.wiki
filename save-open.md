@@ -24,7 +24,17 @@ In the desktop app these open the standard native file panels — Finder on macO
 
 ## Unsaved-changes guard
 
-If you close a window or quit the app (**⌘Q**) while the current design has unsaved changes, Locus stops and asks first — a **Save / Discard / Cancel** prompt. **Save** writes your work before closing, **Discard** closes without saving, and **Cancel** backs out so nothing is lost. You never lose changes to a stray keystroke.
+Locus never lets **New**, **Open**, closing a window, or quitting (**⌘Q**) throw away unsaved work silently — each one stops and asks first if the current design has unsaved changes:
+
+- **New** offers the full **Save / Discard / Cancel** choice: **Save** writes your work first, **Discard** clears the design without saving, and **Cancel** backs out and leaves everything as it was.
+- **Open** asks a simpler yes/no — proceed and discard the unsaved changes, or cancel and stay on the current design — since you're about to load a different file over them.
+- Closing a window or quitting the app also runs the full **Save / Discard / Cancel** prompt described above.
+
+In the detached Nodes window (which has no file of its own to save), **New** falls back to a plain discard confirmation — the full Save option lives on the Modeling/main window, which owns the document.
+
+## File operations don't clutter the undo stack
+
+Starting a new design or opening one resets the undo history rather than adding to it — so **Undo** after an Open or New never partially reverts into the *previous* design. Each file you open starts with a clean slate in both the Modeling and Nodes undo histories.
 
 ## Auto-save & recovery
 

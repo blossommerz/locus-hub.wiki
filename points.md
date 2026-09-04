@@ -27,6 +27,10 @@ Expand a free point's row in the Layers panel and you'll find editable **X** and
 > [!NOTE]
 > Only hand-made free points are editable this way. Points that a node created, or that are derived (sliders, intersections, midpoints), show their coordinates read-only — they're driven by their parents, so you change them by changing what defines them.
 
+### Picking among stacked points
+
+When two or more real, pickable points land on the same spot — a hand-placed point sitting exactly on a realized node point, say — clicking there with the Point tool doesn't silently grab whichever one happens to be on top. A small chooser pops up listing every candidate so you pick the one you actually mean, the same disambiguation chooser used elsewhere for an overlapping selection (see [Getting around the canvas](canvas#selecting-objects)). A single point, a bare crossing, or empty space is unaffected — the chooser only appears once there's a real stack to choose from.
+
 ## Points on an object (sliders)
 
 Drop a point onto a segment, ray, line, circle, arc, or ellipse and it binds to that curve, free to slide **along** it but never off it. These are often called gliders. When you drag one, it stays projected onto its host; on an arc or elliptical arc it clamps to the sweep, and on a full circle or ellipse it wraps around.
@@ -61,6 +65,12 @@ Gliders nudge too, but they move **along their host** rather than in free X/Y. T
 
 > [!NOTE]
 > Arrow nudging applies to free points and gliders. Computed points — intersections, midpoints, divide points — and locked points aren't nudged, because their position comes from their parents.
+
+## Auto-hide
+
+Turn on **Auto-hide points** in [Preferences](preferences#auto-hide-points) and the scaffolding points a construction leaves behind tidy themselves away the moment it finishes — hidden in place, not deleted, and always reachable again from their own eye toggle in the Layers panel.
+
+That includes a **Midpoint or Intersection point made on its own**, with nothing else built alongside it — they're construction aids in service of the drawing, not the drawing itself, so the preference hides them just like it hides a point left over from drawing a curve. The one point kind auto-hide leaves alone no matter what is a bare **free point** dropped with the Point tool — since placing a free point *is* the whole action, there's nothing to tidy away. Divide points and points you already had before the operation are never touched either way.
 
 ## Related
 
