@@ -5,7 +5,7 @@
 
 # LOCUS STUDIO — BETA TEST LICENSE AGREEMENT (EULA)
 
-**Version:** Beta 1.0 · **Effective date:** _[set on launch day — tracked separately]_
+**Version:** Beta 1.0 · **Effective date:** September 5, 2026
 
 ---
 
