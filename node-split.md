@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-split.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-split.png" width="60" alt="Split node icon">&nbsp;&nbsp;&nbsp;Split (Bake)</h1>
 
 *Shatter overlapping regions into a group of separate, independently editable regions.*

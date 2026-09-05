@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-shift.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-shift.png" width="60" alt="Shift node icon">&nbsp;&nbsp;&nbsp;Shift (node)</h1>
 
 *Rotate a list's order by an amount, wrapping around.*

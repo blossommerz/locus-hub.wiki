@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-auto-region.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-auto-region.png" width="60" alt="Auto Region node icon">&nbsp;&nbsp;&nbsp;Auto Region (node)</h1>
 
 *Turn a pile of crossing curves into every enclosed region at once — the automatic sibling of Region.*

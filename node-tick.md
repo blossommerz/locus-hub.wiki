@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-tick.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-tick.png" width="60" alt="Tick node icon">&nbsp;&nbsp;&nbsp;Tick (node)</h1>
 
 *A tick mark centred on a point that sits on a line or circle — a short segment on a line, a short arc on a circle.*

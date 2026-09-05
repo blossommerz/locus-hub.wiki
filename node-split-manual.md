@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-split-manual.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-split-manual.png" width="60" alt="Split (Manual) node icon">&nbsp;&nbsp;&nbsp;Split (Manual) (node)</h1>
 
 *Split, but only when its trigger fires — parks the result between pulses, for heavy shatters.*

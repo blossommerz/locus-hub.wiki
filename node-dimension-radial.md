@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-dimension-radial.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-dimension-radial.png" width="60" alt="Dimension: Radial node icon">&nbsp;&nbsp;&nbsp;Dimension: Radial (node)</h1>
 
 *A radius (or diameter) dimension from a centre point and a rim point.*

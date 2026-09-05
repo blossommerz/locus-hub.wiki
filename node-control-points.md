@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-control-points.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-control-points.png" width="60" alt="Control Points node icon">&nbsp;&nbsp;&nbsp;Control Points (node)</h1>
 
 *The Bézier control points of any cubic edges, as points.*

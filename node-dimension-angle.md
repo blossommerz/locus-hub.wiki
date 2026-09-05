@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-dimension-angle.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-dimension-angle.png" width="60" alt="Dimension: Angle node icon">&nbsp;&nbsp;&nbsp;Dimension: Angle (node)</h1>
 
 *An angular dimension from three points — vertex plus two arms.*

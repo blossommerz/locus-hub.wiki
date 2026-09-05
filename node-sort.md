@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-sort.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-sort.png" width="60" alt="Sort node icon">&nbsp;&nbsp;&nbsp;Sort (node)</h1>
 
 *Order items by a geometric key.*

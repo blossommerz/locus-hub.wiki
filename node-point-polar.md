@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-point-polar.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-point-polar.png" width="60" alt="Point: Polar node icon">&nbsp;&nbsp;&nbsp;Point: Polar (node)</h1>
 
 *A point from a radius and an angle, around a center — the clean way to place on a ring or spiral.*

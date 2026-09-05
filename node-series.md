@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-series.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-series.png" width="60" alt="Series node icon">&nbsp;&nbsp;&nbsp;Series (node)</h1>
 
 *A list of evenly-stepped numbers — the index sequence that index-driven patterns map over.*

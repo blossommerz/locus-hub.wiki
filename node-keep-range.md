@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-keep-range.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-keep-range.png" width="60" alt="Keep Range node icon">&nbsp;&nbsp;&nbsp;Keep Range (node)</h1>
 
 *Keep a contiguous run of items by position; the rest go to Rejected.*

@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-arrow-style.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-arrow-style.png" width="60" alt="Arrow Style node icon">&nbsp;&nbsp;&nbsp;Arrow Style (node)</h1>
 
 *Put arrowheads on whatever flows through — the dimension twin of the [Style](node-style) node.*

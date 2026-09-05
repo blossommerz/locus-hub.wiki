@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-weld-vertices.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-weld-vertices.png" width="60" alt="Weld Vertices node icon">&nbsp;&nbsp;&nbsp;Weld Vertices (node)</h1>
 
 *Merge coincident vertices within a contour and drop the zero-length edges they leave.*

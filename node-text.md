@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-text.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-text.png" width="60" alt="Text node icon">&nbsp;&nbsp;&nbsp;Text (node)</h1>
 
 *A text-string source — double-click to type.*

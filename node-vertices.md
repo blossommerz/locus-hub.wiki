@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-vertices.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-vertices.png" width="60" alt="Vertices node icon">&nbsp;&nbsp;&nbsp;Vertices (node)</h1>
 
 *The corner points of a region or curve, as points.*

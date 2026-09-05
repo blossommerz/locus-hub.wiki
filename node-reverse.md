@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-reverse.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-reverse.png" width="60" alt="Reverse node icon">&nbsp;&nbsp;&nbsp;Reverse (node)</h1>
 
 *Reverse the order of the items in a list.*

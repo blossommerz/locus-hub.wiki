@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-group-by-shape.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-group-by-shape.png" width="60" alt="Group by Shape node icon">&nbsp;&nbsp;&nbsp;Group by Shape (node)</h1>
 
 *Sort regions into groups of the same shape — each group its own list branch.*

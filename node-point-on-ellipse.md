@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-point-on-ellipse.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-point-on-ellipse.png" width="60" alt="Point on Ellipse node icon">&nbsp;&nbsp;&nbsp;Point on Ellipse (node)</h1>
 
 *A point on an ellipse at a parametric angle — given the ellipse's centre and its two axis points.*

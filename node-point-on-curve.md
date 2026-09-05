@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-point-on-curve.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-point-on-curve.png" width="60" alt="Point on Curve node icon">&nbsp;&nbsp;&nbsp;Point on Curve (node)</h1>
 
 *A point that rides along a curve — `t` is a fraction (0–1) on a segment, an angle (radians) on a circle or arc, a distance along a ray, or a signed distance along an infinite line.*

@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-keep-by-pattern.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-keep-by-pattern.png" width="60" alt="Keep by Pattern node icon">&nbsp;&nbsp;&nbsp;Keep by Pattern (node)</h1>
 
 *Keep items by a text mask or an index list; the rest go to Rejected.*

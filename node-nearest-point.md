@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-nearest-point.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-nearest-point.png" width="60" alt="Nearest Point node icon">&nbsp;&nbsp;&nbsp;Nearest Point (node)</h1>
 
 *The one point, out of a set, that lies closest to a target location.*

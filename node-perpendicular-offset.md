@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-perpendicular-offset.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-perpendicular-offset.png" width="60" alt="Perpendicular Offset node icon">&nbsp;&nbsp;&nbsp;Perpendicular Offset (node)</h1>
 
 *A point pushed off an edge at a right angle — from a base point, perpendicular to the line a→b, by a distance.*

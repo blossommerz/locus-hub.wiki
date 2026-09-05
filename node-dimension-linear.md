@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-dimension-linear.png (icon — Blossom to draw) -->
 <h1><img src="images/icons/node-dimension-linear.png" width="60" alt="Dimension: Linear node icon">&nbsp;&nbsp;&nbsp;Dimension: Linear (node)</h1>
 
 *A linear dimension between two points — build a measurement annotation right in the graph.*

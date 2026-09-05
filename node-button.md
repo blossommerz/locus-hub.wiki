@@ -7,7 +7,6 @@
 
 <!-- /breadcrumb -->
 
-<!-- assets pending: images/icons/node-button.png, images/diagrams/node-button.png -->
 <h1><img src="images/icons/node-button.png" width="60" alt="Button node icon">&nbsp;&nbsp;&nbsp;Button (node)</h1>
 
 *Emits a pulse when pressed — wire it into a trigger input to run that node.*
