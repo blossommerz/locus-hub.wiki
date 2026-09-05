@@ -64,6 +64,8 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-sort.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Sort](node-sort)** — order items by Area, X, Y, Radius, or Angle; Descending flips it.
 
+<img src="images/icons/node-group-by-shape.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Group by Shape](node-group-by-shape)** — sort regions into groups of the same shape, each group a list branch (rarest first); Mirror/Angle control what counts as "same".
+
 <img src="images/icons/node-dedupe.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dedupe](node-dedupe)** — remove functionally-identical duplicate shapes (same shape, same place, within a tolerance), keeping the first; e.g.
 
 <img src="images/icons/node-weld-vertices.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Weld Vertices](node-weld-vertices)** — merge coincident vertices within each contour and drop the zero-length edges they leave (Tolerance sets how close); the fix for fillets failing on duplicated points.

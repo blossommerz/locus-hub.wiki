@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Data](nodes-data) › Sort
 
-‹ Previous: [Shift](node-shift) | Next: [Dedupe](node-dedupe) ›
+‹ Previous: [Shift](node-shift) | Next: [Group by Shape](node-group-by-shape) ›
 
 # Node Library
 

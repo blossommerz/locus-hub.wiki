@@ -15,6 +15,8 @@ Add these from **Combine** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region](node-region)** — close a set of curves into a filled region so it can feed the booleans; arcs stay arcs.
 
+<img src="images/icons/node-auto-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Auto Region](node-auto-region)** — turn a pile of crossing curves into every enclosed region at once; the automatic sibling of Region.
+
 <img src="images/icons/node-union.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Union](node-union)** — merge two regions A and B into one.
 
 <img src="images/icons/node-intersect.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersect](node-intersect)** — keep only the area common to regions A and B.

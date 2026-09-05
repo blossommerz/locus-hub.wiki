@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) › [Combine](nodes-combine) › Region
 
-‹ Previous: [Combine](nodes-combine) | Next: [Union](node-union) ›
+‹ Previous: [Combine](nodes-combine) | Next: [Auto Region](node-auto-region) ›
 
 # Node Library
 
