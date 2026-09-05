@@ -29,7 +29,7 @@
 
 Where [Region](node-region) needs a single, tidy closed loop, **Auto Region** takes a messy pile of curves and finds *all* the regions in it automatically. It **nodes every crossing** (splitting curves where they meet), **welds** endpoints within Tolerance, and returns **every enclosed face** as its own filled region. Curves that dangle and bound nothing are ignored, and **arcs stay arcs** — no sampling.
 
-It runs in the Rust boolean kernel — the same arrangement the modeling canvas's paint-bucket [Fill](regions-booleans) uses, except it hands back *all* the faces at once instead of just the one you click.
+It's the same operation as the modeling canvas's paint-bucket [Fill](regions-booleans), except it hands back *all* the faces at once instead of just the one you click.
 
 ## Related
 

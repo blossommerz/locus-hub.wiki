@@ -30,7 +30,7 @@
 
 Split is the boolean that keeps *everything*. Where Union, Intersect, and Difference each throw part of the overlap away, Split cuts the inputs along every crossing and hands back **each non-overlapping piece**. Two overlapping circles become three faces — the two outer lunes and the lens between them.
 
-It hands back a group of **independent regions** — each face as its own object rather than a single live boolean result — so you can style, keep, transform, or hand-edit the pieces individually. The shatter runs in the Rust boolean kernel, so arcs stay arcs — no sampling.
+It hands back a group of **independent regions** — each face as its own object rather than a single live boolean result — so you can style, keep, transform, or hand-edit the pieces individually. Arcs stay arcs — no sampling.
 
 Each face is its own region, so the output is a list you can act on piece by piece: wire it into a keep-family node to drop some faces, or into [Style](node-style) to colour them apart. The same operation is on the drawing canvas as **Combine ▸ Split** (see [Regions & booleans](regions-booleans)).
 

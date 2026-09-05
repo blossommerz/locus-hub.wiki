@@ -63,8 +63,8 @@ you edit the **definitions**, and the geometry follows.
 ## Exact lines and arcs
 
 All geometry is **analytic** — real lines and arcs with exact math behind them, not
-polylines pretending to be curves. The boolean kernel (union / intersect / difference)
-returns **true arcs**, so paths stay smooth and corners meet cleanly at any zoom.
+polylines pretending to be curves. The booleans (union / intersect / difference)
+return **true arcs**, so paths stay smooth and corners meet cleanly at any zoom.
 
 ## The compass-and-straightedge law
 

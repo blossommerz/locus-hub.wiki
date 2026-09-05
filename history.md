@@ -17,7 +17,7 @@ I started in my favorite 3D program, Blender, using its geometry nodes. It got t
 
 So I rewrote the symmetry systems in Rhino and Grasshopper. That solved most of the geometry, but the tool itself felt slow and clunky — powerful, yet never quite suited to clean geometric work.
 
-Eventually I started over from scratch, as a thin web app. As it grew, more and more of it needed a real compiled backend — and that's where Locus is today: a Tauri and Rust application that compiles to a native app for Mac or Windows, with exact line-and-arc geometry all the way through.
+Eventually I started over from scratch and built Locus as its own program — and that's where it is today: a fast native app for Mac and Windows, with exact line-and-arc geometry all the way through.
 
 The last piece came from thinking about who might use it. Not everyone speaks English — so instead of leaning on words, I built the icon-based interface Locus has now, where the tools speak in pictures.
 

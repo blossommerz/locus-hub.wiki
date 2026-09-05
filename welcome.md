@@ -45,7 +45,7 @@ geometry from an image to make halftone-style fields. Finished designs export as
 ## What geometry looks like here
 
 Locus keeps geometry as **exact lines and arcs**, not polylines approximating
-curves. Its boolean kernel returns true arcs from union, intersect, and difference.
+curves. Its booleans return true arcs from union, intersect, and difference.
 In practice that means corners meet where they should and curves stay smooth at any
 zoom — which matters for any precise output.
 
