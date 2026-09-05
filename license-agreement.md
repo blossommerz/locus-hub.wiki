@@ -85,7 +85,7 @@ your rights under this Agreement;
 
 (c) **reverse engineer, decompile, disassemble, or otherwise attempt to derive the
 source code, algorithms, methods, or underlying structure** of the Software,
-including without limitation its geometry kernel and its symmetry / wallpaper-group
+including without limitation its geometry engine and its symmetry / wallpaper-group
 engine, except to the limited extent this restriction is prohibited by applicable
 law;
 
@@ -105,7 +105,7 @@ reuse its algorithms or design;
 
 6.1 The Software, including all copies, modifications, and derivative works, and
 all intellectual property rights therein — including without limitation the
-**geometry kernel, the arc-boolean kernel, the symmetry and wallpaper-group
+**geometry engine, its arc-and-line boolean geometry, the symmetry and wallpaper-group
 engine, the node library, the cluster library, and the overall "look and feel"** —
 is and remains the **sole and exclusive property of Licensor** and its licensors.
 
