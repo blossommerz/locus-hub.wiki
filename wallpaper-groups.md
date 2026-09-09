@@ -11,13 +11,13 @@
 
 *How Locus ships the 17 repeating-pattern symmetry types as drop-in cluster presets you feed a motif.*
 
-Any pattern that repeats across a flat surface — a tile, a textile, a pendant face — belongs to exactly one of **17 symmetry types**. Mathematicians call them the wallpaper groups. They are the complete set: every edge-to-edge repeating 2D pattern in the world, no matter how ornate, is built on one of these 17 skeletons of mirrors, rotations, and slides. Learn to work with the groups and you can reproduce, vary, or invent any repeating design on purpose instead of by trial and error.
+Any pattern that repeats across a flat surface — a tile, a textile, a pendant face — belongs to exactly one of **17 symmetry types**. Mathematicians call them the wallpaper groups. They are the complete set: every repeating 2D pattern in the world, no matter how ornate, is built on one of these 17 skeletons of mirrors, rotations, and slides. Learn to work with the groups and you can reproduce, vary, or invent any repeating design on purpose instead of by trial and error.
 
 The short codes used throughout these pages — `p4m`, `cmm`, `p6m` — are **international (Hermann–Mauguin) notation**, the standard crystallographers' names for these groups. For how to read them (what each letter and number means), how the short and full forms relate, and a downloadable copy of the classic reference chart, see **[Reading the symmetry notation](symmetry-notation)**.
 
 ## How the groups ship
 
-Locus gives you each group as a ready-made **cluster preset** — a self-contained bundle of construction steps you drop into your node graph. The presets are named with the standard shorthand: `p1`, `p2`, `pm`, `pg`, `cm`, `pmm`, `pmg`, `pgg`, `cmm`, `p4`, `p4g`, `p4m`, `p3`, `p31m`, `p3m1`, `p6`, and `p6m`. You don't wire up the mirrors and rotations by hand; the cluster carries the whole recipe for that group's symmetry.
+Locus gives you each group as a ready-made **cluster preset** — a self-contained bundle of construction steps you drop into your node graph. The presets are named with the standard shorthand: `p1`, `p2`, `pm`, `pg`, `cm`, `pmm`, `pmg`, `pgg`, `cmm`, `p4`, `p4g`, `p4m`, `p3`, `p3m1`, `p31m`, `p6`, and `p6m`. You don't wire up the mirrors and rotations by hand; the cluster carries the whole recipe for that group's symmetry.
 
 To use one:
 
@@ -38,7 +38,7 @@ Every wallpaper group is built on an underlying **lattice** — the shape of its
 - **[Oblique lattice](oblique-lattice)** — `p1`, `p2`. A general parallelogram cell; only translations and half-turns, no mirrors or glides.
 - **[Rectangular lattice](rectangular-lattice)** — `pm`, `pg`, `pmm`, `pmg`, `pgg`, plus the centred-rectangular (rhombic) `cm` and `cmm`. Mirror and glide lines along the cell edges.
 - **[Square lattice](square-lattice)** — `p4`, `p4m`, `p4g`. 4-fold rotations, with or without mirrors.
-- **[Hexagonal lattice](hexagonal-lattice)** — `p3`, `p3m1`, `p31m`, `p6`, `p6m`. 3- and 6-fold rotations, with mirrors in the two mirror groups.
+- **[Hexagonal lattice](hexagonal-lattice)** — `p3`, `p3m1`, `p31m`, `p6`, `p6m`. 3- and 6-fold rotations, with mirrors in three of the five groups.
 
 ## The "Upright" option
 

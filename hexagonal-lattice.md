@@ -9,7 +9,7 @@
 
 # Hexagonal lattice
 
-*The 120° rhombic cell — 3- and 6-fold rotations, with mirrors in the two mirror groups.*
+*The 120° rhombic cell — 3- and 6-fold rotations, with mirrors in three of the five groups.*
 
 The hexagonal lattice carries 3-fold and 6-fold rotations. `p3` and `p6` are rotation-only; `p3m1`, `p31m`, and `p6m` add mirrors — and `p3m1` vs `p31m` differ only in where the mirrors sit relative to the 3-fold centres.
 

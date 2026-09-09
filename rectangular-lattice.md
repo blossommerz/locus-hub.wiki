@@ -67,13 +67,13 @@ The centred-rectangular (rhombic) lattice is the rectangular family's variant: a
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/cm_notation.png" width="100%" alt="cm symmetry elements — alternating mirror and glide lines: mirror lines, glide lines and rotation centres in international notation"></a>
 
-**`cmm`** — perpendicular mirrors + 2-folds off the mirrors
+**`cmm`** — perpendicular mirrors + 2-folds on and off the mirrors
 
-<a href="images/wallpaper-groups/cmm_clean.png"><img src="images/wallpaper-groups/cmm_clean.png" width="100%" alt="cmm tiling — perpendicular mirrors + 2-folds off the mirrors: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked"></a>
+<a href="images/wallpaper-groups/cmm_clean.png"><img src="images/wallpaper-groups/cmm_clean.png" width="100%" alt="cmm tiling — perpendicular mirrors + 2-folds on and off the mirrors: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked"></a>
 
 <p align="center"><a href="images/wallpaper-groups/cmm_node.png"><img src="images/wallpaper-groups/cmm_node.png" width="325" alt="cmm cluster node — Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></a></p>
 
-<a href="symmetry-notation"><img src="images/wallpaper-groups/cmm_notation.png" width="100%" alt="cmm symmetry elements — perpendicular mirrors + 2-folds off the mirrors: mirror lines, glide lines and rotation centres in international notation"></a>
+<a href="symmetry-notation"><img src="images/wallpaper-groups/cmm_notation.png" width="100%" alt="cmm symmetry elements — perpendicular mirrors + 2-folds on and off the mirrors: mirror lines, glide lines and rotation centres in international notation"></a>
 
 ## Related
 

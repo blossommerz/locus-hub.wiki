@@ -17,13 +17,13 @@ A wallpaper-group symbol reads left to right as a short recipe:
 
 1. **Lattice letter — `p` or `c`.** `p` is a *primitive* cell: the repeating parallelogram carries lattice points only at its corners. `c` is a *centred* cell: an extra lattice point sits at the middle, used when a rhombic pattern is cleaner to describe on a rectangle. Only two of the seventeen are centred — `cm` and `cmm`.
 2. **Rotation order — `1`, `2`, `3`, `4`, or `6`.** The highest order of rotational symmetry in the pattern. `1` means none (translations only); `2` is a half-turn, `4` a quarter-turn, and so on. The *crystallographic restriction* is why 5-fold and 7-fold never appear — no such rotation can tile the plane periodically.
-3. **Direction symbols — `m`, `g`, or `1`.** Each remaining position describes what happens along a particular lattice direction: `m` a **mirror** (reflection) axis, `g` a **glide** (reflect-and-slide) axis, `1` nothing at all in that direction.
+3. **Direction symbols — `m`, `g`, or `1`.** Each remaining position stands for a lattice direction, and its symbol says what reflection sits **perpendicular** to that direction: `m` a **mirror** (reflection) line, `g` a **glide** (reflect-and-slide) line, `1` nothing at all.
 
 So the symbol names, in order, the cell type, the strongest rotation, and then the reflections and glides direction by direction.
 
 ## Reading a symbol, position by position
 
-- **`p4m`** — primitive cell, 4-fold rotation, mirror lines. The full form `p4mm` spells out that the mirrors run in *two* distinct directions: through the 4-fold centres and diagonally between them.
+- **`p4m`** — primitive cell, 4-fold rotation, mirror lines. The full form `p4mm` spells out that the mirrors run in *two* distinct directions: along the cell edges and along the diagonals.
 - **`pmg`** — primitive, 2-fold, with a **m**irror in one direction and a **g**lide in the perpendicular one. Full form `p2mg`.
 - **`pgg`** — primitive, 2-fold, **g**lides both ways and no mirrors at all. Full form `p2gg`.
 - **`p3m1` vs `p31m`** — both are primitive with 3-fold rotation and mirrors, but the *position* of the `m` and the `1` records where those mirrors sit relative to the lattice. In `p3m1` every 3-fold centre lies **on** a mirror line; in `p31m` the mirrors run along the cell edges and some 3-fold centres sit **off** them. Same ingredients, different arrangement — and the notation is the only part of the name that tells them apart.
