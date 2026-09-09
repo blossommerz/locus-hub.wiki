@@ -8,7 +8,7 @@
 <!-- /breadcrumb -->
 
 > [!IMPORTANT]
-> **🚀 The public beta is live.** Locus Studio 0.2.0 (Beta 1) is out — see [Installing & launching](install) to download it for macOS or Windows. **Active beta testers get a free one-year license** — claim it with the steps below.
+> **🚀 The public beta is live.** See [Installing & launching](install) to download the current build for macOS or Windows. **Active beta testers get a free one-year license** — claim it with the steps below.
 
 # Licensing & activation
 
