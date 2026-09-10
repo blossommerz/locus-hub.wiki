@@ -21,6 +21,9 @@
 - **A** (number) — the first operand.
 - **B** (number) — the second operand.
 
+> [!NOTE]
+> Any operand that stands for a length is in **millimeters**, like every other number on the node side. To read a result out in another unit, multiply by one of the conversion constants: `value × mmtoin` gives inches, `area × sqmmtosqin` gives square inches. See [Constants & unit conversions](constants).
+
 ## Outputs
 
 - **Result** (number) — A and B combined by the chosen operation.

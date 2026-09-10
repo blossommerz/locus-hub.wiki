@@ -19,6 +19,9 @@ A slider only ever lands on values in its own series — starting at its **Min**
 
 **Category:** Input · **Add menu:** Input ▸ Slider
 
+> [!IMPORTANT]
+> **If the value stands for a length, it is in millimeters.** The working unit relabels the modeling window only; the node graph is always mm. Locus puts a warning stripe across the top of the node pane whenever your working unit is not mm, so the two panes cannot be confused. See [the node graph is always millimeters](preferences#the-node-graph-is-always-millimeters) and [Constants & unit conversions](constants).
+
 ## Outputs
 
 - **Value** (number) — the current value of the slider.

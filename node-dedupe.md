@@ -23,7 +23,7 @@ the coincident copies a Rotate leaves at a pattern's symmetry
 ## Inputs
 
 - **Geometry** (any) — the stream to drop duplicate shapes from.
-- **Tolerance** (number) — how close two shapes count as identical.
+- **Tolerance** (number) — how close two shapes count as identical, in **mm**.
 
 ## Outputs
 

@@ -13,6 +13,9 @@
 
 Most patterns are driven by numbers — counts, angles, offsets. Locus gives you two ways to supply them, plus shortcuts for setting a slider's range fast.
 
+> [!IMPORTANT]
+> **Every number on the node side is in millimeters.** The working unit relabels the modeling window only; it does not reach the node graph, so a `25` typed into a node input is 25 mm whatever unit you are drawing in. When your working unit is not mm, Locus shows a warning stripe across the top of the node pane so the two panes cannot be confused. See [the node graph is always millimeters](preferences#the-node-graph-is-always-millimeters), and [Constants & unit conversions](constants) for the `intomm` / `mmtoin` family that moves a value across units inside the node graph.
+
 ## The Slider node
 
 A **Slider** is a draggable value with a configurable range. Drag its handle to sweep a number, and everything downstream updates live — perfect for dialling in a count or an offset by eye. Its single output can fan out to as many inputs as you like, so one slider can drive several nodes at once.

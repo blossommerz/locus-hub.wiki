@@ -29,7 +29,7 @@
 - **Base** (point) — the point a Vector given as a tip is measured from (tip − base).
 - **Center** (on/off) — off (default) grows the lattice in one direction from Base; on centers it on Base.
 - **Weld** (on/off) — fuse touching copies into merged regions.
-- **Weld Tol** (number) — the distance tolerance for welding.
+- **Weld Tol** (number) — the distance tolerance for welding, in **mm**.
 
 ## Outputs
 

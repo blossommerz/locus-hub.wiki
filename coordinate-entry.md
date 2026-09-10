@@ -45,6 +45,9 @@ To reposition an existing point, expand its row in the Layers panel and edit its
 > [!NOTE]
 > **Millimeters are the internal unit.** Everything you type in a unit-bearing field — here, the Layers-panel X/Y fields, and node number inputs — is converted to millimeters for storage and back to your display unit for reading. If a number ever looks off by a unit-conversion factor, check your working unit in Preferences.
 
+> [!NOTE]
+> **The node graph has its own version of this.** Typing `x, y` into the **node search** creates a Point *node* at those coordinates, with the same relative-offset rule. It differs in one way that matters: node search does **not** convert from your working unit, because node numbers are always millimeters. See [Adding & connecting nodes](adding-nodes#coordinate-shorthand-x-y).
+
 ## Related
 
-- [Points](points) · [Preferences](preferences)
+- [Points](points) · [Preferences](preferences) · [Adding & connecting nodes](adding-nodes)
