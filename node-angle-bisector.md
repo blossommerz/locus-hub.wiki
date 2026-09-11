@@ -25,6 +25,7 @@ Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray 
 - **Vertex** (point) — the corner point the bisector sits at (ignored in the two-line form).
 - **Arm 1** (any) — the first arm, as a point or as a line/ray/segment.
 - **Arm 2** (any) — the second arm, as a point or as a line/ray/segment.
+- **Side** (on/off) — which side of the arms the bisector is taken on when the two-line form is ambiguous.
 - **Only Ray** (on/off) — output a forward ray from the vertex instead of a full line.
 
 ## Outputs

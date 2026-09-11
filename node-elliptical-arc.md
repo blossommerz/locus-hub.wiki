@@ -26,6 +26,7 @@ The centre, major-axis point, and minor-axis point define an underlying ellipse 
 - **Minor Axis** (point) — a point on the short axis (minor radius).
 - **Start** (point) — where the arc begins along the ellipse.
 - **End** (point) — where the arc ends.
+- **Long Way** (on/off) — sweeps the reflex side, over 180°, instead of the short way.
 
 ## Outputs
 

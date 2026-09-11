@@ -24,6 +24,7 @@ The arc is the piece of a circle centred at **Center** that runs from the **Star
 - **Center** (point) — the centre of the underlying circle.
 - **Start** (point) — where the arc begins; its distance from the centre is the radius.
 - **End** (point) — the direction the arc sweeps toward, where it ends.
+- **Major** (on/off) — sweeps the long way round, over 180°, instead of the short way.
 
 ## Outputs
 

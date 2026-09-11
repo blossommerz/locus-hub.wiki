@@ -20,6 +20,7 @@
 
 ## Inputs
 
+- **Segment** (curve) — wire a segment to use its two endpoints instead of Point A and Point B.
 - **Point A** (point) — one end of the span.
 - **Point B** (point) — the other end of the span.
 
