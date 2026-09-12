@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Math
+[Home](Home) > [Data](nodes-data) > Math
 
-‹ Previous: [Keep by Pattern](node-keep-by-pattern) | Next: [Separate XY](node-separate-xy) ›
+< Previous: [Keep by Pattern](node-keep-by-pattern) | Next: [Separate XY](node-separate-xy) >
 
 # Node Library
 
@@ -13,25 +13,25 @@
 
 <p align="center"><a href="images/diagrams/node-math.png"><img src="images/diagrams/node-math.png" width="334" alt="Math node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Math
+**Category:** [Data](nodes-data) | **Add menu:** Data > Math
 
 
 ## Inputs
 
-- **A** (number) — the first operand.
-- **B** (number) — the second operand.
+- **A** (number): the first operand.
+- **B** (number): the second operand.
 
 > [!NOTE]
-> Any operand that stands for a length is in **millimeters**, like every other number on the node side. To read a result out in another unit, multiply by one of the conversion constants: `value × mmtoin` gives inches, `area × sqmmtosqin` gives square inches. See [Constants & unit conversions](constants).
+> Any operand that stands for a length is in **millimeters**, like every other number on the node side. To read a result out in another unit, multiply by one of the conversion constants: `value x mmtoin` gives inches, `area x sqmmtosqin` gives square inches. See [Constants & unit conversions](constants).
 
 ## Outputs
 
-- **Result** (number) — A and B combined by the chosen operation.
+- **Result** (number): A and B combined by the chosen operation.
 
 > [!NOTE]
-> **Modulo** returns the remainder of A ÷ B and always **wraps positive** (unlike a raw `%`), so it's safe for wrapping an index or a negative offset back into range — a value just below 0 comes out just below B, not negative.
+> **Modulo** returns the remainder of A / B and always **wraps positive** (unlike a raw `%`), so it's safe for wrapping an index or a negative offset back into range - a value just below 0 comes out just below B, not negative.
 >
-> **Power** raises A to the B (`A^B`) — so `A ^ 0.5` is a square root, the trick the [Phyllotaxis](phyllotaxis) recipe uses to grow its radius evenly.
+> **Power** raises A to the B (`A^B`) - so `A ^ 0.5` is a square root, the trick the [Phyllotaxis](phyllotaxis) recipe uses to grow its radius evenly.
 
 ## List-aware
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Input](nodes-input) › Slider
+[Home](Home) > [Input](nodes-input) > Slider
 
-‹ Previous: [Input](nodes-input) | Next: [Number](node-number) ›
+< Previous: [Input](nodes-input) | Next: [Number](node-number) >
 
 # Node Library
 
@@ -13,26 +13,26 @@
 
 <p align="center"><a href="images/diagrams/node-slider.png"><img src="images/diagrams/node-slider.png" width="282" alt="Slider node diagram"></a></p>
 
-The **Slider** is the workhorse input of the node graph: a number you set by dragging, wired into as many downstream inputs as you like. Because the whole node graph is live, dragging the slider updates everything it feeds in real time — a repeat count, an angle, a radius, a spacing.
+The **Slider** is the workhorse input of the node graph: a number you set by dragging, wired into as many downstream inputs as you like. Because the whole node graph is live, dragging the slider updates everything it feeds in real time - a repeat count, an angle, a radius, a spacing.
 
-A slider only ever lands on values in its own series — starting at its **Min** and stepping up by **Step** (Min, Min + Step, Min + 2·Step, …) up to **Max**. Whether you drag it, type a value, or set it in the config dialog, the result snaps to a real member of that series.
+A slider only ever lands on values in its own series - starting at its **Min** and stepping up by **Step** (Min, Min + Step, Min + 2 x Step, ...) up to **Max**. Whether you drag it, type a value, or set it in the config dialog, the result snaps to a real member of that series.
 
-**Category:** Input · **Add menu:** Input ▸ Slider
+**Category:** Input | **Add menu:** Input > Slider
 
 > [!IMPORTANT]
 > **If the value stands for a length, it is in millimeters.** The working unit relabels the modeling window only; the node graph is always mm. Locus puts a warning stripe across the top of the node pane whenever your working unit is not mm, so the two panes cannot be confused. See [the node graph is always millimeters](preferences#the-node-graph-is-always-millimeters) and [Constants & unit conversions](constants).
 
 ## Outputs
 
-- **Value** (number) — the current value of the slider.
+- **Value** (number): the current value of the slider.
 
 ## Configuration
 
 Double-click the slider's number to open its config and set:
 
-- **Value** — the current value (snapped to the series).
-- **Min** / **Max** — the ends of the range.
-- **Step** — the increment between allowed values.
+- **Value**: the current value (snapped to the series).
+- **Min** / **Max**: the ends of the range.
+- **Step**: the increment between allowed values.
 
 > [!TIP]
 > Reach for a **Number** node instead when you want a fixed constant you rarely change, and a **Random** node when you want a value picked from a series for you. See [Input nodes](nodes-input).

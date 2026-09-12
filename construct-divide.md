@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](menu-construct) › Divide
+[Home](Home) > [Construct](menu-construct) > Divide
 
-‹ Previous: [Midpoint](construct-midpoint) | Next: [Point on Object](construct-point-on-object) ›
+< Previous: [Midpoint](construct-midpoint) | Next: [Point on Object](construct-point-on-object) >
 
 # Modeling Menus
 
@@ -13,10 +13,10 @@
 
 <p align="center"><a href="images/diagrams/node-divide-effect.png"><img src="images/diagrams/node-divide-effect.png" width="100%" alt="A segment from Point A to Point B with accent division points marking equal parts along it."></a></p>
 
-**Menu:** Construct ▸ Divide  ·  **Node:** [Divide](node-divide)  ·  **In depth:** [Points](points)
+**Menu:** Construct > Divide  |  **Node:** [Divide](node-divide)  |  **In depth:** [Points](points)
 
-Pick the two endpoints (or a segment, arc, or circle) and set the number of parts; Locus drops evenly-spaced points between them. Divide an open arc and it drops its interior points, same as a straight span. Divide a full circle and — since a circle has no endpoints — it gets all n points, evenly spaced starting from the circle's start angle.
+Pick the two endpoints (or a segment, arc, or circle) and set the number of parts; Locus drops evenly-spaced points between them. Divide an open arc and it drops its interior points, same as a straight span. Divide a full circle and - since a circle has no endpoints - it gets all n points, evenly spaced starting from the circle's start angle.
 
 ## Related
 
-- **In the node graph:** [Divide](node-divide) — build the same division points as a node.
+- **In the node graph:** [Divide](node-divide) - build the same division points as a node.

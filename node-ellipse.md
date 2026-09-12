@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Primitives](nodes-primitives) › Ellipse
+[Home](Home) > [Primitives](nodes-primitives) > Ellipse
 
-‹ Previous: [Arc](node-arc) | Next: [Elliptical Arc](node-elliptical-arc) ›
+< Previous: [Arc](node-arc) | Next: [Elliptical Arc](node-elliptical-arc) >
 
 # Node Library
 
@@ -15,20 +15,20 @@
 
 <p align="center"><a href="images/diagrams/node-ellipse.png"><img src="images/diagrams/node-ellipse.png" width="334" alt="Ellipse node diagram"></a></p>
 
-**Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Ellipse
+**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Ellipse
 
-A centre plus a point on the long axis and a point on the short axis define the ellipse — the two axis points give its two radii, and the direction of the major-axis point sets the tilt, so an ellipse can lean at any angle. It pairs the three point lists index-for-index, one ellipse per triple. For an open piece of an ellipse rather than the whole closed shape, use [Elliptical Arc](node-elliptical-arc).
+A centre plus a point on the long axis and a point on the short axis define the ellipse - the two axis points give its two radii, and the direction of the major-axis point sets the tilt, so an ellipse can lean at any angle. It pairs the three point lists index-for-index, one ellipse per triple. For an open piece of an ellipse rather than the whole closed shape, use [Elliptical Arc](node-elliptical-arc).
 
 ## Inputs
 
-- **Center** (point) — the centre of the ellipse.
-- **Major Axis** (point) — a point on the long axis; its distance from the centre is the major radius, and its direction sets the tilt.
-- **Minor Axis** (point) — a point on the short axis; its distance from the centre is the minor radius.
+- **Center** (point): the centre of the ellipse.
+- **Major Axis** (point): a point on the long axis; its distance from the centre is the major radius, and its direction sets the tilt.
+- **Minor Axis** (point): a point on the short axis; its distance from the centre is the minor radius.
 
 ## Outputs
 
-- **Geometry** (region) — one ellipse per triple of points.
+- **Geometry** (region): one ellipse per triple of points.
 
 ## Related
 
-- **In the modeling view:** [Ellipse](draw-ellipse) — draw the same ellipse directly on the canvas.
+- **In the modeling view:** [Ellipse](draw-ellipse) - draw the same ellipse directly on the canvas.

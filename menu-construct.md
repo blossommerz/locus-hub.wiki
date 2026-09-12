@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Construct
+[Home](Home) > Construct
 
-‹ Previous: [Dimension](draw-dimension) | Next: [Perpendicular](construct-perpendicular) ›
+< Previous: [Dimension](draw-dimension) | Next: [Perpendicular](construct-perpendicular) >
 
 # Modeling Menus
 
@@ -9,24 +9,24 @@
 
 <h1><img src="images/icons/menu-construct.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Construct menu</h1>
 
-*The Construct menu — derived geometry — perpendiculars, bisectors, midpoints, tangents, intersections.*
+*The Construct menu - derived geometry - perpendiculars, bisectors, midpoints, tangents, intersections.*
 
-Each command has its own page — with the tool in depth, its diagram, and links to the matching node and guide.
+Each command has its own page - with the tool in depth, its diagram, and links to the matching node and guide.
 
-<img src="images/icons/cmd-tool-perp.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Perpendicular](construct-perpendicular)** — a line perpendicular to another through a point.
+<img src="images/icons/cmd-tool-perp.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Perpendicular](construct-perpendicular)** - a line perpendicular to another through a point.
 
-<img src="images/icons/cmd-tool-parallel.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Parallel](construct-parallel)** — a line parallel to another through a point.
+<img src="images/icons/cmd-tool-parallel.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Parallel](construct-parallel)** - a line parallel to another through a point.
 
-<img src="images/icons/cmd-tool-midpoint.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Midpoint](construct-midpoint)** — the point halfway between two points.
+<img src="images/icons/cmd-tool-midpoint.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Midpoint](construct-midpoint)** - the point halfway between two points.
 
-<img src="images/icons/cmd-tool-divide.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Divide](construct-divide)** — split a span or segment into equal parts.
+<img src="images/icons/cmd-tool-divide.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Divide](construct-divide)** - split a span or segment into equal parts.
 
-<img src="images/icons/cmd-tool-glider.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Point on Object](construct-point-on-object)** — a point that slides along a segment or circle.
+<img src="images/icons/cmd-tool-glider.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Point on Object](construct-point-on-object)** - a point that slides along a segment or circle.
 
-<img src="images/icons/cmd-tool-perpBisector.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Perpendicular Bisector](construct-perpendicular-bisector)** — the line perpendicular to a segment through its midpoint.
+<img src="images/icons/cmd-tool-perpBisector.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Perpendicular Bisector](construct-perpendicular-bisector)** - the line perpendicular to a segment through its midpoint.
 
-<img src="images/icons/cmd-tool-angleBisector.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Angle Bisector](construct-angle-bisector)** — the line that bisects an angle.
+<img src="images/icons/cmd-tool-angleBisector.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Angle Bisector](construct-angle-bisector)** - the line that bisects an angle.
 
-<img src="images/icons/cmd-tool-tangent.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Tangent](construct-tangent)** — the tangent line from a point to a circle or arc.
+<img src="images/icons/cmd-tool-tangent.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Tangent](construct-tangent)** - the tangent line from a point to a circle or arc.
 
-<img src="images/icons/cmd-construct-intersection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Point](construct-intersection-point)** — a point where two objects cross.
+<img src="images/icons/cmd-construct-intersection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Point](construct-intersection-point)** - a point where two objects cross.

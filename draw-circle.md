@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Draw](menu-draw) › Circle
+[Home](Home) > [Draw](menu-draw) > Circle
 
-‹ Previous: [Ray](draw-ray) | Next: [Compass Circle](draw-compass-circle) ›
+< Previous: [Ray](draw-ray) | Next: [Compass Circle](draw-compass-circle) >
 
 # Modeling Menus
 
@@ -13,10 +13,10 @@
 
 <p align="center"><a href="images/diagrams/node-draw-circle-effect.png"><img src="images/diagrams/node-draw-circle-effect.png" width="340" alt="A circle drawn from a centre click and a second click on the circle; the radius spoke is dashed."></a></p>
 
-**Menu:** Draw ▸ Circle  ·  **Node:** [Circle](node-circle-center-point)  ·  **In depth:** [Circles & arcs](circles-arcs)
+**Menu:** Draw > Circle  |  **Node:** [Circle](node-circle-center-point)  |  **In depth:** [Circles & arcs](circles-arcs)
 
 Click the centre, then a point the circle passes through. Drag either later and the circle updates.
 
 ## Related
 
-- **In the node graph:** [Circle: Center Point](node-circle-center-point) — build the same circle as a node.
+- **In the node graph:** [Circle: Center Point](node-circle-center-point) - build the same circle as a node.

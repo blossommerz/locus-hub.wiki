@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Offset
+[Home](Home) > [Transform](nodes-transform) > Offset
 
-‹ Previous: [Mirror](node-mirror) | Next: [Fillet](node-fillet) ›
+< Previous: [Mirror](node-mirror) | Next: [Fillet](node-fillet) >
 
 # Node Library
 
@@ -15,25 +15,25 @@
 
 <p align="center"><a href="images/diagrams/node-offset.png"><img src="images/diagrams/node-offset.png" width="334" alt="Offset node diagram"></a></p>
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Offset
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Offset
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape(s) to grow or shrink.
-- **Distance** (any) — the signed offset distance in **mm** (a number, a value field, or a **list** — one per item).
-- **Corner** (pulldown) — how outer corners fill: **Sharp** (miter), **Round**, **Chamfer**, or **None**. Pick it from the pulldown when unwired, or wire an integer 0–3.
+- **Geometry** (any): the shape(s) to grow or shrink.
+- **Distance** (any): the signed offset distance in **mm** (a number, a value field, or a **list** - one per item).
+- **Corner** (pulldown): how outer corners fill: **Sharp** (miter), **Round**, **Chamfer**, or **None**. Pick it from the pulldown when unwired, or wire an integer 0-3.
 
 ## Outputs
 
-- **Geometry** (any) — the offset geometry.
+- **Geometry** (any): the offset geometry.
 
-## The Distance input — number vs field
+## The Distance input - number vs field
 
-- **A number** — one offset distance for the whole geometry.
-- **A value field** — each item is offset by the field's value at its own centroid, so different places in space get different offsets (image-driven).
+- **A number**: one offset distance for the whole geometry.
+- **A value field**: each item is offset by the field's value at its own centroid, so different places in space get different offsets (image-driven).
 
 ## Related
 
-- [Image Sample](node-image-sample) · [Graph Mapper](node-graph-mapper) — value-field sources for the **Distance** input.
-- [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)
+- [Image Sample](node-image-sample) | [Graph Mapper](node-graph-mapper): value-field sources for the **Distance** input.
+- [Field-aware nodes](field-nodes): which inputs can read a field | [The halftone pipeline](pipeline)

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Move
+[Home](Home) > [Transform](nodes-transform) > Move
 
-‹ Previous: [Transform](nodes-transform) | Next: [Translate XY](node-translate-xy) ›
+< Previous: [Transform](nodes-transform) | Next: [Translate XY](node-translate-xy) >
 
 # Node Library
 
@@ -9,27 +9,27 @@
 
 <h1><img src="images/icons/node-move.png" width="60" alt="Move node icon">&nbsp;&nbsp;&nbsp;Move (node)</h1>
 
-*Copy geometry stepped along a from→to vector (n copies); the geometry-vector twin of Translate XY.*
+*Copy geometry stepped along a from->to vector (n copies); the geometry-vector twin of Translate XY.*
 
 <p align="center"><a href="images/diagrams/node-move-effect.png"><img src="images/diagrams/node-move-effect.png" width="520" alt="Move effect: an L-shape stepped along a From-to-To vector into repeated copies, the original in neutral ink and the moved copies in accent."></a></p>
 
 <p align="center"><a href="images/diagrams/node-move.png"><img src="images/diagrams/node-move.png" width="334" alt="Move node diagram"></a></p>
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Move
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Move
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape to step into copies.
-- **From** (point) — the start of the step vector.
-- **To** (point) — the end of the step vector; the step is To − From.
-- **Count** (number) — how many copies to make; copy k is offset by k × the step.
-- **Add OG** (on/off) — also keep the original alongside the copies.
+- **Geometry** (any): the shape to step into copies.
+- **From** (point): the start of the step vector.
+- **To** (point): the end of the step vector; the step is To - From.
+- **Count** (number): how many copies to make; copy k is offset by k x the step.
+- **Add OG** (on/off): also keep the original alongside the copies.
 
 ## Outputs
 
-- **Geometry** (any) — the copies as a list, each its own group.
+- **Geometry** (any): the copies as a list, each its own group.
 
 ## Related
 
-- **In the modeling view:** [Move](transform-move) — apply the same move directly on the canvas.
+- **In the modeling view:** [Move](transform-move) - apply the same move directly on the canvas.

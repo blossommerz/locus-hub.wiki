@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Combine](menu-combine) › Region
+[Home](Home) > [Combine](menu-combine) > Region
 
-‹ Previous: [Combine](menu-combine) | Next: [Fill](combine-fill) ›
+< Previous: [Combine](menu-combine) | Next: [Fill](combine-fill) >
 
 # Modeling Menus
 
@@ -13,10 +13,10 @@
 
 <p align="center"><a href="images/diagrams/node-region-effect.png"><img src="images/diagrams/node-region-effect.png" width="500" alt="A set of curves forming a closed boundary is turned into a single filled region; a roof-with-a-gap example shows an unclosed boundary does not fill."></a></p>
 
-**Menu:** Combine ▸ Region  ·  **Node:** [Region](node-region)  ·  **In depth:** [Regions & booleans](regions-booleans)
+**Menu:** Combine > Region  |  **Node:** [Region](node-region)  |  **In depth:** [Regions & booleans](regions-booleans)
 
-Select an enclosed set of edges — or the points that define them — and Locus fills the area they bound into a single region. It updates live as the boundary moves; an unclosed boundary won't fill.
+Select an enclosed set of edges - or the points that define them - and Locus fills the area they bound into a single region. It updates live as the boundary moves; an unclosed boundary won't fill.
 
 ## Related
 
-- **In the node graph:** [Region](node-region) — build the same region as a node.
+- **In the node graph:** [Region](node-region) - build the same region as a node.

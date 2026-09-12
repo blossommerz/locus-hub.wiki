@@ -1,23 +1,23 @@
 <!-- breadcrumb -->
-[Home](Home) › Beta License Agreement
+[Home](Home) > Beta License Agreement
 
 <!-- /breadcrumb -->
 
-# LOCUS STUDIO — BETA TEST LICENSE AGREEMENT (EULA)
+# LOCUS STUDIO - BETA TEST LICENSE AGREEMENT (EULA)
 
-**Version:** Beta 1.0 · **Effective date:** September 5, 2026
+**Version:** Beta 1.0 | **Effective date:** September 5, 2026
 
 ---
 
-**IMPORTANT — READ CAREFULLY.** This Beta Test License Agreement ("**Agreement**")
+**IMPORTANT - READ CAREFULLY.** This Beta Test License Agreement ("**Agreement**")
 is a binding legal contract between you ("**you**", "**Tester**", or "**Licensee**")
 and **Blossom Merz DBA Algorista** ("**Licensor**", "**we**", "**us**", or "**our**"),
 the developer of the software application known as **Locus Studio**, including its
 desktop application, its hosted web application, and all related files,
 documentation, and updates (collectively, the "**Software**").
 
-BY DOWNLOADING, INSTALLING, ACCESSING, OR USING THE SOFTWARE — OR BY CLICKING "I
-AGREE," CHECKING AN ACCEPTANCE BOX, OR TAKING ANY EQUIVALENT ACTION — YOU AGREE TO
+BY DOWNLOADING, INSTALLING, ACCESSING, OR USING THE SOFTWARE - OR BY CLICKING "I
+AGREE," CHECKING AN ACCEPTANCE BOX, OR TAKING ANY EQUIVALENT ACTION - YOU AGREE TO
 BE BOUND BY THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, ACCESS,
 OR USE THE SOFTWARE.
 
@@ -104,9 +104,9 @@ reuse its algorithms or design;
 ## 6. Ownership and intellectual property
 
 6.1 The Software, including all copies, modifications, and derivative works, and
-all intellectual property rights therein — including without limitation the
+all intellectual property rights therein - including without limitation the
 **geometry engine, its arc-and-line boolean geometry, the symmetry and wallpaper-group
-engine, the node library, the cluster library, and the overall "look and feel"** —
+engine, the node library, the cluster library, and the overall "look and feel"** -
 is and remains the **sole and exclusive property of Licensor** and its licensors.
 
 6.2 No rights are granted to you except the limited license expressly stated in

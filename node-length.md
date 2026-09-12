@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Length
+[Home](Home) > [Data](nodes-data) > Length
 
-‹ Previous: [Distance](node-distance) | Next: [Angle](node-angle) ›
+< Previous: [Distance](node-distance) | Next: [Angle](node-angle) >
 
 # Node Library
 
@@ -15,23 +15,23 @@
 
 <p align="center"><a href="images/diagrams/node-length.png"><img src="images/diagrams/node-length.png" width="334" alt="Length node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Length
+**Category:** [Data](nodes-data) | **Add menu:** Data > Length
 
 
 ## Inputs
 
-- **Geometry** (any) — the curve geometry to measure.
+- **Geometry** (any): the curve geometry to measure.
 
 ## Outputs
 
-- **Length** (number) — the total length of the input curves (segments + arcs summed), in **mm**.
+- **Length** (number): the total length of the input curves (segments + arcs summed), in **mm**.
 
 ## What Length measures
 
 **Length** sums the length of every curve piece in the geometry, so it adapts to what you feed it:
 
-- **A segment** — the straight distance between its ends.
-- **An arc** — its true arc length (radius × swept angle).
-- **A whole contour** — the summed perimeter of all its line and arc pieces (the closing edge included on a closed contour).
+- **A segment**: the straight distance between its ends.
+- **An arc**: its true arc length (radius x swept angle).
+- **A whole contour**: the summed perimeter of all its line and arc pieces (the closing edge included on a closed contour).
 
 Loose points contribute nothing.

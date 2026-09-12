@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Cleanup
+[Home](Home) > [Data](nodes-data) > Cleanup
 
-‹ Previous: [Weld Vertices](node-weld-vertices) | Next: [Select Outer Edges](node-select-outer-edges) ›
+< Previous: [Weld Vertices](node-weld-vertices) | Next: [Select Outer Edges](node-select-outer-edges) >
 
 # Node Library
 
@@ -17,25 +17,25 @@
 
 Each pass toggles on/off.
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Cleanup
+**Category:** [Data](nodes-data) | **Add menu:** Data > Cleanup
 
 
 ## Inputs
 
-- **Geometry** (any) — the geometry to clean.
-- **Tolerance** (number) — the weld/whisker size; how close counts as coincident, in **mm**.
-- **Weld Points** (on/off) — merge coincident vertices.
-- **Remove Spikes** (on/off) — retract needle whiskers and overshoot spikes.
-- **Spike** (number) — the largest overshoot spike to retract, in **mm**.
-- **Min Area** (on/off) — drop contours below a minimum area.
-- **Area** (number) — the smallest contour area to keep, in **mm²**.
-- **Blunt Tips** (on/off) — cap genuine sharp cusps flat.
-- **Blunt** (number) — how far back each cusp tip is trimmed, in **mm**.
+- **Geometry** (any): the geometry to clean.
+- **Tolerance** (number): the weld/whisker size; how close counts as coincident, in **mm**.
+- **Weld Points** (on/off): merge coincident vertices.
+- **Remove Spikes** (on/off): retract needle whiskers and overshoot spikes.
+- **Spike** (number): the largest overshoot spike to retract, in **mm**.
+- **Min Area** (on/off): drop contours below a minimum area.
+- **Area** (number): the smallest contour area to keep, in **mm2**.
+- **Blunt Tips** (on/off): cap genuine sharp cusps flat.
+- **Blunt** (number): how far back each cusp tip is trimmed, in **mm**.
 
 ## Outputs
 
-- **Geometry** (any) — the cleaned geometry.
+- **Geometry** (any): the cleaned geometry.
 
 ## Related
 
-- **In the modeling view:** [Clean Up](edit-cleanup) — run the same cleanup from the Edit menu.
+- **In the modeling view:** [Clean Up](edit-cleanup) - run the same cleanup from the Edit menu.

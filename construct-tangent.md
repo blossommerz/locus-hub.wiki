@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](menu-construct) › Tangent
+[Home](Home) > [Construct](menu-construct) > Tangent
 
-‹ Previous: [Angle Bisector](construct-angle-bisector) | Next: [Intersection Point](construct-intersection-point) ›
+< Previous: [Angle Bisector](construct-angle-bisector) | Next: [Intersection Point](construct-intersection-point) >
 
 # Modeling Menus
 
@@ -13,10 +13,10 @@
 
 <p align="center"><a href="images/diagrams/node-tangent-effect.png"><img src="images/diagrams/node-tangent-effect.png" width="480" alt="A circle and an external From point, with the tangent line touching the circle at a right angle to the radius; the other side's tangent shown ghosted."></a></p>
 
-**Menu:** Construct ▸ Tangent  ·  **Node:** [Tangent](node-tangent)  ·  **In depth:** [Lines, rays & segments](lines)
+**Menu:** Construct > Tangent  |  **Node:** [Tangent](node-tangent)  |  **In depth:** [Lines, rays & segments](lines)
 
-Click the outside point, then the circle. Locus drops a draggable tangent point — drag it to flip which of the two tangents you get.
+Click the outside point, then the circle. Locus drops a draggable tangent point - drag it to flip which of the two tangents you get.
 
 ## Related
 
-- **In the node graph:** [Tangent](node-tangent) — build the same tangent as a node.
+- **In the node graph:** [Tangent](node-tangent) - build the same tangent as a node.

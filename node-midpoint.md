@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](nodes-construct) › Midpoint
+[Home](Home) > [Construct](nodes-construct) > Midpoint
 
-‹ Previous: [Tangent](node-tangent) | Next: [Divide](node-divide) ›
+< Previous: [Tangent](node-tangent) | Next: [Divide](node-divide) >
 
 # Node Library
 
@@ -15,19 +15,19 @@
 
 <p align="center"><a href="images/diagrams/node-midpoint.png"><img src="images/diagrams/node-midpoint.png" width="334" alt="Midpoint node diagram"></a></p>
 
-**Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Midpoint
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Midpoint
 
 
 ## Inputs
 
-- **Segment** (curve) — wire a segment to use its two endpoints instead of Point A and Point B.
-- **Point A** (point) — one end of the span.
-- **Point B** (point) — the other end of the span.
+- **Segment** (curve): wire a segment to use its two endpoints instead of Point A and Point B.
+- **Point A** (point): one end of the span.
+- **Point B** (point): the other end of the span.
 
 ## Outputs
 
-- **Point** (point) — the point halfway between A and B.
+- **Point** (point): the point halfway between A and B.
 
 ## Related
 
-- **In the modeling view:** [Midpoint](construct-midpoint) — construct the same midpoint directly on the canvas.
+- **In the modeling view:** [Midpoint](construct-midpoint) - construct the same midpoint directly on the canvas.

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Radius
+[Home](Home) > [Data](nodes-data) > Radius
 
-‹ Previous: [Angle](node-angle) | Next: [Area](node-area) ›
+< Previous: [Angle](node-angle) | Next: [Area](node-area) >
 
 # Node Library
 
@@ -15,21 +15,21 @@
 
 <p align="center"><a href="images/diagrams/node-radius.png"><img src="images/diagrams/node-radius.png" width="334" alt="Radius node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Radius
+**Category:** [Data](nodes-data) | **Add menu:** Data > Radius
 
 
 ## Inputs
 
-- **Geometry** (any) — the circle, arc, segment, or points to measure.
+- **Geometry** (any): the circle, arc, segment, or points to measure.
 
 ## Outputs
 
-- **Radius** (number) — the radius (or segment length) as a number, in **mm**.
+- **Radius** (number): the radius (or segment length) as a number, in **mm**.
 
 ## What Radius reads
 
 **Radius** pulls a length out of whatever geometry you feed it, using the same rule as a Circle's Radius input:
 
-- **A circle or arc** — its exact radius.
-- **A segment, or two points** — the distance between the ends.
-- **Three or more points** — their average distance from the centroid.
+- **A circle or arc**: its exact radius.
+- **A segment, or two points**: the distance between the ends.
+- **Three or more points**: their average distance from the centroid.

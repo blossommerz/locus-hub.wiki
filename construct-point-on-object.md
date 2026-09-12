@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](menu-construct) › Point on Object
+[Home](Home) > [Construct](menu-construct) > Point on Object
 
-‹ Previous: [Divide](construct-divide) | Next: [Perpendicular Bisector](construct-perpendicular-bisector) ›
+< Previous: [Divide](construct-divide) | Next: [Perpendicular Bisector](construct-perpendicular-bisector) >
 
 # Modeling Menus
 
@@ -13,6 +13,6 @@
 
 <p align="center"><a href="images/diagrams/node-point-on-object-effect.png"><img src="images/diagrams/node-point-on-object-effect.png" width="460" alt="A curve with an accent point riding on it, a green ring and a green double-headed arrow showing the point slides along the curve."></a></p>
 
-**Menu:** Construct ▸ Point on Object  ·  **In depth:** [Points](points)
+**Menu:** Construct > Point on Object  |  **In depth:** [Points](points)
 
-Click the object you want to pin to, then drop the point on it — it stays locked to that curve and slides along it when dragged.
+Click the object you want to pin to, then drop the point on it - it stays locked to that curve and slides along it when dragged.

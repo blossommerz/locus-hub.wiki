@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Combine](menu-combine) › Union
+[Home](Home) > [Combine](menu-combine) > Union
 
-‹ Previous: [Fill](combine-fill) | Next: [Intersect](combine-intersect) ›
+< Previous: [Fill](combine-fill) | Next: [Intersect](combine-intersect) >
 
 # Modeling Menus
 
@@ -13,10 +13,10 @@
 
 <p align="center"><a href="images/diagrams/node-combine-union-effect.png"><img src="images/diagrams/node-combine-union-effect.png" width="420" alt="Two overlapping circular regions merged into one; the outer boundary is the accent result, the original circles shown as neutral outlines."></a></p>
 
-**Menu:** Combine ▸ Union  ·  **Node:** [Union](node-union)  ·  **In depth:** [Regions & booleans](regions-booleans)
+**Menu:** Combine > Union  |  **Node:** [Union](node-union)  |  **In depth:** [Regions & booleans](regions-booleans)
 
 Pick two overlapping regions; Union merges them into a single region bounded by their outer edge.
 
 ## Related
 
-- **In the node graph:** [Union](node-union) — apply the same union as a node.
+- **In the node graph:** [Union](node-union) - apply the same union as a node.

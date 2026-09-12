@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Combine](menu-combine) › Fill
+[Home](Home) > [Combine](menu-combine) > Fill
 
-‹ Previous: [Region](combine-region) | Next: [Union](combine-union) ›
+< Previous: [Region](combine-region) | Next: [Union](combine-union) >
 
 # Modeling Menus
 
@@ -13,6 +13,6 @@
 
 <p align="center"><a href="images/diagrams/node-combine-fill-effect.png"><img src="images/diagrams/node-combine-fill-effect.png" width="420" alt="An area enclosed by two arcs and two crossing lines; a click badge inside marks where you click to fill it."></a></p>
 
-**Menu:** Combine ▸ Fill  ·  **In depth:** [Regions & booleans](regions-booleans)
+**Menu:** Combine > Fill  |  **In depth:** [Regions & booleans](regions-booleans)
 
-Click inside any area that is fully enclosed by other geometry and Locus fills it — even when the boundary is made of separate lines and arcs that merely cross, not a single drawn shape.
+Click inside any area that is fully enclosed by other geometry and Locus fills it - even when the boundary is made of separate lines and arcs that merely cross, not a single drawn shape.

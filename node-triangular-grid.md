@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Primitives](nodes-primitives) › Triangular Grid
+[Home](Home) > [Primitives](nodes-primitives) > Triangular Grid
 
-‹ Previous: [Grid](node-grid) | Next: [Construct](nodes-construct) ›
+< Previous: [Grid](node-grid) | Next: [Construct](nodes-construct) >
 
 # Node Library
 
@@ -15,17 +15,17 @@
 
 <p align="center"><a href="images/diagrams/node-triangular-grid.png"><img src="images/diagrams/node-triangular-grid.png" width="360" alt="Triangular Grid node diagram"></a></p>
 
-**Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Tri Grid
+**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Tri Grid
 
 Like [Grid](node-grid), but with a **single** spacing: each row is staggered by half a step and set at the equilateral height, so every cell is an equilateral triangle. Like Grid it has **two outputs**: **Points**, the bare lattice, and **Segments**, the mesh edges in all three directions.
 
 ## Inputs
 
-- **Count X** (number) — points per row.
-- **Count Y** (number) — number of rows.
-- **Spacing** (number) — the single step, in **mm**; both the horizontal pitch and (via the equilateral height) the row spacing derive from it.
+- **Count X** (number): points per row.
+- **Count Y** (number): number of rows.
+- **Spacing** (number): the single step, in **mm**; both the horizontal pitch and (via the equilateral height) the row spacing derive from it.
 
 ## Outputs
 
-- **Points** (point) — the bare triangular lattice.
-- **Segments** (curve) — the mesh edges, all three directions.
+- **Points** (point): the bare triangular lattice.
+- **Segments** (curve): the mesh edges, all three directions.

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Combine](nodes-combine) › Intersect
+[Home](Home) > [Combine](nodes-combine) > Intersect
 
-‹ Previous: [Union](node-union) | Next: [Difference](node-difference) ›
+< Previous: [Union](node-union) | Next: [Difference](node-difference) >
 
 # Node Library
 
@@ -15,19 +15,19 @@
 
 <p align="center"><a href="images/diagrams/node-intersect.png"><img src="images/diagrams/node-intersect.png" width="334" alt="Intersect node diagram"></a></p>
 
-**Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Intersect
+**Category:** [Combine](nodes-combine) | **Add menu:** Combine > Intersect
 
 
 ## Inputs
 
-_Inputs grow as you wire them in — this node adds sockets as you connect._
+_Inputs grow as you wire them in - this node adds sockets as you connect._
 
 ## Outputs
 
-- **Region** (region) — the overlapping area of A and B.
+- **Region** (region): the overlapping area of A and B.
 
 ## Related
 
-- **In the modeling view:** [Intersect](combine-intersect) — apply the same intersection directly on the canvas.
-- [Union](node-union) — merge both · [Difference](node-difference) — subtract one from the other · [Region](node-region) — make the regions to combine.
-- [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)
+- **In the modeling view:** [Intersect](combine-intersect) - apply the same intersection directly on the canvas.
+- [Union](node-union): merge both | [Difference](node-difference) - subtract one from the other | [Region](node-region) - make the regions to combine.
+- [Regions & booleans](regions-booleans) | [Combine nodes](nodes-combine)

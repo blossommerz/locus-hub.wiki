@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Edit](menu-edit) › Hide
+[Home](Home) > [Edit](menu-edit) > Hide
 
-‹ Previous: [Duplicate](edit-duplicate) | Next: [Detach](edit-detach) ›
+< Previous: [Duplicate](edit-duplicate) | Next: [Detach](edit-detach) >
 
 # Modeling Menus
 
@@ -13,6 +13,6 @@
 
 <p align="center"><a href="images/diagrams/node-edit-hide-effect.png"><img src="images/diagrams/node-edit-hide-effect.png" width="420" alt="A ghosted object with an eye-with-slash glyph, marking it hidden."></a></p>
 
-**Menu:** Edit ▸ Hide  ·  **In depth:** [The Layers panel](layers-panel)
+**Menu:** Edit > Hide  |  **In depth:** [The Layers panel](layers-panel)
 
 Hide removes the selection from view without deleting it; click the eye toggle in the Layers panel to bring it back.

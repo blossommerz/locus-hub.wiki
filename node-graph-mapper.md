@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Image & Fields](nodes-image-fields) › Graph Mapper
+[Home](Home) > [Image & Fields](nodes-image-fields) > Graph Mapper
 
-‹ Previous: [Image Sample](node-image-sample) | Next: [Combine](nodes-combine) ›
+< Previous: [Image Sample](node-image-sample) | Next: [Combine](nodes-combine) >
 
 # Node Library
 
@@ -15,28 +15,28 @@
 
 <p align="center"><a href="images/diagrams/node-graph-mapper.png"><img src="images/diagrams/node-graph-mapper.png" width="334" alt="Graph Mapper node diagram"></a></p>
 
-**Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Graph Mapper
+**Category:** [Image & Fields](nodes-image-fields) | **Add menu:** Image & Fields > Graph Mapper
 
 
 ## Inputs
 
-- **In** (any) — the number or field to remap through the curve.
-- **Out Min** (number) — the low end of the output range.
-- **Out Max** (number) — the high end of the output range.
-- **Preview** (on/off) — toggles the in-place curve preview.
+- **In** (any): the number or field to remap through the curve.
+- **Out Min** (number): the low end of the output range.
+- **Out Max** (number): the high end of the output range.
+- **Preview** (on/off): toggles the in-place curve preview.
 
 ## Outputs
 
-- **Out** (any) — the remapped value or field.
+- **Out** (any): the remapped value or field.
 
-## The In input — a value or a field
+## The In input - a value or a field
 
 **In** is typed *any*:
 
-- **A single number** — remapped through the curve and returned as one number (scaled into Out Min / Out Max).
-- **A value field** — the curve is composed into the field, so a whole image-driven field comes out remapped, ready for a field-aware input like a Circle's Radius or Rotate's Angle°.
+- **A single number**: remapped through the curve and returned as one number (scaled into Out Min / Out Max).
+- **A value field**: the curve is composed into the field, so a whole image-driven field comes out remapped, ready for a field-aware input like a Circle's Radius or Rotate's Angle.
 
 ## Related
 
-- [Image Sample](node-image-sample) — the image field this remaps · [Random](node-random) — another value-field source.
-- [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)
+- [Image Sample](node-image-sample): the image field this remaps | [Random](node-random) - another value-field source.
+- [Field-aware nodes](field-nodes): which inputs can read a field | [The halftone pipeline](pipeline)

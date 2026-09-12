@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Draw](menu-draw) › Point
+[Home](Home) > [Draw](menu-draw) > Point
 
-‹ Previous: [Select / Move](draw-select) | Next: [Segment](draw-segment) ›
+< Previous: [Select / Move](draw-select) | Next: [Segment](draw-segment) >
 
 # Modeling Menus
 
@@ -13,10 +13,10 @@
 
 <p align="center"><a href="images/diagrams/node-draw-point-effect.png"><img src="images/diagrams/node-draw-point-effect.png" width="300" alt="A single point placed on the canvas, with a click badge marking the placement."></a></p>
 
-**Menu:** Draw ▸ Point  ·  **Node:** [Point](node-point)  ·  **In depth:** [Points](points)
+**Menu:** Draw > Point  |  **Node:** [Point](node-point)  |  **In depth:** [Points](points)
 
 Click anywhere to drop a point. It snaps to existing points, intersections, and guides as you hover. A free point can be dragged later; points pinned to a curve or computed from other objects update on their own.
 
 ## Related
 
-- **In the node graph:** [Point](node-point) — build the same point as a node.
+- **In the node graph:** [Point](node-point) - build the same point as a node.

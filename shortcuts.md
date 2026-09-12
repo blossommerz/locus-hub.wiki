@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Keyboard shortcuts
+[Home](Home) > Keyboard shortcuts
 
-‹ Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) ›
+< Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) >
 
 # Reference
 
@@ -11,14 +11,14 @@
 
 *The keyboard shortcuts for the Modeling and Nodes windows.*
 
-Locus has two windows — Modeling (the drawing canvas) and Nodes (the node graph editor) — and many shortcuts are specific to one. Tool letters and delete route to whichever pane you last clicked.
+Locus has two windows - Modeling (the drawing canvas) and Nodes (the node graph editor) - and many shortcuts are specific to one. Tool letters and delete route to whichever pane you last clicked.
 
 > [!NOTE]
 > **On Windows**, use **Ctrl** wherever the tables below show **⌘**, and **Alt** wherever they show **⌥**. Everything else is the same.
 
 > [!CAUTION]
 > **Confirm against the build**
-> Shortcuts evolve between versions. The app menus always show the current key equivalents next to each command — treat the menus as the source of truth if a shortcut here doesn't match.
+> Shortcuts evolve between versions. The app menus always show the current key equivalents next to each command - treat the menus as the source of truth if a shortcut here doesn't match.
 
 ## Modeling window
 
@@ -26,7 +26,7 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 |---|---|
 | `V` / `P` / `L` / `C` | Switch tools (select, point, line, circle) |
 | `Esc` | Cancel the current action, or deselect |
-| `Return` / `Enter` | Repeat the last drawing command — survives Esc. Right-click on blank canvas does the same. See [Repeating the last command](canvas#repeating-the-last-command) |
+| `Return` / `Enter` | Repeat the last drawing command - survives Esc. Right-click on blank canvas does the same. See [Repeating the last command](canvas#repeating-the-last-command) |
 | `Delete` / `Backspace` | Delete the selection |
 | `⌘A` | Select all |
 | `⌘I` | Select inverse |
@@ -34,13 +34,13 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 | `⌘⇧G` | Ungroup the selected group |
 | `⌘Z` / `⌘⇧Z` | Undo / Redo |
 | `⌘N` / `⌘O` | New / Open a document |
-| `⌘S` / `⌘⇧S` | Save (in place) / Save As… |
-| `⌘Q` | Quit Locus Studio — asks first if you have unsaved changes (works from either window) |
+| `⌘S` / `⌘⇧S` | Save (in place) / Save As... |
+| `⌘Q` | Quit Locus Studio - asks first if you have unsaved changes (works from either window) |
 | `⌘D` | Duplicate the selection as a clean, detached copy |
-| `⌘Y` | Toggle [Schematic mode](canvas#schematic-mode) — grey placeholder fills + hairline boundaries |
+| `⌘Y` | Toggle [Schematic mode](canvas#schematic-mode) - grey placeholder fills + hairline boundaries |
 | `⌘;` | Show / hide all guides |
 | `⌘⇧;` | Lock / unlock all guides |
-| `⌘9` | Zoom to Fit — frame all geometry in view |
+| `⌘9` | Zoom to Fit - frame all geometry in view |
 | `⌘0` | Reset zoom to 100% |
 | `⌘8` | Zoom to Fit Selection |
 | `⌘=` / `⌘-` | Zoom in / out |
@@ -66,7 +66,7 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 | `⌘D` | Duplicate the selected nodes |
 | `⌘F` | Find a node (opens the search palette) |
 | `⌘Z` / `⌘⇧Z` | Undo / Redo (a separate history from Modeling) |
-| `⌘9` | Zoom to Fit — frame the whole node graph |
+| `⌘9` | Zoom to Fit - frame the whole node graph |
 | `⌘0` | Reset zoom to 100% |
 | `⌘=` / `⌘-` | Zoom in / out |
 | `Tab` / `⇧Tab` | Advance / retreat through editable value fields |
@@ -77,4 +77,4 @@ Locus has two windows — Modeling (the drawing canvas) and Nodes (the node grap
 
 ## Keystroke overlay (Video recording mode)
 
-Turn on **Video recording mode** in [Settings…](preferences#video) and Locus shows each modifier shortcut you press — key caps plus the command name — as a chip near the bottom of the window, for screencasts and tutorials. It's a pure overlay: it never intercepts the keystroke, so everything above still works exactly the same with it on. See [Preferences](preferences#video) for the toggle and the related mouse-button indicator.
+Turn on **Video recording mode** in [Settings...](preferences#video) and Locus shows each modifier shortcut you press - key caps plus the command name - as a chip near the bottom of the window, for screencasts and tutorials. It's a pure overlay: it never intercepts the keystroke, so everything above still works exactly the same with it on. See [Preferences](preferences#video) for the toggle and the related mouse-button indicator.

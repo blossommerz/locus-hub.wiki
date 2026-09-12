@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](menu-construct) › Parallel
+[Home](Home) > [Construct](menu-construct) > Parallel
 
-‹ Previous: [Perpendicular](construct-perpendicular) | Next: [Midpoint](construct-midpoint) ›
+< Previous: [Perpendicular](construct-perpendicular) | Next: [Midpoint](construct-midpoint) >
 
 # Modeling Menus
 
@@ -13,12 +13,12 @@
 
 <p align="center"><a href="images/diagrams/node-parallel-effect.png"><img src="images/diagrams/node-parallel-effect.png" width="480" alt="A reference line and a Through point, with the constructed line running parallel through the point, marked with chevrons."></a></p>
 
-**Menu:** Construct ▸ Parallel  ·  **Node:** [Parallel](node-parallel)  ·  **In depth:** [Lines, rays & segments](lines)
+**Menu:** Construct > Parallel  |  **Node:** [Parallel](node-parallel)  |  **In depth:** [Lines, rays & segments](lines)
 
-Pick the reference line, then the point. The new line takes only the reference's *direction* — its position doesn't matter.
+Pick the reference line, then the point. The new line takes only the reference's *direction* - its position doesn't matter.
 
 The tool **stays armed on the same reference line** after each one, so you can draw several parallels through different points off the one line in a row without re-picking it. Press **Esc** to release the reference.
 
 ## Related
 
-- **In the node graph:** [Parallel](node-parallel) — build the same parallel as a node.
+- **In the node graph:** [Parallel](node-parallel) - build the same parallel as a node.

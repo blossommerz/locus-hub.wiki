@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](nodes-construct) › Perpendicular
+[Home](Home) > [Construct](nodes-construct) > Perpendicular
 
-‹ Previous: [Construct](nodes-construct) | Next: [Parallel](node-parallel) ›
+< Previous: [Construct](nodes-construct) | Next: [Parallel](node-parallel) >
 
 # Node Library
 
@@ -15,12 +15,12 @@
 
 <p align="center"><a href="images/diagrams/node-perpendicular.png"><img src="images/diagrams/node-perpendicular.png" width="334" alt="Perpendicular node diagram"></a></p>
 
-**Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Perpendicular
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Perpendicular
 
 
 ## Inputs
 
-_Inputs grow as you wire them in — this node adds sockets as you connect._
+_Inputs grow as you wire them in - this node adds sockets as you connect._
 
 ## Outputs
 
@@ -28,8 +28,8 @@ _See the description above._
 
 ## The Line input
 
-**Line** takes only its *direction* from the first **segment, line, or ray** in the geometry you wire in. The node emits a line at 90° to that direction through each **Through** point. The input line's position doesn't matter — just its direction.
+**Line** takes only its *direction* from the first **segment, line, or ray** in the geometry you wire in. The node emits a line at 90 degrees to that direction through each **Through** point. The input line's position doesn't matter - just its direction.
 
 ## Related
 
-- **In the modeling view:** [Perpendicular](construct-perpendicular) — construct the same perpendicular directly on the canvas.
+- **In the modeling view:** [Perpendicular](construct-perpendicular) - construct the same perpendicular directly on the canvas.

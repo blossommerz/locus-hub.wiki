@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](nodes-construct) › Perpendicular Bisector
+[Home](Home) > [Construct](nodes-construct) > Perpendicular Bisector
 
-‹ Previous: [Parallel](node-parallel) | Next: [Angle Bisector](node-angle-bisector) ›
+< Previous: [Parallel](node-parallel) | Next: [Angle Bisector](node-angle-bisector) >
 
 # Node Library
 
@@ -15,19 +15,19 @@
 
 <p align="center"><a href="images/diagrams/node-perpendicular-bisector.png"><img src="images/diagrams/node-perpendicular-bisector.png" width="334" alt="Perpendicular Bisector node diagram"></a></p>
 
-**Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Perpendicular Bisector
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Perpendicular Bisector
 
 There are two ways to hand it the segment to bisect, and you use **one or the other**: wire a ready-made **Segment**, or give it the two endpoints as **Point A** and **Point B**. If a segment is wired, it takes priority and the two point inputs are ignored; with nothing on Segment, the node falls back to A and B.
 
 ## Inputs
 
-- **Segment** (curve) — a segment (or any geometry containing straight segments) whose endpoints set the segment to bisect. Built this way, the bisector tracks those endpoints as they move. Every straight segment wired in yields its own bisector.
-- **Point A** (point) / **Point B** (point) — the fallback, used only when no segment is wired: the bisector crosses the midpoint of A→B at a right angle. Point lists pair index-for-index, one line per pair.
+- **Segment** (curve): a segment (or any geometry containing straight segments) whose endpoints set the segment to bisect. Built this way, the bisector tracks those endpoints as they move. Every straight segment wired in yields its own bisector.
+- **Point A** (point) / **Point B** (point): the fallback, used only when no segment is wired: the bisector crosses the midpoint of A->B at a right angle. Point lists pair index-for-index, one line per pair.
 
 ## Outputs
 
-- **Line** (curve) — the perpendicular bisector line.
+- **Line** (curve): the perpendicular bisector line.
 
 ## Related
 
-- **In the modeling view:** [Perpendicular Bisector](construct-perpendicular-bisector) — construct the same perpendicular bisector directly on the canvas.
+- **In the modeling view:** [Perpendicular Bisector](construct-perpendicular-bisector) - construct the same perpendicular bisector directly on the canvas.

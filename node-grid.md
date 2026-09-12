@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Primitives](nodes-primitives) › Grid
+[Home](Home) > [Primitives](nodes-primitives) > Grid
 
-‹ Previous: [Polygon](node-polygon) | Next: [Triangular Grid](node-triangular-grid) ›
+< Previous: [Polygon](node-polygon) | Next: [Triangular Grid](node-triangular-grid) >
 
 # Node Library
 
@@ -15,18 +15,18 @@
 
 <p align="center"><a href="images/diagrams/node-grid.png"><img src="images/diagrams/node-grid.png" width="360" alt="Grid node diagram"></a></p>
 
-**Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Grid
+**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Grid
 
-Four numbers — two counts and two spacings — define a rectangular lattice. Each is an input **port**: it shows an editable value when nothing is wired, or it can be driven by a [Slider](node-slider) so the grid resizes live. It has **two outputs**: **Points**, the bare lattice (feed it into a [Circle: Center Radius](node-circle-center-radius) as centres, into a rectangle's corners, or on to Realize), and **Segments**, the same lattice drawn with its row and column lines.
+Four numbers - two counts and two spacings - define a rectangular lattice. Each is an input **port**: it shows an editable value when nothing is wired, or it can be driven by a [Slider](node-slider) so the grid resizes live. It has **two outputs**: **Points**, the bare lattice (feed it into a [Circle: Center Radius](node-circle-center-radius) as centres, into a rectangle's corners, or on to Realize), and **Segments**, the same lattice drawn with its row and column lines.
 
 ## Inputs
 
-- **Count X** (number) — how many columns.
-- **Count Y** (number) — how many rows.
-- **Spacing X** (number) — horizontal gap between points, in **mm**.
-- **Spacing Y** (number) — vertical gap between points, in **mm**.
+- **Count X** (number): how many columns.
+- **Count Y** (number): how many rows.
+- **Spacing X** (number): horizontal gap between points, in **mm**.
+- **Spacing Y** (number): vertical gap between points, in **mm**.
 
 ## Outputs
 
-- **Points** (point) — the bare lattice of points.
-- **Segments** (curve) — the row and column lines through the lattice.
+- **Points** (point): the bare lattice of points.
+- **Segments** (curve): the row and column lines through the lattice.

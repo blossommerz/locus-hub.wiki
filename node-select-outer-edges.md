@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Select Outer Edges
+[Home](Home) > [Data](nodes-data) > Select Outer Edges
 
-‹ Previous: [Cleanup](node-cleanup) | Next: [Mark as Seam](node-mark-as-seam) ›
+< Previous: [Cleanup](node-cleanup) | Next: [Mark as Seam](node-mark-as-seam) >
 
 # Node Library
 
@@ -17,13 +17,13 @@
 
 Outputs the boundary edges; feed into Mark as Seam.
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Select Outer Edges
+**Category:** [Data](nodes-data) | **Add menu:** Data > Select Outer Edges
 
 
 ## Inputs
 
-- **Geometry** (any) — the tiled input to find the perimeter of.
+- **Geometry** (any): the tiled input to find the perimeter of.
 
 ## Outputs
 
-- **Edges** (curve) — the boundary edges, each with only one neighbour.
+- **Edges** (curve): the boundary edges, each with only one neighbour.

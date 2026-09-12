@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Exporting SVG
+[Home](Home) > Exporting SVG
 
-‹ Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) ›
+< Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) >
 
 # Saving, Exporting & Files
 
@@ -11,11 +11,11 @@
 
 *Export exact vector paths from a selection.*
 
-Locus exports your geometry as clean, exact SVG — the kind of clean vector file other tools want. Curves stay curves; nothing is chopped into little straight segments behind your back.
+Locus exports your geometry as clean, exact SVG - the kind of clean vector file other tools want. Curves stay curves; nothing is chopped into little straight segments behind your back.
 
 ## How to export
 
-Select the objects you want, then choose **File ▸ Export ▸ SVG** (under the File menu's Export group). You'll be prompted for a filename, and the file is written straight to disk — in the desktop app through a native Save panel (Finder on macOS, File Explorer on Windows), in the browser as a direct download.
+Select the objects you want, then choose **File > Export > SVG** (under the File menu's Export group). You'll be prompted for a filename, and the file is written straight to disk - in the desktop app through a native Save panel (Finder on macOS, File Explorer on Windows), in the browser as a direct download.
 
 Only what you've **selected** is exported. Groups expand to their members automatically, so selecting a group exports everything inside it.
 
@@ -28,45 +28,45 @@ Each shape is written as its true vector form:
 - **Arcs** export as real arcs.
 - **Regions and booleans** export as exact outline paths (a full-circle outline collapses back to a plain circle).
 
-The result is measured in **millimetres**, so it drops into any workflow at real size. Because the paths are exact rather than faceted, edges come out smooth — this is what keeps output quality high.
+The result is measured in **millimetres**, so it drops into any workflow at real size. Because the paths are exact rather than faceted, edges come out smooth - this is what keeps output quality high.
 
 > [!NOTE]
-> A couple of object types can't be exported and are simply skipped: **points**, **infinite lines**, and **rays**. A count of what was skipped comes back with the export, so you'll know if anything was left out. Elliptical arcs are the one exception to "exact" — they come across as a fine multi-point curve.
+> A couple of object types can't be exported and are simply skipped: **points**, **infinite lines**, and **rays**. A count of what was skipped comes back with the export, so you'll know if anything was left out. Elliptical arcs are the one exception to "exact" - they come across as a fine multi-point curve.
 
 ## Fills export too
 
 Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or region exports with its fill colour, and its opacity comes along as an `fill-opacity` attribute (written only when it's below full). Open shapes have nothing to fill and export as strokes only.
 
 > [!NOTE]
-> Each region contour exports as its own path, so a **boolean-difference hole** would fill solid rather than punching through. For a single filled circle or a simple region — the common case — the fill comes out exactly as you see it.
+> Each region contour exports as its own path, so a **boolean-difference hole** would fill solid rather than punching through. For a single filled circle or a simple region - the common case - the fill comes out exactly as you see it.
 
 ## Groups and layers in the file
 
-Your structure carries into the export: a group becomes a nested `<g>` in the SVG, tucked inside its layer, so the file opens with the same hierarchy you built rather than a flat pile of paths. And it isn't only closed shapes — **points** come across as small circle marks, and **dimensions export too** (see below).
+Your structure carries into the export: a group becomes a nested `<g>` in the SVG, tucked inside its layer, so the file opens with the same hierarchy you built rather than a flat pile of paths. And it isn't only closed shapes - **points** come across as small circle marks, and **dimensions export too** (see below).
 
 ## Dimensions export as annotations
 
-Dimensions are exported as real, baked geometry — extension lines, the dimension line, the value text, and the arrowheads, all together — nested under a single top-level **`Annotations`** group. Two things make them portable:
+Dimensions are exported as real, baked geometry - extension lines, the dimension line, the value text, and the arrowheads, all together - nested under a single top-level **`Annotations`** group. Two things make them portable:
 
-- **Arrowheads are baked as actual filled shapes**, not SVG `<marker>` elements. Markers are a web-only convenience that import lossily into Illustrator and don't survive DXF or laser importers; a baked filled triangle (or open arrow / tick) round-trips unchanged. The head style, per-end on/off, and size come from the dimension's **Heads** setting — see [Dimensions](dimensions).
+- **Arrowheads are baked as actual filled shapes**, not SVG `<marker>` elements. Markers are a web-only convenience that import lossily into Illustrator and don't survive DXF or laser importers; a baked filled triangle (or open arrow / tick) round-trips unchanged. The head style, per-end on/off, and size come from the dimension's **Heads** setting: see [Dimensions](dimensions).
 - **They sit on their own `Annotations` layer**, so a cutting or plotting toolchain can simply ignore them while your geometry cuts.
 
 A dashed dimension line is honoured in SVG; [DXF](export-dxf) collapses it to solid.
 
 ## Reference images don't export
 
-Any reference image you've placed as a backdrop is a tracing aid only — it never appears in the exported SVG. You get just the vector geometry, ready to use. See [reference images](reference-images).
+Any reference image you've placed as a backdrop is a tracing aid only - it never appears in the exported SVG. You get just the vector geometry, ready to use. See [reference images](reference-images).
 
 ## Exporting a single node's output
 
-You don't have to realize a node onto the drawing first to export it. Right-click a node and choose **Export as… ▸ SVG** to export that node's own geometry directly from the node graph — handy for pulling one generated piece straight out.
+You don't have to realize a node onto the drawing first to export it. Right-click a node and choose **Export as... > SVG** to export that node's own geometry directly from the node graph - handy for pulling one generated piece straight out.
 
 > [!TIP]
 > Choose SVG for most uses and for handing art to other apps. If you're feeding CAD or CAM software, [DXF](export-dxf) is usually the better fit.
 
 ## Hairline-black export
 
-For cutting and plotting, turn on **Hairline-black export** in Settings — it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke colour, and stroke weight and comes out as a single thin **black hairline** — the form a laser cutter or pen plotter expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
+For cutting and plotting, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke colour, and stroke weight and comes out as a single thin **black hairline** - the form a laser cutter or pen plotter expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
 
 ## Related
 

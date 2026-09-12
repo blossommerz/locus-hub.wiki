@@ -1,9 +1,9 @@
 <!-- breadcrumb -->
-[Home](Home) › Canvas basics
+[Home](Home) > Canvas basics
 
-‹ Previous: [Your first pattern](first-pattern) | Next: [Points](points) ›
+< Previous: [Your first pattern](first-pattern) | Next: [Points](points) >
 
-# Modeling — Drawing
+# Modeling - Drawing
 
 <!-- /breadcrumb -->
 
@@ -15,31 +15,31 @@ The modeling window is where you draw and edit geometry. It shows a live drawing
 
 ## Panning and zooming
 
-To move the view, drag with the middle mouse button. This pans the canvas without disturbing your drawing or your selection, so you can reach for it at any time — even in the middle of placing a point.
+To move the view, drag with the middle mouse button. This pans the canvas without disturbing your drawing or your selection, so you can reach for it at any time - even in the middle of placing a point.
 
-The scroll wheel zooms, and it zooms **toward the cursor**: point at the detail you want to inspect and roll in, and that spot stays under your pointer as the view scales up. Roll the other way to pull back out. Because zoom follows the cursor, you rarely need to pan and zoom as separate steps — aim, then zoom. Zoom goes deep — up to 800× — so you can work at fine detail without the geometry losing precision.
+The scroll wheel zooms, and it zooms **toward the cursor**: point at the detail you want to inspect and roll in, and that spot stays under your pointer as the view scales up. Roll the other way to pull back out. Because zoom follows the cursor, you rarely need to pan and zoom as separate steps - aim, then zoom. Zoom goes deep - up to 800x - so you can work at fine detail without the geometry losing precision.
 
 The window is split down the middle, with the modeling surface on the left and the node editor on the right. The divider between them is draggable: grab it and slide to give either side more room. Both canvases re-fit their contents live as you drag, which is handy when you want to frame a design for a screenshot.
 
 ## The grid and axes
 
-The background shows a world-space grid with light minor lines and emphasized major lines, plus the two axes through the origin — the X axis is a muted red, the Y axis a muted green. The grid is **adaptive and unit-aware**: its spacing follows the same tidy 1 / 2 / 5 steps as the rulers, in your current display unit (mm, in, ft, or m), so a grid line always lands on a round number. As you zoom in it subdivides to a finer step and as you zoom out it coarsens, and the grid lines line up exactly with the ruler ticks — so the grid doubles as a real-world ruler at any zoom.
+The background shows a world-space grid with light minor lines and emphasized major lines, plus the two axes through the origin - the X axis is a muted red, the Y axis a muted green. The grid is **adaptive and unit-aware**: its spacing follows the same tidy 1 / 2 / 5 steps as the rulers, in your current display unit (mm, in, ft, or m), so a grid line always lands on a round number. As you zoom in it subdivides to a finer step and as you zoom out it coarsens, and the grid lines line up exactly with the ruler ticks - so the grid doubles as a real-world ruler at any zoom.
 
 > [!NOTE]
 > The grid and axes are reference guides only. They never appear in exports or affect your geometry.
 
 ## Schematic mode
 
-<p align="center"><a href="images/diagrams/schematic-mode.png"><img src="images/diagrams/schematic-mode.png" width="72%" alt="The same rosette shown twice. On the left, in normal mode: filled regions, coloured strokes of varying weight, and a dashed guide circle. On the right, in schematic mode: every filled shape washed a flat light grey, every edge reduced to a single thin black hairline of one constant width, dashes gone — the drawing read as plain grey placeholders with clean boundaries."></a></p>
+<p align="center"><a href="images/diagrams/schematic-mode.png"><img src="images/diagrams/schematic-mode.png" width="72%" alt="The same rosette shown twice. On the left, in normal mode: filled regions, coloured strokes of varying weight, and a dashed guide circle. On the right, in schematic mode: every filled shape washed a flat light grey, every edge reduced to a single thin black hairline of one constant width, dashes gone - the drawing read as plain grey placeholders with clean boundaries."></a></p>
 
-**Schematic mode** (View ▸ Schematic, **⌘Y**) reduces the drawing to a simplified schematic — filled shapes become flat grey placeholders with clean hairline edges, so you read *structure* over styling. While it's on:
+**Schematic mode** (View > Schematic, **⌘Y**) reduces the drawing to a simplified schematic - filled shapes become flat grey placeholders with clean hairline edges, so you read *structure* over styling. While it's on:
 
-- **Grey placeholder fills.** Every filled shape is washed a flat, light neutral grey — its own fill and colour set aside — so solids read as plain filled blocks, not styled artwork.
-- **One constant hairline.** Every edge becomes a single thin line of the same width, ignoring each object's stored weight *and* the zoom level — so a 0.13 mm nib and a 2 mm nib read identically, and nothing thickens as you zoom in.
+- **Grey placeholder fills.** Every filled shape is washed a flat, light neutral grey: its own fill and colour set aside - so solids read as plain filled blocks, not styled artwork.
+- **One constant hairline.** Every edge becomes a single thin line of the same width, ignoring each object's stored weight *and* the zoom level: so a 0.13 mm nib and a 2 mm nib read identically, and nothing thickens as you zoom in.
 - **No dashes.** Dashed styles draw solid; schematic mode is about the shape, not its decoration.
-- **Reads against the theme.** The hairline is black on a light canvas and white on a dark one, and ghost previews turn plain grey — so it always stands out.
+- **Reads against the theme.** The hairline is black on a light canvas and white on a dark one, and ghost previews turn plain grey: so it always stands out.
 
-Selection still recolours a line, so you can pick and edit as normal with schematic on. It's a *view* — it changes nothing about your geometry or styles, and toggling it back off restores every fill, weight, and dash exactly as they were.
+Selection still recolours a line, so you can pick and edit as normal with schematic on. It's a *view* - it changes nothing about your geometry or styles, and toggling it back off restores every fill, weight, and dash exactly as they were.
 
 ## Snapping while you draw
 
@@ -48,7 +48,7 @@ Selection still recolours a line, so you can pick and edit as normal with schema
 While a point-placing tool is active, the canvas watches where your cursor lands and previews the smartest place to drop the point. You'll see one of three cues, in the order the click prefers them:
 
 - An **orange dot** means the point will snap onto an existing point.
-- A **blue crosshair** means the point will land exactly on a crossing of two objects, and it binds to both — so it stays on the intersection as either object moves.
+- A **blue crosshair** means the point will land exactly on a crossing of two objects, and it binds to both: so it stays on the intersection as either object moves.
 - A **green ring** means the point will bind to the object under it as a slider, free to move only along that object.
 
 If none of those apply, you get a plain free point. Intersection is always preferred over a slider, so a crossing reliably gives you a two-parent intersection point rather than a point stuck to just one object.
@@ -57,7 +57,7 @@ If none of those apply, you get a plain free point. Intersection is always prefe
 
 A plain click selects one object. Click empty space to deselect. Selection is **ordered** and supports multiple objects, which matters for tools where the order you pick things in changes the result (booleans, for example).
 
-To build up a selection, hold Shift and click to add more, or hold Command (Control on Windows) to toggle a single item in or out. When several objects overlap under the cursor, a small chooser pops up listing every candidate — points first, then other objects top-most first — so you can pick exactly the one you mean instead of guessing.
+To build up a selection, hold Shift and click to add more, or hold Command (Control on Windows) to toggle a single item in or out. When several objects overlap under the cursor, a small chooser pops up listing every candidate - points first, then other objects top-most first - so you can pick exactly the one you mean instead of guessing.
 
 ### Marquee selection
 
@@ -65,16 +65,16 @@ To build up a selection, hold Shift and click to add more, or hold Command (Cont
 
 Drag across empty space to rubber-band a box, and the direction you drag sets the rule:
 
-- **Left to right** is a *window* selection (drawn as a solid blue box) — it grabs only objects that fall entirely inside.
-- **Right to left** is a *crossing* selection (drawn as a green dashed box) — it grabs anything the box touches, even partly.
+- **Left to right** is a *window* selection (drawn as a solid blue box): it grabs only objects that fall entirely inside.
+- **Right to left** is a *crossing* selection (drawn as a green dashed box): it grabs anything the box touches, even partly.
 
 Hold Shift while you drag to add the marquee's catch to your current selection instead of replacing it.
 
 > [!TIP]
-> Everything you select stays highlighted, and a hidden object that you've selected still shows so you can see what you picked. Selecting the same objects is also the starting point for most construction tools — see [Points](points) and [Lines, rays & segments](lines).
+> Everything you select stays highlighted, and a hidden object that you've selected still shows so you can see what you picked. Selecting the same objects is also the starting point for most construction tools - see [Points](points) and [Lines, rays & segments](lines).
 
 ## Repeating the last command
 
-**Right-click empty canvas** to relaunch whichever drawing tool you used most recently — the same AutoCAD-style repeat you'd expect from a right-click with nothing selected. It only fires over blank space: right-click an object and you get that object's own context menu (a dimension, for instance, offers to switch its type) instead.
+**Right-click empty canvas** to relaunch whichever drawing tool you used most recently - the same AutoCAD-style repeat you'd expect from a right-click with nothing selected. It only fires over blank space: right-click an object and you get that object's own context menu (a dimension, for instance, offers to switch its type) instead.
 
-**Return / Enter** does the same thing from the keyboard, and it survives pressing **Esc** first — Locus remembers the last tool you drew with even after Escape drops you back to Select, so Return brings it right back. Either way, the repeat is blocked while a command is mid-gesture (a multi-click pick, a tick session, a partially-placed dimension), so it can never strand half-built geometry. See [Keyboard shortcuts](shortcuts) for the full key.
+**Return / Enter** does the same thing from the keyboard, and it survives pressing **Esc** first - Locus remembers the last tool you drew with even after Escape drops you back to Select, so Return brings it right back. Either way, the repeat is blocked while a command is mid-gesture (a multi-click pick, a tick session, a partially-placed dimension), so it can never strand half-built geometry. See [Keyboard shortcuts](shortcuts) for the full key.

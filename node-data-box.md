@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Display](nodes-display) › Inspect
+[Home](Home) > [Display](nodes-display) > Inspect
 
-‹ Previous: [Realize](node-realize) | Next: [Working with clusters](clusters) ›
+< Previous: [Realize](node-realize) | Next: [Working with clusters](clusters) >
 
 # Node Library
 
@@ -9,40 +9,40 @@
 
 <h1><img src="images/icons/node-data-box.png" width="60" alt="Inspect node icon">&nbsp;&nbsp;&nbsp;Inspect (node)</h1>
 
-*Show a text read-out of whatever data flows in — every data type gets a proper, type-specific description, and clicking a line highlights that piece in the Modeling window.*
+*Show a text read-out of whatever data flows in - every data type gets a proper, type-specific description, and clicking a line highlights that piece in the Modeling window.*
 
 <p align="center"><a href="images/diagrams/node-data-box.png"><img src="images/diagrams/node-data-box.png" width="334" alt="Inspect node diagram"></a></p>
 
-**Category:** [Display](nodes-display) · **Add menu:** Display ▸ Inspect
+**Category:** [Display](nodes-display) | **Add menu:** Display > Inspect
 
 
 ## Inputs
 
-- **Data** (any) — the value to display as text.
+- **Data** (any): the value to display as text.
 
 ## What it shows
 
 Inspect adapts its read-out to whatever kind of value arrives, single value or list:
 
-- **Number** — the value, plainly formatted.
-- **Boolean** — `true` or `false`.
-- **String** — the text in quotes, or `(empty string)`.
-- **Point** — each point's `(x, y)` coordinates, one per line. A multi-point value also gets a bounding-box summary line.
-- **Curve** — each contour as `closed`/`open` · segment count · length, and each ray as its start point. An infinite construction line reads `infinite line` and is excluded from the summary's total length. The summary totals contour count, segment count, and total length.
-- **Region** — each contour as `fill`/`hole` · area · curve count. The summary totals groups, net area, gross area, and hole count.
-- **Color** — hex plus `rgb(...)`, with an `α` percentage appended whenever the colour isn't fully opaque.
-- **Image** — pixel dimensions and opacity percentage; the summary gives its world-space bounds.
-- **Dimension** — each dimension's type and measured value (a length, an angle in degrees, or a radius/diameter). A multi-dimension value gets a count in its summary.
-- **Field** (what [Image Sample](node-image-sample) outputs) — its sample resolution; the summary gives its world-space bounds where a preview is available.
-- **Empty** (nothing wired, or an empty result) — a dash.
+- **Number**: the value, plainly formatted.
+- **Boolean**: `true` or `false`.
+- **String**: the text in quotes, or `(empty string)`.
+- **Point**: each point's `(x, y)` coordinates, one per line. A multi-point value also gets a bounding-box summary line.
+- **Curve**: each contour as `closed`/`open` | segment count | length, and each ray as its start point. An infinite construction line reads `infinite line` and is excluded from the summary's total length. The summary totals contour count, segment count, and total length.
+- **Region**: each contour as `fill`/`hole` | area | curve count. The summary totals groups, net area, gross area, and hole count.
+- **Color**: hex plus `rgb(...)`, with an `α` percentage appended whenever the colour isn't fully opaque.
+- **Image**: pixel dimensions and opacity percentage; the summary gives its world-space bounds.
+- **Dimension**: each dimension's type and measured value (a length, an angle in degrees, or a radius/diameter). A multi-dimension value gets a count in its summary.
+- **Field** (what [Image Sample](node-image-sample) outputs): its sample resolution; the summary gives its world-space bounds where a preview is available.
+- **Empty** (nothing wired, or an empty result): a dash.
 
 ## Lists
 
-Wire in a list and Inspect numbers each element on its own line. When every element shares a type, a summary block below totals them — numbers get min/max/sum/mean, booleans get a true/false split, other types get a count. A list that mixes types is flagged `mixed`, and each line is labeled with its own element's type.
+Wire in a list and Inspect numbers each element on its own line. When every element shares a type, a summary block below totals them - numbers get min/max/sum/mean, booleans get a true/false split, other types get a count. A list that mixes types is flagged `mixed`, and each line is labeled with its own element's type.
 
 ## Click to highlight
 
-Click a line in the Inspect node's body to highlight that specific piece of geometry in the Modeling window — one point out of a list, a single contour of a multi-contour curve, one region, one dimension out of several, or one whole list element. This only ghosts geometry-carrying data (points, curves, regions, dimensions, images); a scalar, colour, or field line has nothing to highlight.
+Click a line in the Inspect node's body to highlight that specific piece of geometry in the Modeling window - one point out of a list, a single contour of a multi-contour curve, one region, one dimension out of several, or one whole list element. This only ghosts geometry-carrying data (points, curves, regions, dimensions, images); a scalar, colour, or field line has nothing to highlight.
 
 ## Outputs
 

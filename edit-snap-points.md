@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Edit](menu-edit) › Snap to Points
+[Home](Home) > [Edit](menu-edit) > Snap to Points
 
-‹ Previous: [Reference in Nodes](edit-reference-nodes) | Next: [Snap to Objects](edit-snap-objects) ›
+< Previous: [Reference in Nodes](edit-reference-nodes) | Next: [Snap to Objects](edit-snap-objects) >
 
 # Modeling Menus
 
@@ -13,6 +13,6 @@
 
 <p align="center"><a href="images/diagrams/node-edit-snap-points-effect.png"><img src="images/diagrams/node-edit-snap-points-effect.png" width="420" alt="A dragged point snapping onto an existing point, marked with a gold filled dot and outer ring."></a></p>
 
-**Menu:** Edit ▸ Snap to Points  ·  **In depth:** [Canvas basics](canvas)
+**Menu:** Edit > Snap to Points  |  **In depth:** [Canvas basics](canvas)
 
-With Snap to Points on, a dragged point jumps onto existing points as you get close — the app shows a **gold dot with a ring** at the point it will land on.
+With Snap to Points on, a dragged point jumps onto existing points as you get close - the app shows a **gold dot with a ring** at the point it will land on.

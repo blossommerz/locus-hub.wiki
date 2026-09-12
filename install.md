@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Installing & launching
+[Home](Home) > Installing & launching
 
-‹ Previous: [Community & support](community) | Next: [Licensing & activation](licensing) ›
+< Previous: [Community & support](community) | Next: [Licensing & activation](licensing) >
 
 # Getting Started
 
@@ -32,7 +32,7 @@ by Apple, so macOS opens it without a warning.
 
 ## Windows
 
-Locus Studio ships as an **installer**, a `Locus Studio … setup.exe`.
+Locus Studio ships as an **installer**, a `Locus Studio ... setup.exe`.
 
 1. Run the installer and follow the prompts. It installs the app and adds a
    **Locus Studio** entry to your Start menu.
@@ -49,5 +49,5 @@ The installer is code-signed, so Windows runs it without a SmartScreen warning.
 
 ## Related
 
-- [Licensing & activation](licensing) — how saving and exporting are unlocked.
-- [Community & support](community) — ask questions, share your work, and get a license.
+- [Licensing & activation](licensing): how saving and exporting are unlocked.
+- [Community & support](community): ask questions, share your work, and get a license.

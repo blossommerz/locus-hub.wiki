@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Working with clusters
+[Home](Home) > Working with clusters
 
-‹ Previous: [Inspect](node-data-box) | Next: [Input](node-cluster-input) ›
+< Previous: [Inspect](node-data-box) | Next: [Input](node-cluster-input) >
 
 # Clusters
 
@@ -11,7 +11,7 @@
 
 *Collapse a recipe into one reusable node you can edit, save, and stamp.*
 
-A **cluster** collapses a whole sub-recipe into a single node. Instead of a tangle of a dozen nodes, you get one tidy node with just the sockets that matter — and you can reuse it across designs.
+A **cluster** collapses a whole sub-recipe into a single node. Instead of a tangle of a dozen nodes, you get one tidy node with just the sockets that matter - and you can reuse it across designs.
 
 ## Making a cluster
 
@@ -19,58 +19,58 @@ A **cluster** collapses a whole sub-recipe into a single node. Instead of a tang
 
 <p align="center"><a href="images/diagrams/cluster-after.png"><img src="images/diagrams/cluster-after.png" width="100%" alt="The same graph after Group Selection: the eight construction nodes are replaced by a single stacked cluster card labelled Perp Bisector with a Cluster tag, exposing just a Segment input and a Line output, wired from s1 to a Preview."></a></p>
 
-Select the nodes you want to bundle and run **Group Selection** — from the **Cluster menu** (buttons at the top of the menu, both in the native menu bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** — you get the original nodes back, wired exactly as before.
+Select the nodes you want to bundle and run **Group Selection** - from the **Cluster menu** (buttons at the top of the menu, both in the native menu bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** - you get the original nodes back, wired exactly as before.
 
-*Before — a perpendicular-bisector recipe: eight nodes turning one segment into the line that bisects it.*
+*Before - a perpendicular-bisector recipe: eight nodes turning one segment into the line that bisects it.*
 
-*After **Group Selection** — the eight nodes collapse into one **Perp Bisector** cluster, showing only the sockets that matter: a **Segment** in, a **Line** out.*
+*After **Group Selection** - the eight nodes collapse into one **Perp Bisector** cluster, showing only the sockets that matter: a **Segment** in, a **Line** out.*
 
 ## Editing inside a cluster
 
 <p align="center"><a href="images/diagrams/cluster-inside.png"><img src="images/diagrams/cluster-inside.png" width="100%" alt="Inside the Perp Bisector cluster. A breadcrumb reading Root then Perp Bisector sits in the top-left. The construction runs left to right between two boundary nodes: a Segment Input node on the left and a Line Output node on the right, which declare the cluster's Segment and Line face sockets."></a></p>
 
-**Double-click a cluster's body** to step inside and edit its child nodes in place. A breadcrumb trail (Root ▸ Cluster ▸ …) across the top shows how deep you are; click a crumb or press **Esc** to pop back out. Clusters can nest, so you can descend through several levels.
+**Double-click a cluster's body** to step inside and edit its child nodes in place. A breadcrumb trail (Root > Cluster > ...) across the top shows how deep you are; click a crumb or press **Esc** to pop back out. Clusters can nest, so you can descend through several levels.
 
-*Inside the cluster — the breadcrumb (**Root ▸ Perp Bisector**) shows where you are and gets you back out. The **Input** and **Output** nodes at either end are what declare the cluster's face sockets.*
+*Inside the cluster - the breadcrumb (**Root > Perp Bisector**) shows where you are and gets you back out. The **Input** and **Output** nodes at either end are what declare the cluster's face sockets.*
 
-Edits inside a cluster flow back out immediately — your pattern in the model window keeps updating as you work, and saving is always correct even mid-edit.
+Edits inside a cluster flow back out immediately - your pattern in the model window keeps updating as you work, and saving is always correct even mid-edit.
 
 ## Input and Output sockets
 
-A cluster's sockets come from special **Cluster Input** and **Cluster Output** nodes that live inside it. Each Input pulls a value in from the parent; each Output pushes a result back out. Add them from the Cluster category while you're inside a cluster, and their top-to-bottom order sets the order of the sockets on the cluster's face — drag one up or down to reorder.
+A cluster's sockets come from special **Cluster Input** and **Cluster Output** nodes that live inside it. Each Input pulls a value in from the parent; each Output pushes a result back out. Add them from the Cluster category while you're inside a cluster, and their top-to-bottom order sets the order of the sockets on the cluster's face - drag one up or down to reorder.
 
 ### Inline-editable inputs
 
-If a cluster input feeds a plain number inside — a count, or the Upright option below — its socket becomes **inline-editable**: double-click it and type a value, no wiring required. Inputs that carry geometry stay wire-only, since there's nothing to type for a shape.
+If a cluster input feeds a plain number inside - a count, or the Upright option below - its socket becomes **inline-editable**: double-click it and type a value, no wiring required. Inputs that carry geometry stay wire-only, since there's nothing to type for a shape.
 
 ## Reuse across designs
 
-Save a finished cluster once and stamp it into any file. **Right-click a cluster** to save it — **Save to Library** (keep it in Locus for reuse) or **Save to File** (write it out to share). A library cluster appears both in the node search as **Library: &lt;name&gt;** and under the **Cluster menu's Library flyout**, which lists every saved cluster ready to drop in. On the desktop app the library **persists between sessions**, so your saved clusters are there next time you open Locus.
+Save a finished cluster once and stamp it into any file. **Right-click a cluster** to save it - **Save to Library** (keep it in Locus for reuse) or **Save to File** (write it out to share). A library cluster appears both in the node search as **Library: &lt;name&gt;** and under the **Cluster menu's Library flyout**, which lists every saved cluster ready to drop in. On the desktop app the library **persists between sessions**, so your saved clusters are there next time you open Locus.
 
-Dropped instances are fully self-contained — the recipe travels inside the cluster, so a saved file carries everything it needs with no outside dependency.
+Dropped instances are fully self-contained - the recipe travels inside the cluster, so a saved file carries everything it needs with no outside dependency.
 
 ### User vs. Library
 
 The Cluster menu's Library flyout is split into two labelled sections:
 
-- **User** — clusters you've saved yourself, on top.
-- **Library** — the built-in clusters Locus ships with (the 17 wallpaper-group clusters and their `rand` variants, plus the compass-and-straightedge construction clusters), below.
+- **User**: clusters you've saved yourself, on top.
+- **Library**: the built-in clusters Locus ships with (the 17 wallpaper-group clusters and their `rand` variants, plus the compass-and-straightedge construction clusters), below.
 
-A section is only shown when it has something in it. Saving your own cluster under a name that matches a built-in doesn't overwrite the built-in — your save is silently kept as your own (Locus renames it, adding "copy" if needed) so a shipped default can never be shadowed by a stale save, and a Locus update to a built-in cluster always reaches you.
+A section is only shown when it has something in it. Saving your own cluster under a name that matches a built-in doesn't overwrite the built-in - your save is silently kept as your own (Locus renames it, adding "copy" if needed) so a shipped default can never be shadowed by a stale save, and a Locus update to a built-in cluster always reaches you.
 
 ## Upright on wallpaper-group clusters
 
-The wallpaper-group clusters whose lattice is slanted — p1, p2, cm, cmm, p3, p6, p3m1, p31m, and p6m — expose an **Upright** input. Turn it on to de-skew the repeat block so it sits square to the page rather than following the oblique or hexagonal lattice angle. The eight always-rectangular groups don't offer it, because their block is already upright.
+The wallpaper-group clusters whose lattice is slanted - p1, p2, cm, cmm, p3, p6, p3m1, p31m, and p6m - expose an **Upright** input. Turn it on to de-skew the repeat block so it sits square to the page rather than following the oblique or hexagonal lattice angle. The eight always-rectangular groups don't offer it, because their block is already upright.
 
 ## Symmetry-group clusters weld their tile edges
 
-Every wallpaper-group cluster (all 17 groups, plain and `rand`) **welds coincident tile edges by default** — the seams where one repeated copy meets the next are dissolved into a single edge rather than left as two overlapping edges sitting on top of each other. That's what keeps a laser-cut or line-based export clean: no doubled lines to trace twice, no gap where floating-point rounding leaves a hairline crack between tiles.
+Every wallpaper-group cluster (all 17 groups, plain and `rand`) **welds coincident tile edges by default** - the seams where one repeated copy meets the next are dissolved into a single edge rather than left as two overlapping edges sitting on top of each other. That's what keeps a laser-cut or line-based export clean: no doubled lines to trace twice, no gap where floating-point rounding leaves a hairline crack between tiles.
 
-The weld isn't exposed on the cluster's face — it's set on the internal tiling node. If you need the unwelded seams (say, to select and inspect individual tile edges), double-click into the cluster and turn Weld off on that node directly.
+The weld isn't exposed on the cluster's face - it's set on the internal tiling node. If you need the unwelded seams (say, to select and inspect individual tile edges), double-click into the cluster and turn Weld off on that node directly.
 
 > [!CAUTION]
 > **Confirm against the build**
-> Which groups expose Upright, whether weld is on by default, and the exact set of wallpaper-group clusters available, may differ in your version — check what's actually on the cluster in front of you.
+> Which groups expose Upright, whether weld is on by default, and the exact set of wallpaper-group clusters available, may differ in your version - check what's actually on the cluster in front of you.
 
 ## Cluster vs. Group
 
@@ -81,8 +81,8 @@ Two things sound similar but do different jobs:
 
 ## The cluster Input and Output nodes
 
-Inside a cluster, these two nodes declare its sockets — they're only available while you're editing a cluster.
+Inside a cluster, these two nodes declare its sockets - they're only available while you're editing a cluster.
 
-<img src="images/icons/node-cluster-input.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Input](node-cluster-input)** — declare a cluster input socket.
+<img src="images/icons/node-cluster-input.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Input](node-cluster-input)** - declare a cluster input socket.
 
-<img src="images/icons/node-cluster-output.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Output](node-cluster-output)** — declare a cluster output socket.
+<img src="images/icons/node-cluster-output.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Output](node-cluster-output)** - declare a cluster output socket.

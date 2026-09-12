@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Place
+[Home](Home) > [Transform](nodes-transform) > Place
 
-‹ Previous: [Array: Directed](node-array-directed) | Next: [PlaceVariant](node-placevariant) ›
+< Previous: [Array: Directed](node-array-directed) | Next: [PlaceVariant](node-placevariant) >
 
 # Node Library
 
@@ -17,29 +17,29 @@
 
 Rotation/Scale apply about the base point and each take a number or a value Field (sampled where the copy lands)
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Place
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Place
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape to stamp onto each point.
-- **Points** (point) — the target sites; one copy lands on each.
-- **Base Point** (point) — the spot on the source that lands on each point; defaults to the centroid.
-- **Rotation°** (any) — spin about the base point before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
-- **Scale** (any) — resize about the base point before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
+- **Geometry** (any): the shape to stamp onto each point.
+- **Points** (point): the target sites; one copy lands on each.
+- **Base Point** (point): the spot on the source that lands on each point; defaults to the centroid.
+- **Rotation** (any): spin about the base point before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
+- **Scale** (any): resize about the base point before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
 
 ## Outputs
 
-- **Geometry** (any) — the stamped copies as a list, each its own group.
+- **Geometry** (any): the stamped copies as a list, each its own group.
 
-## Rotation° and Scale — number vs field
+## Rotation and Scale - number vs field
 
-Both **Rotation°** and **Scale** are typed *any* and apply about the copy's base point before it is moved onto its target:
+Both **Rotation** and **Scale** are typed *any* and apply about the copy's base point before it is moved onto its target:
 
-- **A number** — the same rotation / scale for every copy.
-- **A value field** — sampled at each **target point**, so each copy is turned or resized by the image where it lands.
+- **A number**: the same rotation / scale for every copy.
+- **A value field**: sampled at each **target point**, so each copy is turned or resized by the image where it lands.
 
 ## Related
 
-- [PlaceVariant](node-placevariant) — stamp a different member of a Collection at each site instead of one fixed shape.
+- [PlaceVariant](node-placevariant): stamp a different member of a Collection at each site instead of one fixed shape.
 - [Transform nodes](nodes-transform)

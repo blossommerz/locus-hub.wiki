@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Translate XY
+[Home](Home) > [Transform](nodes-transform) > Translate XY
 
-‹ Previous: [Move](node-move) | Next: [Rotate](node-rotate) ›
+< Previous: [Move](node-move) | Next: [Rotate](node-rotate) >
 
 # Node Library
 
@@ -15,17 +15,17 @@
 
 <p align="center"><a href="images/diagrams/node-translate-xy.png"><img src="images/diagrams/node-translate-xy.png" width="334" alt="Translate XY node diagram"></a></p>
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Translate XY
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Translate XY
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape(s) to step into copies.
-- **X** (number) — the horizontal offset between successive copies, in **mm**.
-- **Y** (number) — the vertical offset between successive copies, in **mm**.
-- **Count** (number) — how many copies to make; copy k lands at k × (X, Y).
-- **Add OG** (on/off) — also keep the original in place alongside the copies.
+- **Geometry** (any): the shape(s) to step into copies.
+- **X** (number): the horizontal offset between successive copies, in **mm**.
+- **Y** (number): the vertical offset between successive copies, in **mm**.
+- **Count** (number): how many copies to make; copy k lands at k x (X, Y).
+- **Add OG** (on/off): also keep the original in place alongside the copies.
 
 ## Outputs
 
-- **Geometry** (any) — the copies as a list, each a distinct group.
+- **Geometry** (any): the copies as a list, each a distinct group.

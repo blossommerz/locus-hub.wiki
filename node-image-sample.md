@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Image & Fields](nodes-image-fields) › Image Sample
+[Home](Home) > [Image & Fields](nodes-image-fields) > Image Sample
 
-‹ Previous: [Image](node-image) | Next: [Graph Mapper](node-graph-mapper) ›
+< Previous: [Image](node-image) | Next: [Graph Mapper](node-graph-mapper) >
 
 # Node Library
 
@@ -15,20 +15,20 @@
 
 <p align="center"><a href="images/diagrams/node-image-sample.png"><img src="images/diagrams/node-image-sample.png" width="334" alt="Image Sample node diagram"></a></p>
 
-**Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Image Sample
+**Category:** [Image & Fields](nodes-image-fields) | **Add menu:** Image & Fields > Image Sample
 
 
 ## Inputs
 
-- **Image** (any) — the image to sample across space.
-- **Channel** (pulldown) — which channel to read: **Brightness** (default), **Red**, **Green**, **Blue**, or **Alpha**. Shown as a pulldown when unwired; wire an integer 0–4 to drive it.
-- **Wrap** (pulldown) — how the field reads outside the image's edges: **Stretch** (clamp the edge, default), **Tile** (repeat), or **Mirror**.
+- **Image** (any): the image to sample across space.
+- **Channel** (pulldown): which channel to read: **Brightness** (default), **Red**, **Green**, **Blue**, or **Alpha**. Shown as a pulldown when unwired; wire an integer 0-4 to drive it.
+- **Wrap** (pulldown): how the field reads outside the image's edges: **Stretch** (clamp the edge, default), **Tile** (repeat), or **Mirror**.
 
 ## Outputs
 
-- **Field** (any) — the sampled channel as a position-to-value field.
+- **Field** (any): the sampled channel as a position-to-value field.
 
 ## Related
 
-- [Image](node-image) — place the picture this samples · [Graph Mapper](node-graph-mapper) — remap the field through a curve · [Random](node-random) — a value field from a random draw instead of an image.
-- [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)
+- [Image](node-image): place the picture this samples | [Graph Mapper](node-graph-mapper) - remap the field through a curve | [Random](node-random) - a value field from a random draw instead of an image.
+- [Field-aware nodes](field-nodes): which inputs can read a field | [The halftone pipeline](pipeline)

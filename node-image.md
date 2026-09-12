@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Image & Fields](nodes-image-fields) › Image
+[Home](Home) > [Image & Fields](nodes-image-fields) > Image
 
-‹ Previous: [Image & Fields](nodes-image-fields) | Next: [Image Sample](node-image-sample) ›
+< Previous: [Image & Fields](nodes-image-fields) | Next: [Image Sample](node-image-sample) >
 
 # Node Library
 
@@ -15,20 +15,20 @@
 
 <p align="center"><a href="images/diagrams/node-image.png"><img src="images/diagrams/node-image.png" width="334" alt="Image node diagram"></a></p>
 
-**Category:** [Image & Fields](nodes-image-fields) · **Add menu:** Image & Fields ▸ Image
+**Category:** [Image & Fields](nodes-image-fields) | **Add menu:** Image & Fields > Image
 
 
 ## Inputs
 
-- **Lower Left** (point) — pins the image's lower-left corner in the world.
-- **Lower Right** (point) — pins the lower-right corner, setting size and tilt.
-- **Alpha** (number) — the image's opacity.
+- **Lower Left** (point): pins the image's lower-left corner in the world.
+- **Lower Right** (point): pins the lower-right corner, setting size and tilt.
+- **Alpha** (number): the image's opacity.
 
 ## Outputs
 
-- **Image** (any) — the placed reference image.
+- **Image** (any): the placed reference image.
 
 ## Related
 
-- [Image Sample](node-image-sample) — read this image into a value field · [Graph Mapper](node-graph-mapper) — remap that field through a curve.
-- [Field-aware nodes](field-nodes) — which inputs can read a field · [The halftone pipeline](pipeline)
+- [Image Sample](node-image-sample): read this image into a value field | [Graph Mapper](node-graph-mapper) - remap that field through a curve.
+- [Field-aware nodes](field-nodes): which inputs can read a field | [The halftone pipeline](pipeline)

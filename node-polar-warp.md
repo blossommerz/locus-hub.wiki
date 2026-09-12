@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Polar Warp
+[Home](Home) > [Transform](nodes-transform) > Polar Warp
 
-‹ Previous: [RotateMirrorVariant](node-rotatemirrorvariant) | Next: [Image & Fields](nodes-image-fields) ›
+< Previous: [RotateMirrorVariant](node-rotatemirrorvariant) | Next: [Image & Fields](nodes-image-fields) >
 
 # Node Library
 
@@ -17,30 +17,30 @@
 
 Endpoints move, lines stay straight. Power eases the radial spacing; wire a Graph Mapper into Radial to shape it by hand
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Polar Warp
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Polar Warp
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape whose bounding box is the flat domain to warp.
-- **Center** (point) — the center the annulus is built around.
-- **Inner Radius** (number) — the radius at the domain's bottom edge, in **mm**.
-- **Outer Radius** (number) — the radius at the domain's top edge, in **mm**.
-- **Power** (number) — eases the radial spacing of rows.
-- **Start Angle°** (number) — the angle where the seam is pinned.
-- **Turns** (number) — the angular span of one copy, in revolutions.
-- **Repeat** (number) — how many copies to wrap around the ring.
-- **Bend Edges** (on/off) — fits straight segments to arcs that follow the ring; off leaves them as straight chords.
-- **Clockwise** (on/off) — sweeps clockwise when on.
-- **Weld Seams** (on/off) — dissolves shared edges between copies.
-- **Weld Tol** (number) — the distance tolerance for welding seams.
-- **Radial** (any) — a Graph Mapper field that shapes the radial spacing.
+- **Geometry** (any): the shape whose bounding box is the flat domain to warp.
+- **Center** (point): the center the annulus is built around.
+- **Inner Radius** (number): the radius at the domain's bottom edge, in **mm**.
+- **Outer Radius** (number): the radius at the domain's top edge, in **mm**.
+- **Power** (number): eases the radial spacing of rows.
+- **Start Angle** (number): the angle where the seam is pinned.
+- **Turns** (number): the angular span of one copy, in revolutions.
+- **Repeat** (number): how many copies to wrap around the ring.
+- **Bend Edges** (on/off): fits straight segments to arcs that follow the ring; off leaves them as straight chords.
+- **Clockwise** (on/off): sweeps clockwise when on.
+- **Weld Seams** (on/off): dissolves shared edges between copies.
+- **Weld Tol** (number): the distance tolerance for welding seams.
+- **Radial** (any): a Graph Mapper field that shapes the radial spacing.
 
 ## Outputs
 
-- **Geometry** (any) — the warped geometry on the annulus.
+- **Geometry** (any): the warped geometry on the annulus.
 
 ## Related
 
-- [Graph Mapper](node-graph-mapper) — the curve the **Radial** input reads to shape the warp.
-- [Field-aware nodes](field-nodes) — which inputs can read a field
+- [Graph Mapper](node-graph-mapper): the curve the **Radial** input reads to shape the warp.
+- [Field-aware nodes](field-nodes): which inputs can read a field

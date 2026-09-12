@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Language & i18n
+[Home](Home) > Language & i18n
 
-‹ Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) ›
+< Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) >
 
 # Preferences & Language
 
@@ -22,17 +22,17 @@ Locus ships **six languages**:
 - Italiano (Italian)
 - Türkçe (Turkish)
 
-There's also a QA "pseudo-language" the Locus team uses for testing — it isn't offered in the picker, since it's not meant for everyday use.
+There's also a QA "pseudo-language" the Locus team uses for testing - it isn't offered in the picker, since it's not meant for everyday use.
 
 ## Choosing your language
 
-1. Open **Settings…** from the app menu (or press **⌘,** — **Ctrl+,** on Windows).
+1. Open **Settings...** from the app menu (or press **⌘,** - **Ctrl+,** on Windows).
 2. Find the **Language** row, in the **General** section, and open the dropdown.
 3. Pick one of the six languages.
 
-There's no separate "System default" entry in the list — the dropdown always shows the language actually in effect, which is your system language on first launch (see below).
+There's no separate "System default" entry in the list - the dropdown always shows the language actually in effect, which is your system language on first launch (see below).
 
-When you change the language, Locus reloads — **both windows**, if you're running Modeling and Nodes separately — so every menu, label, and tooltip rebuilds in the new language together. This is a deliberate, one-time refresh — not an error.
+When you change the language, Locus reloads - **both windows**, if you're running Modeling and Nodes separately - so every menu, label, and tooltip rebuilds in the new language together. This is a deliberate, one-time refresh - not an error.
 
 ## How the default is chosen
 
@@ -53,9 +53,9 @@ Because these all draw from the same translated catalogs, they switch together r
 
 ## Help is localized too
 
-The **Help** window (**F1**, or right-click a node/tool ▸ Help) follows your language choice. Open it after switching to Español, Deutsch, Français, Italiano, or Türkçe, and its pages, sidebar navigation, and search all come up in that language — including a small language selector inside the Help window itself.
+The **Help** window (**F1**, or right-click a node/tool > Help) follows your language choice. Open it after switching to Español, Deutsch, Français, Italiano, or Türkçe, and its pages, sidebar navigation, and search all come up in that language - including a small language selector inside the Help window itself.
 
-If a specific Help page hasn't been translated yet, that page falls back to the English original rather than showing an error or a blank page — deep links from a right-click stay language-agnostic and resolve to whatever page exists in your language.
+If a specific Help page hasn't been translated yet, that page falls back to the English original rather than showing an error or a blank page - deep links from a right-click stay language-agnostic and resolve to whatever page exists in your language.
 
 > [!NOTE]
 > Adding a new language is mostly a content task for the Locus team: the bulk of the work is translating the catalogs and the Help pages. It is not purely content, though. A new language also needs a row in the app's locale registry and an entry in the Help vendoring step, so it ships with a build rather than appearing on its own. The list of available languages may grow over time.

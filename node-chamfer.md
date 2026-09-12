@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Chamfer
+[Home](Home) > [Transform](nodes-transform) > Chamfer
 
-‹ Previous: [Fillet](node-fillet) | Next: [Array](node-array) ›
+< Previous: [Fillet](node-fillet) | Next: [Array](node-array) >
 
 # Node Library
 
@@ -15,15 +15,15 @@
 
 <p align="center"><a href="images/diagrams/node-chamfer.png"><img src="images/diagrams/node-chamfer.png" width="334" alt="Chamfer node diagram"></a></p>
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Chamfer
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Chamfer
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape(s) whose corners to bevel.
-- **Distance** (number) — how far back each corner is cut, in **mm**.
-- **Edges** (number) — bevel segments per corner (1 = a flat bevel, higher = a faceted round).
+- **Geometry** (any): the shape(s) whose corners to bevel.
+- **Distance** (number): how far back each corner is cut, in **mm**.
+- **Edges** (number): bevel segments per corner (1 = a flat bevel, higher = a faceted round).
 
 ## Outputs
 
-- **Geometry** (any) — the corner-beveled geometry.
+- **Geometry** (any): the corner-beveled geometry.

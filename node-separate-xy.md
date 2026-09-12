@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Separate XY
+[Home](Home) > [Data](nodes-data) > Separate XY
 
-‹ Previous: [Math](node-math) | Next: [Distance](node-distance) ›
+< Previous: [Math](node-math) | Next: [Distance](node-distance) >
 
 # Node Library
 
@@ -15,14 +15,14 @@
 
 <p align="center"><a href="images/diagrams/node-separate-xy.png"><img src="images/diagrams/node-separate-xy.png" width="334" alt="Separate XY node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Separate XY
+**Category:** [Data](nodes-data) | **Add menu:** Data > Separate XY
 
 
 ## Inputs
 
-- **Point** (point) — the point to split into numbers.
+- **Point** (point): the point to split into numbers.
 
 ## Outputs
 
-- **X** (number) — the point's horizontal coordinate, in **mm**.
-- **Y** (number) — the point's vertical coordinate, in **mm**.
+- **X** (number): the point's horizontal coordinate, in **mm**.
+- **Y** (number): the point's vertical coordinate, in **mm**.

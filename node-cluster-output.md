@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Output
+[Home](Home) > Output
 
-‹ Previous: [Input](node-cluster-input) | Next: [Realize](realize) ›
+< Previous: [Input](node-cluster-input) | Next: [Realize](realize) >
 
 # Clusters
 
@@ -13,12 +13,12 @@
 
 Only available inside a cluster.
 
-**Category:** [Cluster](clusters) · **Add menu:** Cluster ▸ Output
+**Category:** [Cluster](clusters) | **Add menu:** Cluster > Output
 
 
 ## Inputs
 
-_Inputs grow as you wire them in — this node adds sockets as you connect._
+_Inputs grow as you wire them in - this node adds sockets as you connect._
 
 ## Outputs
 

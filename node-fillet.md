@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Fillet
+[Home](Home) > [Transform](nodes-transform) > Fillet
 
-‹ Previous: [Offset](node-offset) | Next: [Chamfer](node-chamfer) ›
+< Previous: [Offset](node-offset) | Next: [Chamfer](node-chamfer) >
 
 # Node Library
 
@@ -15,14 +15,14 @@
 
 <p align="center"><a href="images/diagrams/node-fillet.png"><img src="images/diagrams/node-fillet.png" width="334" alt="Fillet node diagram"></a></p>
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Fillet
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Fillet
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape(s) whose corners to round.
-- **Radius** (number) — the tangent-arc radius each corner rounds to, in **mm**.
+- **Geometry** (any): the shape(s) whose corners to round.
+- **Radius** (number): the tangent-arc radius each corner rounds to, in **mm**.
 
 ## Outputs
 
-- **Geometry** (any) — the corner-rounded geometry.
+- **Geometry** (any): the corner-rounded geometry.

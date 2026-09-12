@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › List Length
+[Home](Home) > [Data](nodes-data) > List Length
 
-‹ Previous: [Item at Index](node-item-at-index) | Next: [Reverse](node-reverse) ›
+< Previous: [Item at Index](node-item-at-index) | Next: [Reverse](node-reverse) >
 
 # Node Library
 
@@ -15,18 +15,18 @@
 
 <p align="center"><a href="images/diagrams/node-list-length.png"><img src="images/diagrams/node-list-length.png" width="334" alt="List Length node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ List Length
+**Category:** [Data](nodes-data) | **Add menu:** Data > List Length
 
 
 ## Inputs
 
-- **List** (any) — the list/collection to count.
+- **List** (any): the list/collection to count.
 
 ## Outputs
 
-- **Count** (number) — how many items the list holds.
+- **Count** (number): how many items the list holds.
 
 ## Related
 
-- [Collect](node-collect) — build the list · [Item at Index](node-item-at-index) — pull one item out by position.
-- [Lists & collections](lists-collections) · [Data nodes](nodes-data)
+- [Collect](node-collect): build the list | [Item at Index](node-item-at-index) - pull one item out by position.
+- [Lists & collections](lists-collections) | [Data nodes](nodes-data)

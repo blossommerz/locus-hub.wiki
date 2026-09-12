@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Item at Index
+[Home](Home) > [Data](nodes-data) > Item at Index
 
-‹ Previous: [Collect](node-collect) | Next: [List Length](node-list-length) ›
+< Previous: [Collect](node-collect) | Next: [List Length](node-list-length) >
 
 # Node Library
 
@@ -15,19 +15,19 @@
 
 <p align="center"><a href="images/diagrams/node-item-at-index.png"><img src="images/diagrams/node-item-at-index.png" width="334" alt="Item at Index node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Item at Index
+**Category:** [Data](nodes-data) | **Add menu:** Data > Item at Index
 
 
 ## Inputs
 
-- **List** (any) — the list to pull an item out of.
-- **Index** (number) — which item to pull, 0-based (negative counts from the end).
+- **List** (any): the list to pull an item out of.
+- **Index** (number): which item to pull, 0-based (negative counts from the end).
 
 ## Outputs
 
-- **Item** (any) — the single item at that index.
+- **Item** (any): the single item at that index.
 
 ## Related
 
-- [Collect](node-collect) — build the list to index into · [List Length](node-list-length) — how many items there are, which bounds the Index.
-- [Lists & collections](lists-collections) · [Data nodes](nodes-data)
+- [Collect](node-collect): build the list to index into | [List Length](node-list-length) - how many items there are, which bounds the Index.
+- [Lists & collections](lists-collections) | [Data nodes](nodes-data)

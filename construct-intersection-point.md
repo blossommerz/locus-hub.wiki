@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](menu-construct) › Intersection Point
+[Home](Home) > [Construct](menu-construct) > Intersection Point
 
-‹ Previous: [Tangent](construct-tangent) | Next: [Combine](menu-combine) ›
+< Previous: [Tangent](construct-tangent) | Next: [Combine](menu-combine) >
 
 # Modeling Menus
 
@@ -13,10 +13,10 @@
 
 <p align="center"><a href="images/diagrams/node-intersection-points-effect.png"><img src="images/diagrams/node-intersection-points-effect.png" width="440" alt="Two overlapping circles with accent dots at the two points where their boundaries cross."></a></p>
 
-**Menu:** Construct ▸ Intersection Point  ·  **Node:** [Intersection Point](node-intersection-points)  ·  **In depth:** [Canvas basics](canvas)
+**Menu:** Construct > Intersection Point  |  **Node:** [Intersection Point](node-intersection-points)  |  **In depth:** [Canvas basics](canvas)
 
 Click the two objects; Locus drops a point at each crossing and keeps them live as the objects move.
 
 ## Related
 
-- **In the node graph:** [Intersection Points](node-intersection-points) — build the same intersection points as a node.
+- **In the node graph:** [Intersection Points](node-intersection-points) - build the same intersection points as a node.

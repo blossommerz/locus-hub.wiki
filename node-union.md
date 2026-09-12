@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Combine](nodes-combine) › Union
+[Home](Home) > [Combine](nodes-combine) > Union
 
-‹ Previous: [Auto Region](node-auto-region) | Next: [Intersect](node-intersect) ›
+< Previous: [Auto Region](node-auto-region) | Next: [Intersect](node-intersect) >
 
 # Node Library
 
@@ -15,19 +15,19 @@
 
 <p align="center"><a href="images/diagrams/node-union.png"><img src="images/diagrams/node-union.png" width="334" alt="Union node diagram"></a></p>
 
-**Category:** [Combine](nodes-combine) · **Add menu:** Combine ▸ Union
+**Category:** [Combine](nodes-combine) | **Add menu:** Combine > Union
 
 
 ## Inputs
 
-_Inputs grow as you wire them in — this node adds sockets as you connect._
+_Inputs grow as you wire them in - this node adds sockets as you connect._
 
 ## Outputs
 
-- **Region** (region) — A and B merged into one region.
+- **Region** (region): A and B merged into one region.
 
 ## Related
 
-- **In the modeling view:** [Union](combine-union) — apply the same union directly on the canvas.
-- [Intersect](node-intersect) — keep only the overlap · [Difference](node-difference) — subtract one from the other · [Region](node-region) — make the regions to combine.
-- [Regions & booleans](regions-booleans) · [Combine nodes](nodes-combine)
+- **In the modeling view:** [Union](combine-union) - apply the same union directly on the canvas.
+- [Intersect](node-intersect): keep only the overlap | [Difference](node-difference) - subtract one from the other | [Region](node-region) - make the regions to combine.
+- [Regions & booleans](regions-booleans) | [Combine nodes](nodes-combine)

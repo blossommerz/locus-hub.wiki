@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › Scale
+[Home](Home) > [Transform](nodes-transform) > Scale
 
-‹ Previous: [Rotate](node-rotate) | Next: [Mirror](node-mirror) ›
+< Previous: [Rotate](node-rotate) | Next: [Mirror](node-mirror) >
 
 # Node Library
 
@@ -15,24 +15,24 @@
 
 <p align="center"><a href="images/diagrams/node-scale.png"><img src="images/diagrams/node-scale.png" width="334" alt="Scale node diagram"></a></p>
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ Scale
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > Scale
 
 
 ## Inputs
 
-- **Geometry** (any) — the shape to resize.
-- **Center** (point) — the pivot to scale about; defaults to the geometry's own centroid.
-- **Scale** (any) — the factor; a number for the whole geometry, a value field to size each item in place, or a **list** (one factor per item).
+- **Geometry** (any): the shape to resize.
+- **Center** (point): the pivot to scale about; defaults to the geometry's own centroid.
+- **Scale** (any): the factor; a number for the whole geometry, a value field to size each item in place, or a **list** (one factor per item).
 
 ## Outputs
 
-- **Geometry** (any) — the resized geometry.
+- **Geometry** (any): the resized geometry.
 
-## The Scale input — number vs field
+## The Scale input - number vs field
 
-- **A number** — the whole geometry is scaled by that factor about the **Center** point, or about its own centroid when Center is unwired.
-- **A value field** — each item is scaled **in place** about its own centroid by the field's value there (Center is ignored). This is the canonical image-driven halftone: shapes grow and shrink by tone.
+- **A number**: the whole geometry is scaled by that factor about the **Center** point, or about its own centroid when Center is unwired.
+- **A value field**: each item is scaled **in place** about its own centroid by the field's value there (Center is ignored). This is the canonical image-driven halftone: shapes grow and shrink by tone.
 
 ## Related
 
-- **In the modeling view:** [Scale](transform-scale) — apply the same scaling directly on the canvas.
+- **In the modeling view:** [Scale](transform-scale) - apply the same scaling directly on the canvas.

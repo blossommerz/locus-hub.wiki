@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Collect
+[Home](Home) > [Data](nodes-data) > Collect
 
-‹ Previous: [Series](node-series) | Next: [Item at Index](node-item-at-index) ›
+< Previous: [Series](node-series) | Next: [Item at Index](node-item-at-index) >
 
 # Node Library
 
@@ -15,18 +15,18 @@
 
 <p align="center"><a href="images/diagrams/node-collect.png"><img src="images/diagrams/node-collect.png" width="334" alt="Collect node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Collect
+**Category:** [Data](nodes-data) | **Add menu:** Data > Collect
 
 
 ## Inputs
 
-- **Item** (any) — one item to gather into the list.
+- **Item** (any): one item to gather into the list.
 
 ## Outputs
 
-- **List** (any) — the gathered items as one list.
+- **List** (any): the gathered items as one list.
 
 ## Related
 
-- [Item at Index](node-item-at-index) — pull one item back out by position · [List Length](node-list-length) — count what's in the list.
-- [Lists & collections](lists-collections) · [Data nodes](nodes-data)
+- [Item at Index](node-item-at-index): pull one item back out by position | [List Length](node-list-length) - count what's in the list.
+- [Lists & collections](lists-collections) | [Data nodes](nodes-data)

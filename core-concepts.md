@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › Core concepts
+[Home](Home) > Core concepts
 
-‹ Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) ›
+< Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) >
 
 # Getting Started
 
@@ -9,7 +9,7 @@
 
 # Core concepts
 
-*The ideas the rest of the manual assumes — construction vs. node graph, exact geometry, associativity, and the compass-and-straightedge law.*
+*The ideas the rest of the manual assumes - construction vs. node graph, exact geometry, associativity, and the compass-and-straightedge law.*
 
 A handful of ideas run through everything in Locus. Understanding them once makes the
 rest of the manual click.
@@ -18,21 +18,21 @@ rest of the manual click.
 
 Locus has **two ways to make geometry**, and they're complementary:
 
-- **Construction** (Modeling window) — you build objects by hand, each defined
+- **Construction** (Modeling window): you build objects by hand, each defined
   relative to others: a midpoint *of* two points, a tangent *to* a circle, an
   intersection *of* two lines. It's direct and visual.
-- **Node graph** (Nodes window) — you describe geometry as a flow of data through nodes.
+- **Node graph** (Nodes window): you describe geometry as a flow of data through nodes.
   It's parametric and repeatable: one slider can drive a hundred copies.
 
 Neither replaces the other. You typically **draw a motif by construction** and then
 **repeat and vary it in the node graph**.
 
-<p align="center"><a href="images/diagrams/two-ways.png"><img src="images/diagrams/two-ways.png" width="100%" alt="Two panels side by side. Left, the Modeling window: a compass-and-straightedge construction — points A and B, the segment between them, two compass arcs crossing, and the perpendicular bisector through their midpoint, built by hand. Right, the Nodes window: a small node graph, a Segment node wired into a Rotate node, describing geometry as a flow of data."></a></p>
+<p align="center"><a href="images/diagrams/two-ways.png"><img src="images/diagrams/two-ways.png" width="100%" alt="Two panels side by side. Left, the Modeling window: a compass-and-straightedge construction - points A and B, the segment between them, two compass arcs crossing, and the perpendicular bisector through their midpoint, built by hand. Right, the Nodes window: a small node graph, a Segment node wired into a Rotate node, describing geometry as a flow of data."></a></p>
 
 ## Colour tells you the type
 
 Locus colour-codes every **kind of data**, and the same colour means the same type
-*everywhere you look* — so once the palette clicks, you can read the whole interface at
+*everywhere you look* - so once the palette clicks, you can read the whole interface at
 a glance.
 
 It starts in the **menus**. A tool's icon is tinted by what it *produces*: point tools
@@ -45,11 +45,11 @@ Pick a tool and that colour carries straight through. The **node** it creates we
 colour on its **header**; its output **socket** is the same colour; and any **wire**
 leaving it is drawn in that colour too.
 
-<p align="center"><a href="images/diagrams/colour-headers.png"><img src="images/diagrams/colour-headers.png" width="88%" alt="Three mini nodes. A Point node has a blue header, a blue round output socket, and a blue wire; a Segment node is green with a green triangular socket and green wire; a Union node is orange with a square socket and orange wire — the same colour on the header, the socket, and the wire in each case."></a></p>
+<p align="center"><a href="images/diagrams/colour-headers.png"><img src="images/diagrams/colour-headers.png" width="88%" alt="Three mini nodes. A Point node has a blue header, a blue round output socket, and a blue wire; a Segment node is green with a green triangular socket and green wire; a Union node is orange with a square socket and orange wire - the same colour on the header, the socket, and the wire in each case."></a></p>
 
 So a green header, a green socket, and a green wire are all saying the same thing:
-*this is a curve*. Sockets add a **shape** on top of the colour — a colourblind-safe
-backup — so you can still tell types apart without relying on colour alone. See the
+*this is a curve*. Sockets add a **shape** on top of the colour - a colourblind-safe
+backup - so you can still tell types apart without relying on colour alone. See the
 full palette on [Data types](data-types), and how wires read on
 [Sockets & wires](sockets-and-wires).
 
@@ -57,12 +57,12 @@ full palette on [Data types](data-types), and how wires read on
 
 Objects remember how they were defined. A perpendicular bisector *knows* it bisects a
 particular segment; move the segment and the bisector moves. In the node graph, changing an
-upstream value re-evaluates everything downstream. You rarely edit geometry directly —
+upstream value re-evaluates everything downstream. You rarely edit geometry directly -
 you edit the **definitions**, and the geometry follows.
 
 ## Exact lines and arcs
 
-All geometry is **analytic** — real lines and arcs with exact math behind them, not
+All geometry is **analytic** - real lines and arcs with exact math behind them, not
 polylines pretending to be curves. The booleans (union / intersect / difference)
 return **true arcs**, so paths stay smooth and corners meet cleanly at any zoom.
 
@@ -78,18 +78,18 @@ deliberate constraint that keeps constructions honest and, for pattern work, exa
 > [!NOTE]
 > **The node graph is a parametric layer**
 > The compass-and-straightedge law governs the **construction** canvas. The **node
-> node graph** is a parametric layer that intentionally goes further — offsets, booleans,
+> node graph** is a parametric layer that intentionally goes further - offsets, booleans,
 > arbitrary-angle rotation and arrays, grids, image-driven fields. Think of the canvas
 > as the pure construction and the node graph as the machine that repeats and varies it.
 
 ## Units
 
-Locus works internally in millimeters — the real-world size of the finished piece.
+Locus works internally in millimeters - the real-world size of the finished piece.
 Where measurements surface, they're at that real-world scale.
 
 ## The bridge
 
-<p align="center"><a href="images/diagrams/realize-reference-bridge.png"><img src="images/diagrams/realize-reference-bridge.png" width="100%" alt="Dataflow across the Modeling | Nodes divide: a drawn object in the Modeling window is pulled into the node graph by a Reference node (a live pointer, model → node graph), flows through node operations, and reaches a Realize node whose output is sent back into the model as realized geometry the node graph manages (node graph → model). Reference and Realize are the two opposite-direction bridges between the windows."></a></p>
+<p align="center"><a href="images/diagrams/realize-reference-bridge.png"><img src="images/diagrams/realize-reference-bridge.png" width="100%" alt="Dataflow across the Modeling | Nodes divide: a drawn object in the Modeling window is pulled into the node graph by a Reference node (a live pointer, model -> node graph), flows through node operations, and reaches a Realize node whose output is sent back into the model as realized geometry the node graph manages (node graph -> model). Reference and Realize are the two opposite-direction bridges between the windows."></a></p>
 
 The two windows exchange geometry through two nodes:
 
@@ -101,4 +101,4 @@ Everything you build ultimately flows across this bridge. See
 
 ## Related
 
-- [Community & support](community) — ask questions, share your work, and get a license.
+- [Community & support](community): ask questions, share your work, and get a license.

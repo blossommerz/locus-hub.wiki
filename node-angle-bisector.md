@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](nodes-construct) › Angle Bisector
+[Home](Home) > [Construct](nodes-construct) > Angle Bisector
 
-‹ Previous: [Perpendicular Bisector](node-perpendicular-bisector) | Next: [Tangent](node-tangent) ›
+< Previous: [Perpendicular Bisector](node-perpendicular-bisector) | Next: [Tangent](node-tangent) >
 
 # Node Library
 
@@ -17,31 +17,31 @@
 
 Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray from the vertex instead of a full line.
 
-**Category:** [Construct](nodes-construct) · **Add menu:** Construct ▸ Angle Bisector
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Angle Bisector
 
 
 ## Inputs
 
-- **Vertex** (point) — the corner point the bisector sits at (ignored in the two-line form).
-- **Arm 1** (any) — the first arm, as a point or as a line/ray/segment.
-- **Arm 2** (any) — the second arm, as a point or as a line/ray/segment.
-- **Side** (on/off) — which side of the arms the bisector is taken on when the two-line form is ambiguous.
-- **Only Ray** (on/off) — output a forward ray from the vertex instead of a full line.
+- **Vertex** (point): the corner point the bisector sits at (ignored in the two-line form).
+- **Arm 1** (any): the first arm, as a point or as a line/ray/segment.
+- **Arm 2** (any): the second arm, as a point or as a line/ray/segment.
+- **Side** (on/off): which side of the arms the bisector is taken on when the two-line form is ambiguous.
+- **Only Ray** (on/off): output a forward ray from the vertex instead of a full line.
 
 ## Outputs
 
-- **Line** (curve) — the bisecting line (or ray, with Only Ray on).
+- **Line** (curve): the bisecting line (or ray, with Only Ray on).
 
 ## Two ways to give the arms
 
 **Arm 1** and **Arm 2** are typed *any*, and the node has two forms depending on what they are:
 
-- **Two points + a Vertex** — the bisector sits at the Vertex, splitting the angle between the Vertex→Arm 1 and Vertex→Arm 2 directions. (Point lists pair index-for-index.)
-- **Two lines / rays / segments, with no Vertex** — the bisector runs through the two lines' crossing; the Vertex input is ignored. (Parallel lines bisect to the line midway between them.)
-- **Mixed** — one line arm and one point arm, with a Vertex — each arm contributes a direction outward from the Vertex, and the bisector sits at the Vertex.
+- **Two points + a Vertex**: the bisector sits at the Vertex, splitting the angle between the Vertex->Arm 1 and Vertex->Arm 2 directions. (Point lists pair index-for-index.)
+- **Two lines / rays / segments, with no Vertex**: the bisector runs through the two lines' crossing; the Vertex input is ignored. (Parallel lines bisect to the line midway between them.)
+- **Mixed**: one line arm and one point arm, with a Vertex - each arm contributes a direction outward from the Vertex, and the bisector sits at the Vertex.
 
 Turn on **Only Ray** to emit a ray from the anchor instead of a full line.
 
 ## Related
 
-- **In the modeling view:** [Angle Bisector](construct-angle-bisector) — construct the same angle bisector directly on the canvas.
+- **In the modeling view:** [Angle Bisector](construct-angle-bisector) - construct the same angle bisector directly on the canvas.

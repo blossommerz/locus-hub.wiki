@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Display](nodes-display) › Realize
+[Home](Home) > [Display](nodes-display) > Realize
 
-‹ Previous: [Preview](node-preview) | Next: [Inspect](node-data-box) ›
+< Previous: [Preview](node-preview) | Next: [Inspect](node-data-box) >
 
 # Node Library
 
@@ -13,12 +13,12 @@
 
 <p align="center"><a href="images/diagrams/node-realize.png"><img src="images/diagrams/node-realize.png" width="334" alt="Realize node diagram"></a></p>
 
-**Category:** [Display](nodes-display) · **Add menu:** Display ▸ Realize
+**Category:** [Display](nodes-display) | **Add menu:** Display > Realize
 
 
 ## Inputs
 
-- **Geometry** (any) — the procedural geometry to bake into real, editable objects.
+- **Geometry** (any): the procedural geometry to bake into real, editable objects.
 
 ## Outputs
 

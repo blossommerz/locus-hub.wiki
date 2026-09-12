@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Construct](menu-construct) › Perpendicular
+[Home](Home) > [Construct](menu-construct) > Perpendicular
 
-‹ Previous: [Construct](menu-construct) | Next: [Parallel](construct-parallel) ›
+< Previous: [Construct](menu-construct) | Next: [Parallel](construct-parallel) >
 
 # Modeling Menus
 
@@ -13,12 +13,12 @@
 
 <p align="center"><a href="images/diagrams/node-perpendicular-effect.png"><img src="images/diagrams/node-perpendicular-effect.png" width="440" alt="A reference line and a Through point, with the constructed line at 90 degrees through the point and a right-angle mark where they cross."></a></p>
 
-**Menu:** Construct ▸ Perpendicular  ·  **Node:** [Perpendicular](node-perpendicular)  ·  **In depth:** [Lines, rays & segments](lines)
+**Menu:** Construct > Perpendicular  |  **Node:** [Perpendicular](node-perpendicular)  |  **In depth:** [Lines, rays & segments](lines)
 
-Pick the reference line (or segment/ray), then the point the perpendicular runs through. The result stays live — move either input and it re-orients.
+Pick the reference line (or segment/ray), then the point the perpendicular runs through. The result stays live - move either input and it re-orients.
 
 The tool **stays armed on the same base line** after each one, so you can drop several perpendiculars off the one reference in a row without re-picking it. Press **Esc** to release the base.
 
 ## Related
 
-- **In the node graph:** [Perpendicular](node-perpendicular) — build the same perpendicular as a node.
+- **In the node graph:** [Perpendicular](node-perpendicular) - build the same perpendicular as a node.

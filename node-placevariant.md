@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Transform](nodes-transform) › PlaceVariant
+[Home](Home) > [Transform](nodes-transform) > PlaceVariant
 
-‹ Previous: [Place](node-place) | Next: [RotateVariant](node-rotatevariant) ›
+< Previous: [Place](node-place) | Next: [RotateVariant](node-rotatevariant) >
 
 # Node Library
 
@@ -17,33 +17,33 @@
 
 Wire a Random Per-Point field into Index for a different variant per site (a tile per lattice cell); a plain number gives every site the same member. Rotation/Scale each take a number or a value field sampled where the copy lands
 
-**Category:** [Transform](nodes-transform) · **Add menu:** Transform ▸ PlaceVariant
+**Category:** [Transform](nodes-transform) | **Add menu:** Transform > PlaceVariant
 
 
 ## Inputs
 
-- **Collection** (any) — the set of members to pick from.
-- **Points** (point) — the target sites; one member lands on each.
-- **Index** (any) — which member to stamp (0-based, wraps); a number, a field for a per-site draw, or a **list** (one index per site).
-- **Base Point** (point) — the spot on the chosen member that lands on each site; defaults to its centroid.
-- **Rotation°** (any) — spin about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
-- **Scale** (any) — resize about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
+- **Collection** (any): the set of members to pick from.
+- **Points** (point): the target sites; one member lands on each.
+- **Index** (any): which member to stamp (0-based, wraps); a number, a field for a per-site draw, or a **list** (one index per site).
+- **Base Point** (point): the spot on the chosen member that lands on each site; defaults to its centroid.
+- **Rotation** (any): spin about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
+- **Scale** (any): resize about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
 
 ## Outputs
 
-- **Geometry** (any) — the stamped copies as a list, each its own group.
+- **Geometry** (any): the stamped copies as a list, each its own group.
 
-## The Index input — one member or a per-site draw
+## The Index input - one member or a per-site draw
 
 **Index** (typed *any*) chooses which member of the wired **Collection** each site receives:
 
-- **A number** — every site stamps that one member (0-based; it wraps, and negatives count from the end).
-- **A Random "Per-Point" field** — each site draws its own index independently, so every lattice cell gets a different variant.
-- **Any other value field** — sampled per site, so a spatial pattern picks the member.
+- **A number**: every site stamps that one member (0-based; it wraps, and negatives count from the end).
+- **A Random "Per-Point" field**: each site draws its own index independently, so every lattice cell gets a different variant.
+- **Any other value field**: sampled per site, so a spatial pattern picks the member.
 
-**Rotation°** and **Scale** behave like [Place](node-place)'s: a number applies uniformly, a value field samples where each copy lands.
+**Rotation** and **Scale** behave like [Place](node-place)'s: a number applies uniformly, a value field samples where each copy lands.
 
 ## Related
 
-- [Place](node-place) — the single-shape version · [RotateVariant](node-rotatevariant) · [MirrorVariant](node-mirrorvariant) · [RotateMirrorVariant](node-rotatemirrorvariant) — the same idea with rotation and reflection.
-- [Collect](node-collect) — build the Collection · [Random](node-random) — a different member per site via **Index** · [Lists & collections](lists-collections)
+- [Place](node-place): the single-shape version | [RotateVariant](node-rotatevariant) | [MirrorVariant](node-mirrorvariant) | [RotateMirrorVariant](node-rotatemirrorvariant) - the same idea with rotation and reflection.
+- [Collect](node-collect): build the Collection | [Random](node-random) - a different member per site via **Index** | [Lists & collections](lists-collections)

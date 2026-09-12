@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Weld Vertices
+[Home](Home) > [Data](nodes-data) > Weld Vertices
 
-‹ Previous: [Dedupe](node-dedupe) | Next: [Cleanup](node-cleanup) ›
+< Previous: [Dedupe](node-dedupe) | Next: [Cleanup](node-cleanup) >
 
 # Node Library
 
@@ -15,26 +15,26 @@
 
 <p align="center"><a href="images/diagrams/node-weld-vertices.png"><img src="images/diagrams/node-weld-vertices.png" width="334" alt="Weld Vertices node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Weld Vertices
+**Category:** [Data](nodes-data) | **Add menu:** Data > Weld Vertices
 
 ## Inputs
 
-- **Geometry** (any) — the geometry to clean.
-- **Tolerance** (number, editable — default 0.02) — how close two vertices must be, in millimetres, to be merged into one.
+- **Geometry** (any): the geometry to clean.
+- **Tolerance** (number, editable: default 0.02) - how close two vertices must be, in millimetres, to be merged into one.
 
 ## Outputs
 
-- **Geometry** (any) — the same geometry with each contour's coincident vertices merged and the zero-length edges between them removed.
+- **Geometry** (any): the same geometry with each contour's coincident vertices merged and the zero-length edges between them removed.
 
 ## What Weld Vertices is for
 
-This is the targeted fix for a contour carrying **duplicate points stacked on top of each other** — the defect that makes [Fillet](node-fillet), [Chamfer](node-chamfer), or a boolean fail at a corner. It walks each contour, merges any two vertices closer together than **Tolerance**, and drops the zero-length edges that merge leaves behind.
+This is the targeted fix for a contour carrying **duplicate points stacked on top of each other** - the defect that makes [Fillet](node-fillet), [Chamfer](node-chamfer), or a boolean fail at a corner. It walks each contour, merges any two vertices closer together than **Tolerance**, and drops the zero-length edges that merge leaves behind.
 
-It's the vertex-merge pass on its own. For a broader clean-up — spikes, slivers, and sub-minimum-area contours as well — reach for [Cleanup](node-cleanup), which folds this in as one of its passes. Use [Vertices](node-vertices) first if you want to *see* the duplicates before welding them.
+It's the vertex-merge pass on its own. For a broader clean-up - spikes, slivers, and sub-minimum-area contours as well - reach for [Cleanup](node-cleanup), which folds this in as one of its passes. Use [Vertices](node-vertices) first if you want to *see* the duplicates before welding them.
 
 ## Related
 
-- [Cleanup](node-cleanup) — the full artifact sweep; Weld Vertices is its vertex-merge pass alone
-- [Dedupe](node-dedupe) — remove whole duplicate *shapes*, not duplicate vertices
-- [Fillet](node-fillet) — the operation that most often needs a weld first
-- [Vertices](node-vertices) — inspect a contour for the duplicates to weld
+- [Cleanup](node-cleanup): the full artifact sweep; Weld Vertices is its vertex-merge pass alone
+- [Dedupe](node-dedupe): remove whole duplicate *shapes*, not duplicate vertices
+- [Fillet](node-fillet): the operation that most often needs a weld first
+- [Vertices](node-vertices): inspect a contour for the duplicates to weld

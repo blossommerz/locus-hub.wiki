@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › View
+[Home](Home) > View
 
-‹ Previous: [Snap to Guides](edit-snap-guides) | Next: [Draw](menu-draw) ›
+< Previous: [Snap to Guides](edit-snap-guides) | Next: [Draw](menu-draw) >
 
 # Modeling Menus
 
@@ -9,32 +9,32 @@
 
 <h1><img src="images/icons/menu-view.png" width="60" alt="">&nbsp;&nbsp;&nbsp;View menu</h1>
 
-*The View menu — fit the view and toggle what's drawn on screen.*
+*The View menu - fit the view and toggle what's drawn on screen.*
 
 Each command links into the guide that covers it in depth.
 
-<img src="images/icons/cmd-view-extents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Zoom to Fit](canvas)** — zoom and pan so all objects fit in the window.
+<img src="images/icons/cmd-view-extents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Zoom to Fit](canvas)** - zoom and pan so all objects fit in the window.
 
-<img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center in View](canvas)** — center the window on the selection without changing zoom.
+<img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center in View](canvas)** - center the window on the selection without changing zoom.
 
-<img src="images/icons/cmd-view-show-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Grid](canvas)** — draw the background world grid.
+<img src="images/icons/cmd-view-show-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Grid](canvas)** - draw the background world grid.
 
-<img src="images/icons/cmd-view-show-axes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Axes](canvas)** — draw the X and Y axes through the origin.
+<img src="images/icons/cmd-view-show-axes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Axes](canvas)** - draw the X and Y axes through the origin.
 
-<!-- icon pending: images/icons/cmd-view-show-labels.png — no "Show Point Labels" glyph in the app yet (Vera to design) -->
-**[Show Point Labels](points)** — draw the name beside each point (on by default).
+<!-- icon pending: images/icons/cmd-view-show-labels.png - no "Show Point Labels" glyph in the app yet (Vera to design) -->
+**[Show Point Labels](points)** - draw the name beside each point (on by default).
 
-<img src="images/icons/cmd-view-show-dimensions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Dimensions](dimensions)** — draw dimension annotations.
+<img src="images/icons/cmd-view-show-dimensions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Dimensions](dimensions)** - draw dimension annotations.
 
-<img src="images/icons/cmd-view-show-rulers.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Rulers](rulers)** — measurement rulers along the top and left edges.
+<img src="images/icons/cmd-view-show-rulers.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Rulers](rulers)** - measurement rulers along the top and left edges.
 
-<img src="images/icons/cmd-view-show-guides.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Guides](guides)** — non-printing reference lines dragged out from the rulers.
+<img src="images/icons/cmd-view-show-guides.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Guides](guides)** - non-printing reference lines dragged out from the rulers.
 
-<img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](weld-seams)** — highlight every segment marked as a seam.
+<img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](weld-seams)** - highlight every segment marked as a seam.
 
-**[Schematic](canvas#schematic-mode)** — a checkable toggle (**⌘Y**). Draws every shape as a flat grey placeholder with a constant-width hairline boundary — a simplified schematic that sets aside fills, dashes, and stored weight to show structure over styling.
+**[Schematic](canvas#schematic-mode)** - a checkable toggle (**⌘Y**). Draws every shape as a flat grey placeholder with a constant-width hairline boundary - a simplified schematic that sets aside fills, dashes, and stored weight to show structure over styling.
 
-<img src="images/icons/cmd-view-command-descriptions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Command Descriptions](preferences)** — show or hide the one-line description under each palette row.
+<img src="images/icons/cmd-view-command-descriptions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Command Descriptions](preferences)** - show or hide the one-line description under each palette row.
 
 > [!NOTE]
-> The model window's grid options live here too — the **lattice** choice and grid **snapping** are set from the View menu.
+> The model window's grid options live here too - the **lattice** choice and grid **snapping** are set from the View menu.

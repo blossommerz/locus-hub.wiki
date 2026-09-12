@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Edit](menu-edit) › Group
+[Home](Home) > [Edit](menu-edit) > Group
 
-‹ Previous: [Edit](menu-edit) | Next: [Ungroup](edit-ungroup) ›
+< Previous: [Edit](menu-edit) | Next: [Ungroup](edit-ungroup) >
 
 # Modeling Menus
 
@@ -11,8 +11,8 @@
 
 *Group selected objects into a folder in the Layers panel.*
 
-<p align="center"><a href="images/diagrams/node-edit-group-effect.png"><img src="images/diagrams/node-edit-group-effect.png" width="470" alt="Three objects enclosed by a dashed accent box — bundled into one group folder."></a></p>
+<p align="center"><a href="images/diagrams/node-edit-group-effect.png"><img src="images/diagrams/node-edit-group-effect.png" width="470" alt="Three objects enclosed by a dashed accent box - bundled into one group folder."></a></p>
 
-**Menu:** Edit ▸ Group  ·  **In depth:** [The Layers panel](layers-panel)
+**Menu:** Edit > Group  |  **In depth:** [The Layers panel](layers-panel)
 
-Select the objects, then Group — they collapse into a single folder in the Layers panel that you can move, hide, or duplicate as a unit.
+Select the objects, then Group - they collapse into a single folder in the Layers panel that you can move, hide, or duplicate as a unit.

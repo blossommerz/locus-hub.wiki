@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Input](nodes-input) › Toggle
+[Home](Home) > [Input](nodes-input) > Toggle
 
-‹ Previous: [Text](node-text) | Next: [Color](node-color) ›
+< Previous: [Text](node-text) | Next: [Color](node-color) >
 
 # Node Library
 
@@ -13,13 +13,13 @@
 
 <p align="center"><a href="images/diagrams/node-toggle.png"><img src="images/diagrams/node-toggle.png" width="282" alt="Toggle node diagram"></a></p>
 
-The **Toggle** outputs a single on/off value. Wire it into any boolean input — for example a **Add OG** ("add original") input on a transform node — to switch that behaviour on or off without rebuilding the node graph.
+The **Toggle** outputs a single on/off value. Wire it into any boolean input - for example a **Add OG** ("add original") input on a transform node - to switch that behaviour on or off without rebuilding the node graph.
 
-**Category:** Input · **Add menu:** Input ▸ Toggle
+**Category:** Input | **Add menu:** Input > Toggle
 
 ## Outputs
 
-- **Value** (boolean) — `true` or `false`, set by the toggle's state.
+- **Value** (boolean): `true` or `false`, set by the toggle's state.
 
 > [!NOTE]
 > Toggle feeds boolean inputs specifically. For a number that switches between discrete values, use a [Slider](node-slider) or [Number](node-number) instead.

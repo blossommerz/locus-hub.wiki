@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Edit](menu-edit) › Bake
+[Home](Home) > [Edit](menu-edit) > Bake
 
-‹ Previous: [Detach](edit-detach) | Next: [Clean Up](edit-cleanup) ›
+< Previous: [Detach](edit-detach) | Next: [Clean Up](edit-cleanup) >
 
 # Modeling Menus
 
@@ -13,6 +13,6 @@
 
 <p align="center"><a href="images/diagrams/bake-vs-detach.png"><img src="images/diagrams/bake-vs-detach.png" width="460" alt="A lineage fork: a source is cut by a scissors glyph to yield a freed, editable object."></a></p>
 
-**Menu:** Edit ▸ Bake  ·  **In depth:** [Bake](bake)
+**Menu:** Edit > Bake  |  **In depth:** [Bake](bake)
 
 Bake freezes a Realize node's output into ordinary free geometry, cutting its live link to the node graph so you can edit it by hand.

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Edit](menu-edit) › Reference in Nodes
+[Home](Home) > [Edit](menu-edit) > Reference in Nodes
 
-‹ Previous: [Clean Up](edit-cleanup) | Next: [Snap to Points](edit-snap-points) ›
+< Previous: [Clean Up](edit-cleanup) | Next: [Snap to Points](edit-snap-points) >
 
 # Modeling Menus
 
@@ -13,8 +13,8 @@
 
 <p align="center"><a href="images/diagrams/realize-reference-bridge.png"><img src="images/diagrams/realize-reference-bridge.png" width="460" alt="A bridge schematic from the Modeling window into the Nodes window, carrying a selected object in as a Reference."></a></p>
 
-**Menu:** Edit ▸ Reference in Nodes  ·  **In depth:** [Reference](reference)
+**Menu:** Edit > Reference in Nodes  |  **In depth:** [Reference](reference)
 
 Reference in Nodes drops a Reference node into the node graph for each selected object, so the node side can build on your hand-drawn geometry.
 
-You can also reference a **dimension**. A Reference node pointing at a dimension emits its **measured value as a number** into the graph, so a measured length or angle can drive what the nodes build. The Reference output's label follows the dimension's type — a length for aligned, horizontal, vertical, or radial dimensions, an angle for angular ones — and, because dimensions read live, the number updates as the geometry changes.
+You can also reference a **dimension**. A Reference node pointing at a dimension emits its **measured value as a number** into the graph, so a measured length or angle can drive what the nodes build. The Reference output's label follows the dimension's type - a length for aligned, horizontal, vertical, or radial dimensions, an angle for angular ones - and, because dimensions read live, the number updates as the geometry changes.

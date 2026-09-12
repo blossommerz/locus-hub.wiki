@@ -1,6 +1,6 @@
 ### Locus Studio Docs
 
-**[🏠 Home](Home)**
+**[Home](Home)**
 
 **Getting Started**
 - [Welcome](welcome)
@@ -13,7 +13,7 @@
 - [Interface tour](interface-tour)
 - [Your first pattern](first-pattern)
 
-**Modeling — Drawing**
+**Modeling - Drawing**
 - [Canvas basics](canvas)
 - [Points](points)
 - [Typing coordinates](coordinate-entry)
@@ -24,7 +24,7 @@
 - [Rectangles & squares](rectangles)
 - [Constraining with Shift](constrain)
 
-**Modeling — Editing**
+**Modeling - Editing**
 - [Selecting objects](selection)
 - [Transform tools](transform-tools)
 - [Duplicate, detach & ownership](duplicate-detach)

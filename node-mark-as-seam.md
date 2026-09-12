@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Mark as Seam
+[Home](Home) > [Data](nodes-data) > Mark as Seam
 
-‹ Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Display](nodes-display) ›
+< Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Display](nodes-display) >
 
 # Node Library
 
@@ -15,14 +15,14 @@
 
 <p align="center"><a href="images/diagrams/node-mark-as-seam.png"><img src="images/diagrams/node-mark-as-seam.png" width="334" alt="Mark as Seam node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Mark as Seam
+**Category:** [Data](nodes-data) | **Add menu:** Data > Mark as Seam
 
 
 ## Inputs
 
-- **Geometry** (any) — the geometry to tag seams on.
-- **Edges** (curve) — the edges (e.g. from Select Outer Edges) to mark as seams.
+- **Geometry** (any): the geometry to tag seams on.
+- **Edges** (curve): the edges (e.g. from Select Outer Edges) to mark as seams.
 
 ## Outputs
 
-- **Geometry** (any) — the geometry with matching straight edges flagged as seams.
+- **Geometry** (any): the geometry with matching straight edges flagged as seams.

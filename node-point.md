@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Primitives](nodes-primitives) › Point
+[Home](Home) > [Primitives](nodes-primitives) > Point
 
-‹ Previous: [Primitives](nodes-primitives) | Next: [Point: Polar](node-point-polar) ›
+< Previous: [Primitives](nodes-primitives) | Next: [Point: Polar](node-point-polar) >
 
 # Node Library
 
@@ -15,18 +15,18 @@
 
 <p align="center"><a href="images/diagrams/node-point.png"><img src="images/diagrams/node-point.png" width="334" alt="Point node diagram"></a></p>
 
-**Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Point
+**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Point
 
 
 ## Inputs
 
-- **X** (number) — the horizontal coordinate of the point, in **mm**.
-- **Y** (number) — the vertical coordinate of the point, in **mm**.
+- **X** (number): the horizontal coordinate of the point, in **mm**.
+- **Y** (number): the vertical coordinate of the point, in **mm**.
 
 ## Outputs
 
-- **Point** (point) — the point at those coordinates.
+- **Point** (point): the point at those coordinates.
 
 ## Related
 
-- **In the modeling view:** [Point](draw-point) — draw the same point directly on the canvas.
+- **In the modeling view:** [Point](draw-point) - draw the same point directly on the canvas.

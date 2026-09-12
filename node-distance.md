@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Data](nodes-data) › Distance
+[Home](Home) > [Data](nodes-data) > Distance
 
-‹ Previous: [Separate XY](node-separate-xy) | Next: [Length](node-length) ›
+< Previous: [Separate XY](node-separate-xy) | Next: [Length](node-length) >
 
 # Node Library
 
@@ -15,14 +15,14 @@
 
 <p align="center"><a href="images/diagrams/node-distance.png"><img src="images/diagrams/node-distance.png" width="334" alt="Distance node diagram"></a></p>
 
-**Category:** [Data](nodes-data) · **Add menu:** Data ▸ Distance
+**Category:** [Data](nodes-data) | **Add menu:** Data > Distance
 
 
 ## Inputs
 
-- **Point A** (point) — the first point.
-- **Point B** (point) — the second point.
+- **Point A** (point): the first point.
+- **Point B** (point): the second point.
 
 ## Outputs
 
-- **Distance** (number) — the straight-line distance between them, in **mm**.
+- **Distance** (number): the straight-line distance between them, in **mm**.

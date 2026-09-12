@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) › [Primitives](nodes-primitives) › Ray
+[Home](Home) > [Primitives](nodes-primitives) > Ray
 
-‹ Previous: [Line](node-line) | Next: [Circle: Center Point](node-circle-center-point) ›
+< Previous: [Line](node-line) | Next: [Circle: Center Point](node-circle-center-point) >
 
 # Node Library
 
@@ -15,18 +15,18 @@
 
 <p align="center"><a href="images/diagrams/node-ray.png"><img src="images/diagrams/node-ray.png" width="334" alt="Ray node diagram"></a></p>
 
-**Category:** [Primitives](nodes-primitives) · **Add menu:** Primitives ▸ Ray
+**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Ray
 
 
 ## Inputs
 
-- **Start** (point) — the point the ray shoots out from.
-- **Through** (point) — the point the ray aims through before extending infinitely.
+- **Start** (point): the point the ray shoots out from.
+- **Through** (point): the point the ray aims through before extending infinitely.
 
 ## Outputs
 
-- **Ray** (curve) — the half-line from the start through the second point.
+- **Ray** (curve): the half-line from the start through the second point.
 
 ## Related
 
-- **In the modeling view:** [Ray](draw-ray) — draw the same ray directly on the canvas.
+- **In the modeling view:** [Ray](draw-ray) - draw the same ray directly on the canvas.
