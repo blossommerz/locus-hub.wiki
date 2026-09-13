@@ -48,8 +48,8 @@ Your structure carries into the export: a group becomes a nested `<g>` in the SV
 
 Dimensions are exported as real, baked geometry - extension lines, the dimension line, the value text, and the arrowheads, all together - nested under a single top-level **`Annotations`** group. Two things make them portable:
 
-- **Arrowheads are baked as actual filled shapes**, not SVG `<marker>` elements. Markers are a web-only convenience that import lossily into Illustrator and don't survive DXF or laser importers; a baked filled triangle (or open arrow / tick) round-trips unchanged. The head style, per-end on/off, and size come from the dimension's **Heads** setting: see [Dimensions](dimensions).
-- **They sit on their own `Annotations` layer**, so a cutting or plotting toolchain can simply ignore them while your geometry cuts.
+- **Arrowheads are baked as actual filled shapes**, not SVG `<marker>` elements. Markers are a web-only convenience that import lossily into Illustrator and don't survive DXF or other vector importers; a baked filled triangle (or open arrow / tick) round-trips unchanged. The head style, per-end on/off, and size come from the dimension's **Heads** setting: see [Dimensions](dimensions).
+- **They sit on their own `Annotations` layer**, so a downstream toolchain can simply ignore them while your geometry goes through.
 
 A dashed dimension line is honoured in SVG; [DXF](export-dxf) collapses it to solid.
 
@@ -66,7 +66,7 @@ You don't have to realize a node onto the drawing first to export it. Right-clic
 
 ## Hairline-black export
 
-For cutting and plotting, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke colour, and stroke weight and comes out as a single thin **black hairline** - the form a laser cutter or pen plotter expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
+For a purely vector destination, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke colour, and stroke weight and comes out as a single thin **black hairline** - the form a downstream vector toolchain expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
 
 ## Related
 

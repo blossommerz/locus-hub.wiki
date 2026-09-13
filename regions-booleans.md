@@ -54,6 +54,6 @@ So to trim a full field of motifs down to a border, feed the field into A and th
 
 ## Offsetting a region
 
-**Offset** grows or shrinks a region's boundary by a distance you set, reconciling the corners as sharp, rounded, chamfered, or left open. An offset of zero passes the shape through unchanged. Offset is how you turn a pattern outline into a cuttable band, and it pairs naturally with the boolean workflow above.
+**Offset** grows or shrinks a region's boundary by a distance you set, reconciling the corners as sharp, rounded, chamfered, or left open. An offset of zero passes the shape through unchanged. Offset is how you turn a pattern outline into a finished band, and it pairs naturally with the boolean workflow above.
 
 For rounding and bevelling corners, see the [Fillet](node-fillet) and [Chamfer](node-chamfer) nodes.

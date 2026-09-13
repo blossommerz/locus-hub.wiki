@@ -13,7 +13,7 @@
 
 Locus can show its interface in more than one language. Menus, the command palette, tooltips, the Layers panel, and the in-app Help window all draw their text from translated catalogs rather than being hardcoded, so the whole app can switch between languages together.
 
-Locus ships **six languages**:
+Locus ships **seven languages**:
 
 - English
 - Español (Spanish)
@@ -21,6 +21,7 @@ Locus ships **six languages**:
 - Français (French)
 - Italiano (Italian)
 - Türkçe (Turkish)
+- Português (Portuguese)
 
 There's also a QA "pseudo-language" the Locus team uses for testing - it isn't offered in the picker, since it's not meant for everyday use.
 
@@ -28,7 +29,7 @@ There's also a QA "pseudo-language" the Locus team uses for testing - it isn't o
 
 1. Open **Settings...** from the app menu (or press **⌘,** - **Ctrl+,** on Windows).
 2. Find the **Language** row, in the **General** section, and open the dropdown.
-3. Pick one of the six languages.
+3. Pick one of the seven languages.
 
 There's no separate "System default" entry in the list - the dropdown always shows the language actually in effect, which is your system language on first launch (see below).
 
@@ -53,7 +54,7 @@ Because these all draw from the same translated catalogs, they switch together r
 
 ## Help is localized too
 
-The **Help** window (**F1**, or right-click a node/tool > Help) follows your language choice. Open it after switching to Español, Deutsch, Français, Italiano, or Türkçe, and its pages, sidebar navigation, and search all come up in that language - including a small language selector inside the Help window itself.
+The **Help** window (**F1**, or right-click a node/tool > Help) follows your language choice. Open it after switching to Español, Deutsch, Français, Italiano, Türkçe, or Português, and its pages, sidebar navigation, and search all come up in that language - including a small language selector inside the Help window itself.
 
 If a specific Help page hasn't been translated yet, that page falls back to the English original rather than showing an error or a blank page - deep links from a right-click stay language-agnostic and resolve to whatever page exists in your language.
 

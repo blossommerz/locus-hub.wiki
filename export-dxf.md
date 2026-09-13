@@ -33,7 +33,7 @@ Each object's top-level group name becomes its **layer** in the DXF file. Organi
 
 Groups export as DXF **blocks** inside their layer, so the file keeps the hierarchy you built. Each entity carries its own **colour**, and angular values use a proper degree glyph. As with SVG, **points** and **dimensions** come across too - not just closed shapes.
 
-**Dimensions** export as baked geometry - extension lines, dimension line, value text, and filled arrowheads - all placed on a dedicated **`Annotations`** layer, so the machine can ignore that layer while cutting. Arrowheads are real filled shapes (not markers), matching the SVG export; a dashed dimension line collapses to solid in DXF (the form LightBurn and Illustrator read), so keep dashes for SVG if you need them.
+**Dimensions** export as baked geometry - extension lines, dimension line, value text, and filled arrowheads - all placed on a dedicated **`Annotations`** layer, so whatever reads the file next can ignore that layer. Arrowheads are real filled shapes (not markers), matching the SVG export; a dashed dimension line collapses to solid in DXF (the form Illustrator and most DXF readers expect), so keep dashes for SVG if you need them.
 
 ## When to choose DXF over SVG
 
@@ -48,7 +48,7 @@ For most uses and for handing art to illustration tools, [SVG](export-svg) is us
 
 ## Hairline-black export
 
-The **Hairline-black export** Settings option applies to DXF as well as SVG: with it on, every exported entity comes out as a single thin black line with no fill or weight - the form a cutter or plotter expects. See [Hairline-black export](export-svg#hairline-black-export).
+The **Hairline-black export** Settings option applies to DXF as well as SVG: with it on, every exported entity comes out as a single thin black line with no fill or weight - the form a downstream vector toolchain expects. See [Hairline-black export](export-svg#hairline-black-export).
 
 ## Related
 

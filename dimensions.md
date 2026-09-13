@@ -13,7 +13,7 @@
 
 A dimension is a measurement you place directly on the drawing to call out the size of something - the kind of dimension line, with extension lines and arrowheads, you'd expect on a technical drawing. It reads its measurement live and labels it with the number.
 
-Unlike a construction, a dimension is purely an annotation: it never becomes part of your geometry and nothing you build depends on it - it's there to communicate a measurement, not to drive one. It **does** export, though. Dimensions come out as clean, portable geometry on their own **Annotations** layer, so they render the same in Illustrator, DXF/CAD, and the laser pipeline - and stay separable from the cut path. See [Exporting SVG](export-svg) and [Exporting DXF](export-dxf).
+Unlike a construction, a dimension is purely an annotation: it never becomes part of your geometry and nothing you build depends on it - it's there to communicate a measurement, not to drive one. It **does** export, though. Dimensions come out as clean, portable geometry on their own **Annotations** layer, so they render the same in Illustrator and in DXF/CAD, and stay separable from the geometry itself. See [Exporting SVG](export-svg) and [Exporting DXF](export-dxf).
 
 You can also build a dimension **in the node graph** - see [Dimension: Linear](node-dimension-linear), [Dimension: Angle](node-dimension-angle), and [Dimension: Radial](node-dimension-radial). A node-made dimension behaves and exports exactly like a hand-drawn one.
 
@@ -89,14 +89,14 @@ Select a dimension and the style strip lets you restyle it like any other object
 
 - **Colour** of the line, arrowheads, and number.
 - **Line weight**: how thick the dimension line draws.
-- **Dash**: a dashed measurement line if you want it. Only the measurement line dashes; the extension lines, arrowheads, and number stay solid. (Dashes are honoured in SVG; DXF collapses them to solid, matching how LightBurn and Illustrator read a DXF.)
+- **Dash**: a dashed measurement line if you want it. Only the measurement line dashes; the extension lines, arrowheads, and number stay solid. (Dashes are honoured in SVG; DXF collapses them to solid, matching how Illustrator and most DXF readers treat them.)
 - **Heads**: the arrowheads themselves: pick the **style** (filled triangle, open arrow, or architectural tick), turn a head **on or off per end**, and set its **length x width in millimetres**. What you set is what exports.
 
 Colour, weight, dash, and heads all ride along with undo and are saved with your file.
 
 ## Faithful export
 
-Dimensions export as real, baked geometry - extension lines, the dimension line, the value text, and the arrowheads, all together under an **Annotations** group (an SVG `<g>` / a DXF layer). Arrowheads are baked as actual filled shapes rather than SVG markers, so they survive the round-trip into Illustrator, DXF/CAD, and laser importers unchanged. Because they live on their own layer, the laser can simply ignore them while cutting.
+Dimensions export as real, baked geometry - extension lines, the dimension line, the value text, and the arrowheads, all together under an **Annotations** group (an SVG `<g>` / a DXF layer). Arrowheads are baked as actual filled shapes rather than SVG markers, so they survive the round-trip into Illustrator and DXF/CAD unchanged. Because they live on their own layer, whatever reads the file next can simply ignore them.
 
 > [!NOTE]
 > The value **text size** is still drawn at a fixed size and isn't adjustable yet. The arrowheads, however, **are** adjustable - see the **Heads** row above.

@@ -64,7 +64,7 @@ The wallpaper-group clusters whose lattice is slanted - p1, p2, cm, cmm, p3, p6,
 
 ## Symmetry-group clusters weld their tile edges
 
-Every wallpaper-group cluster (all 17 groups, plain and `rand`) **welds coincident tile edges by default** - the seams where one repeated copy meets the next are dissolved into a single edge rather than left as two overlapping edges sitting on top of each other. That's what keeps a laser-cut or line-based export clean: no doubled lines to trace twice, no gap where floating-point rounding leaves a hairline crack between tiles.
+Every wallpaper-group cluster (all 17 groups, plain and `rand`) **welds coincident tile edges by default** - the seams where one repeated copy meets the next are dissolved into a single edge rather than left as two overlapping edges sitting on top of each other. That's what keeps a line-based export clean: no doubled lines to trace twice, no gap where floating-point rounding leaves a hairline crack between tiles.
 
 The weld isn't exposed on the cluster's face - it's set on the internal tiling node. If you need the unwelded seams (say, to select and inspect individual tile edges), double-click into the cluster and turn Weld off on that node directly.
 

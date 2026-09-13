@@ -28,7 +28,7 @@
 
 ## How it works
 
-Like [Style](node-style), Arrow Style sits **inline** in the wire. For a dimension it stamps the head onto the dimension, which the dimension's own draw and export then honour. For any other open curve it bakes the head as a real filled contour on the endpoint, oriented along the end's tangent - so exported arrows survive the trip into Illustrator, DXF, and laser tools.
+Like [Style](node-style), Arrow Style sits **inline** in the wire. For a dimension it stamps the head onto the dimension, which the dimension's own draw and export then honour. For any other open curve it bakes the head as a real filled contour on the endpoint, oriented along the end's tangent - so exported arrows survive the trip into Illustrator, DXF, and whatever reads the file next.
 
 ## Related
 
