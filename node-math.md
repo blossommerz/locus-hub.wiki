@@ -9,7 +9,7 @@
 
 <h1><img src="images/icons/node-math.png" width="60" alt="Math node icon">&nbsp;&nbsp;&nbsp;Math (node)</h1>
 
-*Combine two numbers (Add / Subtract / Multiply / Divide / Modulo / Power) from an inline pulldown; guards divide-by-zero and non-finite results. List-aware.*
+*Combine two numbers with an arithmetic operation, chosen from an inline pulldown; guards divide-by-zero and non-finite results. List-aware.*
 
 <p align="center"><a href="images/diagrams/node-math.png"><img src="images/diagrams/node-math.png" width="334" alt="Math node diagram"></a></p>
 
@@ -28,10 +28,17 @@
 
 - **Result** (number): A and B combined by the chosen operation.
 
-> [!NOTE]
-> **Modulo** returns the remainder of A / B and always **wraps positive** (unlike a raw `%`), so it's safe for wrapping an index or a negative offset back into range - a value just below 0 comes out just below B, not negative.
->
-> **Power** raises A to the B (`A^B`) - so `A ^ 0.5` is a square root, the trick the [Phyllotaxis](phyllotaxis) recipe uses to grow its radius evenly.
+## The operations
+
+Pick one from the pulldown on the node body. **Add**, **Subtract**, **Multiply**, **Divide**, **Modulo**, **Power**, **Min** and **Max** use both operands. **Round**, **Floor**, **Ceiling**, **Square Root**, **Sine** and **Cosine** read **A** and ignore **B**, so they fit the same two-input node with no socket changes.
+
+- **Add** (`+`), **Subtract** (`-`), **Multiply** (`x`), **Divide** (`/`): the four you would expect. Divide guards against a zero divisor.
+- **Modulo** (`mod`): the remainder of A divided by B, always **wrapping positive** unlike a raw `%`, so it is safe for wrapping an index or a negative offset back into range. A value just below 0 comes out just below B, not negative.
+- **Power** (`^`): A raised to B.
+- **Round**, **Floor**, **Ceiling**: round A to a whole number, to nearest, down, or up.
+- **Min**, **Max**: the smaller or larger of A and B.
+- **Square Root**: the square root of A. This is the same value as `A ^ 0.5`, which is how the [Phyllotaxis](phyllotaxis) recipe grew its radius before there was a dedicated operation; either works.
+- **Sine**, **Cosine**: the sine or cosine of A, with **A in degrees**, matching every other angle field in the interface.
 
 ## List-aware
 

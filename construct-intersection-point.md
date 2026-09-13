@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Intersection Point
 
-< Previous: [Tangent](construct-tangent) | Next: [Combine](menu-combine) >
+< Previous: [Circle: Tangent](construct-circle-tangent) | Next: [Combine](menu-combine) >
 
 # Modeling Menus
 

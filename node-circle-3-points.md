@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Primitives](nodes-primitives) > Circle: 3 Points
 
-< Previous: [Circle: Center Radius](node-circle-center-radius) | Next: [Arc](node-arc) >
+< Previous: [Circle: Tangent](node-circle-tangent) | Next: [Arc](node-arc) >
 
 # Node Library
 

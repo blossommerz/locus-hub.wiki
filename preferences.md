@@ -103,9 +103,9 @@ Locus remembers your view settings - such as whether the grid and axes are shown
 
 ## Video
 
-Off by default. Turn on **Video recording mode** and Locus overlays a small **keystroke chip** - key caps plus the command name - near the bottom of the window every time you press a modifier shortcut, for recording screencasts and tutorials. It's a passive overlay: it never intercepts the keystroke, so the app behaves identically whether it's on or off. See [Keyboard shortcuts](shortcuts#keystroke-overlay-video-recording-mode) for what it looks like.
+Off by default. Turn on **Video recording mode** and Locus overlays a small **keystroke chip** - key caps plus the command name - in the **lower-left corner** of the window every time you press a modifier shortcut, for recording screencasts and tutorials. It's a passive overlay: it never intercepts the keystroke, so the app behaves identically whether it's on or off. See [Keyboard shortcuts](shortcuts#keystroke-overlay-video-recording-mode) for what it looks like.
 
-A second toggle, **Full mouse visualizer**, only matters while Video recording mode is on: it pins a mouse-button indicator at the bottom of the window alongside the keystroke chips. Turn it off and scrolling shows a small wheel icon at the cursor instead, and the keystroke chips drop down to take its place.
+A second toggle, **Full mouse visualizer**, only matters while Video recording mode is on: it pins a mouse-button indicator in the **lower-left corner** of the window alongside the keystroke chips. Turn it off and scrolling shows a small wheel icon at the cursor instead, and the keystroke chips drop down to take its place.
 
 > [!TIP]
 > Most preferences apply the moment you change them. The one exception is language, which reloads the window so every menu and label rebuilds - see [Language & internationalization](internationalization).

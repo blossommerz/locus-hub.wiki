@@ -21,8 +21,8 @@
 ## Inputs
 
 - **Geometry** (any): the shape to stamp the style onto.
-- **Fill** (colour): tints the region's interior. A colour with less than full opacity (its Alpha in the [Color](node-color) node's picker) renders translucent.
-- **Stroke** (colour): colours the outline or open curve. Same alpha behaviour as Fill: a translucent stroke colour renders translucent.
+- **Fill** (colour): tints the region's interior. A colour with less than full opacity (its Alpha in the [Color](node-color) node's picker) renders translucent. Accepts a **list** of colours, see below.
+- **Stroke** (colour): colours the outline or open curve. Same alpha behaviour as Fill: a translucent stroke colour renders translucent. Accepts a **list** of colours too.
 - **Stroke W** (number): the stroke width in mm; 0 = no stroke.
 - **Dash** (number): the dash length in mm; 0 leaves it undashed.
 - **Gap** (number): the gap length in mm between dashes.
@@ -30,3 +30,11 @@
 ## Outputs
 
 - **Geometry** (any): the same geometry with the style attached.
+
+## Painting with a colour list
+
+**Fill** and **Stroke** each take either one colour or a **list** of colours. A single colour behaves as it always has: every item gets it.
+
+A list maps across the geometry's items instead. Each region or contour takes the colour at its own index, and the list **cycles** when there are more items than colours, so a list of three colours paints a twelve-item collection in a repeating run of three.
+
+Build the list with [Collect](node-collect): wire several [Color](node-color) nodes into it and the result is a colour list ready to wire straight into Fill. For a colour that varies per item rather than in a fixed cycle, index the list with [Item at Index](node-item-at-index) driven by a per-item index.

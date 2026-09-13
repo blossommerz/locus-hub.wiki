@@ -21,11 +21,21 @@
 ## Inputs
 
 - **List** (any): the list to pull an item out of.
-- **Index** (number): which item to pull, 0-based (negative counts from the end).
+- **Index** (number): which item to pull, 0-based (negative counts from the end). A **list** of indices pulls one item per index, see below.
 
 ## Outputs
 
-- **Item** (any): the single item at that index.
+- **Item** (any): the single item at that index, or a list of items when Index is a list.
+
+## A list of indices gives a list of items
+
+Wire a single number into **Index** and you get one item out. Wire a **list** of numbers in and Item at Index picks one item per index and returns the whole set, in the order the indices came.
+
+That is what makes a per-item pick possible: a [Series](node-series) of seeds through [Random](node-random) gives a list of indices, and that list through Item at Index gives a different item for every position. Feeding a colour list in that way is how each item in a collection ends up with its own colour.
+
+## It indexes plain lists too
+
+Geometry items are not the only thing it reads. A plain list of colours, numbers or strings, the kind [Collect](node-collect) produces from non-geometry inputs, indexes by position under the same contract: 0-based, negative counting from the end.
 
 ## Related
 

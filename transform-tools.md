@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Transform tools
 
-< Previous: [Selecting objects](selection) | Next: [Duplicate, detach & ownership](duplicate-detach) >
+< Previous: [Selecting objects](selection) | Next: [Align & distribute](align-distribute) >
 
 # Modeling - Editing
 

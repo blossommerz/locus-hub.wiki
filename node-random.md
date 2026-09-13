@@ -24,7 +24,7 @@ It has two outputs, and the difference is the key to random patterns:
 
 ## Inputs
 
-- **Seed** (number): which value to draw; change it to reroll.
+- **Seed** (number): which value to draw; change it to reroll. A **list** of seeds draws one value per seed, see below.
 - **Min** / **Max** (number): the ends of the range.
 - **Step** (number): the increment the draw snaps to.
 
@@ -32,6 +32,14 @@ It has two outputs, and the difference is the key to random patterns:
 
 - **Value** (number): one draw, shared everywhere it's wired. Snaps to the **Min + k x Step** series; change **Seed** to reroll.
 - **Per-Point** (field): a *value field*, not a plain number: a distinct draw at every site it's sampled, each one snapped to the same **Min + k x Step** series. Because it's a field, it only connects to **field-aware inputs** (the ones that sample per site - see the tip); wire it into an ordinary number input and it won't read as a number. Every draw is keyed to its site's **index**, so the field is deterministic - the same site always gets the same pick until **Seed**, **Min**, **Max**, or **Step** changes, and the pick follows the site through any transform.
+
+## A list of seeds gives a list of values
+
+**Seed** takes a list as well as a single number. Feed a list in and Random draws one value per seed and hands back the whole list, still snapped to the same **Min + k x Step** series.
+
+This is the second way to get a value that varies per item, and unlike **Per-Point** it produces an ordinary list rather than a field, so it connects to anything that reads a list. A [Series](node-series) of seeds through Random gives a list of random numbers; that list through [Item at Index](node-item-at-index) picks a different item per position, which is how a collection gets a random colour per item.
+
+Use **Per-Point** when you want a draw per lattice **site** that survives transforms, and a seed list when you want a draw per **item** in a list.
 
 > [!TIP]
 > Wire **Per-Point** into a field-aware input - one that's sampled once per site - to vary each copy independently: a [Place](nodes-transform)/PlaceVariant **Index**, a [Rotate](nodes-transform) **Angle**, a [Circle](nodes-primitives) **Radius**. Wire **Value** in for one shared random number.

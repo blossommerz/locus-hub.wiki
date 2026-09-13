@@ -26,6 +26,14 @@
 
 - **List** (any): the gathered items as one list.
 
+## Geometry and plain values
+
+Collect handles two kinds of input and never mixes them.
+
+**Geometry** merges into one branched Geometry, each connected input becoming its own branch, which is how a collection keeps its items separate downstream.
+
+**Plain values** - colours, numbers, strings - come out as an ordinary list instead. A Collect of [Color](node-color) nodes gives you a **colour list**, which [Item at Index](node-item-at-index) can index and which the [Style](node-style) node's Fill and Stroke accept directly. If both kinds are wired in, geometry wins.
+
 ## Related
 
 - [Item at Index](node-item-at-index): pull one item back out by position | [List Length](node-list-length) - count what's in the list.

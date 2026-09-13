@@ -1,0 +1,34 @@
+<!-- breadcrumb -->
+[Home](Home) > [Construct](menu-construct) > Circle: Tangent
+
+< Previous: [Tangent](construct-tangent) | Next: [Intersection Point](construct-intersection-point) >
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-tool-circle-tangent.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle: Tangent (tool)</h1>
+
+*The circle touching or passing through three things you click.*
+
+**Menu:** Construct > Circle: Tangent | **Node:** [Circle: Tangent](node-circle-tangent) | **In depth:** [Circles & arcs](circles-arcs)
+
+Click three things for the circle to touch or pass through: a point, circle, arc, line, segment or ray. A point is passed through, everything else is touched. Clicking the same object twice is refused, so each of the three picks has to be a different object.
+
+After the third pick a ghost preview appears and the cursor chooses among the answers. There is usually more than one circle that fits, so move the cursor until the one you want is showing and click to keep it. This mirrors the way the [Tangent](construct-tangent) line tool picks its side.
+
+If nothing can meet all three, Locus says so on the third click rather than leaving you hunting a ghost that will never appear.
+
+## It stays associative
+
+The circle it creates is a real construction object, derived from the three things you picked. Move any of them and it re-solves, keeping **the same solution**: the same contacts, on the same side. It does not jump to whatever now happens to sit at that position in the list of answers.
+
+If the chosen solution stops existing, the circle goes unresolved, the same way a circumcircle through three points does when they fall in a line. Move the objects back and it comes back.
+
+Deleting any of the three objects deletes the tangent circle with it.
+
+## Related
+
+- **In the node graph:** [Circle: Tangent](node-circle-tangent) builds the same circle as a node, and returns **every** solution as a collection rather than asking you to pick one.
+- [Tangent](construct-tangent): the tangent line from a point to a circle.
+- [Circles & arcs](circles-arcs) | [Construct menu](menu-construct)

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Tangent
 
-< Previous: [Angle Bisector](construct-angle-bisector) | Next: [Intersection Point](construct-intersection-point) >
+< Previous: [Angle Bisector](construct-angle-bisector) | Next: [Circle: Tangent](construct-circle-tangent) >
 
 # Modeling Menus
 

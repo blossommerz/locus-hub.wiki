@@ -35,7 +35,7 @@ The hand-drawn construction isn't destroyed. The objects you converted are **hid
 
 Convert to Nodes reproduces the **same** construction, not merely a working one. It preserves the choices your construction made - which crossing an intersection picked, an arc's winding direction, a tangent's side - so the rebuilt geometry lands exactly where the original did.
 
-It handles the full range of drawing and construction tools - points, lines, rays, circles, arcs, ellipses, rectangles and squares, regions and booleans, gliders, reflections, midpoints and divisions, tangents and bisectors, even tick marks and reference images. Annotations like dimensions and guides aren't part of a construction's geometry, so they're simply left in place; and in the rare case something upstream still can't be rebuilt, Locus tells you clearly rather than converting only part of it.
+It handles the full range of drawing and construction tools - points, lines, rays, circles, arcs, ellipses, rectangles and squares, regions and booleans, gliders, reflections, midpoints and divisions, tangents and bisectors, even tick marks and reference images. **Dimensions convert too**, each one folding into its matching Dimension node, see below. Guides are not part of a construction's geometry, so they are simply left in place; and in the rare case something upstream still can't be rebuilt, Locus tells you clearly rather than converting only part of it.
 
 ## Notes
 
@@ -43,3 +43,18 @@ It handles the full range of drawing and construction tools - points, lines, ray
 - In [two-window mode](two-window), **combine the windows first**; Convert to Nodes builds into the node graph and needs both windows together for now.
 
 > **Convert to Nodes replaces the old Macro feature.** Where you used to define and replay a construction macro, you now convert it into a live node graph - more flexible, and it plugs straight into everything else the node system can do.
+
+## Dimensions
+
+A selected dimension used to stop the whole conversion. It now converts like anything else, folding into its matching node with its inputs planned out: end points, targets and edges become references or the rebuilt node that produced them.
+
+- A **linear** dimension becomes [Dimension: Linear](node-dimension-linear), carrying its offset and its type.
+- A **three-point angular** dimension becomes [Dimension: Angle](node-dimension-angle), carrying its radius and its reflex setting.
+- A **radial** dimension becomes [Dimension: Radial](node-dimension-radial), carrying its diameter setting and its label distance.
+
+Two forms have no ready-made point to reference, so Convert builds one:
+
+- A **radial** dimension on a circle or arc takes its rim point from a [Point on Curve](node-point-on-curve) glider on the target, with the leader angle exposed as a slider outside the node.
+- A **two-edge angular** dimension takes the two edges' shared endpoint as its vertex, or an [Intersection Points](node-intersection-points) and [Nearest Point](node-nearest-point) pair when they do not share one, and each edge's endpoint on the measured side as an arm.
+
+A radial dimension on a three-point circle, and a sector with no edge endpoint inside it, are the two cases Convert still reports rather than guessing.
