@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Primitives](nodes-primitives) > Circle: Center Radius
 
-< Previous: [Circle: Center Point](node-circle-center-point) | Next: [Circle: Tangent](node-circle-tangent) >
+< Previous: [Circle: Center Point](node-circle-center-point) | Next: [Circle: Apollonius](node-circle-tangent) >
 
 # Node Library
 

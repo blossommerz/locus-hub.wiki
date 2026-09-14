@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > [Primitives](nodes-primitives) > Circle: Tangent
+[Home](Home) > [Primitives](nodes-primitives) > Circle: Apollonius
 
 < Previous: [Circle: Center Radius](node-circle-center-radius) | Next: [Circle: 3 Points](node-circle-3-points) >
 
@@ -7,13 +7,13 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/node-circle-tangent.png" width="60" alt="Circle: Tangent node icon">&nbsp;&nbsp;&nbsp;Circle: Tangent (node)</h1>
+<h1><img src="images/icons/node-circle-tangent.png" width="60" alt="Circle: Apollonius node icon">&nbsp;&nbsp;&nbsp;Circle: Apollonius (node)</h1>
 
 *Every circle tangent to, or through, three given things: point, circle, arc, line, segment or ray. A Radius above 0 replaces the third. All solutions come out as a collection, largest first.*
 
-<p align="center"><a href="images/diagrams/node-circle-tangent.png"><img src="images/diagrams/node-circle-tangent.png" width="334" alt="Circle: Tangent node diagram"></a></p>
+<p align="center"><a href="images/diagrams/node-circle-tangent.png"><img src="images/diagrams/node-circle-tangent.png" width="334" alt="Circle: Apollonius node diagram"></a></p>
 
-**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Circle: Tangent
+**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Circle: Apollonius
 
 This is the **Problem of Apollonius**: given three things, find the circles that touch all three. It is one of the oldest construction problems there is, and it has more answers than people expect. This node finds them all and hands back the whole set.
 
@@ -59,5 +59,5 @@ Counts worth knowing:
 
 - [Circle: 3 Points](node-circle-3-points): the circumcircle, which is the three-point case of this node.
 - [Tangent](node-tangent): the tangent **line** from a point to a circle.
-- **In the modeling view:** [Circle: Tangent](construct-circle-tangent) draws the same circle by clicking three objects.
+- **In the modeling view:** [Circle: Apollonius](construct-circle-tangent) draws the same circle by clicking three objects.
 - [Primitive nodes](nodes-primitives) | [Circles & arcs](circles-arcs)

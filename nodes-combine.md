@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Combine
 
-< Previous: [Graph Mapper](node-graph-mapper) | Next: [Region](node-region) >
+< Previous: [Blur](node-blur) | Next: [Region](node-region) >
 
 # Node Library
 

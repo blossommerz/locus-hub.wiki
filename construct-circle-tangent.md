@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > [Construct](menu-construct) > Circle: Tangent
+[Home](Home) > [Construct](menu-construct) > Circle: Apollonius
 
 < Previous: [Tangent](construct-tangent) | Next: [Intersection Point](construct-intersection-point) >
 
@@ -7,11 +7,11 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-circle-tangent.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle: Tangent (tool)</h1>
+<h1><img src="images/icons/cmd-tool-circle-tangent.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle: Apollonius (tool)</h1>
 
 *The circle touching or passing through three things you click.*
 
-**Menu:** Construct > Circle: Tangent | **Node:** [Circle: Tangent](node-circle-tangent) | **In depth:** [Circles & arcs](circles-arcs)
+**Menu:** Construct > Circle: Apollonius | **Node:** [Circle: Apollonius](node-circle-tangent) | **In depth:** [Circles & arcs](circles-arcs)
 
 Click three things for the circle to touch or pass through: a point, circle, arc, line, segment or ray. A point is passed through, everything else is touched. Clicking the same object twice is refused, so each of the three picks has to be a different object.
 
@@ -29,6 +29,6 @@ Deleting any of the three objects deletes the tangent circle with it.
 
 ## Related
 
-- **In the node graph:** [Circle: Tangent](node-circle-tangent) builds the same circle as a node, and returns **every** solution as a collection rather than asking you to pick one.
+- **In the node graph:** [Circle: Apollonius](node-circle-tangent) builds the same circle as a node, and returns **every** solution as a collection rather than asking you to pick one.
 - [Tangent](construct-tangent): the tangent line from a point to a circle.
 - [Circles & arcs](circles-arcs) | [Construct menu](menu-construct)

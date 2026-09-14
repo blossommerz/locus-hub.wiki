@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Intersection Point
 
-< Previous: [Circle: Tangent](construct-circle-tangent) | Next: [Combine](menu-combine) >
+< Previous: [Circle: Apollonius](construct-circle-tangent) | Next: [Combine](menu-combine) >
 
 # Modeling Menus
 
