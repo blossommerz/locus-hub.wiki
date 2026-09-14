@@ -7,7 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-circle-tangent.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle: Apollonius (tool)</h1>
+<h1>Circle: Apollonius (tool)</h1>
+<!-- icon pending: images/icons/cmd-tool-circle-tangent.png - Vera to design + upload -->
 
 *The circle touching or passing through three things you click.*
 

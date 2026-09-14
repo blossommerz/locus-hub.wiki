@@ -7,7 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/node-circle-tangent.png" width="60" alt="Circle: Apollonius node icon">&nbsp;&nbsp;&nbsp;Circle: Apollonius (node)</h1>
+<h1>Circle: Apollonius (node)</h1>
+<!-- icon pending: images/icons/node-circle-tangent.png - Vera to design + upload -->
 
 *Every circle tangent to, or through, three given things: point, circle, arc, line, segment or ray. A Radius above 0 replaces the third. All solutions come out as a collection, largest first.*
 

@@ -7,7 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/node-oblique-grid.png" width="60" alt="Oblique Grid node icon">&nbsp;&nbsp;&nbsp;Oblique Grid (node)</h1>
+<h1>Oblique Grid (node)</h1>
+<!-- icon pending: images/icons/node-oblique-grid.png - Vera to design + upload -->
 
 *A lattice on two arbitrary directions: parallelogram, rhombic or hexagonal cells.*
 

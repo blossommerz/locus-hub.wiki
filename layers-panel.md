@@ -96,10 +96,24 @@ The prefixes follow the **interface language**. A circle is `Ci1` in English and
 kind. Switching language does not rename what is already in a file: existing
 names stay put so that anything referring to them keeps working.
 
+A prefix also means **one kind of object across every language**. `Ce` is the
+circle in French, Italian and Turkish and is nothing else anywhere, so a file
+drawn in one language and opened in another can never be handed a name it is
+already using.
+
 To bring an older file onto the current scheme, run **Update Object Names** from
 the command palette. It restates the auto-generated names and **leaves alone any
 name you typed yourself**, and it tells you how many it changed and how many of
 your own it kept.
+
+It reads a generated name in **any** language, so a file drawn in German is
+brought onto your own scheme instead of being left alone, and it tells a drawn
+rectangle or square from a plain group by the object itself rather than by its
+name. A design brought in with **Append** carries a ` (2)` suffix on its names;
+that still counts as generated, so those are repaired too rather than treated as
+names you chose. Anything a **Reference** node points at is renamed along with
+it, in this window and in the split one, so a graph that names an object keeps
+working.
 
 ## Hiding and visibility
 

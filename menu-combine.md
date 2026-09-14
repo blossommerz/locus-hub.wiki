@@ -17,6 +17,7 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-combine-fill.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Fill](combine-fill)** - fill an enclosed area.
 
+<!-- icon pending (Vera): cmd-combine-autoregion -->
 <img src="images/icons/cmd-combine-autoregion.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Auto Region](combine-autoregion)** - select crossing curves and get one live region for every enclosed face, all at once.
 
 <img src="images/icons/cmd-bool-union.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Union](combine-union)** - merge two regions into one.

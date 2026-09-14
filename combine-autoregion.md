@@ -7,8 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<!-- icon pending (Vera): cmd-combine-autoregion -->
-<h1><img src="images/icons/cmd-combine-autoregion.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Auto Region (tool)</h1>
+<h1>Auto Region (tool)</h1>
+<!-- icon pending: images/icons/cmd-combine-autoregion.png - Vera to design + upload -->
 
 *Select crossing curves and get one live region for every enclosed face, all at once.*
 

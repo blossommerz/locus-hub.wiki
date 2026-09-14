@@ -7,8 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<!-- icon pending (Vera): cmd-tool-label -->
-<h1><img src="images/icons/cmd-tool-label.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Label (tool)</h1>
+<h1>Label (tool)</h1>
+<!-- icon pending: images/icons/cmd-tool-label.png - Vera to design + upload -->
 
 *A box of text on the canvas, typed in place and wrapped to the box you drew.*
 
@@ -17,6 +17,10 @@
 Click two opposite corners for the label's border, or drag the box out in one gesture. The cursor lands inside it ready to type, and the text wraps to the width you gave it.
 
 A label needs a box with **both width and height**. Two corners in a line leave the text nothing to wrap into, and Locus declines rather than making a box with no inside.
+
+**Undo takes the label back in one step**, along with any corner point it had to
+make for you. A corner you snapped onto something that was already there stays
+where it was. A box that gets declined leaves nothing behind either.
 
 ## It is an object like any other
 

@@ -7,8 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<!-- icon pending (Vera): cmd-tool-circleTangentTo -->
-<h1><img src="images/icons/cmd-tool-circleTangentTo.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle Tangent to... (tool)</h1>
+<h1>Circle Tangent to... (tool)</h1>
+<!-- icon pending: images/icons/cmd-tool-circleTangentTo.png - Vera to design + upload -->
 
 *A circle at a centre you pick, sized to touch one other object.*
 

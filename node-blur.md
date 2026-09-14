@@ -8,7 +8,8 @@
 <!-- /breadcrumb -->
 
 <!-- icon pending: images/icons/node-blur.png - Blossom to design + upload -->
-<h1><img src="images/icons/node-blur.png" width="60" alt="Blur node icon">&nbsp;&nbsp;&nbsp;Blur (node)</h1>
+<h1>Blur (node)</h1>
+<!-- icon pending: images/icons/node-blur.png - Vera to design + upload -->
 
 *Soften an image or a field over a disc of the given Radius; Strength mixes the result back with the original.*
 

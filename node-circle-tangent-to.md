@@ -7,8 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<!-- icon pending (Vera): node-circle-tangent-to -->
-<h1><img src="images/icons/node-circle-tangent-to.png" width="60" alt="Circle Tangent to... node icon">&nbsp;&nbsp;&nbsp;Circle Tangent to... (node)</h1>
+<h1>Circle Tangent to... (node)</h1>
+<!-- icon pending: images/icons/node-circle-tangent-to.png - Vera to design + upload -->
 
 *A circle at a centre, sized to touch another object: a circle, arc, segment, ray or line.*
 

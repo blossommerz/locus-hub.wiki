@@ -7,7 +7,8 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/node-switch.png" width="60" alt="Switch node icon">&nbsp;&nbsp;&nbsp;Switch (node)</h1>
+<h1>Switch (node)</h1>
+<!-- icon pending: images/icons/node-switch.png - Vera to design + upload -->
 
 *Route one of two inputs to the output: the toggle off takes A, on takes B.*
 

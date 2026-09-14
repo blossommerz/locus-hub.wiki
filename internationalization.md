@@ -61,7 +61,9 @@ English and `Kr1` in German, because the two-letter prefix is taken from that
 language's own word for the kind. Switching language leaves the names already in
 a file alone, so nothing that refers to them breaks; run **Update Object Names**
 from the command palette to bring an older file onto the current scheme, which
-restates the auto-generated names and keeps any you typed yourself. See
+restates the auto-generated names and keeps any you typed yourself. A prefix
+means the same kind of object in every language, so names from a file drawn in
+another language never collide with your own. See
 [The Layers panel](layers-panel) for how the scheme works.
 
 If a specific Help page hasn't been translated yet, that page falls back to the English original rather than showing an error or a blank page - deep links from a right-click stay language-agnostic and resolve to whatever page exists in your language.
