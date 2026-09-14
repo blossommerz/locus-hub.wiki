@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Compass Circle
 
-< Previous: [Circle](draw-circle) | Next: [Circle through 3 Points](draw-circle-3) >
+< Previous: [Circle](draw-circle) | Next: [Circle Tangent to...](draw-circle-tangent-to) >
 
 # Modeling Menus
 

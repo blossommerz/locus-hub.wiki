@@ -81,6 +81,26 @@ Strokes can be dashed. The **Dashes** control offers presets - Solid, Dashed, Do
 
 Double-click a row to rename it. If that object is referenced elsewhere - for instance by a node that points back at it - the name updates there too.
 
+### How new objects are named
+
+A new object is named from a **two-letter prefix and a running number**: `Sg1`
+for the first segment, `Ci1` for the first circle, `Ar1` for the first arc.
+Placed points are the exception and keep the lettering a geometry text uses, A,
+B, C and on to A1, B1, C1. Only a **crossing** takes a prefix of its own, `In1`,
+so a constructed intersection is tellable from a point you placed by name alone.
+Two letters is what keeps those apart: a point name is one letter and digits, so
+it can never collide with a prefix.
+
+The prefixes follow the **interface language**. A circle is `Ci1` in English and
+`Kr1` in German, because the letters come from that language's own word for the
+kind. Switching language does not rename what is already in a file: existing
+names stay put so that anything referring to them keeps working.
+
+To bring an older file onto the current scheme, run **Update Object Names** from
+the command palette. It restates the auto-generated names and **leaves alone any
+name you typed yourself**, and it tells you how many it changed and how many of
+your own it kept.
+
 ## Hiding and visibility
 
 Each row has an eye control to hide or show the object. You can also hide the current selection from the Edit menu or with ⌘3; bring hidden objects back from the panel's eye.

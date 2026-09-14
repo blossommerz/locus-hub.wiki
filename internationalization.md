@@ -56,6 +56,14 @@ Because these all draw from the same translated catalogs, they switch together r
 
 The **Help** window (**F1**, or right-click a node/tool > Help) follows your language choice. Open it after switching to Español, Deutsch, Français, Italiano, Türkçe, or Português, and its pages, sidebar navigation, and search all come up in that language - including a small language selector inside the Help window itself.
 
+New objects are named in your language as well. A circle comes out `Ci1` in
+English and `Kr1` in German, because the two-letter prefix is taken from that
+language's own word for the kind. Switching language leaves the names already in
+a file alone, so nothing that refers to them breaks; run **Update Object Names**
+from the command palette to bring an older file onto the current scheme, which
+restates the auto-generated names and keeps any you typed yourself. See
+[The Layers panel](layers-panel) for how the scheme works.
+
 If a specific Help page hasn't been translated yet, that page falls back to the English original rather than showing an error or a blank page - deep links from a right-click stay language-agnostic and resolve to whatever page exists in your language.
 
 > [!NOTE]

@@ -53,6 +53,40 @@ While a point-placing tool is active, the canvas watches where your cursor lands
 
 If none of those apply, you get a plain free point. Intersection is always preferred over a slider, so a crossing reliably gives you a two-parent intersection point rather than a point stuck to just one object.
 
+<a id="alignment-snaps"></a>
+
+## Alignment Snaps
+
+Turn **Alignment Snaps** on from the View menu and the canvas starts offering
+dotted **snap lines** that line your cursor up with points that are already
+there. They are horizontal and vertical only, so a snapped position is the
+crossing of at most one of each.
+
+Lines arrive two ways, and they coexist:
+
+- **Acquired.** Rest the cursor on a point for a moment and it becomes a
+  reference: its lines stay live while you work, whatever the cursor does next.
+  This is the deliberate one, the reason the feature exists, because you choose
+  what to line up with. Hover an acquired point again to release it. Two
+  references is the limit, and past two the oldest falls off: two lines can
+  define any crossing, and a third only puts more lines under the cursor.
+- **Proximity.** When you happen to come level with something, the app offers
+  that line unasked, the way other drawing tools do. Chatty by design.
+
+When both offer the same coordinate, the acquired one wins: you asked for it.
+
+Hidden points count as references. Auto-hide puts most of a construction's
+points away as soon as they have been used, and that is exactly the geometry
+worth lining up with, so a line running out of apparently empty space is still
+telling the truth about what is there. Scaffold points, the internal plumbing
+behind ticks and struck arcs, never count.
+
+Hold **Alt** to suppress the lines for one gesture.
+
+A snap line is not a [guide](guides). Guides are objects you drag off a ruler
+and can lock, hide and select; snap lines are transient, appear only while you
+are drawing, and never become part of the model.
+
 ## Selecting objects
 
 A plain click selects one object. Click empty space to deselect. Selection is **ordered** and supports multiple objects, which matters for tools where the order you pick things in changes the result (booleans, for example).
