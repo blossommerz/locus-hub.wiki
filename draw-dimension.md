@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Dimension: Linear
 
-< Previous: [Label](draw-label) | Next: [Dimension: Angle](draw-dimension-angle) >
+< Previous: [Square](draw-square) | Next: [Dimension: Angle](draw-dimension-angle) >
 
 # Modeling Menus
 

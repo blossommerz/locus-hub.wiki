@@ -49,7 +49,7 @@ You get visual confirmation when a snap catches:
 > [!TIP]
 > Because a guide's line is treated as infinite, you can snap to where it crosses one of your curves and drop a real point there - a quick way to mark an alignment without building extra construction.
 
-Guides count in general intersection testing too, not just this preview: click near where a guide crosses your geometry with the Point tool (or while picking a point for any other drawing tool) and you land exactly on that crossing, the same as clicking a crossing of two ordinary objects. A guide can't be a *parent* the way a real object can - the point it gives you is a plain free point, not one that tracks the guide - but it's a first-class crossing for the purpose of landing a click precisely.
+Guides count in general intersection testing too, not just this preview: click near where a guide crosses your geometry with the Point tool (or while picking a point for any other drawing tool) and you land exactly on that crossing, the same as clicking a crossing of two ordinary objects. A guide can't be a *parent* the way a real object can - the point it gives you is a plain free point, not one that tracks the guide - but it's a first-class crossing for the purpose of landing a click precisely. The hover preview says so too: over a guide crossing you get the crossing marker rather than the green on-object ring, and the crossing is preferred over an [alignment snap](canvas#alignment-snaps) if both are in range.
 
 > [!NOTE]
 > Dragging guides in requires rulers to be visible. If you can't pull one out, check that View > Show Rulers is on. See [Rulers](rulers).

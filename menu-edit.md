@@ -31,8 +31,7 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-snap-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Points](edit-snap-points)** - while dragging, snap a point onto existing points.
 
-<!-- icon pending (Vera): cmd-edit-snap-objects -->
-**[Snap to Objects](edit-snap-objects)** - while dragging, snap a point onto a curve to bind it as a glider.
+<img src="images/icons/cmd-edit-snap-objects.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Objects](edit-snap-objects)** - while dragging, snap a point onto a curve to bind it as a glider.
 
 <img src="images/icons/cmd-edit-snap-intersections.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Intersections](edit-snap-intersections)** - snap a point onto object intersections.
 

@@ -55,4 +55,4 @@ Every window carries a **Help** menu, always the rightmost one. **Help > Open** 
 
 Each Modeling menu has its own page listing every command with its icon and a link into the guide that covers it:
 
-[File](menu-file) | [Edit](menu-edit) | [View](menu-view) | [Draw](menu-draw) | [Construct](menu-construct) | [Combine](menu-combine) | [Transform](menu-transform) | [Select](menu-select) | [Window](menu-window)
+[File](menu-file) | [Edit](menu-edit) | [View](menu-view) | [Draw](menu-draw) | [Construct](menu-construct) | [Combine](menu-combine) | [Transform](menu-transform) | [Select](menu-select) | [Nodes](menu-nodes)

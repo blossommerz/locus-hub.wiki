@@ -1,18 +1,17 @@
 <!-- breadcrumb -->
-[Home](Home) > [Draw](menu-draw) > Circle Tangent to...
+[Home](Home) > [Construct](menu-construct) > Circle Tangent to...
 
-< Previous: [Compass Circle](draw-compass-circle) | Next: [Circle through 3 Points](draw-circle-3) >
+< Previous: [Circle: Apollonius](construct-circle-tangent) | Next: [Intersection Point](construct-intersection-point) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1>Circle Tangent to... (tool)</h1>
-<!-- icon pending: images/icons/cmd-tool-circleTangentTo.png - Vera to design + upload -->
+<h1><img src="images/icons/cmd-tool-circleTangentTo.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle Tangent to... (tool)</h1>
 
 *A circle at a centre you pick, sized to touch one other object.*
 
-**Menu:** Draw > Circle Tangent to...  |  **Node:** [Circle Tangent to...](node-circle-tangent-to)  |  **In depth:** [Circles & arcs](circles-arcs)
+**Menu:** Construct > Circle Tangent to...  |  **Node:** [Circle Tangent to...](node-circle-tangent-to)  |  **In depth:** [Circles & arcs](circles-arcs)
 
 Click the centre, then click the object the circle should touch: a circle, an arc, a segment, a ray or a line. Locus works out the radius that makes it tangent and draws it. Move the cursor to choose among the answers, then click to keep one.
 

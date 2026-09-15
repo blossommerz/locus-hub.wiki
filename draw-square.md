@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Square
 
-< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Label](draw-label) >
+< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Dimension](draw-dimension) >
 
 # Modeling Menus
 

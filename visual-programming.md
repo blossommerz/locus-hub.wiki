@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Basics of visual programming
 
-< Previous: [Window](menu-window) | Next: [How the node graph works](overview) >
+< Previous: [Nodes](menu-nodes) | Next: [How the node graph works](overview) >
 
 # The Nodes Window
 

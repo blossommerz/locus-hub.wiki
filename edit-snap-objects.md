@@ -7,8 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Snap to Objects (command)</h1>
-<!-- icon pending (Vera): edit/snap-objects.svg -->
+<h1><img src="images/icons/cmd-edit-snap-objects.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Snap to Objects (command)</h1>
 
 *While dragging, snap a point onto a curve to bind it as a glider.*
 

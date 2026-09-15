@@ -19,19 +19,32 @@ window plus a small node window for tweaking sliders) or across two monitors.
 
 ## Opening a second window
 
-From the **Window** menu, choose **Open Node Editor in New Window**. The node editor
+From the **[Nodes](menu-nodes)** menu, choose **Separate Window**. The node editor
 opens in its own window and the main window switches to showing just the model - both
 kept in sync.
 
-The classic single-window layout is unchanged; two-window mode is purely additive.
+The classic single-window layout is unchanged; it is the **Docked** item in the same
+menu, and two-window mode is purely additive.
 
 ## Combining back into one window
 
-When you're done, choose **Combine Windows** from the **Window** menu to dock the node
-editor back into the main window and return to the single split-pane layout. The two
+When you're done, choose **Docked** from the **[Nodes](menu-nodes)** menu to bring the
+node editor back into the main window and return to the single split-pane layout. The two
 views merge back into one window with the divider between them, right where you left off -
-nothing in the graph or the construction is lost in the round trip. (If the windows
-are already combined, the command just tells you so.)
+nothing in the graph or the construction is lost in the round trip. The separate window's
+own close button does the same thing, so closing it by hand docks it rather than shutting
+the graph down.
+
+<a id="closed"></a>
+
+## Putting the editor away
+
+The third placement is **Closed**: the model window on its own, no node pane and no node
+window. The graph does not stop. It is still evaluated by this window's engine, so
+anything it realizes stays on the canvas and keeps updating as you draw; you simply
+cannot see or edit the graph until you choose Docked or Separate Window again.
+
+Whichever of the three you leave it on is remembered, so Locus opens that way next time.
 
 ## How the two windows stay in sync
 

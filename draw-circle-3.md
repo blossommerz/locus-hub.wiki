@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Circle through 3 Points
 
-< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Arc](draw-arc) >
+< Previous: [Compass Circle](draw-compass-circle) | Next: [Arc](draw-arc) >
 
 # Modeling Menus
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Select
 
-< Previous: [Mirror](transform-mirror) | Next: [Window](menu-window) >
+< Previous: [Mirror](transform-mirror) | Next: [Nodes](menu-nodes) >
 
 # Modeling Menus
 

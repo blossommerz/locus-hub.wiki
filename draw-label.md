@@ -1,14 +1,13 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Label
 
-< Previous: [Square](draw-square) | Next: [Dimension](draw-dimension) >
+< Previous: [Dimension: Radial](draw-dimension-radial) | Next: [Construct](menu-construct) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1>Label (tool)</h1>
-<!-- icon pending: images/icons/cmd-tool-label.png - Vera to design + upload -->
+<h1><img src="images/icons/cmd-tool-label.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Label (tool)</h1>
 
 *A box of text on the canvas, typed in place and wrapped to the box you drew.*
 

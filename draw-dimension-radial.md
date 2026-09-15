@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Dimension: Radial
 
-< Previous: [Dimension: Angle](draw-dimension-angle) | Next: [Construct](menu-construct) >
+< Previous: [Dimension: Angle](draw-dimension-angle) | Next: [Label](draw-label) >
 
 # Modeling Menus
 

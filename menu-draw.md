@@ -27,9 +27,6 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-circleRadius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Compass Circle](draw-compass-circle)** - a circle whose radius tracks another object's size.
 
-<!-- icon pending (Vera): cmd-tool-circleTangentTo -->
-<img src="images/icons/cmd-tool-circleTangentTo.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle Tangent to...](draw-circle-tangent-to)** - a circle at a centre you pick, sized to touch one other object; the cursor picks among the ghosted answers.
-
 <img src="images/icons/cmd-tool-circle3.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle through 3 Points](draw-circle-3)** - the unique circle passing through three points.
 
 <img src="images/icons/cmd-tool-arc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Arc](draw-arc)** - a circular arc from center, start, and end points.
@@ -52,11 +49,10 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-square.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Square](draw-square)** - a square from two adjacent corners.
 
-<!-- icon pending (Vera): cmd-tool-label -->
-<img src="images/icons/cmd-tool-label.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Label](draw-label)** - a box of text on the canvas, typed in place and wrapped to the box you drew.
-
 <img src="images/icons/cmd-tool-dimension.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Linear](draw-dimension)** - a linear dimension annotation (aligned, horizontal, or vertical) that follows the geometry.
 
 <img src="images/icons/cmd-tool-dimension.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Angle](draw-dimension-angle)** - an angular dimension between two edges (or three points).
 
 <img src="images/icons/cmd-tool-dimension.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Radial](draw-dimension-radial)** - a radius or diameter dimension for a circle or arc.
+
+<img src="images/icons/cmd-tool-label.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Label](draw-label)** - a box of text on the canvas, typed in place and wrapped to the box you drew.

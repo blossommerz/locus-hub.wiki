@@ -1,14 +1,13 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Circle: Apollonius
 
-< Previous: [Tangent](construct-tangent) | Next: [Intersection Point](construct-intersection-point) >
+< Previous: [Tangent](construct-tangent) | Next: [Circle Tangent to...](draw-circle-tangent-to) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1>Circle: Apollonius (tool)</h1>
-<!-- icon pending: images/icons/cmd-tool-circle-tangent.png - Vera to design + upload -->
+<h1><img src="images/icons/cmd-tool-circle-tangent.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle: Apollonius (tool)</h1>
 
 *The circle touching or passing through three things you click.*
 

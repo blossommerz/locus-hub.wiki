@@ -81,6 +81,12 @@ worth lining up with, so a line running out of apparently empty space is still
 telling the truth about what is there. Scaffold points, the internal plumbing
 behind ticks and struck arcs, never count.
 
+A real crossing outranks a snap line. Where a guide cuts across a segment,
+ray or circle, hovering there shows the crossing marker and puts the cursor on
+the crossing itself, even if an alignment line is in range at the same moment:
+an actual meeting of two objects is a better answer than a coordinate you
+happen to be level with.
+
 Hold **Alt** to suppress the lines for one gesture.
 
 A snap line is not a [guide](guides). Guides are objects you drag off a ruler

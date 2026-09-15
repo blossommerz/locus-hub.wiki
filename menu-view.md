@@ -21,8 +21,7 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-view-show-axes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Axes](canvas)** - draw the X and Y axes through the origin.
 
-<!-- icon pending: images/icons/cmd-view-show-labels.png - no "Show Point Labels" glyph in the app yet (Vera to design) -->
-**[Show Point Labels](points)** - draw the name beside each point (on by default).
+<img src="images/icons/cmd-view-show-labels.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Point Labels](points)** - draw the name beside each point (on by default).
 
 <img src="images/icons/cmd-view-show-dimensions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Dimensions](dimensions)** - draw dimension annotations.
 
@@ -32,7 +31,6 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](weld-seams)** - highlight every segment marked as a seam.
 
-<!-- icon pending (Vera): cmd-view-align-snaps -->
 <img src="images/icons/cmd-view-align-snaps.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Alignment Snaps](canvas#alignment-snaps)** - dotted snap lines that line the cursor up with points already on the canvas.
 
 **[Schematic](canvas#schematic-mode)** - a checkable toggle (**⌘Y**). Draws every shape as a flat grey placeholder with a constant-width hairline boundary - a simplified schematic that sets aside fills, dashes, and stored weight to show structure over styling.
