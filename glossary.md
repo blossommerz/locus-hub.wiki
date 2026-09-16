@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Glossary
 
-< Previous: [Data-type reference](data-types)
+< Previous: [Data-type reference](data-types) | Next: [Credits](credits) >
 
 # Reference
 

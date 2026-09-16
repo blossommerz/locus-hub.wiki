@@ -283,3 +283,4 @@
 - [Menu reference](menus)
 - [Data-type reference](data-types)
 - [Glossary](glossary)
+- [Credits](credits)

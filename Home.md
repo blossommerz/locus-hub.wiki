@@ -38,3 +38,7 @@ See the [**Community & support**](community) page for where everything goes:
 - **Questions, ideas, show & tell** -> [GitHub Discussions](https://github.com/blossommerz/locus-hub/discussions)
 - **Found a bug?** -> the repository's [Issues](https://github.com/blossommerz/locus-hub/issues/new/choose) (short bug-report form)
 - **A license?** -> email your machine ID to **algoristanm@gmail.com** (not the public boards)
+
+## Credits
+
+Locus is built on open-source work by other people. The [**Credits**](credits) page names the projects and their authors.
