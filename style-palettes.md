@@ -46,6 +46,8 @@ The palettes are authored **twice** - once for a light ground, once for a dark o
 
 Click a swatch to ink the current selection. With **nothing** stylable selected, the swatch you pick becomes **sticky** - new geometry takes it. But when you *do* have something selected and its objects agree on one style, new geometry inherits **that** instead, so what you draw matches what's already there. Clearing the selection reverts to the sticky swatch.
 
+The sticky swatch starts as **Graphite 4H**, the lightest pencil grade. That is what a fresh install draws with, and File > New puts it back every time - a new design always begins on Graphite 4H no matter which palette or swatch you were using before.
+
 ## Copy Style - the eyedropper
 
 To make one object look like another, use **Copy Style** (the eyedropper - from the command palette). Select the object or objects you want to change first, run Copy Style, then click the object whose look you want: its whole style - **fill, stroke colour, width, and dash** - is handed to your selection in one step. A field the source doesn't carry (say it has no fill) is *cleared* on the targets rather than left behind, so the result really matches the source. It lands as a single undo, and **Esc** cancels the pick.

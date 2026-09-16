@@ -44,6 +44,10 @@ Wire in a list and Inspect numbers each element on its own line. When every elem
 
 Click a line in the Inspect node's body to highlight that specific piece of geometry in the Modeling window - one point out of a list, a single contour of a multi-contour curve, one region, one dimension out of several, or one whole list element. This only ghosts geometry-carrying data (points, curves, regions, dimensions, images); a scalar, colour, or field line has nothing to highlight.
 
+The highlight is always drawn in blue, whatever style the geometry carries - a [Style](node-style) node upstream never recolours it, so it stays easy to spot. Only a [Preview](node-preview) node shows geometry in its styled look.
+
+With a line selected, the **Up** and **Down** arrow keys step the highlight to the previous or next line. The read-out scrolls to keep the selected line in view, and the highlight in the Modeling window moves with it. Hold **Shift** with Up or Down to extend the selection a line at a time from the line you started on; step back the other way and the selection shrinks again. The arrows act on Inspect only while one of them holds a line selection - if several do, the Inspect node that is itself selected takes the keys.
+
 ## Outputs
 
 _See the description above._

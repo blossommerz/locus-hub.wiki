@@ -38,7 +38,7 @@ A reference image is a backdrop and nothing more:
 
 Dropping an image as a backdrop is different from using an image to **drive** a design. On the node graph side you can sample an image so its light and dark values steer parameters across space - for example, turning a photo into a field of dots that grow and shrink with its brightness (a halftone). That's a live, parametric use of an image that produces real geometry, not a passive backdrop.
 
-If you want the picture to shape your pattern rather than just guide your hand, see [the field pipeline](pipeline).
+If you want the picture to shape your pattern rather than just guide your hand, see [the field pipeline](pipeline). A placed reference image can cross over: select it and run Edit > Reference in Nodes, and the [Reference](reference) node carries the picture itself into the graph, ready for Image Sample.
 
 > [!NOTE]
 > Rule of thumb: import a reference image when you want to *trace or align by eye*; use an image-driven field when you want the image itself to *generate* geometry.

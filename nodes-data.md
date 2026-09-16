@@ -52,6 +52,8 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Area](node-area)** - the total enclosed area of the input regions as a number (holes subtracted, arcs exact); the area twin of Length.
 
+<img src="images/icons/node-bounding-box.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Bounding Box](node-bounding-box)** - the axis-aligned box around the whole input: the rectangle as a curve, its four edges as segments, its centre as a point, and its width and height as numbers.
+
 <img src="images/icons/node-collect.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Collect](node-collect)** - gather inputs into one list; each item stays separate (grows a socket as you connect).
 
 <img src="images/icons/node-item-at-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Item at Index](node-item-at-index)** - pull one item out of a list by its position (0-based; negative counts from the end).

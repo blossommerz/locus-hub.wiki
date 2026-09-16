@@ -56,7 +56,7 @@ The definitive one-page reference is **Chart 2** from Doris Schattschneider's 19
 
 *Chart 2 from Schattschneider (1978), p. 442. **Click the chart to download the full paper (PDF).** Reproduced for reference.*
 
-Reading the chart: double lines are mirror (reflection) axes, dashed lines are glide axes, and the small open shapes mark rotation centres - diamond = 2-fold, triangle = 3-fold, square = 4-fold, hexagon = 6-fold. The dotted outline on `cm` and `cmm` marks the "centred cell." These are the same conventions Locus draws in each group's **Guides** output.
+Reading the chart: double lines are mirror (reflection) axes, dashed lines are glide axes, and the small open shapes mark rotation centres - diamond = 2-fold, triangle = 3-fold, square = 4-fold, hexagon = 6-fold. The dotted outline on `cm` and `cmm` marks the "centred cell." These are the same conventions used in the symmetry-elements figure on each lattice page.
 
 ## Why this paper
 
@@ -71,7 +71,7 @@ That combination - a notation you can *read* and a method you can *follow* - is 
 
 ## How it maps to what you see in Locus
 
-Every group's **Guides** output - the notation view on the [wallpaper groups](wallpaper-groups) page - draws exactly these elements: mirror lines as double lines, glide lines dashed, and rotation centres as the hexagon / square / triangle / diamond glyphs. The code, the chart, and the on-canvas guides all describe the same symmetry three ways.
+Every group's **symmetry-elements** figure - the notation view on its [lattice page](wallpaper-groups) - draws exactly these elements: mirror lines as double lines, glide lines dashed, and rotation centres as the hexagon / square / triangle / diamond glyphs. The code, the chart, and the figure all describe the same symmetry three ways. The cluster itself hands you the tiling and its fundamental domain; the domain's corners are the cell vectors, so the symmetry sits exactly where the figure says it does.
 
 ## Related
 

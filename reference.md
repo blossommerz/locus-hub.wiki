@@ -31,6 +31,14 @@ Referencing a **group** gives you one Reference node resolving to the group's co
 geometry - not one node per member. A directly-selected member still references on its
 own. So you choose the granularity by what you select.
 
+## Referencing an image brings the picture
+
+Reference an imported [reference image](reference-images) and the node carries the
+**image itself** into the graph - the picture, its size, its opacity and the two corners
+it is pinned by - the same thing the [Image](node-image) node emits, and the output
+socket reads Image. Wire it into [Image Sample](node-image-sample) or [Blur](node-blur)
+and they see the picture. It does not arrive as the image's rectangular frame.
+
 ## It's a live link
 
 Because a Reference is a pointer, editing the model object updates what flows into the

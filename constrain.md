@@ -25,6 +25,8 @@ The **XY-aligned rectangle** is the special case. Holding Shift while you place 
 
 While the constraint is active, Locus draws a soft **dotted guide line** from the anchor point through your locked cursor position. It's there so you can see the lock as it happens - and see *which* axis it caught - before you commit the click. The rubber-band preview of the shape follows the same constraint, so what you see while hovering is what you'll get when you release.
 
+The locked line also finds the geometry it runs into. When it crosses a segment, circle, arc, line or ray near the cursor, the hover shows the crossing marker there and the click lands exactly on that crossing - so a Shift-vertical segment ends on the line it meets, not a hair short of it or past it. The square lock on the XY-aligned rectangle doesn't do this; its corner stays wherever the square puts it.
+
 ## Which tools it affects
 
 Shift-constrained placement applies to the multi-click tools that drop a **free point on a later click** - the ones where the next point could go anywhere and a lock is meaningful. That includes segments, lines through points, rays, circles, three-point circles, arcs, ellipses and elliptical arcs, the aligned rectangle (as a square), squares, midpoints, divide, perpendicular bisectors, and the angle bisector in its point mode.

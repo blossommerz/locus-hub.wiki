@@ -25,27 +25,26 @@ To use one:
 2. Feed it your **motif** - the small drawing you want repeated.
 3. Set the cell size and how many times it repeats across and down.
 
-Each cluster gives you three outputs:
+Each cluster gives you two outputs:
 
 - **Pattern**: the finished tiling.
-- **Domain**: the fundamental domain, the smallest region the group repeats from.
-- **Guides**: the mirror lines and rotation centres, drawn so you can position your motif against the group's actual symmetry.
+- **Domain**: the fundamental domain, the smallest region the group repeats from. Its corners are also where the cell vectors start and end, so if you want `V1` and `V2` drawn on the canvas, take them from the Domain.
 
 ## The four lattices
 
-Every wallpaper group is built on an underlying **lattice** - the shape of its repeating cell - and the seventeen sort into **four lattice families**. Each family has its own page, with every group in it shown as three figures apiece: the **tiling** view (the motif repeated, with the fundamental-domain tile tinted and the `V1`/`V2` cell vectors marked and a legend of what the cluster makes), the group's **cluster node**, and the **symmetry-elements** view in standard international notation (mirror lines as double lines, glide lines dashed, and rotation centres as hexagon = 6-fold, square = 4-fold, triangle = 3-fold, diamond = 2-fold). The tiling and its tinted domain are the **Pattern**/**Domain** outputs; the notation is the **Guides** output.
+Every wallpaper group is built on an underlying **lattice** - the shape of its repeating cell - and the seventeen sort into **four lattice families**. Each family has its own page, with every group in it shown as three figures apiece: the **tiling** view (the motif repeated, with the fundamental-domain tile tinted and the `V1`/`V2` cell vectors marked and a legend of what the cluster makes), the group's **cluster node**, and the **symmetry-elements** view in standard international notation (mirror lines as double lines, glide lines dashed, and rotation centres as hexagon = 6-fold, square = 4-fold, triangle = 3-fold, diamond = 2-fold). The tiling and its tinted domain are the **Pattern**/**Domain** outputs; the notation view is a reference figure, so you can see which mirrors and rotation centres the group carries and place your motif against them.
 
 - **[Oblique lattice](oblique-lattice)**: `p1`, `p2`. A general parallelogram cell; only translations and half-turns, no mirrors or glides.
 - **[Rectangular lattice](rectangular-lattice)**: `pm`, `pg`, `pmm`, `pmg`, `pgg`, plus the centred-rectangular (rhombic) `cm` and `cmm`. Mirror and glide lines along the cell edges.
 - **[Square lattice](square-lattice)**: `p4`, `p4m`, `p4g`. 4-fold rotations, with or without mirrors.
 - **[Hexagonal lattice](hexagonal-lattice)**: `p3`, `p3m1`, `p31m`, `p6`, `p6m`. 3- and 6-fold rotations, with mirrors in three of the five groups.
 
-## The "Upright" option
+## The "Deskew" option
 
-Nine of the groups sit on a slanted or hexagonal grid, which means the finished block of pattern can come out as a leaning parallelogram rather than a neat rectangle. For those groups - `p1`, `p2`, `cm`, `cmm`, `p3`, `p6`, `p3m1`, `p31m`, `p6m` - the cluster exposes an **Upright** switch that de-skews the result into an axis-aligned block, easier to lay out, crop, and export. The eight always-rectangular groups don't need it, so they don't show the option.
+Nine of the groups sit on a slanted or hexagonal grid, which means the finished block of pattern can come out as a leaning parallelogram rather than a neat rectangle. For those groups - `p1`, `p2`, `cm`, `cmm`, `p3`, `p6`, `p3m1`, `p31m`, `p6m` - the cluster exposes a **Deskew** input that straightens the result into an axis-aligned block, easier to lay out, crop, and export. It takes the same three values as the Deskew pulldown on [Array: Directed](node-array-directed): **0** leaves the block as the lattice makes it, **1** straightens `V1` so the columns run square, **2** straightens `V2` so the rows do. The eight always-rectangular groups don't need it, so they don't show the option.
 
 > [!NOTE]
-> Turning Upright on squares up the Pattern only. The Domain and Guides overlays keep their original orientation, so don't be surprised if those guide lines sit at an angle to a squared-up pattern.
+> Deskew squares up the Pattern only. The Domain keeps its original orientation, so don't be surprised if the tinted tile sits at an angle to a squared-up pattern.
 
 ## Refreshing a dropped cluster
 

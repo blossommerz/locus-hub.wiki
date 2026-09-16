@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Output
 
-< Previous: [Input](node-cluster-input) | Next: [Realize](realize) >
+< Previous: [Input](node-cluster-input) | Next: [Auto Mirror](auto-mirror) >
 
 # Clusters
 

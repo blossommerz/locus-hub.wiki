@@ -87,6 +87,15 @@ the crossing itself, even if an alignment line is in range at the same moment:
 an actual meeting of two objects is a better answer than a coordinate you
 happen to be level with.
 
+A snap line finds the geometry it runs into, the same way a guide does. When
+a single alignment line crosses a segment, circle, arc, line or ray near the
+snapped spot, the cursor lands on that crossing instead of on the bare
+coordinate: the dotted line still runs back to its reference, the crossing
+marker appears, and the point you place sits on the crossed curve. This works
+while hovering, clicking and dragging alike, and it ranks with a real
+crossing, above the green on-object ring. A position where two snap lines
+meet is already exact and stays where it is.
+
 Hold **Alt** to suppress the lines for one gesture.
 
 A snap line is not a [guide](guides). Guides are objects you drag off a ruler

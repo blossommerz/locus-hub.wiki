@@ -17,6 +17,8 @@
 
 Pick the two endpoints (or a segment, arc, or circle) and set the number of parts; Locus drops evenly-spaced points between them. Divide an open arc and it drops its interior points, same as a straight span. Divide a full circle and - since a circle has no endpoints - it gets all n points, evenly spaced starting from the circle's start angle.
 
+Select several segments, arcs and circles first and then choose Divide, and every one of them is divided into the same number of parts in one go. All the new points are left selected, and a single Undo takes them all back. Two selected points still divide the span between them.
+
 ## Related
 
 - **In the node graph:** [Divide](node-divide) - build the same division points as a node.

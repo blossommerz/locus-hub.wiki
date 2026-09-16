@@ -108,4 +108,4 @@ Off by default. Turn on **Video recording mode** and Locus overlays a small **ke
 A second toggle, **Full mouse visualizer**, only matters while Video recording mode is on: it pins a mouse-button indicator in the **lower-left corner** of the window alongside the keystroke chips. Turn it off and scrolling shows a small wheel icon at the cursor instead, and the keystroke chips drop down to take its place.
 
 > [!TIP]
-> Most preferences apply the moment you change them. The one exception is language, which reloads the window so every menu and label rebuilds - see [Language & internationalization](internationalization).
+> Most preferences apply the moment you change them. The one exception is language, which reloads the window so every menu and label rebuilds - see [Language & internationalization](internationalization). Your drawing comes back with the reload, unsaved changes included, so switching the language never costs you work. In the rare case a drawing is too large to carry across (very large embedded images), Locus asks first with the same Save / Discard / Cancel choice as New and Open; Cancel keeps the current language.

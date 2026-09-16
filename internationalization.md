@@ -33,7 +33,7 @@ There's also a QA "pseudo-language" the Locus team uses for testing - it isn't o
 
 There's no separate "System default" entry in the list - the dropdown always shows the language actually in effect, which is your system language on first launch (see below).
 
-When you change the language, Locus reloads - **both windows**, if you're running Modeling and Nodes separately - so every menu, label, and tooltip rebuilds in the new language together. This is a deliberate, one-time refresh - not an error.
+When you change the language, Locus reloads - **both windows**, if you're running Modeling and Nodes separately - so every menu, label, and tooltip rebuilds in the new language together. This is a deliberate, one-time refresh - not an error, and it does not cost you any work: your drawing comes back with the reload, unsaved changes included (see the note on [Preferences](preferences)).
 
 ## How the default is chosen
 

@@ -219,6 +219,7 @@
   - [Angle](node-angle)
   - [Radius](node-radius)
   - [Area](node-area)
+  - [Bounding Box](node-bounding-box)
   - [Series](node-series)
   - [Collect](node-collect)
   - [Item at Index](node-item-at-index)
@@ -243,6 +244,8 @@
 - [Working with clusters](clusters)
 - [Input](node-cluster-input)
 - [Output](node-cluster-output)
+- [Auto Mirror](auto-mirror)
+- [Auto Array](auto-array)
 
 **Bridging Modeling & Nodes**
 - [Realize](realize)

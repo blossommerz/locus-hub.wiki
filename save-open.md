@@ -15,7 +15,7 @@ All file commands live in the **File menu** on the Modeling side of the window. 
 
 ## The basics
 
-- **New** (**⌘N**): start a fresh, empty design.
+- **New** (**⌘N**): start a fresh, empty design. A new design always opens the same way: the view is framed on the origin with the X axis running -100 to 100 mm across the canvas, whatever size the window is, and the sticky swatch is reset to **Graphite 4H** (see [Style palettes](style-palettes)), so the first thing you draw is a light pencil line. Launching Locus with nothing loaded frames the same view; opening a file fits the view to that file's contents instead.
 - **Open** (**⌘O**): load an existing `.locus` design.
 - **Save** (**⌘S**): write your current design back to its file in place.
 - **Save As** (**⇧⌘S**): write a copy under a new name, leaving the original untouched.

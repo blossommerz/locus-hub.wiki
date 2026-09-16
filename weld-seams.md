@@ -41,6 +41,8 @@ To check your work, turn on **View > View Seams** - every seam-marked edge trace
 
 The rule is deliberately strict: Weld dissolves a straight edge **only when it's a seam sitting on top of another seam**. Everything else survives - unmarked interior pattern lines, arcs and curves (which are never seams), and a seam with no partner, like an outer perimeter. So marking the copy boundaries and only the copy boundaries gives you a clean merge with the perimeter intact and no holes.
 
+The same rule applies to line work. If a tile is drawn as loose segments or open polylines rather than closed regions, a seam segment whose endpoints match exactly one other seam is removed together with its partner - the doubled line down the copy boundary simply goes. There is no region to merge, so nothing else changes: a polyline that contained the seam is left as the runs on either side of it, and unmarked lines, curves, and outer-rim seams with no partner stay exactly as they were.
+
 > [!TIP]
 > The **Weld Tol** setting is a small slack knob for minor float misalignment between two sides of a seam. Keep it small - it's not a "weld anything" dial. Widening it too far makes unrelated edges collide and breaks the merge.
 

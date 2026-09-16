@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Series
 
-< Previous: [Area](node-area) | Next: [Collect](node-collect) >
+< Previous: [Bounding Box](node-bounding-box) | Next: [Collect](node-collect) >
 
 # Node Library
 

@@ -40,6 +40,10 @@ Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or re
 > [!NOTE]
 > Each region contour exports as its own path, so a **boolean-difference hole** would fill solid rather than punching through. For a single filled circle or a simple region - the common case - the fill comes out exactly as you see it.
 
+## Line weights export per shape
+
+Each shape keeps its **own stroke width** in the file, in millimetres, so a drawing whose line weights vary comes out looking the way it does on screen - a heavy outline stays heavy next to a fine one. This holds for the model window, where each object's stroke width is its own, and for a [single node's export](#exporting-a-single-nodes-output), where the widths a [Style](node-style) node sets per object - including widths driven by a field - travel with each shape. A shape that has no width of its own takes the export's default width.
+
 ## Groups and layers in the file
 
 Your structure carries into the export: a group becomes a nested `<g>` in the SVG, tucked inside its layer, so the file opens with the same hierarchy you built rather than a flat pile of paths. And it isn't only closed shapes - **points** come across as small circle marks, and **dimensions export too** (see below).

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Realize
 
-< Previous: [Output](node-cluster-output) | Next: [Reference](reference) >
+< Previous: [Auto Array](auto-array) | Next: [Reference](reference) >
 
 # Bridging Modeling & Nodes
 

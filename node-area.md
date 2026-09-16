@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Area
 
-< Previous: [Radius](node-radius) | Next: [Series](node-series) >
+< Previous: [Radius](node-radius) | Next: [Bounding Box](node-bounding-box) >
 
 # Node Library
 

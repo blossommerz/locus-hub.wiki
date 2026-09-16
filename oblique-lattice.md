@@ -19,7 +19,7 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <a href="images/wallpaper-groups/p1_clean.png"><img src="images/wallpaper-groups/p1_clean.png" width="100%" alt="p1 tiling - translations only: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked"></a>
 
-<p align="center"><a href="images/wallpaper-groups/p1_node.png"><img src="images/wallpaper-groups/p1_node.png" width="325" alt="p1 cluster node - Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></a></p>
+<p align="center"><a href="images/wallpaper-groups/p1_node.png"><img src="images/wallpaper-groups/p1_node.png" width="325" alt="p1 cluster node - Motif and V1 inputs, RepeatX / RepeatY / Deskew, and Pattern / Domain outputs"></a></p>
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/p1_notation.png" width="100%" alt="p1 symmetry elements - translations only: mirror lines, glide lines and rotation centres in international notation"></a>
 
@@ -27,7 +27,7 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <a href="images/wallpaper-groups/p2_clean.png"><img src="images/wallpaper-groups/p2_clean.png" width="100%" alt="p2 tiling - 2-fold rotations: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked"></a>
 
-<p align="center"><a href="images/wallpaper-groups/p2_node.png"><img src="images/wallpaper-groups/p2_node.png" width="325" alt="p2 cluster node - Motif and V1 inputs, RepeatX / RepeatY / Upright, and Pattern / Domain / Guides outputs"></a></p>
+<p align="center"><a href="images/wallpaper-groups/p2_node.png"><img src="images/wallpaper-groups/p2_node.png" width="325" alt="p2 cluster node - Motif and V1 inputs, RepeatX / RepeatY / Deskew, and Pattern / Domain outputs"></a></p>
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/p2_notation.png" width="100%" alt="p2 symmetry elements - 2-fold rotations: mirror lines, glide lines and rotation centres in international notation"></a>
 

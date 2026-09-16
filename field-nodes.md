@@ -30,6 +30,8 @@ so every shape in a list gets its own value based on its position.
 - **Rectangle**: directed width per item.
 - **Place**: the rotation and scale applied to each stamp, sampled at each target
   point.
+- **Style**: the stroke width per object, sampled at each object's centre - so line
+  weight can follow an image's tone across a tiling (see [Style](node-style)).
 
 ## How to tell
 

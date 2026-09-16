@@ -54,13 +54,13 @@ Dropped instances are fully self-contained - the recipe travels inside the clust
 The Cluster menu's Library flyout is split into two labelled sections:
 
 - **User**: clusters you've saved yourself, on top.
-- **Library**: the built-in clusters Locus ships with (the 17 wallpaper-group clusters and their `rand` variants, plus the compass-and-straightedge construction clusters), below.
+- **Library**: the built-in clusters Locus ships with (the 17 wallpaper-group clusters and their `rand` variants, the compass-and-straightedge construction clusters, and two layout helpers, [Auto Mirror](auto-mirror) and [Auto Array](auto-array)), below.
 
 A section is only shown when it has something in it. Saving your own cluster under a name that matches a built-in doesn't overwrite the built-in - your save is silently kept as your own (Locus renames it, adding "copy" if needed) so a shipped default can never be shadowed by a stale save, and a Locus update to a built-in cluster always reaches you.
 
-## Upright on wallpaper-group clusters
+## Deskew on wallpaper-group clusters
 
-The wallpaper-group clusters whose lattice is slanted - p1, p2, cm, cmm, p3, p6, p3m1, p31m, and p6m - expose an **Upright** input. Turn it on to de-skew the repeat block so it sits square to the page rather than following the oblique or hexagonal lattice angle. The eight always-rectangular groups don't offer it, because their block is already upright.
+The wallpaper-group clusters whose lattice is slanted - p1, p2, cm, cmm, p3, p6, p3m1, p31m, and p6m - expose a **Deskew** input. Set it to **1** or **2** to straighten the repeat block so it sits square to the page rather than following the oblique or hexagonal lattice angle: 1 squares up `V1` (the columns), 2 squares up `V2` (the rows), and 0 leaves the block as the lattice makes it - the same three values as the Deskew pulldown on [Array: Directed](node-array-directed). The eight always-rectangular groups don't offer it, because their block is already square.
 
 ## Symmetry-group clusters weld their tile edges
 
@@ -70,7 +70,7 @@ The weld isn't exposed on the cluster's face - it's set on the internal tiling n
 
 > [!CAUTION]
 > **Confirm against the build**
-> Which groups expose Upright, whether weld is on by default, and the exact set of wallpaper-group clusters available, may differ in your version - check what's actually on the cluster in front of you.
+> Which groups expose Deskew, whether weld is on by default, and the exact set of wallpaper-group clusters available, may differ in your version - check what's actually on the cluster in front of you.
 
 ## Cluster vs. Group
 
