@@ -11,7 +11,7 @@
 
 *A point that slides along a segment, line, arc, or circle.*
 
-<p align="center"><a href="images/diagrams/node-point-on-object-effect.png"><img src="images/diagrams/node-point-on-object-effect.png" width="460" alt="A curve with an accent point riding on it, a green ring and a green double-headed arrow showing the point slides along the curve."></a></p>
+<p align="center"><a href="images/diagrams/node-point-on-object-effect.png"><img src="images/diagrams/node-point-on-object-effect.png" width="460" alt="A curve with a point riding on it, drawn as a green ring with a dot at its centre, and a green double-headed arrow showing the point slides along the curve."></a></p>
 
 **Menu:** Construct > Point on Object  |  **In depth:** [Points](points)
 

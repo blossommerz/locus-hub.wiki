@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > How Locus came to be
 
-< Previous: [Welcome](welcome) | Next: [Community & support](community) >
+< Previous: [Welcome](welcome) | Next: [Videos](videos) >
 
 # Getting Started
 

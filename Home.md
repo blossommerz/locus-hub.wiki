@@ -16,6 +16,7 @@ always see where you are and jump anywhere.
 
 ## New here? Start with these
 
+- [**Videos**](videos): the [Algorista channel](https://www.youtube.com/@algoristanm) on YouTube, playlist by playlist, with each video matched to the pages it covers
 - [Welcome to Locus Studio](welcome): what it is and how the two windows fit together
 - [Community & support](community): ask questions, share your work, and get a license
 - [Installing & launching](install)

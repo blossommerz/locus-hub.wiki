@@ -5,6 +5,7 @@
 **Getting Started**
 - [Welcome](welcome)
 - [How Locus came to be](history)
+- [Videos](videos)
 - [Community & support](community)
 - [Installing & launching](install)
 - [Licensing & activation](licensing)

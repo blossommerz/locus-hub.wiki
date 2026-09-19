@@ -59,7 +59,7 @@ reference-image handles, and the like). Hidden free points are included too.
 The usual reason to run it: grab all your free points at once, then scale, to
 resize an entire construction in a single move.
 
-<p align="center"><a href="images/diagrams/node-select-free-points-effect.png"><img src="images/diagrams/node-select-free-points-effect.png" width="60%" alt="A triangle built from three free points, which Select Free Points grabs (blue); a derived point inside it stays grey and is skipped, because its position is driven by other objects."></a></p>
+<p align="center"><a href="images/diagrams/node-select-free-points-effect.png"><img src="images/diagrams/node-select-free-points-effect.png" width="60%" alt="A triangle built from three free points, which Select Free Points grabs (blue filled discs); a derived point inside it stays a hollow grey ring and is skipped, because its position is driven by other objects."></a></p>
 
 ### Select Roots
 

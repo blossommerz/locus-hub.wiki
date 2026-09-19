@@ -17,7 +17,7 @@ Any row that contains other things shows a disclosure chevron - expand a region 
 
 ## Reading a row
 
-<a href="images/layers-panel/anatomy.png"><img src="images/layers-panel/anatomy.png" width="100%" alt="Anatomy of the Layers panel: a NODES section listing previewed node-graph outputs (visibility toggle only - no type, lock, or style), then the MODEL tree - Group 1 containing circle c1 expanded to its linked CENTER->A and RADIUS->B defining points (gold role chips, elbow arrow, italic linked name), the free points A and B, and a locked Group 2 with c2 and Segment 1; a STYLE strip along the bottom. Numbered callouts 1-13 key to a legend covering the search field, the NODES and MODEL section headers, disclosure chevrons, type icon / name / label, the reassignable role chip, lock, visibility, the style strip, the selection trail, and linked co-selection."></a>
+<a href="images/layers-panel/anatomy.png"><img src="images/layers-panel/anatomy.png" width="100%" alt="Anatomy of the Layers panel: a NODES section listing previewed node-graph outputs (visibility toggle only - no type, lock, or style), then the MODEL tree - Grp1 containing circle Cir1 expanded to its linked CENTER->A and RADIUS->B defining points (gold role chips, elbow arrow, italic linked name), the free points A and B, and a locked Grp2 with Cir2 and Seg1; a STYLE strip along the bottom. Numbered callouts 1-13 key to a legend covering the search field, the NODES and MODEL section headers, disclosure chevrons, type icon / name / label, the reassignable role chip, lock, visibility, the style strip, the selection trail, and linked co-selection."></a>
 
 Each row packs a lot onto one line. From left to right: a **disclosure chevron** (only when the object is built from others), a **type icon**, the object's **name**, and - toward the right - a **type label** in words: *point*, *line*, *circle*, *perpendicular*, and so on. Between the label and the right edge sit the object's **lock** and **eye** controls. A glance down the list tells you what each object is and how it relates to the rest. Free points you placed yourself sit at the top level under a plain name like **A** or **B**.
 
@@ -83,37 +83,50 @@ Double-click a row to rename it. If that object is referenced elsewhere - for in
 
 ### How new objects are named
 
-A new object is named from a **two-letter prefix and a running number**: `Sg1`
-for the first segment, `Ci1` for the first circle, `Ar1` for the first arc.
-Placed points are the exception and keep the lettering a geometry text uses, A,
-B, C and on to A1, B1, C1. Only a **crossing** takes a prefix of its own, `In1`,
-so a constructed intersection is tellable from a point you placed by name alone.
-Two letters is what keeps those apart: a point name is one letter and digits, so
-it can never collide with a prefix.
+A new object is named from a **three-letter prefix and a running number**: `Seg1`
+for the first segment, `Cir1` for the first circle, `Arc1` for the first arc. The
+three letters are the opening of the word for that kind, so a name reads as what
+it is rather than as a code.
 
-The prefixes follow the **interface language**. A circle is `Ci1` in English and
-`Kr1` in German, because the letters come from that language's own word for the
+Placed points are the exception and keep the lettering a geometry text uses, A,
+B, C and on to A1, B1, C1. Only a **crossing** takes a prefix of its own, `Int1`,
+so a constructed intersection is tellable from a point you placed by name alone.
+The prefix length is what keeps those apart: a point name is one letter and
+digits, so a three-letter prefix can never collide with one.
+
+A boolean you make on the canvas is named from the same table, as **B plus two
+letters** of the word: `BUn1` for a union, `BIn1` for an intersect, `BDi1` for a
+difference, `BSp1` for a split. The whole boolean family sorts together in the
+panel and, unlike the old English-only "Union 1", it follows your language.
+
+The prefixes follow the **interface language**. A circle is `Cir1` in English and
+`Kre1` in German, because the letters come from that language's own word for the
 kind. Switching language does not rename what is already in a file: existing
 names stay put so that anything referring to them keeps working.
 
-A prefix also means **one kind of object across every language**. `Ce` is the
-circle in French, Italian and Turkish and is nothing else anywhere, so a file
-drawn in one language and opened in another can never be handed a name it is
-already using.
+A prefix also means **one kind of object across every language**. `Cer` is the
+circle in French and Italian and is nothing else anywhere, so a file drawn in one
+language and opened in another can never be handed a name it is already using.
 
-To bring an older file onto the current scheme, run **Update Object Names** from
-the command palette. It restates the auto-generated names and **leaves alone any
-name you typed yourself**, and it tells you how many it changed and how many of
-your own it kept.
+### Bringing an older file across
 
-It reads a generated name in **any** language, so a file drawn in German is
-brought onto your own scheme instead of being left alone, and it tells a drawn
-rectangle or square from a plain group by the object itself rather than by its
-name. A design brought in with **Append** carries a ` (2)` suffix on its names;
-that still counts as generated, so those are repaired too rather than treated as
-names you chose. Anything a **Reference** node points at is renamed along with
-it, in this window and in the split one, so a graph that names an object keeps
-working.
+Files made before this scheme carry the older two-letter names, `Sg1` and `Ci1`,
+and their booleans carry English words. Open one and Locus says so, with a
+reminder that stays put until you deal with it and a button that does the work.
+
+The command itself is **Update Object Names**, in the command palette. It
+restates the auto-generated names and **leaves alone any name you typed
+yourself**, and it tells you how many it changed and how many of your own it
+kept. Choosing Later dismisses the reminder without changing anything.
+
+It reads a generated name in **any** language and in either scheme, so a file
+drawn in German, or one saved under the two-letter names, is brought onto your
+own current scheme rather than left alone. It tells a drawn rectangle or square
+from a plain group by the object itself rather than by its name. A design brought
+in with **Append** carries a ` (2)` suffix on its names; that still counts as
+generated, so those are repaired too rather than treated as names you chose.
+Anything a **Reference** node points at is renamed along with it, in this window
+and in the split one, so a graph that names an object keeps working.
 
 ## Hiding and visibility
 

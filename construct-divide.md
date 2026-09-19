@@ -11,7 +11,7 @@
 
 *Split a span, segment, arc, or circle into equal parts.*
 
-<p align="center"><a href="images/diagrams/node-divide-effect.png"><img src="images/diagrams/node-divide-effect.png" width="100%" alt="A segment from Point A to Point B with accent division points marking equal parts along it."></a></p>
+<p align="center"><a href="images/diagrams/node-divide-effect.png"><img src="images/diagrams/node-divide-effect.png" width="100%" alt="A segment from Point A to Point B with hollow division points marking equal parts along it."></a></p>
 
 **Menu:** Construct > Divide  |  **Node:** [Divide](node-divide)  |  **In depth:** [Points](points)
 

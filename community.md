@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Community & support
 
-< Previous: [How Locus came to be](history) | Next: [Installing & launching](install) >
+< Previous: [Videos](videos) | Next: [Installing & launching](install) >
 
 # Community
 
