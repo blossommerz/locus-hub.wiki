@@ -20,7 +20,7 @@
 
 ## Inputs
 
-- **Segment** (curve): a segment, arc, or circle whose span gets divided; wire this *or* the two points below. A wired segment/arc/circle takes priority over Point A / Point B, and every straight segment, arc, and circle wired in gets divided. An open arc drops its n-1 interior points, same as a straight span; a full circle has no endpoints, so it gets all n points, evenly spaced from its start angle going counterclockwise.
+- **Segment** (curve): a segment, arc, or circle whose span gets divided; wire this *or* the two points below. A wired segment/arc/circle takes priority over Point A / Point B, and every straight segment, arc, and circle wired in gets divided. An open arc drops its n-1 interior points, same as a straight span; a full circle has no endpoints, so it gets all n points, evenly spaced from its start angle going counterclockwise. A circle's ring of points can be turned: on a centre-and-point circle it starts at the radius point and follows it, and on any other circle you can drag a division to rotate the whole ring. Two Divide nodes on one circle give two rings that turn independently.
 - **Point A** (point) / **Point B** (point): the span endpoints, used when no segment is wired. Point lists pair index-for-index; a lone point on one side is shared with every point on the other.
 - **Parts** (any): how many equal pieces to split each span into (editable, default 4 -> 3 interior points). Takes a number or a value field.
 

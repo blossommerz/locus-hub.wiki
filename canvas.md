@@ -53,6 +53,8 @@ While a point-placing tool is active, the canvas watches where your cursor lands
 
 If none of those apply, you get a plain free point. Intersection is always preferred over a slider, so a crossing reliably gives you a two-parent intersection point rather than a point stuck to just one object.
 
+When two points sit exactly on top of each other, the snap takes the one you can **see**. Hidden points are still snappable, and a construction is full of them, especially once auto-hide has done its work, but a visible point on the same spot wins. Only when both are visible, or both hidden, does the older of the two take it.
+
 <a id="alignment-snaps"></a>
 
 ## Alignment Snaps

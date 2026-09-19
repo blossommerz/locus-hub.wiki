@@ -15,6 +15,16 @@
 
 Points are the anchors everything else is built on. Locus keeps several kinds of point, and the difference between them is *how each one is positioned* - some you drag freely, some are pinned to a curve, some are computed from other objects and update on their own.
 
+## How a point is drawn
+
+The way a point is drawn tells you whether you can move it.
+
+- A **solid disc** is a **free point**. You put it there and you can drag it anywhere.
+- A **ring with a dot in the middle** is a point that is tied to something but still yours to move along it: a point on an object, or one of a circle's divisions. Drag it and it slides where it is allowed to go.
+- A **hollow ring**, with nothing in the middle, is a **calculated point**. Crossings, midpoints, the divisions along a segment or an arc, and tangent points are all calculated: the construction decides where they are, so there is nothing to drag. Move what they are built from and they follow.
+
+So the rule reads off the glyph: filled means free, ringed means it moves on a leash, hollow means the geometry decides.
+
 ## Free points
 
 A free point is one you place anywhere and drag at will. It's the most basic building block and behaves like a parameter of your design: move it, and everything built on it follows.
