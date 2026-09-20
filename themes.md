@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Themes
 
-< Previous: [Preferences](preferences) | Next: [Language & i18n](internationalization) >
+< Previous: [Preferences](preferences) | Next: [Screencast mode](screencast-mode) >
 
 # Preferences & Language
 

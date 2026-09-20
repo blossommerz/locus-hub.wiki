@@ -280,6 +280,7 @@
 **Preferences & Language**
 - [Preferences](preferences)
 - [Themes](themes)
+- [Screencast mode](screencast-mode)
 - [Language & i18n](internationalization)
 
 **Reference**

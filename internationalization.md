@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Language & i18n
 
-< Previous: [Themes](themes) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [Screencast mode](screencast-mode) | Next: [Keyboard shortcuts](shortcuts) >
 
 # Preferences & Language
 
@@ -56,11 +56,12 @@ Because these all draw from the same translated catalogs, they switch together r
 
 The **Help** window (**F1**, or right-click a node/tool > Help) follows your language choice. Open it after switching to Español, Deutsch, Français, Italiano, Türkçe, or Português, and its pages, sidebar navigation, and search all come up in that language - including a small language selector inside the Help window itself.
 
-New objects are named in your language as well. A circle comes out `Ci1` in
-English and `Kr1` in German, because the two-letter prefix is taken from that
-language's own word for the kind. Switching language leaves the names already in
-a file alone, so nothing that refers to them breaks; run **Update Object Names**
-from the command palette to bring an older file onto the current scheme, which
+New objects are named in your language as well. A circle comes out `Cir1` in
+English and `Kre1` in German, because the three-letter prefix is taken from that
+language's own word for the kind, and a boolean is named the same way, `BUn1`
+against the German `BVe1`. Switching language leaves the names already in a file
+alone, so nothing that refers to them breaks; run **Update Object Names** from
+the command palette to bring an older file onto the current scheme, which
 restates the auto-generated names and keeps any you typed yourself. A prefix
 means the same kind of object in every language, so names from a file drawn in
 another language never collide with your own. See

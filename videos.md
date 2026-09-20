@@ -56,4 +56,5 @@ Read: [Points](points), [Point on Object](construct-point-on-object)
 ## Related
 
 - [Your first pattern](first-pattern): the same ground as Tutorial 2, in writing.
+- [Screencast mode](screencast-mode): how these were recorded, with the keystrokes and mouse on screen.
 - [Community & support](community): ask a question about anything in these.
