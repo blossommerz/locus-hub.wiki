@@ -53,6 +53,23 @@ backup - so you can still tell types apart without relying on colour alone. See 
 full palette on [Data types](data-types), and how wires read on
 [Sockets & wires](sockets-and-wires).
 
+## Shape tells you how a point was made
+
+Colour tells you a point's type. Its **shape** tells you two things at once: **how the
+point was created**, and **whether you can drag it**.
+
+<p align="center"><a href="images/diagrams/point-glyphs.png"><img src="images/diagrams/point-glyphs.png" width="100%" alt="Three panels. Free: a filled dark disc with grey arrows radiating in every direction. On an object: a green ring with a dot at its centre sitting on a black circle, with a green double-headed arrow curving along the circle beside it. Calculated: a hollow blue ring on the crossing of two black lines, with no arrows at all."></a></p>
+
+- **Filled disc.** You placed it yourself, on empty canvas. Nothing holds it, so drag it
+  anywhere.
+- **Ring with a dot.** You placed it *on* something: a circle, a segment, an arc. It is
+  still yours to move, but only along its host. One degree of freedom instead of two.
+- **Hollow ring.** You did not place it at all. The construction worked it out, from a
+  crossing, a midpoint, a tangent, so there is nothing to drag. Move what it was built
+  from and it follows.
+
+The full set of point kinds is on [Points](points).
+
 ## Everything is associative
 
 Objects remember how they were defined. A perpendicular bisector *knows* it bisects a

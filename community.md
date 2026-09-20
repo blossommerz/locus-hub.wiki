@@ -36,7 +36,7 @@ Found something broken? Open an [**Issue**](https://github.com/blossommerz/locus
 
 The **public beta is live**. Head to [Installing & launching](install) to download the current build for macOS or Windows, or grab it straight from the **[Releases](https://github.com/blossommerz/locus-hub/releases)** page.
 
-Everyone who actively takes part in the public beta receives a **free one-year license** - see [Licensing & activation](licensing) to claim it.
+Everyone who takes part in the public beta is issued a **free one-year license** on release day, automatically - see [Licensing & activation](licensing) for how activation works.
 
 ## How this community runs
 

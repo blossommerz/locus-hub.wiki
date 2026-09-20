@@ -64,41 +64,27 @@ dotted **snap lines** that line your cursor up with points that are already
 there. They are horizontal and vertical only, so a snapped position is the
 crossing of at most one of each.
 
+<p align="center"><a href="images/diagrams/align-snaps.png"><img src="images/diagrams/align-snaps.png" width="100%" alt="Three panels, each snapping to a square turned 45 degrees with a point at every corner. Acquired: the top corner carries a small plus marker with a red arm across and a green arm up and down, and a nearly solid red dashed line runs from it to the cursor. Proximity: the same scene with no marker, and the red dashed line is half as strong. Two references: the bottom corner and the right corner both carry markers, a red dashed line runs right from the bottom corner and a green dashed line runs down from the right corner, and the cursor sits where they meet below and right of the square."></a></p>
+
 Lines arrive two ways, and they coexist:
 
-- **Acquired.** Rest the cursor on a point for a moment and it becomes a
+- **Acquired.** Hover over a point for a moment and it becomes a
   reference: its lines stay live while you work, whatever the cursor does next.
   This is the deliberate one, the reason the feature exists, because you choose
-  what to line up with. Hover an acquired point again to release it. Two
+  what to line up with. Hover over an acquired point again to release it. Two
   references is the limit, and past two the oldest falls off: two lines can
   define any crossing, and a third only puts more lines under the cursor.
 - **Proximity.** When you happen to come level with something, the app offers
   that line unasked, the way other drawing tools do. Chatty by design.
+- Hold **Alt** to suppress the snapping.
 
 When both offer the same coordinate, the acquired one wins: you asked for it.
 
 Hidden points count as references. Auto-hide puts most of a construction's
 points away as soon as they have been used, and that is exactly the geometry
-worth lining up with, so a line running out of apparently empty space is still
-telling the truth about what is there. Scaffold points, the internal plumbing
-behind ticks and struck arcs, never count.
-
-A real crossing outranks a snap line. Where a guide cuts across a segment,
-ray or circle, hovering there shows the crossing marker and puts the cursor on
-the crossing itself, even if an alignment line is in range at the same moment:
-an actual meeting of two objects is a better answer than a coordinate you
-happen to be level with.
-
-A snap line finds the geometry it runs into, the same way a guide does. When
-a single alignment line crosses a segment, circle, arc, line or ray near the
-snapped spot, the cursor lands on that crossing instead of on the bare
-coordinate: the dotted line still runs back to its reference, the crossing
-marker appears, and the point you place sits on the crossed curve. This works
-while hovering, clicking and dragging alike, and it ranks with a real
-crossing, above the green on-object ring. A position where two snap lines
-meet is already exact and stays where it is.
-
-Hold **Alt** to suppress the lines for one gesture.
+worth lining up with. A hidden point becomes faintly visible while a snap line
+is running to it, so you can always see what you are lining up with. Scaffold
+points, the internal plumbing behind ticks and struck arcs, never count.
 
 A snap line is not a [guide](guides). Guides are objects you drag off a ruler
 and can lock, hide and select; snap lines are transient, appear only while you

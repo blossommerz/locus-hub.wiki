@@ -19,19 +19,23 @@ two workspaces. Here's what's on screen.
 On the desktop app, Locus drives a **real native menu bar** - across the top of the
 screen on macOS, or across the top of the window on Windows. With the model window
 focused the menus run **File | Edit | View | Draw | Construct | Combine | Transform |
-Select | Window | Help** (plus the App menu on macOS). The bar is
+Select | Nodes | Help** (plus the App menu on macOS). The bar is
 **context-sensitive**: it shows the Modeling menus when the model window is focused
 and the Nodes menus when the node window is.
 
-<p align="center"><a href="images/interface-tour/menubar-mac.png"><img src="images/interface-tour/menubar-mac.png" width="100%" alt="The macOS menu bar: the Apple menu, then Locus Studio, File, Edit, View, Draw, Construct, Combine, Transform, Select, Window, Help"></a></p>
+<p align="center"><a href="images/interface-tour/menubar-mac.png"><img src="images/interface-tour/menubar-mac.png" width="100%" alt="The macOS menu bar: the Apple menu, then Locus Studio, File, Edit, View, Draw, Construct, Combine, Transform, Select, Nodes, Help"></a></p>
 
-<p align="center"><a href="images/interface-tour/menubar-win.png"><img src="images/interface-tour/menubar-win.png" width="100%" alt="The Windows menu bar inside the window's title bar: File, Edit, View, Draw, Construct, Combine, Transform, Select, Window, Help, each with its access-key letter underlined"></a></p>
+<p align="center"><a href="images/interface-tour/menubar-win.png"><img src="images/interface-tour/menubar-win.png" width="100%" alt="The Windows menu bar inside the window's title bar: File, Edit, View, Draw, Construct, Combine, Transform, Select, Nodes, Help, each with its access-key letter underlined"></a></p>
 
 Inside the model window there's also an **icon menu bar** - the same menus drawn as
 language-agnostic icons, so the tools read the same whatever language you work in.
-Hover an icon and a tooltip gives its name and a one-line description.
+There are no names beside the icons: **hover one** and a tooltip gives its name and a
+one-line description.
 
-<p align="center"><a href="images/interface-tour/icon-menubar.png"><img src="images/interface-tour/icon-menubar.png" width="100%" alt="The model window's icon menu bar - File, Edit, View, Draw, Construct, Combine, Transform, Select, Window, and a Help disc, all as icons - with the Draw menu open showing its full tool list (Select, Point, Segment, Line, Ray, Circle: Center Point, Circle: Center Radius, Circle: Through 3 Points, Straightedge, Compass, Compass: Radius, Arc, Ellipse, Elliptical Arc, Rectangle: XY-Aligned, Rectangle: Directed, Square, Dimension) and a hover tooltip naming Circle: Center Point"></a></p>
+Open a menu and its icons run **down** a column, **seven at most**, then wrap to a new
+column. So Combine is one short column and Draw is three.
+
+<p align="center"><a href="images/interface-tour/icon-menubar.png"><img src="images/interface-tour/icon-menubar.png" width="100%" alt="The model window's icon menu bar - File, Edit, View, Draw, Construct, Combine, Transform, Select, Nodes, and a Help disc, all as icons, with no text and no dropdown arrows - with the Draw menu open below it. Its eighteen tools are drawn as icons only, with no names beside them, running down columns of seven and wrapping: seven, seven, then four. The mouse pointer rests on the third icon of the right-hand column, which is highlighted, and a dark tooltip beside it reads Square, click two adjacent corners; the rest fills in."></a></p>
 
 > [!NOTE]
 > **File lives on the Modeling side**
