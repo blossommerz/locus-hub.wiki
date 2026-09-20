@@ -36,6 +36,15 @@ files), SVG exports, and other content you create using the Software.
 1.4 "**Documentation**" means any user guides, readme files, or instructions we
 provide for the Software.
 
+1.5 "**Beta Tester**" means a person who accepted this Agreement and was issued
+a license for the Beta Software before the Release Date.
+
+1.6 "**Release Date**" means the date on which Licensor first makes a general,
+non-beta release of the Software publicly available.
+
+1.7 "**Release Agreement**" means the license agreement governing the general
+release of the Software, as in effect on the Release Date.
+
 ## 2. Eligibility and acceptance
 
 2.1 You represent that you are at least **18 years of age** and have the legal
@@ -157,6 +166,11 @@ files, your personal information, telemetry, or crash data through the Software.
 10.2 Your files and Output are stored on **your own device**, and you are solely
 responsible for their security and backup (see Section 11).
 
+10.3 **Machine identifiers.** To issue a license, Licensor records the machine
+identifier you send and the email address you send it from. Licensor retains
+these after the Beta Term solely to issue the licenses described in Section 12.5,
+and does not sell or share them.
+
 ## 11. Assumption of risk; fabrication and data-loss disclaimer
 
 11.1 **You use the Beta Software entirely at your own risk.**
@@ -186,7 +200,23 @@ any time.
 you shall **stop using and delete or destroy all copies of the Software** in your
 possession. You may retain your own Output.
 
-12.4 Sections 5, 6, 8, 9, 11, 13, 14, 15, and 17 survive termination.
+12.4 Sections 5, 6, 8, 9, 11, 12.5, 12.6, 13, 14, 15, and 17 survive termination.
+
+12.5 **Licenses issued on the Release Date.** If Licensor makes a general release
+of the Software, then on the Release Date Licensor will issue, at no charge: (a) to
+each Beta Tester, a license valid for **one year** from the Release Date; and (b) to
+any other person who requests one, a license valid for **90 days** from the Release
+Date. Licenses under (a) are issued **automatically** for the machine identifier the
+Beta Tester provided during the Beta Term, without request or further action; a Beta
+Tester whose machine has changed may request a transfer at the address in Section 18.
+Licenses issued under this Section are governed by the Release Agreement and not by
+Section 3 of this Agreement, and are provided free of charge, so Sections 13 and 14
+continue to apply to them.
+
+12.6 **Survival of Section 12.5.** Section 12.5 survives the expiration of the Beta
+Term. It does not survive termination of this Agreement by Licensor for your breach,
+or termination by you before the Release Date. Nothing in this Agreement obligates
+Licensor to make a general release of the Software.
 
 ## 13. Disclaimer of warranties
 

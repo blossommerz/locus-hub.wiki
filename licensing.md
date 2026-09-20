@@ -35,7 +35,7 @@ A license is tied to the machine ID it was issued for, so that ID is what you se
 
 Locus Studio is in public beta, and **a beta license is free**. Copy your machine ID from the Activate dialog and **email it to [algoristanm@gmail.com](mailto:algoristanm@gmail.com)**, the address the dialog itself shows. A license comes back, you paste it in, and you Activate.
 
-On release day, two things happen. **Everyone** gets a free 90-day license, so anyone can try the app properly before paying for it. And **everyone who tested the beta** is issued a free one-year license, automatically. You won't have to ask, and you won't have to send anything: the machine ID you already gave us is enough.
+On release day, two things happen. **Everyone who tested the beta** is issued a free one-year license, automatically: you won't have to ask, and you won't have to send anything, because the machine ID you already gave us is enough. And **anyone else** can get a free 90-day license by sending their machine ID the same way, so they can try the app properly before paying for it.
 
 > [!NOTE]
 > Activation is **fully offline**. There's no account to create and nothing phones home - the license is a signed token verified on your own machine. A self-serve purchase page is planned; until it lands, licenses are issued by email.
