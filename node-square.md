@@ -28,6 +28,8 @@ Give it two adjacent corners - one side of the square - and it builds the full s
 
 - **Geometry** (region): one square per pair of corners.
 
+< Previous: [Rectangle: Directed](node-rectangle-directed) | Next: [Polygon](node-polygon) >
+
 ## Related
 
 - **In the modeling view:** [Square](draw-square) - draw the same square directly on the canvas.

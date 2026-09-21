@@ -75,6 +75,8 @@ The centred-rectangular (rhombic) lattice is the rectangular family's variant: a
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/cmm_notation.png" width="100%" alt="cmm symmetry elements - perpendicular mirrors + 2-folds on and off the mirrors: mirror lines, glide lines and rotation centres in international notation"></a>
 
+< Previous: [Oblique lattice](oblique-lattice) | Next: [Square lattice](square-lattice) >
+
 ## Related
 
 - [The 17 wallpaper groups](wallpaper-groups): the overview and the other lattices.

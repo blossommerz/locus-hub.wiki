@@ -60,6 +60,8 @@ Any line object carries a small **LINE / RAY** toggle in its row in the Layers p
 > [!TIP]
 > For where these objects register crossings with circles and ellipses, see [Circles & arcs](circles-arcs) and [Ellipses](ellipses).
 
+< Previous: [Typing coordinates](coordinate-entry) | Next: [Circles & arcs](circles-arcs) >
+
 ## Related
 
 - **In the node graph:** [Line](node-line) | [Segment](node-segment) | [Ray](node-ray) - build the same lines as nodes.

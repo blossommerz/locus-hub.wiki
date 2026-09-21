@@ -30,3 +30,5 @@ Sorts a mixed bundle of geometry into three clean streams by kind - so you can r
 - **Points** (point): the loose points.
 - **Curves** (curve): the open (unclosed) contours
 - **Regions** (region): the closed contours
+
+< Previous: [Control Points](node-control-points) | Next: [Filter by Area](node-filter-by-area) >

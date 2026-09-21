@@ -17,6 +17,8 @@
 
 Click anywhere to drop a point. It snaps to existing points, intersections, and guides as you hover. A free point can be dragged later; points pinned to a curve or computed from other objects update on their own.
 
+< Previous: [Select / Move](draw-select) | Next: [Segment](draw-segment) >
+
 ## Related
 
 - **In the node graph:** [Point](node-point) - build the same point as a node.

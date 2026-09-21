@@ -27,6 +27,8 @@
 
 - **Point** (point): the point at those coordinates.
 
+< Previous: [Primitives](nodes-primitives) | Next: [Point: Polar](node-point-polar) >
+
 ## Related
 
 - **In the modeling view:** [Point](draw-point) - draw the same point directly on the canvas.

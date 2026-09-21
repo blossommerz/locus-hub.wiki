@@ -31,6 +31,8 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/p2_notation.png" width="100%" alt="p2 symmetry elements - 2-fold rotations: mirror lines, glide lines and rotation centres in international notation"></a>
 
+< Previous: [The 17 wallpaper groups](wallpaper-groups) | Next: [Rectangular lattice](rectangular-lattice) >
+
 ## Related
 
 - [The 17 wallpaper groups](wallpaper-groups): the overview and the other lattices.

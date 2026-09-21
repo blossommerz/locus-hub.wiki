@@ -31,6 +31,8 @@ The most expressive of the keep family - you spell out exactly which items to ke
 
 Reach for it when the selection isn't a simple step ([Keep Every Nth](node-filter-by-index)) or a solid block ([Keep Range](node-keep-range)) - when you want an arbitrary, repeating, or hand-picked set.
 
+< Previous: [Keep Range](node-keep-range) | Next: [Math](node-math) >
+
 ## Related
 
 - [Text](node-text): holds the mask string you wire into Pattern

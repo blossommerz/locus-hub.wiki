@@ -55,6 +55,8 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/p6m_notation.png" width="100%" alt="p6m symmetry elements - full 6-fold symmetry, mirrors in all six directions: mirror lines, glide lines and rotation centres in international notation"></a>
 
+< Previous: [Square lattice](square-lattice) | Next: [Reading the symmetry notation](symmetry-notation) >
+
 ## Related
 
 - [The 17 wallpaper groups](wallpaper-groups): the overview and the other lattices.

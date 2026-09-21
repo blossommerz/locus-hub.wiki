@@ -27,6 +27,8 @@ If the chosen solution stops existing, the circle goes unresolved, the same way 
 
 Deleting any of the three objects deletes the tangent circle with it.
 
+< Previous: [Tangent](construct-tangent) | Next: [Circle Tangent to...](draw-circle-tangent-to) >
+
 ## Related
 
 - **In the node graph:** [Circle: Apollonius](node-circle-tangent) builds the same circle as a node, and returns **every** solution as a collection rather than asking you to pick one.

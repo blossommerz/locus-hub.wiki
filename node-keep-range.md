@@ -32,6 +32,8 @@ Keep Range takes a **slice** of a list by position - items Start through Start +
 
 It's the contiguous-run member of the keep family: [Keep Every Nth](node-filter-by-index) thins by a step, [Keep by Pattern](node-keep-by-pattern) selects by a mask, and Keep Range takes a solid block.
 
+< Previous: [Keep Every Nth](node-filter-by-index) | Next: [Keep by Pattern](node-keep-by-pattern) >
+
 ## Related
 
 - [Keep Every Nth](node-filter-by-index): keep every Nth item instead of a block

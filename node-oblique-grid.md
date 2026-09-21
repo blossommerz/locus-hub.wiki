@@ -59,6 +59,8 @@ Off, the **Spacing 1** and **Spacing 2** numbers set the steps. On, each axis st
 > [!NOTE]
 > Counts are rounded to whole numbers and floored at 1, and the total is capped at 250,000 sites, so a runaway slider cannot lock the app up.
 
+< Previous: [Grid](node-grid) | Next: [Triangular Grid](node-triangular-grid) >
+
 ## Related
 
 - [Grid](node-grid): the rectangular case, and what this node reduces to with no vectors wired.

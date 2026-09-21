@@ -58,3 +58,5 @@ Two forms have no ready-made point to reference, so Convert builds one:
 - A **two-edge angular** dimension takes the two edges' shared endpoint as its vertex, or an [Intersection Points](node-intersection-points) and [Nearest Point](node-nearest-point) pair when they do not share one, and each edge's endpoint on the measured side as an arm.
 
 A radial dimension on a three-point circle, and a sector with no edge endpoint inside it, are the two cases Convert still reports rather than guessing.
+
+< Previous: [Bake](bake) | Next: [Two-window mode](two-window) >

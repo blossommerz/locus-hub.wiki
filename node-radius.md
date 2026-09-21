@@ -33,3 +33,5 @@
 - **A circle or arc**: its exact radius.
 - **A segment, or two points**: the distance between the ends.
 - **Three or more points**: their average distance from the centroid.
+
+< Previous: [Angle](node-angle) | Next: [Area](node-area) >

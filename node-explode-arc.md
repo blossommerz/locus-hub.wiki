@@ -32,3 +32,5 @@
 - **Start** (point): the point where the arc begins.
 - **End** (point): the point where the arc ends.
 - **Radius** (number): the arc's radius, in **mm**.
+
+< Previous: [Explode Ray](node-explode-ray) | Next: [Explode Circle](node-explode-circle) >

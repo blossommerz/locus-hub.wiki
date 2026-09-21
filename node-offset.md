@@ -33,6 +33,8 @@
 - **A number**: one offset distance for the whole geometry.
 - **A value field**: each item is offset by the field's value at its own centroid, so different places in space get different offsets (image-driven).
 
+< Previous: [Mirror](node-mirror) | Next: [Fillet](node-fillet) >
+
 ## Related
 
 - [Image Sample](node-image-sample) | [Graph Mapper](node-graph-mapper): value-field sources for the **Distance** input.

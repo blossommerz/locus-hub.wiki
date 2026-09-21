@@ -16,3 +16,5 @@
 **Menu:** Edit > Snap to Intersections  |  **In depth:** [Canvas basics](canvas)
 
 With Snap to Intersections on, a dragged point jumps onto the exact crossing of two objects - the cue is a **blue ring with an x**.
+
+< Previous: [Snap to Objects](edit-snap-objects) | Next: [Snap to Guides](edit-snap-guides) >

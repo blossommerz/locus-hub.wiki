@@ -56,3 +56,5 @@ Two things follow from this:
 
 > [!TIP]
 > Because a default typed with N decimals always lines up with a step of that size, the `min,default,max` shorthand always produces a default that's already on the series.
+
+< Previous: [Adding & connecting nodes](adding-nodes) | Next: [Keeping the node graph tidy](organizing) >

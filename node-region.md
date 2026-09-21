@@ -27,6 +27,8 @@ Region takes loose **curves** you built in the node graph - segments and arcs - 
 
 - **Region** (region): the filled region(s).
 
+< Previous: [Combine](nodes-combine) | Next: [Auto Region](node-auto-region) >
+
 ## Related
 
 - **In the modeling view:** [Region](combine-region) - build the same region directly on the canvas.

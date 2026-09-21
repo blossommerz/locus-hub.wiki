@@ -17,6 +17,8 @@
 
 Define the ellipse first - centre, major-axis point, minor-axis point - then click a start and an end to trim it to an arc. Five clicks in all.
 
+< Previous: [Ellipse](draw-ellipse) | Next: [Rectangle (XY-aligned)](draw-rect-xy) >
+
 ## Related
 
 - **In the node graph:** [Elliptical Arc](node-elliptical-arc) - build the same elliptical arc as a node.

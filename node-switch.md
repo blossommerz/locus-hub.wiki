@@ -34,6 +34,8 @@ It is type-agnostic. Geometry, numbers, colours, strings and whole collections a
 
 If the chosen input has nothing wired to it, the output is empty geometry rather than an error or a missing value, so downstream nodes see exactly what they would see from any other empty source.
 
+< Previous: [List Length](node-list-length) | Next: [Reverse](node-reverse) >
+
 ## Related
 
 - [Toggle](node-toggle): the boolean source that usually drives it.

@@ -56,3 +56,5 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 <img src="images/icons/cmd-tool-dimension.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Radial](draw-dimension-radial)** - a radius or diameter dimension for a circle or arc.
 
 <img src="images/icons/cmd-tool-label.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Label](draw-label)** - a box of text on the canvas, typed in place and wrapped to the box you drew.
+
+< Previous: [View](menu-view) | Next: [Select / Move](draw-select) >

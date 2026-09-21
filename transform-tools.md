@@ -9,78 +9,64 @@
 
 # Transform tools
 
-*Move, rotate, scale, and mirror whole objects as live constructions - so editing the source updates the result.*
+*Move, scale and rotate the points a construction rests on, and everything built from them follows.*
+
+## What actually moves
+
+Locus does not transform objects. It transforms **points**.
+
+A circle is not a thing you can grab and resize: it is a center and a point on its edge, and it is exactly as big as those two points say it is. The same holds for every constructed object on the canvas. So the transform commands take the **free points** in your selection and move, resize or turn those. Everything built on top re-solves and follows.
+
+This is why the first step is almost always **Select Roots**. It walks a construction back to the foundational points it rests on and selects those, so the whole thing travels together instead of tearing apart. See [Selecting objects](selection).
+
+Points that are not free are left alone. A midpoint, an intersection, a point riding a curve: each is worked out from something else, so there is nothing in it to move.
+
+> [!IMPORTANT]
+> **Sharing a point? Detach first.**
+> Root points are often shared. Two objects built on the same free point both move when it moves, and no transform can take one without the other. When that is not what you want, select the object you want to free and run **Edit > Detach** before transforming. It copies the defining points to new free points of its own, so the object keeps its exact shape but stops depending on the points it was sharing. See [Duplicate, detach & ownership](duplicate-detach).
 
 ## The Transform menu
 
 <p align="center"><a href="images/diagrams/transform-tools.png"><img src="images/diagrams/transform-tools.png" width="100%" alt="The four canvas transform tools, each on an L-shaped motif. Move: the source dragged along a vector into a moved copy. Scale: a resized copy grown from a center along projection rays. Rotate: the original at 9 o'clock swept clockwise about a center into a rotated copy. Mirror: a reflected copy across a mirror line, its handedness flipped. In each the source is neutral, the result accent, and the tool's control (vector, center, arc, axis) in grey."></a></p>
 
-The Transform menu holds four ways to reshape an object directly on the canvas:
-**Move**, **Scale**, **Rotate**, and **Mirror** (reflect). Each one takes an
-existing object - or a whole group - and produces a live, same-kind result.
+Four commands, all with the same shape: **Move**, **Scale**, **Rotate**, and **Scale & Rotate**. Each asks for a **center** to work around, then a **reference** point, then a **handle** you drag:
 
-Before transforming, select the points you want to act on. Running **Select
-Roots** first is the usual setup: it grabs the foundational points so the whole
-construction moves together while everything built on top stays connected. See
-[Selecting objects](selection).
+- **Move**: shift the selected points by the amount you drag. Nothing resizes, nothing turns.
+- **Scale**: resize around the center. How far the handle sits from the center, against the reference, sets the factor.
+- **Rotate**: turn around the center, by the angle from the reference to the handle.
+- **Scale & Rotate**: both at once, sized and turned so the reference lands exactly on the handle.
 
-### Move, Scale, Rotate
-
-These three share one interaction. You pick a **center** to work around, then a
-**reference** point, then drag a **handle**:
-
-- **Move**: slide the selection by the amount you drag, no resizing or turning.
-- **Scale**: resize around the center; how far the handle sits from the center
-  versus the reference sets the factor.
-- **Rotate**: spin around the center by the angle between the reference and the
-  handle.
-
-You can also type exact values. Press a number key during the flow to open a
-value box - a factor for scale, degrees for rotate, or an offset for move - and
-apply it precisely.
+You can type exact values instead of dragging. Press a number key during the flow to open a value box: dx and dy for Move, a factor for Scale, degrees for Rotate, or a factor and an angle for Scale & Rotate.
 
 > [!NOTE]
 > Rotation counts **positive degrees as clockwise** on screen.
 
-While you drag, Locus draws feedback for the operation: a circle and line for
-scale, spokes and an arc for rotate, a vector for move. Reference and handle
-clicks snap to intersections and onto nearby curves.
+While you drag, Locus draws the operation: a vector for Move, a circle and line for Scale, spokes and an arc for Rotate. Reference and handle clicks snap in all the same ways a point does. See [Snapping while you draw](canvas#snapping-while-you-draw).
 
-### Mirror (reflect)
-
-Mirror reflects a whole object across an axis into a **live mirror image** of the
-same kind - segments stay segments, arcs stay arcs, circles keep their radius,
-and groups reflect their members. It's a selection command: select the object(s)
-to reflect plus one line, segment, or ray to use as the mirror axis, then run
-Mirror. If a single infinite line is selected, that's the axis; otherwise the
-last line you selected is used.
-
-## These are associative constructions
+## Why the construction survives
 
 <p align="center"><a href="images/diagrams/transform-assoc.png"><img src="images/diagrams/transform-assoc.png" width="90%" alt="A mirror as a live construction. Before: an original L and its mirror copy across the axis. After editing the original - its vertical prong drawn twice as tall - the mirror copy updates to match automatically. The copy follows the source."></a></p>
 
-The key thing about the Transform menu: every result stays **linked to its
-source**. If you go back and move, resize, or edit the original, the transformed
-copy updates to match automatically. Delete the source (or the axis, for a
-mirror) and the result goes with it. This is what makes these true
-constructions rather than one-time edits.
+Moving a root point is not an edit to the objects standing on it. Those objects never stored a position of their own: each one remembers how it was defined, so when the points underneath move, it works itself out again and lands where it belongs.
+
+That is what keeps a whole motif intact while you drag a single point, and why transforming a point something else depends on never breaks the dependency.
 
 > [!TIP]
-> Because the link is live, you can rough in a motif, mirror or array it, and then
-> keep refining the original - the whole arrangement follows along.
+> Rough a motif in, then keep refining it by dragging its root points. Everything built on them follows along, however deep the construction goes.
+
+## Mirror is different
+
+**Mirror** lives in the **Construct** menu, not here, and it is the one command in this family that really does act on an object rather than on points. Select the objects to reflect plus a line, segment or ray to use as the axis, then run Mirror. If a single infinite line is selected that is the axis; otherwise the last line you selected is used.
+
+It builds a **live mirror image** of the same kind: segments stay segments, arcs stay arcs, circles keep their radius, groups reflect their members. Edit the original and the reflection follows. Delete the original, or the axis, and the reflection goes with it.
 
 ## Not the same as node-graph arrays
 
-Don't confuse these construction transforms with the array nodes in the node
-graph, which stamp out many copies on a grid:
+Don't confuse these with the array nodes in the node graph, which stamp out many copies on a grid:
 
 - **Array**: a plain orthogonal grid: a count and spacing in X and Y.
-- **Array: Directed** - tiles along two arbitrary directions instead of straight
-  rows and columns, for sheared, oblique, hexagonal, or centered lattices. It
-  also offers an **Upright** option to keep a slanted lattice from leaning, so
-  the overall block trends rectangular while every cell still lands exactly on
-  the lattice.
+- **Array: Directed**: tiles along two arbitrary directions instead of straight rows and columns, for sheared, oblique, hexagonal, or centered lattices. It also offers an **Upright** option to keep a slanted lattice from leaning, so the overall block trends rectangular while every cell still lands exactly on the lattice.
 
-Reach for the Transform menu when you want to move or reflect a specific object
-and have edits follow; reach for the array nodes when you want a field of
-repeats. See the [node graph](node-library) for arrays.
+Reach for the Transform menu when you want to shift the points a drawing rests on and have everything follow; reach for the array nodes when you want a field of repeats. See the [node graph](node-library) for arrays.
+
+< Previous: [Selecting objects](selection) | Next: [Align & distribute](align-distribute) >

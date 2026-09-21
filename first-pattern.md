@@ -153,6 +153,8 @@ Because the realized lines are real objects, you can construct on them - draw a 
 
 You've now gone the whole way around the circuit: a construction in the Modeling window, sent into the node graph, rotated, driven by a slider, shaped by a little arithmetic, and brought back into the model as real geometry. That's Locus Studio end to end.
 
+< Previous: [Interface tour](interface-tour) | Next: [Canvas basics](canvas) >
+
 ## Related
 
 - [Community & support](community): ask questions, share your work, and get a license.

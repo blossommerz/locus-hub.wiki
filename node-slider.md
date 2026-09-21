@@ -36,3 +36,5 @@ Double-click the slider's number to open its config and set:
 
 > [!TIP]
 > Reach for a **Number** node instead when you want a fixed constant you rarely change, and a **Random** node when you want a value picked from a series for you. See [Input nodes](nodes-input).
+
+< Previous: [Input](nodes-input) | Next: [Number](node-number) >

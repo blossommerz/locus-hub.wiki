@@ -27,6 +27,8 @@ Polygon joins an ordered list of **points** into a closed, filled **region** - e
 
 - **Region** (region): the closed filled shape.
 
+< Previous: [Square](node-square) | Next: [Grid](node-grid) >
+
 ## Related
 
 - [Region](node-region): close existing curves instead of points.

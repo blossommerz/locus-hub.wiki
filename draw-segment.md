@@ -17,6 +17,8 @@
 
 Click the two endpoints. A segment is finite - it only registers crossings **between** its ends, so use a **line** if you need crossings out past the points.
 
+< Previous: [Point](draw-point) | Next: [Line](draw-line) >
+
 ## Related
 
 - **In the node graph:** [Segment](node-segment) - build the same segment as a node.

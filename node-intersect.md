@@ -26,6 +26,8 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 - **Region** (region): the overlapping area of A and B.
 
+< Previous: [Union](node-union) | Next: [Difference](node-difference) >
+
 ## Related
 
 - **In the modeling view:** [Intersect](combine-intersect) - apply the same intersection directly on the canvas.

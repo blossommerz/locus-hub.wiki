@@ -109,3 +109,5 @@ A second toggle, **Full mouse visualizer**, only matters while Video recording m
 
 > [!TIP]
 > Most preferences apply the moment you change them. The one exception is language, which reloads the window so every menu and label rebuilds - see [Language & internationalization](internationalization). Your drawing comes back with the reload, unsaved changes included, so switching the language never costs you work. In the rare case a drawing is too large to carry across (very large embedded images), Locus asks first with the same Save / Discard / Cancel choice as New and Open; Cancel keeps the current language.
+
+< Previous: [Versioning](versioning) | Next: [Themes](themes) >

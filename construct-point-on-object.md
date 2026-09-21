@@ -16,3 +16,5 @@
 **Menu:** Construct > Point on Object  |  **In depth:** [Points](points)
 
 Click the object you want to pin to, then drop the point on it - it stays locked to that curve and slides along it when dragged.
+
+< Previous: [Divide](construct-divide) | Next: [Perpendicular Bisector](construct-perpendicular-bisector) >

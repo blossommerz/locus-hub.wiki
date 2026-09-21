@@ -50,6 +50,8 @@ Each edge segment has a direction, and it is always the way you would read it: *
 - **Find the middle.** Center gives you a rotation pivot or a place to put a label without drawing any construction for it.
 - **Read the size.** Width and Height are plain numbers, so they can drive a [Slider](node-slider) range, feed [Math](node-math), or just be read off in [Inspect](node-data-box).
 
+< Previous: [Area](node-area) | Next: [Series](node-series) >
+
 ## Related
 
 - [Auto Mirror](auto-mirror) and [Auto Array](auto-array) - the library clusters built on this node

@@ -28,6 +28,8 @@ There are two ways to hand it the segment to bisect, and you use **one or the ot
 
 - **Line** (curve): the perpendicular bisector line.
 
+< Previous: [Parallel](node-parallel) | Next: [Angle Bisector](node-angle-bisector) >
+
 ## Related
 
 - **In the modeling view:** [Perpendicular Bisector](construct-perpendicular-bisector) - construct the same perpendicular bisector directly on the canvas.

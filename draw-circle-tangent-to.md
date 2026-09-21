@@ -36,6 +36,8 @@ Both tools make tangent circles, and they answer different questions:
 - **This tool** fixes the **centre** and finds the radius. One object to touch.
 - **[Circle: Apollonius](construct-circle-tangent)** fixes **three things to touch** and finds the centre and radius. That is the classical problem, and it can have up to eight answers.
 
+< Previous: [Circle: Apollonius](construct-circle-tangent) | Next: [Intersection Point](construct-intersection-point) >
+
 ## Related
 
 - **In the node graph:** [Circle Tangent to...](node-circle-tangent-to) - build the same circle as a node.

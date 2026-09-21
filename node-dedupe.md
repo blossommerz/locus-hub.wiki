@@ -28,3 +28,5 @@ the coincident copies a Rotate leaves at a pattern's symmetry
 ## Outputs
 
 - **Geometry** (any): the geometry with duplicates removed.
+
+< Previous: [Group by Shape](node-group-by-shape) | Next: [Weld Vertices](node-weld-vertices) >

@@ -16,3 +16,5 @@
 **Menu:** Edit > Bake  |  **In depth:** [Bake](bake)
 
 Bake freezes a Realize node's output into ordinary free geometry, cutting its live link to the node graph so you can edit it by hand.
+
+< Previous: [Detach](edit-detach) | Next: [Clean Up](edit-cleanup) >

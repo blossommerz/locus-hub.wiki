@@ -43,6 +43,8 @@ Wire a Random Per-Point field into Index for a different variant per site (a til
 
 **Rotation** and **Scale** behave like [Place](node-place)'s: a number applies uniformly, a value field samples where each copy lands.
 
+< Previous: [Place](node-place) | Next: [RotateVariant](node-rotatevariant) >
+
 ## Related
 
 - [Place](node-place): the single-shape version | [RotateVariant](node-rotatevariant) | [MirrorVariant](node-mirrorvariant) | [RotateMirrorVariant](node-rotatemirrorvariant) - the same idea with rotation and reflection.

@@ -54,6 +54,8 @@ When you drop a cluster into your node graph, it brings its own **embedded copy*
 > **Confirm against the build**
 > The wallpaper groups here work through the shipped cluster presets - that path is real and all 17 groups are covered. A separate, dedicated built-in symmetry engine (a more polished, one-click way to switch groups) is still in development. Treat the clusters as the current way to work, and check your build before assuming a standalone engine is present.
 
+< Previous: [Two-window mode](two-window) | Next: [Oblique lattice](oblique-lattice) >
+
 ## Related
 
 - [Reading the symmetry notation](symmetry-notation): how to read the group codes, and the classic reference chart.

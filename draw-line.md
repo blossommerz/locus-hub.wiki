@@ -17,6 +17,8 @@
 
 Click two points; the line runs infinitely both ways through them and registers crossings along its whole length. Its defining points stay editable.
 
+< Previous: [Segment](draw-segment) | Next: [Ray](draw-ray) >
+
 ## Related
 
 - **In the node graph:** [Line](node-line) - build the same line as a node.

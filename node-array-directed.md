@@ -41,3 +41,5 @@ Each basis vector is typed *any* and can be given two geometry-native ways:
 
 - **A segment**: its a->b displacement is the vector (direction and length built in).
 - **A point, paired with the node's Base point**: the vector is *tip - base*. A point on its own is a *location*, not a vector, so without a Base point it produces nothing (there is no from-origin guess).
+
+< Previous: [Array](node-array) | Next: [Place](node-place) >

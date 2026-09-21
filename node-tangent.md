@@ -41,6 +41,8 @@ From any external point there are **two** tangent lines to a circle - one touchi
 
 Flip the toggle to swap to the other tangent; wire a [Toggle](node-toggle) node into **Side** to drive the choice from elsewhere in the graph, or to sweep both. (In the Modeling [Tangent](construct-tangent) tool you pick the side by dragging the tangent point instead - this toggle is the node's stand-in for that.)
 
+< Previous: [Angle Bisector](node-angle-bisector) | Next: [Midpoint](node-midpoint) >
+
 ## Related
 
 - **In the modeling view:** [Tangent](construct-tangent) - construct the same tangent directly on the canvas.

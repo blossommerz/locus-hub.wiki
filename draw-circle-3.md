@@ -17,6 +17,8 @@
 
 Click three points; Locus fits the one circle that passes through all of them. Move any point and the circle re-fits.
 
+< Previous: [Compass Circle](draw-compass-circle) | Next: [Arc](draw-arc) >
+
 ## Related
 
 - **In the node graph:** [Circle: 3 Points](node-circle-3-points) - build the same circle as a node.

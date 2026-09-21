@@ -116,6 +116,8 @@ The two windows exchange geometry through two nodes:
 Everything you build ultimately flows across this bridge. See
 **[Bridging Modeling & Nodes](realize)**.
 
+< Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) >
+
 ## Related
 
 - [Community & support](community): ask questions, share your work, and get a license.

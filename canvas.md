@@ -115,3 +115,5 @@ Hold Shift while you drag to add the marquee's catch to your current selection i
 **Right-click empty canvas** to relaunch whichever drawing tool you used most recently - the same AutoCAD-style repeat you'd expect from a right-click with nothing selected. It only fires over blank space: right-click an object and you get that object's own context menu (a dimension, for instance, offers to switch its type) instead.
 
 **Return / Enter** does the same thing from the keyboard, and it survives pressing **Esc** first - Locus remembers the last tool you drew with even after Escape drops you back to Select, so Return brings it right back. Either way, the repeat is blocked while a command is mid-gesture (a multi-click pick, a tick session, a partially-placed dimension), so it can never strand half-built geometry. See [Keyboard shortcuts](shortcuts) for the full key.
+
+< Previous: [Your first pattern](first-pattern) | Next: [Points](points) >

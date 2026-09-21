@@ -33,6 +33,8 @@ Two regions are the same shape when their boundaries are **congruent** - the sam
 - **Mirror** on -> left- and right-handed versions group together.
 - **Angle** on -> every rotation of a shape groups together; off -> each orientation is its own group.
 
+< Previous: [Sort](node-sort) | Next: [Dedupe](node-dedupe) >
+
 ## Related
 
 - [Auto Region](node-auto-region): turn a tiling's curves into the regions you then group.

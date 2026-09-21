@@ -43,6 +43,8 @@ There is only one lattice vector here, because there is only one spacing: the eq
 > [!NOTE]
 > Counts are rounded to whole numbers and floored at 1, and the total is capped at 250,000 sites.
 
+< Previous: [Oblique Grid](node-oblique-grid) | Next: [Construct](nodes-construct) >
+
 ## Related
 
 - [Grid](node-grid): the rectangular case.

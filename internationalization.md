@@ -75,3 +75,5 @@ If a specific Help page hasn't been translated yet, that page falls back to the 
 > [!CAUTION]
 > **Confirm against the build**
 > Internationalization is an evolving system, and not every string in the app is translated yet. Some newer or less-common text may still appear in English regardless of your language choice. Confirm coverage against the version you're running.
+
+< Previous: [Screencast mode](screencast-mode) | Next: [Keyboard shortcuts](shortcuts) >

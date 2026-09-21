@@ -17,6 +17,8 @@
 
 Click two adjacent corners to set the base edge at any angle, then a third click to set the width.
 
+< Previous: [Rectangle (XY-aligned)](draw-rect-xy) | Next: [Square](draw-square) >
+
 ## Related
 
 - **In the node graph:** [Rectangle: Directed](node-rectangle-directed) - build the same rectangle as a node.

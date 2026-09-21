@@ -27,6 +27,8 @@
 
 Flips a list end-for-end. Handy just before an index-driven map when you want the sequence to run the other way, or alongside [Shift](node-shift) and [Sort](node-sort) when you're arranging a set of items into the right order for [Place](node-place) or a variant stamp - the three list-order nodes compose cleanly.
 
+< Previous: [Switch](node-switch) | Next: [Shift](node-shift) >
+
 ## Related
 
 - [Shift](node-shift): rotate the order instead of reversing it

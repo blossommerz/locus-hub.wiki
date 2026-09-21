@@ -23,3 +23,5 @@ The **Toggle** outputs a single on/off value. Wire it into any boolean input - f
 
 > [!NOTE]
 > Toggle feeds boolean inputs specifically. For a number that switches between discrete values, use a [Slider](node-slider) or [Number](node-number) instead.
+
+< Previous: [Text](node-text) | Next: [Color](node-color) >

@@ -17,6 +17,8 @@
 
 Click the centre, then a point the circle passes through. Drag either later and the circle updates.
 
+< Previous: [Ray](draw-ray) | Next: [Compass Circle](draw-compass-circle) >
+
 ## Related
 
 - **In the node graph:** [Circle: Center Point](node-circle-center-point) - build the same circle as a node.

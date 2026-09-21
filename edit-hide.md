@@ -16,3 +16,5 @@
 **Menu:** Edit > Hide  |  **In depth:** [The Layers panel](layers-panel)
 
 Hide removes the selection from view without deleting it; click the eye toggle in the Layers panel to bring it back.
+
+< Previous: [Duplicate](edit-duplicate) | Next: [Detach](edit-detach) >

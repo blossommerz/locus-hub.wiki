@@ -36,6 +36,8 @@ Reach for the version number when you're:
 > [!TIP]
 > When in doubt, open About and copy the number verbatim. A precise version turns "it's broken" into something that can actually be pinned down.
 
+< Previous: [Importing artwork](import) | Next: [Preferences](preferences) >
+
 ## Related
 
 - [The .locus file](locus-format)

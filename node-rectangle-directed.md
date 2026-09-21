@@ -48,6 +48,8 @@ Wire a value field into **Width** (for example [Image Sample](node-image-sample)
 
 - **Geometry** (region): one rectangle per pair of corners.
 
+< Previous: [Rectangle: XY-Aligned](node-rectangle-xy-aligned) | Next: [Square](node-square) >
+
 ## Related
 
 - **In the modeling view:** [Rectangle (directed)](draw-rect-directed) - draw the same rectangle directly on the canvas.

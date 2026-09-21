@@ -54,3 +54,5 @@ The terms you'll run into most often across the modeling canvas, the node graph,
 - **`_rand`**: a naming tag for patterns that use controlled randomness. The variation is constrained inside a wallpaper group, so the overall result stays a strict repeating symmetry.
 
 - **Wallpaper group**: one of the 17 mathematical ways a motif can repeat to tile a flat plane. Every Locus pattern maps to one of them.
+
+< Previous: [Data-type reference](data-types) | Next: [Credits](credits) >

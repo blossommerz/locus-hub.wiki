@@ -24,3 +24,5 @@ Add these from **Image & Fields** in the node menu. Each links to its own page.
 <img src="images/icons/node-graph-mapper.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Graph Mapper](node-graph-mapper)** - remap a value (or a field) through an editable Photoshop-Curves-style curve; drag points on the node, scale into Out Min/Max.
 
 <img src="images/icons/node-blur.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Blur](node-blur)** - soften an image or a field over a disc of the given Radius; Strength mixes the result back with the original.
+
+< Previous: [Polar Warp](node-polar-warp) | Next: [Image](node-image) >

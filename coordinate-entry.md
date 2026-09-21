@@ -48,6 +48,8 @@ To reposition an existing point, expand its row in the Layers panel and edit its
 > [!NOTE]
 > **The node graph has its own version of this.** Typing `x, y` into the **node search** creates a Point *node* at those coordinates, with the same relative-offset rule. It differs in one way that matters: node search does **not** convert from your working unit, because node numbers are always millimeters. See [Adding & connecting nodes](adding-nodes#coordinate-shorthand-x-y).
 
+< Previous: [Points](points) | Next: [Lines, rays & segments](lines) >
+
 ## Related
 
 - [Points](points) | [Preferences](preferences) | [Adding & connecting nodes](adding-nodes)

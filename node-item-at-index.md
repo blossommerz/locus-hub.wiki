@@ -37,6 +37,8 @@ That is what makes a per-item pick possible: a [Series](node-series) of seeds th
 
 Geometry items are not the only thing it reads. A plain list of colours, numbers or strings, the kind [Collect](node-collect) produces from non-geometry inputs, indexes by position under the same contract: 0-based, negative counting from the end.
 
+< Previous: [Collect](node-collect) | Next: [List Length](node-list-length) >
+
 ## Related
 
 - [Collect](node-collect): build the list to index into | [List Length](node-list-length) - how many items there are, which bounds the Index.

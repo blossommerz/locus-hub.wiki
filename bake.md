@@ -42,3 +42,5 @@ These are two different "cut it loose" operations, and the distinction matters:
 - **Bake** severs a node-**made** object from the **node graph**.
 
 The rule of thumb: **Detach cuts from the construction; Bake cuts from the node graph.**
+
+< Previous: [Reference](reference) | Next: [Convert to Nodes](convert-to-nodes) >

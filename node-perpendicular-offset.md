@@ -35,6 +35,8 @@ The point is `From + perpUnit(a->b) | d`. The distance `d` is, in order:
 2. else, with **Edge Length** on, the signed length of a->b (its sign taken from Distance);
 3. else the literal **Distance**.
 
+< Previous: [Nearest Point](node-nearest-point) | Next: [Tick](node-tick) >
+
 ## Related
 
 - **In the modeling view:** the far corners of a [Rectangle (directed)](draw-rect-directed) and a [Square](draw-square) are perpendicular offsets from the base edge - this node is their twin.

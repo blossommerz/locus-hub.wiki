@@ -17,6 +17,8 @@
 
 Pick a center, then drag a handle to resize the selected free points around that center.
 
+< Previous: [Move](transform-move) | Next: [Rotate](transform-rotate) >
+
 ## Related
 
 - **In the node graph:** [Scale](node-scale) - apply the same scaling as a node.

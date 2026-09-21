@@ -26,6 +26,8 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 - **Region** (region): A and B merged into one region.
 
+< Previous: [Auto Region](node-auto-region) | Next: [Intersect](node-intersect) >
+
 ## Related
 
 - **In the modeling view:** [Union](combine-union) - apply the same union directly on the canvas.

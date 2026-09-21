@@ -32,3 +32,5 @@ An infinite construction line is drawn far past its two defining points, but it 
 
 - **Point 1** (point): the line's first defining point.
 - **Point 2** (point): the line's second defining point.
+
+< Previous: [Explode Segment](node-explode-segment) | Next: [Explode Ray](node-explode-ray) >

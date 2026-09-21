@@ -38,6 +38,8 @@ Older designs saved as **`.locus.json`** still open normally - you don't need to
 > [!TIP]
 > Treat the `.locus` file as the master. Exports like SVG or DXF are one-way, flattened snapshots for output - they don't carry your construction or node graph back. Keep the `.locus` if you'll want to edit the design later. See [Exporting SVG](export-svg) and [Exporting DXF](export-dxf).
 
+< Previous: [Field-aware nodes](field-nodes) | Next: [Saving & opening](save-open) >
+
 ## Related
 
 - [Saving & opening](save-open)

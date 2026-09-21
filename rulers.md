@@ -32,3 +32,5 @@ When rulers are on, the drawing area insets slightly to make room for them. Your
 
 > [!TIP]
 > Rulers pair naturally with guides. Read a position off a ruler, then drag a guide in from the ruler edge to lock construction to that line. See [Guides](guides).
+
+< Previous: [Dimensions](dimensions) | Next: [Guides](guides) >

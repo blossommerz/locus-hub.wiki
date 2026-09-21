@@ -32,3 +32,5 @@
 ## Outputs
 
 - **Geometry** (any): the grid of copies as a list, each cell its own group.
+
+< Previous: [Chamfer](node-chamfer) | Next: [Array: Directed](node-array-directed) >

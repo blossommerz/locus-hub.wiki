@@ -25,6 +25,8 @@
 
 - **Dimension** (any): a **dimension** payload, materialized into a real model dimension by [Realize](node-realize). The output is a **list** (each entry indexes its own points), so wire it through [Collect](node-collect) to gather many dimensions at once.
 
+< Previous: [Tick](node-tick) | Next: [Dimension: Angle](node-dimension-angle) >
+
 ## Related
 
 - **In the modeling view:** [Dimension: Linear](draw-dimension) - draw the same dimension by hand.

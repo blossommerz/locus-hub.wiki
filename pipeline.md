@@ -53,3 +53,5 @@ image drives a different effect. Here it is end to end.
 ## Next
 
 See [Field-aware nodes](field-nodes) for which inputs read a field.
+
+< Previous: [Phyllotaxis](phyllotaxis) | Next: [Field-aware nodes](field-nodes) >

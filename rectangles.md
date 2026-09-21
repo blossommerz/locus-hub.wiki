@@ -36,6 +36,8 @@ Rectangles and squares draw as an **outline group**, not a filled block of color
 
 Because the corners are real points, you can drag any corner to resize, and the shape stays a proper rectangle as you do. Deleting the rectangle removes its whole group cleanly. A rectangle with zero width or height is rejected, so you can't accidentally create a flat one.
 
+< Previous: [Compass & straightedge](compass-straightedge) | Next: [Constraining with Shift](constrain) >
+
 ## Related
 
 - **In the node graph:** [Rectangle: XY-Aligned](node-rectangle-xy-aligned) | [Rectangle: Directed](node-rectangle-directed) | [Square](node-square) - build the same rectangles as nodes.

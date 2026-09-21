@@ -28,6 +28,8 @@ Two diagonally opposite corners define an upright rectangle whose sides run alon
 
 - **Geometry** (region): one rectangle per pair of corners.
 
+< Previous: [Elliptical Arc](node-elliptical-arc) | Next: [Rectangle: Directed](node-rectangle-directed) >
+
 ## Related
 
 - **In the modeling view:** [Rectangle (XY-aligned)](draw-rect-xy) - draw the same rectangle directly on the canvas.

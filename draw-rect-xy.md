@@ -17,6 +17,8 @@
 
 Click two opposite corners; the rectangle stays aligned to the X and Y axes.
 
+< Previous: [Elliptical Arc](draw-elliptical-arc) | Next: [Rectangle (directed)](draw-rect-directed) >
+
 ## Related
 
 - **In the node graph:** [Rectangle: XY-Aligned](node-rectangle-xy-aligned) - build the same rectangle as a node.

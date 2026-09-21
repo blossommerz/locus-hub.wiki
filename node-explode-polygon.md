@@ -32,3 +32,5 @@ Breaks a rectangle, square, or other straight-edged closed shape into its parts:
 
 - **Corners** (point): the shape's corner points.
 - **Edges** (curve): each side as its own segment.
+
+< Previous: [Explode Circle](node-explode-circle) | Next: [Vertices](node-vertices) >

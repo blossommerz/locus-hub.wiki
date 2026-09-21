@@ -27,3 +27,5 @@
 ## Outputs
 
 - **Angle** (number): the interior angle in degrees (0-180).
+
+< Previous: [Length](node-length) | Next: [Radius](node-radius) >

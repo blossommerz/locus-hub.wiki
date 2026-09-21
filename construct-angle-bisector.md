@@ -17,6 +17,8 @@
 
 Pick a vertex and two arms (points or objects). Turn on **Only Ray** for a half-line from the vertex instead of a full line.
 
+< Previous: [Perpendicular Bisector](construct-perpendicular-bisector) | Next: [Tangent](construct-tangent) >
+
 ## Related
 
 - **In the node graph:** [Angle Bisector](node-angle-bisector) - build the same angle bisector as a node.

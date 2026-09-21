@@ -66,3 +66,5 @@ Your theme is remembered **per machine** (it's stored in the app's local setting
 
 > [!CAUTION]
 > **Confirm against the build.** The Themes system is new (added in v0.1.238). The set of presets and swatches is expected to grow, so check the exact options against the version you're running.
+
+< Previous: [Preferences](preferences) | Next: [Screencast mode](screencast-mode) >

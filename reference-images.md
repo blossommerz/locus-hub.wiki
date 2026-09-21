@@ -42,3 +42,5 @@ If you want the picture to shape your pattern rather than just guide your hand, 
 
 > [!NOTE]
 > Rule of thumb: import a reference image when you want to *trace or align by eye*; use an image-driven field when you want the image itself to *generate* geometry.
+
+< Previous: [Guides](guides) | Next: [The Layers panel](layers-panel) >

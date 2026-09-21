@@ -16,3 +16,5 @@
 **Menu:** Edit > Snap to Points  |  **In depth:** [Canvas basics](canvas)
 
 With Snap to Points on, a dragged point jumps onto existing points as you get close - the app shows a **gold dot with a ring** at the point it will land on.
+
+< Previous: [Reference in Nodes](edit-reference-nodes) | Next: [Snap to Objects](edit-snap-objects) >

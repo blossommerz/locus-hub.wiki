@@ -44,3 +44,5 @@ Add these from **Construct** in the node menu. Each links to its own page.
 <img src="images/icons/node-dimension-radial.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Radial](node-dimension-radial)** - a radius (or diameter) dimension from a centre point and a rim point.
 
 <img src="images/icons/node-arrow-style.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Arrow Style](node-arrow-style)** - put arrowheads on a dimension, or bake them onto any open curve's ends; the dimension twin of Style.
+
+< Previous: [Triangular Grid](node-triangular-grid) | Next: [Perpendicular](node-perpendicular) >

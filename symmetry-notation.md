@@ -73,6 +73,8 @@ That combination - a notation you can *read* and a method you can *follow* - is 
 
 Every group's **symmetry-elements** figure - the notation view on its [lattice page](wallpaper-groups) - draws exactly these elements: mirror lines as double lines, glide lines dashed, and rotation centres as the hexagon / square / triangle / diamond glyphs. The code, the chart, and the figure all describe the same symmetry three ways. The cluster itself hands you the tiling and its fundamental domain; the domain's corners are the cell vectors, so the symmetry sits exactly where the figure says it does.
 
+< Previous: [Hexagonal lattice](hexagonal-lattice) | Next: [The random-tiler system](random-tiler) >
+
 ## Related
 
 - [The 17 wallpaper groups](wallpaper-groups): every group as a cluster preset, with its tiling, cluster node, and notation diagram.

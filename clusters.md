@@ -86,3 +86,5 @@ Inside a cluster, these two nodes declare its sockets - they're only available w
 <img src="images/icons/node-cluster-input.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Input](node-cluster-input)** - declare a cluster input socket.
 
 <img src="images/icons/node-cluster-output.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Output](node-cluster-output)** - declare a cluster output socket.
+
+< Previous: [Inspect](node-data-box) | Next: [Input](node-cluster-input) >

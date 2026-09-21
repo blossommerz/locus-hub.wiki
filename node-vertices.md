@@ -31,6 +31,8 @@ Vertices pulls out the corner points of whatever you feed it. It's chiefly an **
 
 Colour it apart from [Control Points](node-control-points) to tell a shape's corners from its curve handles.
 
+< Previous: [Explode Rectangle / Polygon](node-explode-polygon) | Next: [Control Points](node-control-points) >
+
 ## Related
 
 - [Control Points](node-control-points): the Bézier handles, the companion to corners

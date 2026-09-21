@@ -34,6 +34,8 @@ Collect handles two kinds of input and never mixes them.
 
 **Plain values** - colours, numbers, strings - come out as an ordinary list instead. A Collect of [Color](node-color) nodes gives you a **colour list**, which [Item at Index](node-item-at-index) can index and which the [Style](node-style) node's Fill and Stroke accept directly. If both kinds are wired in, geometry wins.
 
+< Previous: [Series](node-series) | Next: [Item at Index](node-item-at-index) >
+
 ## Related
 
 - [Item at Index](node-item-at-index): pull one item back out by position | [List Length](node-list-length) - count what's in the list.

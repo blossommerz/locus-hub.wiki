@@ -1,0 +1,23 @@
+<!-- breadcrumb -->
+[Home](Home) > [Combine](menu-combine) > Paint Region
+
+< Previous: [Fill](combine-fill) | Next: [Auto Region](combine-autoregion) >
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-tool-paint.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Paint Region (tool)</h1>
+
+*Drag across enclosed spaces to sweep them into one fill.*
+
+**Menu:** Combine > Paint Region  |  **In depth:** [Regions & booleans](regions-booleans)
+
+Pick up the tool and drag across the enclosed spaces you want. Every space the cursor crosses joins a single fill, cut from the surrounding curves. It is the fast way to paint a shape out of a crossing lattice: one stroke instead of a click per cell.
+
+With a fill already selected, **Shift-drag** adds more spaces to it and **Alt-drag** takes spaces back out.
+
+> [!TIP]
+> Reach for [Fill](combine-fill) when you want one space, Paint Region when you want a run of them, and [Auto Region](combine-autoregion) when you want every space at once.
+
+< Previous: [Fill](combine-fill) | Next: [Auto Region](combine-autoregion) >

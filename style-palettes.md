@@ -61,6 +61,8 @@ Dash is matched too: a dashed object never collapses onto a solid swatch (or ISO
 > [!TIP]
 > Palettes change **how** a drawing reads - its ink - not the geometry. Re-ink is the fastest way to see a construction as pencil, as a blueprint, or in the ISO drafting register without redrawing anything.
 
+< Previous: [Weld & seams](weld-seams) | Next: [Dimensions](dimensions) >
+
 ## Related
 
 - [The Layers panel](layers-panel): where the style strip lives

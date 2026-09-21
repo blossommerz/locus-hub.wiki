@@ -33,6 +33,8 @@
 - **A number**: the whole geometry is scaled by that factor about the **Center** point, or about its own centroid when Center is unwired.
 - **A value field**: each item is scaled **in place** about its own centroid by the field's value there (Center is ignored). This is the canonical image-driven halftone: shapes grow and shrink by tone.
 
+< Previous: [Rotate](node-rotate) | Next: [Mirror](node-mirror) >
+
 ## Related
 
 - **In the modeling view:** [Scale](transform-scale) - apply the same scaling directly on the canvas.

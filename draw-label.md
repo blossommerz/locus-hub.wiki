@@ -37,6 +37,8 @@ Type **size** is in millimetres, like everything else on the canvas, so a label 
 
 A label is a **modeling** object: you place it, you type into it, it stays where you put it. The [Text](node-text) node is the node-side counterpart, for text a graph produces.
 
+< Previous: [Dimension: Radial](draw-dimension-radial) | Next: [Construct](menu-construct) >
+
 ## Related
 
 - [The Layers panel](layers-panel) - where a label's size, font and alignment live.

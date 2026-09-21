@@ -47,6 +47,8 @@ The installer is code-signed, so Windows runs it without a SmartScreen warning.
 > know on [Discussions](https://github.com/blossommerz/locus-hub/discussions) if it
 > happens again.
 
+< Previous: [Community & support](community) | Next: [Licensing & activation](licensing) >
+
 ## Related
 
 - [Licensing & activation](licensing): how saving and exporting are unlocked.

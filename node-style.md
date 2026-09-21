@@ -44,3 +44,5 @@ Build the list with [Collect](node-collect): wire several [Color](node-color) no
 - **A number**: one stroke width for every object, as before.
 - **A value field**: each object gets its own width, read from the field once at the object's centre - so a tiling under an [Image Sample](node-image-sample) field (through a [Graph Mapper](node-graph-mapper) if you want to shape the response) draws each tile with a line weight that follows the image's tone at that spot. A region with holes is one object and gets one width. A ray reads the field at its start point; a dimension at its first point. A negative field value gives width 0, never a negative stroke.
 - **A list**: each object takes the width at its own index. Unlike a colour list, a width list does not cycle: objects past the end of a short list get width 0 (no stroke), and extra values are ignored.
+
+< Previous: [Display](nodes-display) | Next: [Preview](node-preview) >

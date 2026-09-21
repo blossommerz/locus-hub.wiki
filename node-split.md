@@ -36,6 +36,8 @@ Each face is its own region, so the output is a list you can act on piece by pie
 > [!TIP]
 > A big shatter - hundreds of overlapping regions - is expensive to solve. Reach for [Split (Manual)](node-split-manual) when you want it to run only on a trigger, parking the result between pulses.
 
+< Previous: [Difference](node-difference) | Next: [Split (Manual)](node-split-manual) >
+
 ## Related
 
 - [Split (Manual)](node-split-manual): the same shatter, run only when a trigger fires

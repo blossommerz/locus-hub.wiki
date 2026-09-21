@@ -27,3 +27,5 @@
 ## Outputs
 
 - **Geometry** (any): the corner-beveled geometry.
+
+< Previous: [Fillet](node-fillet) | Next: [Array](node-array) >

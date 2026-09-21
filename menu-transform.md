@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Transform
 
-< Previous: [Difference](combine-difference) | Next: [Move](transform-move) >
+< Previous: [Split (Bake)](combine-split) | Next: [Move](transform-move) >
 
 # Modeling Menus
 
@@ -22,3 +22,5 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 <img src="images/icons/cmd-edit-transform.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Scale & Rotate](transform-scale-rotate)** - scale and rotate at once so a reference point lands on the handle.
 
 <img src="images/icons/cmd-tool-mirror.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Mirror](transform-mirror)** - reflect the selected objects across a mirror axis (a line, segment, ray, or two points).
+
+< Previous: [Split (Bake)](combine-split) | Next: [Move](transform-move) >

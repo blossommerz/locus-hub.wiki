@@ -16,3 +16,5 @@
 **Menu:** Draw > Compass  |  **In depth:** [Compass & straightedge](compass-straightedge)
 
 Draw a construction circle from a centre and a point, tick the crossings you want, then finish - the circle tucks away into a hidden helper group, leaving just the ticks.
+
+< Previous: [Straightedge](draw-straightedge) | Next: [Compass: Radius](draw-compass-radius) >

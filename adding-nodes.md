@@ -74,3 +74,5 @@ This is the fast way to drop a Rotate or a Style into the middle of a finished c
 
 > [!NOTE]
 > Renaming a node is a label only - it doesn't change what the node does or how it connects.
+
+< Previous: [Sockets & wires](sockets-and-wires) | Next: [Sliders & number inputs](sliders) >

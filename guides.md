@@ -54,3 +54,5 @@ Guides count in general intersection testing too, not just this preview: click n
 
 > [!NOTE]
 > Dragging guides in requires rulers to be visible. If you can't pull one out, check that View > Show Rulers is on. See [Rulers](rulers).
+
+< Previous: [Rulers](rulers) | Next: [Reference images](reference-images) >

@@ -100,3 +100,5 @@ Dimensions export as real, baked geometry - extension lines, the dimension line,
 
 > [!NOTE]
 > The value **text size** is still drawn at a fixed size and isn't adjustable yet. The arrowheads, however, **are** adjustable - see the **Heads** row above.
+
+< Previous: [Style palettes & Re-ink](style-palettes) | Next: [Rulers](rulers) >

@@ -16,3 +16,5 @@
 **Menu:** Edit > Snap to Guides  |  **In depth:** [Guides](guides)
 
 With Snap to Guides on, points land on your guide lines while you draw and drag - the cue is a **blue dot** on the guide.
+
+< Previous: [Snap to Intersections](edit-snap-intersections) | Next: [View](menu-view) >

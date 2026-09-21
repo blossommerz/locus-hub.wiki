@@ -24,6 +24,8 @@ Your choice is remembered between launches, so Locus opens the way you left it.
 > [!TIP]
 > A separate node window's own close button docks it rather than shutting the graph down, so closing it by hand lands you back in the Docked layout.
 
+< Previous: [Select](menu-select) | Next: [Basics of visual programming](visual-programming) >
+
 ## Related
 
 - [Two-window mode](two-window) - how the two windows stay in sync, and who owns what.

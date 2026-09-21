@@ -72,3 +72,5 @@ model window and the node graph sees it.
 > Two-window mode is a desktop-app feature (a second browser tab is the dev-mode
 > equivalent). A few refinements - undo across windows, cross-window drag-and-drop - are
 > still in progress. Confirm current behavior against the build.
+
+< Previous: [Convert to Nodes](convert-to-nodes) | Next: [The 17 wallpaper groups](wallpaper-groups) >

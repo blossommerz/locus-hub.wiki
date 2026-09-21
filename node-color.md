@@ -38,3 +38,5 @@ Double-click the node's swatch to open the full colour picker. Every control is 
 
 > [!TIP]
 > A Color node only *holds* a colour - the [Style](node-style) node is what applies it to geometry. Add a Style before you Realize and the colour bakes into the model.
+
+< Previous: [Toggle](node-toggle) | Next: [Random](node-random) >

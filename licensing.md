@@ -52,6 +52,8 @@ When a license reaches its expiry date, Save and Export lock again and the dialo
 > **Confirm against the build**
 > Licensing is actively evolving - trial length, the purchase flow, and the exact dialog wording may change between versions. The stable parts are the three gated actions (Save, Export SVG, Export DXF) and the machine-ID-by-email flow.
 
+< Previous: [Installing & launching](install) | Next: [Core concepts](core-concepts) >
+
 ## Related
 
 - [Community & support](community): ask questions, share your work, and get a license.

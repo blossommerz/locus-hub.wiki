@@ -44,3 +44,5 @@ normally (the same value everywhere).
 > More inputs become field-aware over time (fillet/chamfer radius, array spacing, and
 > others have been discussed). Confirm the current set against the build when finalizing
 > this page.
+
+< Previous: [The halftone pipeline](pipeline) | Next: [The .locus file](locus-format) >

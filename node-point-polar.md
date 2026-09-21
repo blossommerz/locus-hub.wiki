@@ -36,6 +36,8 @@ Because Radius and Angle are list-aware, feed a [Series](node-series) (via [Math
 
 Contrast with [Point](node-point), which takes literal X/Y - reach for Point: Polar whenever the placement is naturally described by "how far out, at what angle."
 
+< Previous: [Point](node-point) | Next: [Segment](node-segment) >
+
 ## Related
 
 - [Series](node-series): the index sequence to drive Radius and Angle

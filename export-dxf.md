@@ -50,6 +50,8 @@ For most uses and for handing art to illustration tools, [SVG](export-svg) is us
 
 The **Hairline-black export** Settings option applies to DXF as well as SVG: with it on, every exported entity comes out as a single thin black line with no fill or weight - the form a downstream vector toolchain expects. See [Hairline-black export](export-svg#hairline-black-export).
 
+< Previous: [Exporting SVG](export-svg) | Next: [Importing artwork](import) >
+
 ## Related
 
 - [Exporting SVG](export-svg)

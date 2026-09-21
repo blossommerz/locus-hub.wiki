@@ -77,3 +77,5 @@ Add these from **Data** in the node menu. Each links to its own page.
 <img src="images/icons/node-select-outer-edges.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Outer Edges](node-select-outer-edges)** - the perimeter of the input: every edge with only one neighbour (interior/shared edges have two).
 
 <img src="images/icons/node-mark-as-seam.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Mark as Seam](node-mark-as-seam)** - flag the given edges (e.g. from Select Outer Edges) as seams so Weld can dissolve tile/copy boundaries.
+
+< Previous: [Intersection Points](node-intersection-points) | Next: [Explode Segment](node-explode-segment) >

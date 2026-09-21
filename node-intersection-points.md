@@ -28,6 +28,8 @@ Distinct from the boolean Intersect (which keeps the shared area).
 
 - **Points** (point): the points where the two shapes cross.
 
+< Previous: [Split (Manual)](node-split-manual) | Next: [Data](nodes-data) >
+
 ## Related
 
 - **In the modeling view:** [Intersection Point](construct-intersection-point) - construct the same intersection points directly on the canvas.

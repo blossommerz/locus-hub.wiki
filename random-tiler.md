@@ -53,6 +53,8 @@ Within a single cell, some groups make several copies of a tile - a `p6` cell sp
 > [!NOTE]
 > Aperiodic tilings - Penrose tilings and the like, which never exactly repeat - are **out of scope**. The random-tiler stays strictly inside the 17 repeating wallpaper groups: the arrangement of tiles is varied, but the pattern still tiles the plane periodically.
 
+< Previous: [Reading the symmetry notation](symmetry-notation) | Next: [Phyllotaxis](phyllotaxis) >
+
 ## Related
 
 - [Lists and collections](lists-collections): the nesting that keeps whole tiles intact.

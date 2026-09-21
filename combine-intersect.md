@@ -17,6 +17,8 @@
 
 Pick two overlapping regions; Intersect keeps only the area they share.
 
+< Previous: [Union](combine-union) | Next: [Difference](combine-difference) >
+
 ## Related
 
 - **In the node graph:** [Intersect](node-intersect) - apply the same intersection as a node.

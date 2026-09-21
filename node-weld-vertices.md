@@ -32,6 +32,8 @@ This is the targeted fix for a contour carrying **duplicate points stacked on to
 
 It's the vertex-merge pass on its own. For a broader clean-up - spikes, slivers, and sub-minimum-area contours as well - reach for [Cleanup](node-cleanup), which folds this in as one of its passes. Use [Vertices](node-vertices) first if you want to *see* the duplicates before welding them.
 
+< Previous: [Dedupe](node-dedupe) | Next: [Cleanup](node-cleanup) >
+
 ## Related
 
 - [Cleanup](node-cleanup): the full artifact sweep; Weld Vertices is its vertex-merge pass alone

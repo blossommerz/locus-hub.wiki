@@ -36,3 +36,5 @@ Each command links into the guide that covers it in depth.
 <img src="images/icons/cmd-select-same-source.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Source](selection)** - select everything made by the same Realize node.
 
 <img src="images/icons/cmd-select-same-radius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Radius](selection)** - select all circles and arcs with the same radius.
+
+< Previous: [Mirror](transform-mirror) | Next: [Nodes](menu-nodes) >

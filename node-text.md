@@ -27,6 +27,8 @@
 
 A small source node that holds a line of text. **Double-click it to type.** Its main job is feeding [Keep by Pattern](node-keep-by-pattern)'s **Pattern** input - a mask like `010`, `FTF`, or an index list `41,42,49`. It's the string cousin of the [Number](node-number) node.
 
+< Previous: [Number](node-number) | Next: [Toggle](node-toggle) >
+
 ## Related
 
 - [Keep by Pattern](node-keep-by-pattern): the node that reads a Text mask

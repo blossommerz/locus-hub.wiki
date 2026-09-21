@@ -37,6 +37,8 @@
 - **A number**: the rotational array: **Repeat** copies of the geometry, each turned a further Angle about the **Center** point (**Add OG** keeps the original alongside them).
 - **A value field**: each item is instead rotated **in place**, about its own centroid, by the field's value there. **Repeat**, **Center**, and **Add OG** are ignored - this is a flow/orientation field off an image. (A rotationally symmetric item like a circle shows no change.)
 
+< Previous: [Translate XY](node-translate-xy) | Next: [Scale](node-scale) >
+
 ## Related
 
 - **In the modeling view:** [Rotate](transform-rotate) - apply the same rotation directly on the canvas.

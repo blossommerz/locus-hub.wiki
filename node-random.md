@@ -44,6 +44,8 @@ Use **Per-Point** when you want a draw per lattice **site** that survives transf
 > [!TIP]
 > Wire **Per-Point** into a field-aware input - one that's sampled once per site - to vary each copy independently: a [Place](nodes-transform)/PlaceVariant **Index**, a [Rotate](nodes-transform) **Angle**, a [Circle](nodes-primitives) **Radius**. Wire **Value** in for one shared random number.
 
+< Previous: [Color](node-color) | Next: [Button](node-button) >
+
 ## Related
 
 - [Image Sample](node-image-sample) | [Graph Mapper](node-graph-mapper): the other ways to build a value field, driven by an image instead of a random draw.

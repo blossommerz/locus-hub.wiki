@@ -17,6 +17,8 @@
 
 Pick two overlapping regions; Union merges them into a single region bounded by their outer edge.
 
+< Previous: [Auto Region](combine-autoregion) | Next: [Intersect](combine-intersect) >
+
 ## Related
 
 - **In the node graph:** [Union](node-union) - apply the same union as a node.

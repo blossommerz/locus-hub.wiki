@@ -32,3 +32,5 @@ A ray remembers the real second point it was drawn through, so Explode Ray retur
 
 - **Origin** (point): the ray's start point.
 - **Through** (point): a point along the ray's direction.
+
+< Previous: [Explode Line](node-explode-line) | Next: [Explode Arc](node-explode-arc) >

@@ -26,6 +26,8 @@
 
 - **Dimension** (any): a **dimension** payload, materialized by [Realize](node-realize). It's a **list**, so [Collect](node-collect) gathers many.
 
+< Previous: [Dimension: Linear](node-dimension-linear) | Next: [Dimension: Radial](node-dimension-radial) >
+
 ## Related
 
 - **In the modeling view:** [Dimension: Angle](draw-dimension-angle) - draw the same dimension by hand.

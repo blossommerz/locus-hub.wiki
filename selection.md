@@ -9,7 +9,7 @@
 
 # Selecting objects
 
-*Click, shift-click, and marquee-drag to select geometry, plus smart commands that pick free points, roots, and outer edges for you.*
+*Click, shift-click, and marquee-drag to select geometry, plus smart commands that pick free points and roots for you.*
 
 ## Basic selection
 
@@ -75,16 +75,14 @@ only the roots reachable from the sub-tree you started with.
 
 <p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="80%" alt="A construction that builds a square from two free points A and B - a large circle and perpendicular lines yield the computed points C, D, and E (blue). A smaller circle c2 (gold, the selection) sits at the end of that chain. Select Roots walks the whole history back and selects the only free points it rests on, A and B (gold); the computed points are skipped."></a></p>
 
-### Select Outer Edges
-
-A node-graph operator that finds the **perimeter** of a tiled or arrayed field -
-the outline edges around the outside, ignoring every shared interior edge. It
-works after any replicator, so you can preview the outline or feed it straight
-into a seam command. See [Mark as Seam](weld-seams) for that follow-up step.
-
-<p align="center"><a href="images/diagrams/node-select-outer-edges-effect.png"><img src="images/diagrams/node-select-outer-edges-effect.png" width="60%" alt="A 2x2 tiled field: only the outer perimeter edges are highlighted green, while the shared interior edges between neighbouring tiles are left grey and ignored."></a></p>
-
 > [!NOTE]
 > Selection stays in sync everywhere. Whatever you pick on the canvas is reflected
 > in the Layers panel and in the node graph, so you always see the same selection
 > across the whole app.
+
+< Previous: [Constraining with Shift](constrain) | Next: [Transform tools](transform-tools) >
+
+## Related
+
+- **In the node graph:** [Select Outer Edges](node-select-outer-edges) finds the perimeter of a tiled or arrayed field, ignoring every shared interior edge.
+- [Mark as Seam](weld-seams): what that perimeter is usually fed into.

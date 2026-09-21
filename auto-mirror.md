@@ -33,6 +33,8 @@ Double-click the cluster to see it: a [Bounding Box](node-bounding-box) node mea
 > **Make it yours**
 > Because it is a library cluster, you can drop it in, double-click to edit, and save your own variant - say, one that mirrors across the Left and Bottom edges instead, or adds a half-turn. See [Working with clusters](clusters).
 
+< Previous: [Output](node-cluster-output) | Next: [Auto Array](auto-array) >
+
 ## Related
 
 - [Auto Array](auto-array) - the companion cluster: a grid of copies stepping by the motif's own width and height

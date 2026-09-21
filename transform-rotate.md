@@ -17,6 +17,8 @@
 
 Pick a center, then drag to turn the selected free points around it. A positive angle turns clockwise.
 
+< Previous: [Scale](transform-scale) | Next: [Scale & Rotate](transform-scale-rotate) >
+
 ## Related
 
 - **In the node graph:** [Rotate](node-rotate) - apply the same rotation as a node.

@@ -33,3 +33,5 @@ Min and Max are inline-editable on the node face - double-click and type, no wir
 
 - **Kept** (any): regions in range, plus all points and open curves
 - **Rejected** (region): regions out of range
+
+< Previous: [Separate by Type](node-separate-by-type) | Next: [Keep Every Nth](node-filter-by-index) >

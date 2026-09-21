@@ -42,6 +42,8 @@ Two lines with no vertex bisect their crossing. 'Only Ray' toggle outputs a ray 
 
 Turn on **Only Ray** to emit a ray from the anchor instead of a full line.
 
+< Previous: [Perpendicular Bisector](node-perpendicular-bisector) | Next: [Tangent](node-tangent) >
+
 ## Related
 
 - **In the modeling view:** [Angle Bisector](construct-angle-bisector) - construct the same angle bisector directly on the canvas.

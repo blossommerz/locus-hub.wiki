@@ -26,6 +26,8 @@
 
 - **Count** (number): how many items the list holds.
 
+< Previous: [Item at Index](node-item-at-index) | Next: [Switch](node-switch) >
+
 ## Related
 
 - [Collect](node-collect): build the list | [Item at Index](node-item-at-index) - pull one item out by position.

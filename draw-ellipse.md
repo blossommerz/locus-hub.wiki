@@ -17,6 +17,8 @@
 
 Click the centre, then a point on the major axis, then a point on the minor axis. All three stay editable.
 
+< Previous: [Compass: Radius](draw-compass-radius) | Next: [Elliptical Arc](draw-elliptical-arc) >
+
 ## Related
 
 - **In the node graph:** [Ellipse](node-ellipse) - build the same ellipse as a node.

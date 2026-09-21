@@ -60,3 +60,5 @@ If a wire won't attach, check that the two sockets' shapes and colors are compat
 
 > [!TIP]
 > When you're unsure what a socket carries, hover to read its name and watch its color. An any socket that's already wired shows you the live type flowing through it, which is often the fastest way to understand a node graph you didn't build.
+
+< Previous: [Menu reference](menus) | Next: [Glossary](glossary) >

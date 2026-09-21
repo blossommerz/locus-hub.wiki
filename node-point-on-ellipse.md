@@ -30,6 +30,8 @@
 
 An ellipse isn't carried as an analytic curve the way a segment or circle is, so a point can't simply *ride* it the way [Point on Curve](node-point-on-curve) rides the others. Instead this node rebuilds the ellipse from its centre and two axis points and returns the point at `Angle` - the same math the modeling view uses for a glider on an ellipse.
 
+< Previous: [Point on Curve](node-point-on-curve) | Next: [Nearest Point](node-nearest-point) >
+
 ## Related
 
 - **In the modeling view:** [Point on Object](construct-point-on-object) on an ellipse or elliptical arc.

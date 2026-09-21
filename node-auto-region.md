@@ -30,6 +30,8 @@ Where [Region](node-region) needs a single, tidy closed loop, **Auto Region** ta
 
 It's the same operation as the modeling canvas's paint-bucket [Fill](regions-booleans), except it hands back *all* the faces at once instead of just the one you click.
 
+< Previous: [Region](node-region) | Next: [Union](node-union) >
+
 ## Related
 
 - [Region](node-region): the manual sibling: one closed loop of edges -> one region.

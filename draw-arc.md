@@ -17,6 +17,8 @@
 
 Click the centre, then the start point, then wind to the end - the direction you wind sets whether you get the minor or major arc.
 
+< Previous: [Circle through 3 Points](draw-circle-3) | Next: [Straightedge](draw-straightedge) >
+
 ## Related
 
 - **In the node graph:** [Arc](node-arc) - build the same arc as a node.

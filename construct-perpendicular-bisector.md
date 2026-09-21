@@ -17,6 +17,8 @@
 
 Give it two points, or a single segment. Built from a segment, it follows the segment's endpoints as they move.
 
+< Previous: [Point on Object](construct-point-on-object) | Next: [Angle Bisector](construct-angle-bisector) >
+
 ## Related
 
 - **In the node graph:** [Perpendicular Bisector](node-perpendicular-bisector) - build the same perpendicular bisector as a node.

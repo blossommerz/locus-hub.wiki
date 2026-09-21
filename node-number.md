@@ -32,3 +32,5 @@ Click the node's value to edit it and type a new number. Wire the output into an
 
 > [!TIP]
 > If you find yourself editing a Number often, swap it for a [Slider](node-slider) so you can drag it and watch the result update live.
+
+< Previous: [Slider](node-slider) | Next: [Text](node-text) >

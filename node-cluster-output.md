@@ -23,3 +23,5 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 ## Outputs
 
 _See the description above._
+
+< Previous: [Input](node-cluster-input) | Next: [Auto Mirror](auto-mirror) >

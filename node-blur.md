@@ -52,6 +52,8 @@ Two things do not blur, by construction:
 - **Index-seeded fields.** The Per point output of [Random](node-random) gives every copy its own draw by index rather than by position, so there is no neighbourhood to average over and the field passes through unchanged.
 - **The preview thumbnail on the node.** The small picture on the node face is a per-pixel lookup and cannot show a blur, so it keeps showing the source. The model ghost and everything downstream do show the blur.
 
+< Previous: [Graph Mapper](node-graph-mapper) | Next: [Combine](nodes-combine) >
+
 ## Related
 
 - [Image](node-image): the picture this softens | [Image Sample](node-image-sample): turn the softened image into a field

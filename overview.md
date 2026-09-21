@@ -28,3 +28,5 @@ The full legend - every socket colour and shape, and the thin-vs-fat wire - is o
 ## Getting geometry in and out
 
 Nodes work with abstract values, so your drawn geometry has to cross into the node graph and back. A **Reference** node pulls a shape from your model into the node graph as something the nodes can operate on, and a **Realize** step sends the node graph's result back out into your model as finished geometry. See [Realize and Reference](realize) for how that hand-off works.
+
+< Previous: [Basics of visual programming](visual-programming) | Next: [Sockets & wires](sockets-and-wires) >

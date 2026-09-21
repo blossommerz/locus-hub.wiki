@@ -29,6 +29,8 @@ Point lists pair index-for-index. Wire a *list* of points into one side and a *s
 
 - **Segment** (curve): the finite straight edge between the two points - a single segment, or a list of segments when a list is wired in.
 
+< Previous: [Point: Polar](node-point-polar) | Next: [Line](node-line) >
+
 ## Related
 
 - **In the modeling view:** [Segment](draw-segment) - draw the same segment directly on the canvas.

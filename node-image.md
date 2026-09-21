@@ -28,6 +28,8 @@
 
 - **Image** (any): the placed reference image.
 
+< Previous: [Image & Fields](nodes-image-fields) | Next: [Image Sample](node-image-sample) >
+
 ## Related
 
 - [Image Sample](node-image-sample): read this image into a value field | [Graph Mapper](node-graph-mapper) - remap that field through a curve.

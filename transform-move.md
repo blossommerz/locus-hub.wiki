@@ -17,6 +17,8 @@
 
 Select the geometry, then drag - Locus translates every selected free point by the same offset. Points pinned to other objects follow their own rules.
 
+< Previous: [Transform](menu-transform) | Next: [Scale](transform-scale) >
+
 ## Related
 
 - **In the node graph:** [Move](node-move) - apply the same move as a node.

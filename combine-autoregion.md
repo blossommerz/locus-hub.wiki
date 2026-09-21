@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](menu-combine) > Auto Region
 
-< Previous: [Fill](combine-fill) | Next: [Union](combine-union) >
+< Previous: [Paint Region](combine-paint) | Next: [Union](combine-union) >
 
 # Modeling Menus
 
@@ -18,6 +18,8 @@
 Select segments, arcs, circles, lines and rays that cross each other, and Locus fills **every enclosed face** at once. Where [Region](combine-region) asks you for one tidy closed loop and gives you one region, Auto Region takes the tangle as it is, works out where the curves cross, and hands back a region for each cell they bound.
 
 Adjacent faces **share their points and edges**, so the result is a proper subdivision rather than a stack of separate shapes that happen to touch. Move one of the original curves and every face that touches it updates together, with no gap opening along the shared edge.
+
+< Previous: [Paint Region](combine-paint) | Next: [Union](combine-union) >
 
 ## Related
 

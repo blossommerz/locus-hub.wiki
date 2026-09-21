@@ -29,6 +29,8 @@ Feed it three points and it finds the one circle that passes through all three -
 
 - **Geometry** (region): the circle through each triple of points.
 
+< Previous: [Circle Tangent to...](node-circle-tangent-to) | Next: [Arc](node-arc) >
+
 ## Related
 
 - **In the modeling view:** [Circle through 3 Points](draw-circle-3) - draw the same circle directly on the canvas.

@@ -28,6 +28,8 @@
 
 - **Points** (point): a **list** of points, not a single one: the n-1 interior division points for each span, flattened into one flat list (all spans in order). Divide a segment into 5 parts and you get a list of 4 points. To pull out one specific point - the first split, or the middle - wire this into an [Item at Index](node-item-at-index) node and set its **Index** (0-based: 0 is the point nearest A, counting toward B). Everything downstream that accepts a point list (Place, Polygon via [Collect](node-collect), and so on) can take the whole list at once.
 
+< Previous: [Midpoint](node-midpoint) | Next: [Point on Curve](node-point-on-curve) >
+
 ## Related
 
 - **In the modeling view:** [Divide](construct-divide) - construct the same division points directly on the canvas.

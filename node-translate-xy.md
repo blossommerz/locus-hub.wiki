@@ -29,3 +29,5 @@
 ## Outputs
 
 - **Geometry** (any): the copies as a list, each a distinct group.
+
+< Previous: [Move](node-move) | Next: [Rotate](node-rotate) >

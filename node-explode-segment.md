@@ -29,3 +29,5 @@
 
 - **Start** (point): the segment's first endpoint.
 - **End** (point): the segment's other endpoint.
+
+< Previous: [Data](nodes-data) | Next: [Explode Line](node-explode-line) >

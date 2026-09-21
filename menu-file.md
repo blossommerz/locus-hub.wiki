@@ -28,3 +28,5 @@ Each command links into the guide that covers it in depth.
 <img src="images/icons/cmd-file-import-svg.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Import SVG](import)** - import an SVG as baked outline paths (exact lines, arcs, and Béziers).
 
 <img src="images/icons/cmd-file-export.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Export](export-svg)** - export the selection as SVG or DXF vector output.
+
+< Previous: [The Layers panel](layers-panel) | Next: [Edit](menu-edit) >

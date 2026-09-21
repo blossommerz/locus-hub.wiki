@@ -25,6 +25,8 @@ _None._
 
 - **Pulse** (trigger): fires once each time the button is pressed.
 
+< Previous: [Random](node-random) | Next: [Primitives](nodes-primitives) >
+
 ## Related
 
 - [Input nodes](nodes-input)

@@ -16,3 +16,5 @@
 **Menu:** Edit > Group  |  **In depth:** [The Layers panel](layers-panel)
 
 Select the objects, then Group - they collapse into a single folder in the Layers panel that you can move, hide, or duplicate as a unit.
+
+< Previous: [Edit](menu-edit) | Next: [Ungroup](edit-ungroup) >

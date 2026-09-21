@@ -44,3 +44,5 @@ Add these from **Transform** in the node menu. Each links to its own page.
 <img src="images/icons/node-rotatemirrorvariant.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[RotateMirrorVariant](node-rotatemirrorvariant)** - the dihedral twin: at each site a mirrored rotational rosette (kaleidoscope) whose every copy is an independent member of a Collection - each rotation slot gets the tile AND its reflection.
 
 <img src="images/icons/node-polar-warp.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Polar Warp](node-polar-warp)** - wrap a geometry's bounding-box domain onto an annulus (inner/outer radius); its X becomes angle (edges meet on +Y), its Y becomes radius.
+
+< Previous: [Arrow Style](node-arrow-style) | Next: [Move](node-move) >

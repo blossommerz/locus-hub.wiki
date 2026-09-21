@@ -20,3 +20,5 @@ Click the two points to measure - or pick a **segment or edge** to dimension its
 A linear dimension measures one of three ways: **Aligned** (the default - the straight distance along the line joining the two points), **Horizontal** (the X span only), or **Vertical** (the Y span only). **Right-click an existing dimension** to switch between the three; the number re-reads from the same picks.
 
 For a circle's radius use [Dimension: Radial](draw-dimension-radial); for the angle between two edges use [Dimension: Angle](draw-dimension-angle). See [Dimensions](dimensions) for the whole family, styling, and export.
+
+< Previous: [Square](draw-square) | Next: [Dimension: Angle](draw-dimension-angle) >

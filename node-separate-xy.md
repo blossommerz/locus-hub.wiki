@@ -26,3 +26,5 @@
 
 - **X** (number): the point's horizontal coordinate, in **mm**.
 - **Y** (number): the point's vertical coordinate, in **mm**.
+
+< Previous: [Math](node-math) | Next: [Distance](node-distance) >

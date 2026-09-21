@@ -29,6 +29,8 @@ Point lists pair index-for-index. Wire a *list* of points into one side and a *s
 
 - **Line** (curve): the infinite line through each pair of points - a single line, or a list of lines when a list is wired in.
 
+< Previous: [Segment](node-segment) | Next: [Ray](node-ray) >
+
 ## Related
 
 - **In the modeling view:** [Line](draw-line) - draw the same line directly on the canvas.

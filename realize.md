@@ -41,3 +41,5 @@ cut it loose into free, editable geometry, use **[Bake](bake)**.
 
 Realize's counterpart is **[Reference](reference)** - where Realize makes the
 node graph real, Reference points the node graph *at* something already real.
+
+< Previous: [Auto Array](auto-array) | Next: [Reference](reference) >

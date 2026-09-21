@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](menu-combine) > Difference
 
-< Previous: [Intersect](combine-intersect) | Next: [Transform](menu-transform) >
+< Previous: [Intersect](combine-intersect) | Next: [Split (Bake)](combine-split) >
 
 # Modeling Menus
 
@@ -16,6 +16,8 @@
 **Menu:** Combine > Difference  |  **Node:** [Difference](node-difference)  |  **In depth:** [Regions & booleans](regions-booleans)
 
 Pick two regions; Difference subtracts the second from the first, leaving the part of the first that the second doesn't cover.
+
+< Previous: [Intersect](combine-intersect) | Next: [Split (Bake)](combine-split) >
 
 ## Related
 

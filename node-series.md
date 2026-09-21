@@ -32,6 +32,8 @@
 
 A list travels on a **thick wire**. That's what makes index-driven, parametric-count patterns possible - change **Count** and the whole pattern scales.
 
+< Previous: [Bounding Box](node-bounding-box) | Next: [Collect](node-collect) >
+
 ## Related
 
 - [Point: Polar](node-point-polar) - build points from list radii/angles

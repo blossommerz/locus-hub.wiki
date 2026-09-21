@@ -17,6 +17,8 @@
 
 Click the centre, then pick an existing circle, arc, or segment to borrow its size. The circle's radius then tracks that object - resize the source and the circle follows.
 
+< Previous: [Circle](draw-circle) | Next: [Circle through 3 Points](draw-circle-3) >
+
 ## Related
 
 - **In the node graph:** [Circle: Center Radius](node-circle-center-radius) - build the same circle as a node.

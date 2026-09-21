@@ -45,3 +45,5 @@ The passes run in that order, so a weld tidies the joins before spike removal re
 ## A related command: Merge Coincident Points
 
 Separate from artifact cleanup, there's a **Clean Up: Merge Coincident Points** command that consolidates points sitting on top of each other into one, repointing everything that referenced them. It skips any merge that would break a shape (collapsing a segment to zero length, or fusing a circle's center into the circle), so it's safe to run on a construction that's accumulated stray duplicate points.
+
+< Previous: [Regions & booleans](regions-booleans) | Next: [Weld & seams](weld-seams) >

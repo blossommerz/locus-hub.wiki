@@ -55,6 +55,8 @@ Counts worth knowing:
 - three points: exactly one, the circumcircle,
 - three circles: up to eight.
 
+< Previous: [Circle: Center Radius](node-circle-center-radius) | Next: [Circle Tangent to...](node-circle-tangent-to) >
+
 ## Related
 
 - [Circle: 3 Points](node-circle-3-points): the circumcircle, which is the three-point case of this node.

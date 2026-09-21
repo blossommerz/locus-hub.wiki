@@ -50,6 +50,8 @@ Imported paths aren't just a static backdrop - they participate in your construc
 
 To place a photo or scan as a tracing backdrop rather than as geometry, use a [reference image](reference-images) instead - those are for tracing over and never become exportable geometry.
 
+< Previous: [Exporting DXF](export-dxf) | Next: [Versioning](versioning) >
+
 ## Related
 
 - [Exporting SVG](export-svg)

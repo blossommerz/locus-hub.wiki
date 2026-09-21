@@ -34,3 +34,5 @@ Each command has its own page - with the tool in depth, its diagram, and links t
 <img src="images/icons/cmd-tool-circleTangentTo.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle Tangent to...](draw-circle-tangent-to)** - a circle at a centre you pick, sized to touch one other object; the cursor picks among the ghosted answers.
 
 <img src="images/icons/cmd-construct-intersection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Point](construct-intersection-point)** - a point where two objects cross.
+
+< Previous: [Dimension](draw-dimension) | Next: [Perpendicular](construct-perpendicular) >

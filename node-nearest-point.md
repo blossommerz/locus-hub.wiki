@@ -28,6 +28,8 @@
 
 When several points come out of one node, Nearest Point picks the one you actually mean by pointing at *where* it should be. Its main use is disambiguating a crossing: [Intersection Points](node-intersection-points) returns **every** place two objects cross, and a target location singles out the one crossing you want - the same way the modeling view remembers which crossing an intersection picked.
 
+< Previous: [Point on Ellipse](node-point-on-ellipse) | Next: [Perpendicular Offset](node-perpendicular-offset) >
+
 ## Related
 
 - [Intersection Points](node-intersection-points): the usual source of the set.

@@ -39,3 +39,5 @@ Each command links into the guide that covers it in depth.
 
 > [!NOTE]
 > The model window's grid options live here too - the **lattice** choice and grid **snapping** are set from the View menu.
+
+< Previous: [Snap to Guides](edit-snap-guides) | Next: [Draw](menu-draw) >

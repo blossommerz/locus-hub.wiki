@@ -39,3 +39,5 @@ The **directed rectangle** is a partial case: Shift locks only its **second corn
 > Tools that don't place a free point relative to another - select, glider, the radius-value circle, perpendicular, parallel, tangent, and intersection - don't respond to Shift. There's nothing for the constraint to lock, so holding Shift simply does nothing with them.
 
 For the related square shortcut and the tools it ties into, see [Rectangles & squares](rectangles).
+
+< Previous: [Rectangles & squares](rectangles) | Next: [Selecting objects](selection) >

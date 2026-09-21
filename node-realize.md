@@ -23,3 +23,5 @@
 ## Outputs
 
 _See the description above._
+
+< Previous: [Preview](node-preview) | Next: [Inspect](node-data-box) >

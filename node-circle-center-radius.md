@@ -63,6 +63,8 @@ Wire in a value *field* (for example [Image Sample](node-image-sample) -> [Graph
 
 Wire in a **list** of numbers and the circles take one radius each, paired with the centres index-for-index - a [Series](node-series) run through some [Math](node-math), say. This is how a [Phyllotaxis](phyllotaxis) scatter grows its florets: the sqrt -index radii that place the points also size the circles.
 
+< Previous: [Circle: Center Point](node-circle-center-point) | Next: [Circle: Apollonius](node-circle-tangent) >
+
 ## Related
 
 - **In the modeling view:** [Compass Circle](draw-compass-circle) - draw the same circle directly on the canvas.

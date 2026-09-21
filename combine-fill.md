@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](menu-combine) > Fill
 
-< Previous: [Region](combine-region) | Next: [Auto Region](combine-autoregion) >
+< Previous: [Region](combine-region) | Next: [Paint Region](combine-paint) >
 
 # Modeling Menus
 
@@ -16,3 +16,5 @@
 **Menu:** Combine > Fill  |  **In depth:** [Regions & booleans](regions-booleans)
 
 Click inside any area that is fully enclosed by other geometry and Locus fills it - even when the boundary is made of separate lines and arcs that merely cross, not a single drawn shape.
+
+< Previous: [Region](combine-region) | Next: [Paint Region](combine-paint) >

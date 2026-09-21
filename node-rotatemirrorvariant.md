@@ -41,6 +41,8 @@ Wire a Random Per-Point field into Index for a fresh draw per copy. Repeat 1/2/3
 - **A number**: every copy uses that one member (0-based, wraps).
 - **A Random "Per-Point" field**: each copy draws its own member independently.
 
+< Previous: [MirrorVariant](node-mirrorvariant) | Next: [Polar Warp](node-polar-warp) >
+
 ## Related
 
 - [PlaceVariant](node-placevariant) | [RotateVariant](node-rotatevariant) | [MirrorVariant](node-mirrorvariant): the simpler variants; this one combines rotation and reflection into a dihedral rosette.

@@ -72,6 +72,8 @@ You don't have to realize a node onto the drawing first to export it. Right-clic
 
 For a purely vector destination, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke colour, and stroke weight and comes out as a single thin **black hairline** - the form a downstream vector toolchain expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
 
+< Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) >
+
 ## Related
 
 - [Exporting DXF](export-dxf)

@@ -25,6 +25,8 @@ Segments and arcs do not work this way. Both have ends, and their divisions stay
 
 Select several segments, arcs and circles first and then choose Divide, and every one of them is divided into the same number of parts in one go. All the new points are left selected, and a single Undo takes them all back. Two selected points still divide the span between them.
 
+< Previous: [Midpoint](construct-midpoint) | Next: [Point on Object](construct-point-on-object) >
+
 ## Related
 
 - **In the node graph:** [Divide](node-divide) - build the same division points as a node.

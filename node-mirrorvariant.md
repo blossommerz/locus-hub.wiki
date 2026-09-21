@@ -39,6 +39,8 @@ Wire a Random Per-Point field into Index for a fresh draw per copy; Add OG keeps
 - **A number**: both use that one member (0-based, wraps).
 - **A Random "Per-Point" field**: each copy draws its own member independently.
 
+< Previous: [RotateVariant](node-rotatevariant) | Next: [RotateMirrorVariant](node-rotatemirrorvariant) >
+
 ## Related
 
 - [Mirror](node-mirror): the single-shape version | [PlaceVariant](node-placevariant) | [RotateVariant](node-rotatevariant) | [RotateMirrorVariant](node-rotatemirrorvariant) - the same idea placed, rotated, or both.

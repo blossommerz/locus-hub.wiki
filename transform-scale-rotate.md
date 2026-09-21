@@ -16,3 +16,5 @@
 **Menu:** Transform > Scale & Rotate  |  **In depth:** [Transform tools](transform-tools)
 
 Pick a center and a reference point on the selection, then drag the handle - Locus scales and rotates in one gesture so the reference point lands exactly on the handle.
+
+< Previous: [Rotate](transform-rotate) | Next: [Mirror](transform-mirror) >

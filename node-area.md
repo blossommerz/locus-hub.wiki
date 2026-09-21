@@ -34,3 +34,5 @@
 - **Holes subtract.** A region with cut-outs reports its true material area: inner loops wind the opposite way and are removed from the total.
 - **Arcs are exact.** Arc-edged regions use real arc area, not a polygon approximation.
 - **Open contours and loose points contribute nothing**: only closed regions have an area.
+
+< Previous: [Radius](node-radius) | Next: [Bounding Box](node-bounding-box) >

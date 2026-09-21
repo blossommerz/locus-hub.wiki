@@ -28,6 +28,8 @@ Give it a centre and a point that lies on the circle, and it draws the circle th
 
 - **Geometry** (region): a circle per centre/point pair.
 
+< Previous: [Ray](node-ray) | Next: [Circle: Center Radius](node-circle-center-radius) >
+
 ## Related
 
 - **In the modeling view:** [Circle](draw-circle) - draw the same circle directly on the canvas.

@@ -46,6 +46,8 @@ Locus Studio is a small, one-person project built in the open - so a few things 
 - **Give replies a little time.** Everything here gets read, but it's one person reading it, so a few days is normal: and busier around releases. The beta especially moves in bursts.
 - **Announcements land here first.** To catch release and beta news without checking back, use the repo's **Watch** button (top-right) -> **Custom** -> **Discussions**.
 
+< Previous: [Videos](videos) | Next: [Installing & launching](install) >
+
 ## Related
 
 - [Licensing & activation](licensing): trials, licenses, and the machine-ID flow.

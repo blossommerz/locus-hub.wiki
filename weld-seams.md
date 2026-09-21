@@ -57,3 +57,5 @@ A domain drawn even slightly askew is the usual reason a weld does nothing: a ti
 > [!CAUTION]
 > **Confirm against the build**
 > Domain squaring matters most for Polar Warp, where copies wrap around a center and small boundary mismatches grow with radius. If a warp weld leaves seams, check the domain rectangle before touching Weld Tol.
+
+< Previous: [Cleanup](cleanup) | Next: [Style palettes & Re-ink](style-palettes) >

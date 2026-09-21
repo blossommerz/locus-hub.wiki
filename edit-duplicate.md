@@ -16,3 +16,5 @@
 **Menu:** Edit > Duplicate  |  **In depth:** [Duplicate, detach & ownership](duplicate-detach)
 
 Duplicate drops an offset copy that still shares the original's defining points - edit a shared point and both update. Use **Detach** if you want an independent copy.
+
+< Previous: [Ungroup](edit-ungroup) | Next: [Hide](edit-hide) >

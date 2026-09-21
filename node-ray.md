@@ -27,6 +27,8 @@
 
 - **Ray** (curve): the half-line from the start through the second point.
 
+< Previous: [Line](node-line) | Next: [Circle: Center Point](node-circle-center-point) >
+
 ## Related
 
 - **In the modeling view:** [Ray](draw-ray) - draw the same ray directly on the canvas.

@@ -53,8 +53,14 @@ Two things cause a refusal:
 - **An object that cannot move as a unit**: one built on a glider, a locked object, one managed by the node graph, or a group.
 - **Two selected objects that share a free point.** Moving one would drag the other, so neither would land where it was asked to.
 
+> [!IMPORTANT]
+> **Sharing a point? Detach first.**
+> That second refusal is the one you can do something about. Select the object you want to free and run **Edit > Detach** before aligning. It copies the defining points to new free points of its own, so the object keeps its exact shape but stops depending on the points it was sharing, and the two can then be moved independently. See [Duplicate, detach & ownership](duplicate-detach).
+
+< Previous: [Transform tools](transform-tools) | Next: [Duplicate, detach & ownership](duplicate-detach) >
+
 ## Related
 
 - [Selecting objects](selection): how to build the selection first.
-- [Transform tools](transform-tools): move, rotate, scale and mirror as live constructions.
+- [Transform tools](transform-tools): move, scale and rotate the points a construction rests on.
 - [Keyboard shortcuts](shortcuts) | [Duplicate, detach & ownership](duplicate-detach)

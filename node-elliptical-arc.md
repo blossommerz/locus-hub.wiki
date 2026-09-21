@@ -32,6 +32,8 @@ The centre, major-axis point, and minor-axis point define an underlying ellipse 
 
 - **Arc** (curve): one open elliptical arc per set of points.
 
+< Previous: [Ellipse](node-ellipse) | Next: [Rectangle: XY-Aligned](node-rectangle-xy-aligned) >
+
 ## Related
 
 - **In the modeling view:** [Elliptical Arc](draw-elliptical-arc) - draw the same elliptical arc directly on the canvas.

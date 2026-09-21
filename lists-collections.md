@@ -80,3 +80,5 @@ This matters when your members are compound shapes. With nesting, List Length co
 > [!CAUTION]
 > **Confirm against the build**
 > Nesting currently goes one level deep - a list of groups. Deeper trees, and paths on points and rays, may not be present in your version; confirm against what your node graph reports.
+
+< Previous: [Keeping the node graph tidy](organizing) | Next: [Constants & unit conversions](constants) >

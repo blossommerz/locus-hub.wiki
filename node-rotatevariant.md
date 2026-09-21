@@ -39,6 +39,8 @@ Wire a Random Per-Point field into Index and every petal at every site is a fres
 - **A number**: every copy uses that one member (0-based, wraps).
 - **A Random "Per-Point" field**: each copy draws its own member independently, a fresh variant per site.
 
+< Previous: [PlaceVariant](node-placevariant) | Next: [MirrorVariant](node-mirrorvariant) >
+
 ## Related
 
 - [Rotate](node-rotate): the single-shape version | [PlaceVariant](node-placevariant) | [MirrorVariant](node-mirrorvariant) | [RotateMirrorVariant](node-rotatemirrorvariant) - the same idea placed, mirrored, or both.

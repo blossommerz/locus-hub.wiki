@@ -32,6 +32,8 @@ Split (Manual) waits. It recomputes only when its **Run** trigger pulses, and ho
 
 For the picture of what the shatter produces, see [Split](node-split).
 
+< Previous: [Split (Bake)](node-split) | Next: [Intersection Points](node-intersection-points) >
+
 ## Related
 
 - [Split (Bake)](node-split): the standard version, and the effect diagram

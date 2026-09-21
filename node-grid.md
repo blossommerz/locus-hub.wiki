@@ -47,6 +47,8 @@ With **Spacing Override** on, the horizontal step comes from V1's length and the
 > [!NOTE]
 > Counts are rounded to whole numbers and floored at 1, and the total is capped at 250,000 sites, so a runaway slider cannot lock the app up.
 
+< Previous: [Polygon](node-polygon) | Next: [Oblique Grid](node-oblique-grid) >
+
 ## Related
 
 - [Oblique Grid](node-oblique-grid): two arbitrary directions, for parallelogram, rhombic and hexagonal cells.

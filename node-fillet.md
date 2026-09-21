@@ -26,3 +26,5 @@
 ## Outputs
 
 - **Geometry** (any): the corner-rounded geometry.
+
+< Previous: [Offset](node-offset) | Next: [Chamfer](node-chamfer) >

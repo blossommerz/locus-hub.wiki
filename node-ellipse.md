@@ -29,6 +29,8 @@ A centre plus a point on the long axis and a point on the short axis define the 
 
 - **Geometry** (region): one ellipse per triple of points.
 
+< Previous: [Arc](node-arc) | Next: [Elliptical Arc](node-elliptical-arc) >
+
 ## Related
 
 - **In the modeling view:** [Ellipse](draw-ellipse) - draw the same ellipse directly on the canvas.

@@ -30,6 +30,8 @@ _See the description above._
 
 **Line** takes only its *direction* from the first **segment, line, or ray** in the geometry you wire in. The node emits a line at 90 degrees to that direction through each **Through** point. The input line's position doesn't matter - just its direction.
 
+< Previous: [Construct](nodes-construct) | Next: [Parallel](node-parallel) >
+
 ## Related
 
 - **In the modeling view:** [Perpendicular](construct-perpendicular) - construct the same perpendicular directly on the canvas.

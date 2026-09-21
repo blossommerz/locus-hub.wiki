@@ -47,6 +47,8 @@ Change one input and the whole field responds live:
 - **spacing** sets how tightly the florets pack: a smaller value pulls the whole spiral inward.
 - **goldenAngle** is the magic number. Nudge it even a fraction of a degree away from 137.50776 degrees and the even packing collapses into visible curved arms: a good way to see exactly how much the golden angle is doing.
 
+< Previous: [The random-tiler system](random-tiler) | Next: [The halftone pipeline](pipeline) >
+
 ## Related
 
 - [Series](node-series): the index list that drives the whole scatter.

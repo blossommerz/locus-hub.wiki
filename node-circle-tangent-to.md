@@ -37,6 +37,8 @@ A straight target has only one answer, the perpendicular distance to the line it
 
 The node returns nothing rather than a wrong circle when the answer does not exist: a centre lying on a straight target, a centre on a target circle's own centre, a zero-radius target, or a zero-length one.
 
+< Previous: [Circle: Apollonius](node-circle-tangent) | Next: [Circle: 3 Points](node-circle-3-points) >
+
 ## Related
 
 - **In the modeling view:** [Circle Tangent to...](draw-circle-tangent-to) draws the same circle by clicking a centre and a target.

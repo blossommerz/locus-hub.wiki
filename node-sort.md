@@ -31,6 +31,8 @@ Reorders a list by a **measured property** rather than by position: area, positi
 
 Sorting **by Angle** is the quick way to put a scattered set of points or tiles into a clean go-around order before wiring them into a [Polygon](node-polygon) or [Place](node-place) - the difference between a tidy ring and a tangle. Sorting **by Area** lets a downstream [Keep Range](node-keep-range) grab, say, the three biggest faces.
 
+< Previous: [Shift](node-shift) | Next: [Group by Shape](node-group-by-shape) >
+
 ## Related
 
 - [Reverse](node-reverse) | [Shift](node-shift): the other list-order nodes

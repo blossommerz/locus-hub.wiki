@@ -21,6 +21,8 @@ Eventually I started over from scratch and built Locus as its own program - and 
 
 The last piece came from thinking about who might use it. Not everyone speaks English - so instead of leaning on words, I built the icon-based interface Locus has now, where the tools speak in pictures.
 
+< Previous: [Welcome](welcome) | Next: [Videos](videos) >
+
 ## Related
 
 - [Welcome to Locus Studio](welcome): what it is and how the two windows fit together.

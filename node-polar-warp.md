@@ -40,6 +40,8 @@ Endpoints move, lines stay straight. Power eases the radial spacing; wire a Grap
 
 - **Geometry** (any): the warped geometry on the annulus.
 
+< Previous: [RotateMirrorVariant](node-rotatemirrorvariant) | Next: [Image & Fields](nodes-image-fields) >
+
 ## Related
 
 - [Graph Mapper](node-graph-mapper): the curve the **Radial** input reads to shape the warp.

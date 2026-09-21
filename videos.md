@@ -53,6 +53,8 @@ File: [T05_CNS_Square.locus](https://algoristanm.com/tutorials/T05_CNS_Square.lo
 Points that ride on a curve, and points the geometry works out for you.
 Read: [Points](points), [Point on Object](construct-point-on-object)
 
+< Previous: [How Locus came to be](history) | Next: [Community & support](community) >
+
 ## Related
 
 - [Your first pattern](first-pattern): the same ground as Tutorial 2, in writing.

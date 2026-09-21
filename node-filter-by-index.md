@@ -35,3 +35,5 @@ Every and Offset are inline-editable on the node face - double-click and type, n
 
 - **Kept** (any): the items at every Nth position
 - **Rejected** (any): the items in between
+
+< Previous: [Filter by Area](node-filter-by-area) | Next: [Keep Range](node-keep-range) >

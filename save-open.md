@@ -70,6 +70,8 @@ Appending is one undo step, and the new group is selected when it lands, so you 
 
 If you're running Locus in a browser rather than the desktop app, there are no native file panels. Instead the app saves into a local project folder and lists your saved designs by name in the File menu, where Save, New, and Open work from that list. Append works the same way, with its own list beside Open.
 
+< Previous: [The .locus file](locus-format) | Next: [Exporting SVG](export-svg) >
+
 ## Related
 
 - [The .locus file](locus-format)

@@ -28,6 +28,8 @@
 
 - **Point** (point): the point halfway between A and B.
 
+< Previous: [Tangent](node-tangent) | Next: [Divide](node-divide) >
+
 ## Related
 
 - **In the modeling view:** [Midpoint](construct-midpoint) - construct the same midpoint directly on the canvas.

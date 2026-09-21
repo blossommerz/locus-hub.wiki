@@ -27,3 +27,5 @@ Outputs the boundary edges; feed into Mark as Seam.
 ## Outputs
 
 - **Edges** (curve): the boundary edges, each with only one neighbour.
+
+< Previous: [Cleanup](node-cleanup) | Next: [Mark as Seam](node-mark-as-seam) >

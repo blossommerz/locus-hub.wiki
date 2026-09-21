@@ -63,6 +63,8 @@ A full turn is `tau`, so `tau / N` divides the circle into exactly N - no typing
 
 The node graph is always in millimetres; multiply a value by `mmtoin` to read or export it in inches (`intomm` goes the other way, `sqmmtosqin` for areas). **Node setup:** the value -> [Math](node-math) (x `mmtoin`).
 
+< Previous: [Lists & collections](lists-collections) | Next: [Overview](node-library) >
+
 ## Related
 
 - [Adding & connecting nodes](adding-nodes): the quick-entry palette | [Math](node-math) | [Phyllotaxis](phyllotaxis)

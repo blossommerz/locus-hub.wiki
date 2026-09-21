@@ -26,6 +26,8 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 - **Region** (region): subject A with B subtracted.
 
+< Previous: [Intersect](node-intersect) | Next: [Split (Bake)](node-split) >
+
 ## Related
 
 - **In the modeling view:** [Difference](combine-difference) - apply the same difference directly on the canvas.

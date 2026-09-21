@@ -44,6 +44,8 @@ The keystroke chips move with it. With the indicator shown they sit above it; wi
 - Both preferences are remembered between sessions. Turn them off when you finish recording, or your next ordinary session will ripple at you.
 - The overlay is part of the window, so anything that captures the window captures it. There is nothing to set up in your recorder.
 
+< Previous: [Themes](themes) | Next: [Language & i18n](internationalization) >
+
 ## Related
 
 - [Preferences](preferences): where both settings live, and everything else on that dialog.

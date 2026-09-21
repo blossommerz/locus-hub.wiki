@@ -26,3 +26,5 @@
 ## Outputs
 
 - **Distance** (number): the straight-line distance between them, in **mm**.
+
+< Previous: [Separate XY](node-separate-xy) | Next: [Length](node-length) >

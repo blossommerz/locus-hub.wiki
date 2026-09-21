@@ -31,6 +31,8 @@ Where [Vertices](node-vertices) gives you a shape's *corners*, Control Points gi
 
 Colour it apart from Vertices and preview the two together to read a curve: corners on the path, handles pulling off it.
 
+< Previous: [Vertices](node-vertices) | Next: [Separate by Type](node-separate-by-type) >
+
 ## Related
 
 - [Vertices](node-vertices): the corner points, the companion to handles

@@ -84,3 +84,5 @@ These sound similar but cut different ties:
 
 If your object came out of the node graph and you want to edit it by hand, that's
 Bake, not Detach. See [Bake](bake).
+
+< Previous: [Align & distribute](align-distribute) | Next: [Regions & booleans](regions-booleans) >

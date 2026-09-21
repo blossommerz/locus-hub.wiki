@@ -39,3 +39,5 @@ The node graph is built from **nodes** - boxes with typed input and output socke
 
 > [!NOTE]
 > Socket types are colour-coded in the node graph. See [How the node graph works](overview) and the [Data-type reference](data-types).
+
+< Previous: [Constants & unit conversions](constants) | Next: [Input](nodes-input) >

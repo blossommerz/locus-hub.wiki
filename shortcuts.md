@@ -78,3 +78,5 @@ Locus has two windows - Modeling (the drawing canvas) and Nodes (the node graph 
 ## Keystroke overlay (Video recording mode)
 
 Turn on **Video recording mode** in [Settings...](preferences#video) and Locus shows each modifier shortcut you press - key caps plus the command name - as a chip near the bottom of the window, for screencasts and tutorials. It's a pure overlay: it never intercepts the keystroke, so everything above still works exactly the same with it on. See [Preferences](preferences#video) for the toggle and the related mouse-button indicator.
+
+< Previous: [Language & i18n](internationalization) | Next: [Menu reference](menus) >

@@ -36,6 +36,8 @@ Each pass toggles on/off.
 
 - **Geometry** (any): the cleaned geometry.
 
+< Previous: [Weld Vertices](node-weld-vertices) | Next: [Select Outer Edges](node-select-outer-edges) >
+
 ## Related
 
 - **In the modeling view:** [Clean Up](edit-cleanup) - run the same cleanup from the Edit menu.

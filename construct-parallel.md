@@ -19,6 +19,8 @@ Pick the reference line, then the point. The new line takes only the reference's
 
 The tool **stays armed on the same reference line** after each one, so you can draw several parallels through different points off the one line in a row without re-picking it. Press **Esc** to release the reference.
 
+< Previous: [Perpendicular](construct-perpendicular) | Next: [Midpoint](construct-midpoint) >
+
 ## Related
 
 - **In the node graph:** [Parallel](node-parallel) - build the same parallel as a node.

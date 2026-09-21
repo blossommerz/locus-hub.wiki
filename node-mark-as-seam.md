@@ -26,3 +26,5 @@
 ## Outputs
 
 - **Geometry** (any): the geometry with matching straight edges flagged as seams.
+
+< Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Display](nodes-display) >

@@ -16,3 +16,5 @@
 **Menu:** Edit > Ungroup  |  **In depth:** [The Layers panel](layers-panel)
 
 Ungroup dissolves the folder and returns its members to the top level, each selectable on its own again.
+
+< Previous: [Group](edit-group) | Next: [Duplicate](edit-duplicate) >

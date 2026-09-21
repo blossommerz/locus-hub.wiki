@@ -17,6 +17,8 @@
 
 Click two adjacent corners; the side length and right angles are locked, so the second click sets the whole square.
 
+< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Dimension](draw-dimension) >
+
 ## Related
 
 - **In the node graph:** [Square](node-square) - build the same square as a node.

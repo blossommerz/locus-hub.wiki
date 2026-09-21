@@ -91,6 +91,8 @@ The default tick length is set in [Preferences](preferences) - separate lengths 
 > **Confirm against the build**
 > This is a young feature. The tool names, the menu they sit under, and the tick-adjustment keys are current as of writing - confirm against your version if something doesn't match.
 
+< Previous: [Ellipses](ellipses) | Next: [Rectangles & squares](rectangles) >
+
 ## Related
 
 - [Circles & arcs](circles-arcs) | [Lines, rays & segments](lines)

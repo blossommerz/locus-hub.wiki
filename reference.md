@@ -51,3 +51,5 @@ pointer.
 
 Reference's counterpart is **[Realize](realize)**: Reference points the node graph
 at real geometry; Realize makes node graph geometry real.
+
+< Previous: [Realize](realize) | Next: [Bake](bake) >

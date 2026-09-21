@@ -30,3 +30,5 @@
 
 - **Center** (point): the circle's center point.
 - **Radius** (number): the circle's radius, in **mm**.
+
+< Previous: [Explode Arc](node-explode-arc) | Next: [Explode Rectangle / Polygon](node-explode-polygon) >

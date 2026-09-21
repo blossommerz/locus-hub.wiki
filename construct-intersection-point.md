@@ -17,6 +17,8 @@
 
 Click the two objects; Locus drops a point at each crossing and keeps them live as the objects move.
 
+< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Combine](menu-combine) >
+
 ## Related
 
 - **In the node graph:** [Intersection Points](node-intersection-points) - build the same intersection points as a node.

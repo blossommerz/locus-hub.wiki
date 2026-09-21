@@ -28,6 +28,8 @@
 
 - **Point** (point): the point at `t` on the curve. One point per curve; wire a list of curves, or drive `t` from a [Slider](node-slider), to sweep many.
 
+< Previous: [Divide](node-divide) | Next: [Point on Ellipse](node-point-on-ellipse) >
+
 ## Related
 
 - **In the modeling view:** [Point on Object](construct-point-on-object) - place the same gliding point directly on the canvas.

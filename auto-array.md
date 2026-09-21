@@ -35,6 +35,8 @@ Double-click the cluster to see it: a [Bounding Box](node-bounding-box) node mea
 > **When you want a gap, or an overlap**
 > Auto Array is deliberately flush. For breathing room between copies, double-click in and put a [Math](node-math) node between Width and the spacing (Width + 2, say), or just use [Array](node-array) directly with your own spacing.
 
+< Previous: [Auto Mirror](auto-mirror) | Next: [Realize](realize) >
+
 ## Related
 
 - [Auto Mirror](auto-mirror) - the companion cluster: a 2 x 2 mirrored block flush at the motif's edges

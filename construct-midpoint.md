@@ -17,6 +17,8 @@
 
 Click the two points. The midpoint updates live as either end moves.
 
+< Previous: [Parallel](construct-parallel) | Next: [Divide](construct-divide) >
+
 ## Related
 
 - **In the node graph:** [Midpoint](node-midpoint) - build the same midpoint as a node.

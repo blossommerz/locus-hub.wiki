@@ -35,3 +35,5 @@
 - **A whole contour**: the summed perimeter of all its line and arc pieces (the closing edge included on a closed contour).
 
 Loose points contribute nothing.
+
+< Previous: [Distance](node-distance) | Next: [Angle](node-angle) >

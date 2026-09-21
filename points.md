@@ -82,6 +82,8 @@ Turn on **Auto-hide points** in [Preferences](preferences#auto-hide-points) and 
 
 That includes a **Midpoint or Intersection point made on its own**, with nothing else built alongside it - they're construction aids in service of the drawing, not the drawing itself, so the preference hides them just like it hides a point left over from drawing a curve. The one point kind auto-hide leaves alone no matter what is a bare **free point** dropped with the Point tool - since placing a free point *is* the whole action, there's nothing to tidy away. Divide points and points you already had before the operation are never touched either way.
 
+< Previous: [Canvas basics](canvas) | Next: [Typing coordinates](coordinate-entry) >
+
 ## Related
 
 - **In the node graph:** [Point](node-point) - build the same point as a node.

@@ -16,3 +16,5 @@
 **Menu:** Edit > Detach  |  **In depth:** [Duplicate, detach & ownership](duplicate-detach)
 
 Detach copies the selection's defining points to brand-new free points, cutting the link to whatever they were built on - an independent copy you can move freely.
+
+< Previous: [Hide](edit-hide) | Next: [Bake](edit-bake) >

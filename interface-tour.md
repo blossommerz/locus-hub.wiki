@@ -97,6 +97,8 @@ Pinned along the bottom of the Modeling viewport is a **status bar** with three 
 
 Ready to build something? Head to **[Your first pattern](first-pattern)**.
 
+< Previous: [Core concepts](core-concepts) | Next: [Your first pattern](first-pattern) >
+
 ## Related
 
 - [Community & support](community): ask questions, share your work, and get a license.

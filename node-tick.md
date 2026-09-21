@@ -27,6 +27,8 @@
   - on a **line** host, a short **segment** along the line's direction, centred on the anchor;
   - on a **circle** host, a short **arc** of that circle centred on the anchor's angle (its angular half-span is Length / 2 / radius).
 
+< Previous: [Perpendicular Offset](node-perpendicular-offset) | Next: [Dimension: Linear](node-dimension-linear) >
+
 ## Related
 
 - **In the modeling view:** the tick marks made with [Straightedge](draw-straightedge) and [Compass](draw-compass).

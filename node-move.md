@@ -30,6 +30,8 @@
 
 - **Geometry** (any): the copies as a list, each its own group.
 
+< Previous: [Transform](nodes-transform) | Next: [Translate XY](node-translate-xy) >
+
 ## Related
 
 - **In the modeling view:** [Move](transform-move) - apply the same move directly on the canvas.

@@ -30,6 +30,8 @@ The arc is the piece of a circle centred at **Center** that runs from the **Star
 
 - **Arc** (curve): one open arc per triple of points.
 
+< Previous: [Circle: 3 Points](node-circle-3-points) | Next: [Ellipse](node-ellipse) >
+
 ## Related
 
 - **In the modeling view:** [Arc](draw-arc) - draw the same arc directly on the canvas.

@@ -36,3 +36,5 @@ Each command has its own page - the command in depth, its diagram, and a link to
 <img src="images/icons/cmd-edit-snap-intersections.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Intersections](edit-snap-intersections)** - snap a point onto object intersections.
 
 <img src="images/icons/cmd-edit-snap-guides.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Guides](edit-snap-guides)** - snap points onto guides while drawing and dragging.
+
+< Previous: [File](menu-file) | Next: [Group](edit-group) >

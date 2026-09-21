@@ -19,6 +19,8 @@ Pick the reference line (or segment/ray), then the point the perpendicular runs 
 
 The tool **stays armed on the same base line** after each one, so you can drop several perpendiculars off the one reference in a row without re-picking it. Press **Esc** to release the base.
 
+< Previous: [Construct](menu-construct) | Next: [Parallel](construct-parallel) >
+
 ## Related
 
 - **In the node graph:** [Perpendicular](node-perpendicular) - build the same perpendicular as a node.

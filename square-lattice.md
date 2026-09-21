@@ -39,6 +39,8 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/p4g_notation.png" width="100%" alt="p4g symmetry elements - 4-folds off the mirrors; diagonal mirrors, axial glides: mirror lines, glide lines and rotation centres in international notation"></a>
 
+< Previous: [Rectangular lattice](rectangular-lattice) | Next: [Hexagonal lattice](hexagonal-lattice) >
+
 ## Related
 
 - [The 17 wallpaper groups](wallpaper-groups): the overview and the other lattices.

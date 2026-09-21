@@ -29,3 +29,5 @@ Preview is the one ghost that shows a style. A selected node's own ghost and an 
 ## Outputs
 
 - **Geometry** (any): the input passed straight through.
+
+< Previous: [Style](node-style) | Next: [Realize](node-realize) >

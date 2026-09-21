@@ -47,6 +47,8 @@ A fat wire is your cue that a **list** is moving down that connection, not a sin
 > [!TIP]
 > If a wire looks heavier than its neighbours, it's carrying a list. Fat wires downstream of a node like [Collect](node-collect) or an [Array](node-array) tell you the list survived the operation.
 
+< Previous: [How the node graph works](overview) | Next: [Adding & connecting nodes](adding-nodes) >
+
 ## Related
 
 - [How the node graph works](overview): nodes, sockets, wires, and live evaluation

@@ -17,6 +17,8 @@
 
 Click the start point, then a second point to set the direction. A ray only registers crossings on the **forward** half, ahead of its start.
 
+< Previous: [Line](draw-line) | Next: [Circle](draw-circle) >
+
 ## Related
 
 - **In the node graph:** [Ray](node-ray) - build the same ray as a node.
