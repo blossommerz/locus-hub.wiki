@@ -17,7 +17,7 @@
 
 **Switch** is a routing node. It takes two inputs and passes exactly one of them through, chosen by a boolean: with **Toggle** off the output is **A**, with it on the output is **B**. Nothing is converted, merged or combined, so whatever arrives on the winning input leaves the node unchanged.
 
-It is type-agnostic. Geometry, numbers, colours, strings and whole collections all travel through it the same way. That is what makes it useful for an A/B comparison: wire two variants of a pattern into **A** and **B**, leave the rest of the graph wired exactly as it is, and flip the toggle to see one or the other. Two variants feeding a single [Realize](node-realize) is the common shape.
+It is type-agnostic. Geometry, numbers, colors, strings and whole collections all travel through it the same way. That is what makes it useful for an A/B comparison: wire two variants of a pattern into **A** and **B**, leave the rest of the graph wired exactly as it is, and flip the toggle to see one or the other. Two variants feeding a single [Realize](node-realize) is the common shape.
 
 ## Inputs
 

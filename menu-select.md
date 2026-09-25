@@ -25,13 +25,19 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-select-roots.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Roots](selection)** - work back from the selection to its root free points and objects.
 
+<!-- icon pending: cmd-select-parents - Vera to design + upload -->
+<img src="images/icons/cmd-select-parents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Parents](selection)** - select what the selection is built from, one step back.
+
+<!-- icon pending: cmd-select-children - Vera to design + upload -->
+<img src="images/icons/cmd-select-children.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Children](selection)** - select what is built directly on the selection, one step forward.
+
 <p align="center"><a href="images/diagrams/node-select-same-radius-effect.png"><img src="images/diagrams/node-select-same-radius-effect.png" width="380" alt="Six circles; the three sharing one radius are highlighted in accent as selected, the other three greyed out - an example of a Same-property selector."></a></p>
 
 <img src="images/icons/cmd-select-same-type.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Type](selection)** - select all objects of the same type as the selection.
 
-<img src="images/icons/cmd-select-same-fill.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Fill](selection)** - select all objects with the same fill colour.
+<img src="images/icons/cmd-select-same-fill.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Fill](selection)** - select all objects with the same fill color.
 
-<img src="images/icons/cmd-select-same-stroke.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Stroke](selection)** - select all objects with the same stroke colour.
+<img src="images/icons/cmd-select-same-stroke.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Stroke](selection)** - select all objects with the same stroke color.
 
 <img src="images/icons/cmd-select-same-source.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Source](selection)** - select everything made by the same Realize node.
 

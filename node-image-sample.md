@@ -28,9 +28,16 @@
 
 - **Field** (any): the sampled channel as a position-to-value field.
 
+## What it is for
+
+Turns an image into a **field**: a value at every position rather than a single number. Feed that into a variety of other node sockets, like size, radius or rotation, and the image drives your pattern instead of appearing in it. This is the front of the [halftone pipeline](pipeline).
+
+Channel picks what is read, brightness by default. Wrap decides what happens beyond the image's edges: Stretch holds the edge color, Tile repeats, Mirror flips each repeat.
+
+
 < Previous: [Image](node-image) | Next: [Graph Mapper](node-graph-mapper) >
 
 ## Related
 
-- [Image](node-image): place the picture this samples | [Graph Mapper](node-graph-mapper) - remap the field through a curve | [Random](node-random) - a value field from a random draw instead of an image.
+- [Image](node-image): place the image this samples | [Graph Mapper](node-graph-mapper) - remap the field through a curve | [Random](node-random) - a value field from a random draw instead of an image.
 - [Field-aware nodes](field-nodes): which inputs can read a field | [The halftone pipeline](pipeline)

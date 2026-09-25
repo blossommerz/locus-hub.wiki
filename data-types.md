@@ -15,9 +15,9 @@ Every connection in the Nodes window carries a specific **kind** of data. Socket
 
 ## The types
 
-<p align="center"><a href="images/diagrams/data-types-legend.png"><img src="images/diagrams/data-types-legend.png" width="72%" alt="The ten data types, each with its socket glyph and colour: number (grape open ring), point (blue filled circle), curve (green triangle), region (orange square), boolean (pink right-triangle), color (yellow hexagon), image (cyan outline square), string (slate-grey pentagon), trigger (violet hollow diamond), any (neutral filled dot, same size as point)"></a></p>
+<p align="center"><a href="images/diagrams/data-types-legend.png"><img src="images/diagrams/data-types-legend.png" width="72%" alt="The ten data types, each with its socket glyph and color: number (grape open ring), point (blue filled circle), curve (green triangle), region (orange square), boolean (pink right-triangle), color (yellow hexagon), image (cyan outline square), string (slate-grey pentagon), trigger (violet hollow diamond), any (neutral filled dot, same size as point)"></a></p>
 
-*Each type has its own colour and socket shape - the same pairing everywhere sockets, wires, and legends appear.*
+*Each type has its own color and socket shape - the same pairing everywhere sockets, wires, and legends appear.*
 
 | Type | Looks like | What it carries |
 |---|---|---|

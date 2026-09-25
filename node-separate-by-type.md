@@ -31,4 +31,11 @@ Sorts a mixed bundle of geometry into three clean streams by kind - so you can r
 - **Curves** (curve): the open (unclosed) contours
 - **Regions** (region): the closed contours
 
+## What it is for
+
+Most of the tangles in a graph come from geometry arriving mixed when a node downstream wants one kind. A boolean that quietly ignores your points, a fill that skips the open curves. Putting this in the middle sorts the stream, so each branch gets exactly what it can use.
+
+Any of the three outputs can be left unwired, and that part of the geometry simply goes no further.
+
+
 < Previous: [Control Points](node-control-points) | Next: [Filter by Area](node-filter-by-area) >

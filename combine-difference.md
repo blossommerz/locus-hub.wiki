@@ -17,6 +17,10 @@
 
 Pick two regions; Difference subtracts the second from the first, leaving the part of the first that the second doesn't cover.
 
+Cuts one region out of another. The first region you pick is the one being cut; the second is the cutter.
+
+Order matters here, unlike [Union](combine-union) and [Intersect](combine-intersect). Swap the two and you get the opposite piece, the part that was cut away instead of the part that survived.
+
 < Previous: [Intersect](combine-intersect) | Next: [Split (Bake)](combine-split) >
 
 ## Related

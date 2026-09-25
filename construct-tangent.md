@@ -15,7 +15,13 @@
 
 **Menu:** Construct > Tangent  |  **Node:** [Tangent](node-tangent)  |  **In depth:** [Lines, rays & segments](lines)
 
-Click the outside point, then the circle. Locus drops a draggable tangent point - drag it to flip which of the two tangents you get.
+Click the outside point, then the circle.
+
+Draws the line from a point that just touches a circle, grazing it rather than crossing it.
+
+There are always two such lines from a point outside the circle, one on each side. Both are ghosted, the one nearest your cursor is chosen, and clicking again switches to the other. This is the same way [Apollonius](construct-circle-tangent) picks among its answers.
+
+A point inside the circle has no tangent through it, and a point exactly on the circle has only one.
 
 < Previous: [Angle Bisector](construct-angle-bisector) | Next: [Circle: Apollonius](construct-circle-tangent) >
 

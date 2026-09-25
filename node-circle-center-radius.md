@@ -9,7 +9,7 @@
 
 <h1><img src="images/icons/node-circle-center-radius.png" width="60" alt="Circle: Center Radius node icon">&nbsp;&nbsp;&nbsp;Circle: Center Radius (node)</h1>
 
-*A circle at each centre; radius from a number, an arc/circle's radius, or a segment's length; or wire a value Field into Radius for per-circle image-driven halftones.*
+*A circle at each center; radius from a number, an arc/circle's radius, or a segment's length; or wire a value Field into Radius for per-circle image-driven halftones.*
 
 <p align="center"><a href="images/diagrams/node-circle-center-radius.png"><img src="images/diagrams/node-circle-center-radius.png" width="334" alt="Circle: Center Radius node diagram"></a></p>
 
@@ -19,21 +19,21 @@
 ## Inputs
 
 - **Center** (point): the center point of each circle.
-- **Radius** (any): the radius in **mm** - a number, a **list** (one radius per centre), a value field, or taken from another arc/circle's radius or a segment's length.
+- **Radius** (any): the radius in **mm** - a number, a **list** (one radius per center), a value field, or taken from another arc/circle's radius or a segment's length.
 
 ## Outputs
 
-- **Geometry** (region): one full circle per centre, each its **own region**. Overlapping circles stay separate shapes, not even-odd cut-outs.
+- **Geometry** (region): one full circle per center, each its **own region**. Overlapping circles stay separate shapes, not even-odd cut-outs.
 
 ## The Radius input
 
-The **Radius** socket is typed *any*, so it takes on the colour and shape of whatever you connect - and the node reads a radius from each type in its own way.
+The **Radius** socket is typed *any*, so it takes on the color and shape of whatever you connect - and the node reads a radius from each type in its own way.
 
 ### A number
 
 <p align="center"><a href="images/diagrams/node-circle-radius-number.png"><img src="images/diagrams/node-circle-radius-number.png" width="380" alt="Radius from a number"></a></p>
 
-Wire in a number - typed into the Radius value, or fed from a [Slider](node-slider), [Number](node-number), or [Math](node-math) node. Every centre gets a circle of exactly that radius.
+Wire in a number - typed into the Radius value, or fed from a [Slider](node-slider), [Number](node-number), or [Math](node-math) node. Every center gets a circle of exactly that radius.
 
 ### A circle
 
@@ -57,11 +57,11 @@ Wire in a list of *points*. With two points the node uses the distance between t
 
 <p align="center"><a href="images/diagrams/node-circle-radius-field.png"><img src="images/diagrams/node-circle-radius-field.png" width="380" alt="Radius from a value field"></a></p>
 
-Wire in a value *field* (for example [Image Sample](node-image-sample) -> [Graph Mapper](node-graph-mapper)). Each circle's radius is sampled from the field at its own centre, so a grid of centres becomes a halftone - dots sized by local tone.
+Wire in a value *field* (for example [Image Sample](node-image-sample) -> [Graph Mapper](node-graph-mapper)). Each circle's radius is sampled from the field at its own center, so a grid of centers becomes a halftone - dots sized by local tone.
 
 ### A list of radii
 
-Wire in a **list** of numbers and the circles take one radius each, paired with the centres index-for-index - a [Series](node-series) run through some [Math](node-math), say. This is how a [Phyllotaxis](phyllotaxis) scatter grows its florets: the sqrt -index radii that place the points also size the circles.
+Wire in a **list** of numbers and the circles take one radius each, paired with the centers index-for-index - a [Series](node-series) run through some [Math](node-math), say. This is how a [Phyllotaxis](phyllotaxis) scatter grows its florets: the sqrt -index radii that place the points also size the circles.
 
 < Previous: [Circle: Center Point](node-circle-center-point) | Next: [Circle: Apollonius](node-circle-tangent) >
 

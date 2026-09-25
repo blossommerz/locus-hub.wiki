@@ -28,6 +28,13 @@ Distinct from the boolean Intersect (which keeps the shared area).
 
 - **Points** (point): the points where the two shapes cross.
 
+## What it is for
+
+Gives you a point wherever two shapes' boundaries cross. Not the shared area, which is what [Intersect](node-intersect) makes, but the crossings themselves, as points you can build on.
+
+It reads boundaries, so it works on lines, circles, arcs and regions alike, and a region contributes its outline rather than its fill. The output is a list, since two shapes usually cross in more than one place.
+
+
 < Previous: [Split (Manual)](node-split-manual) | Next: [Data](nodes-data) >
 
 ## Related

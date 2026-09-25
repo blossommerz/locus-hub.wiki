@@ -24,4 +24,11 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 _See the description above._
 
+## What it is for
+
+A cluster is a group of nodes folded into one node. This declares a socket on the outside of it: wire something into the cluster from the parent graph and it arrives here, at this node's output, for the nodes inside to use.
+
+Only available while you are editing a cluster. Add one per value the cluster needs from outside.
+
+
 < Previous: [Working with clusters](clusters) | Next: [Output](node-cluster-output) >

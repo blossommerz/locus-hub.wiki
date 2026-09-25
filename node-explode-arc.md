@@ -7,6 +7,10 @@
 
 <!-- /breadcrumb -->
 
+> [!IMPORTANT]
+> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which answers for every shape and takes a group apart a layer at a time. Documents built with this node still open and still work.
+
+
 <h1>Explode Arc (node)</h1>
 <!-- icon pending: images/icons/node-explode-arc.png - Blossom to design + upload -->
 
@@ -32,5 +36,12 @@
 - **Start** (point): the point where the arc begins.
 - **End** (point): the point where the arc ends.
 - **Radius** (number): the arc's radius, in **mm**.
+
+## What it is for
+
+Takes an arc apart into the numbers and points that define it, so the graph can build something new from them: a circle on the same center, a point at one end, a radius fed into a [Math](node-math) node.
+
+With several arcs wired in, Center, Start and End come out as matching lists, but Radius is only the first arc's, a single number.
+
 
 < Previous: [Explode Ray](node-explode-ray) | Next: [Explode Circle](node-explode-circle) >

@@ -30,7 +30,7 @@ Inspect adapts its read-out to whatever kind of value arrives, single value or l
 - **Point**: each point's `(x, y)` coordinates, one per line. A multi-point value also gets a bounding-box summary line.
 - **Curve**: each contour as `closed`/`open` | segment count | length, and each ray as its start point. An infinite construction line reads `infinite line` and is excluded from the summary's total length. The summary totals contour count, segment count, and total length.
 - **Region**: each contour as `fill`/`hole` | area | curve count. The summary totals groups, net area, gross area, and hole count.
-- **Color**: hex plus `rgb(...)`, with an `α` percentage appended whenever the colour isn't fully opaque.
+- **Color**: hex plus `rgb(...)`, with an `α` percentage appended whenever the color isn't fully opaque.
 - **Image**: pixel dimensions and opacity percentage; the summary gives its world-space bounds.
 - **Dimension**: each dimension's type and measured value (a length, an angle in degrees, or a radius/diameter). A multi-dimension value gets a count in its summary.
 - **Field** (what [Image Sample](node-image-sample) outputs): its sample resolution; the summary gives its world-space bounds where a preview is available.
@@ -42,9 +42,9 @@ Wire in a list and Inspect numbers each element on its own line. When every elem
 
 ## Click to highlight
 
-Click a line in the Inspect node's body to highlight that specific piece of geometry in the Modeling window - one point out of a list, a single contour of a multi-contour curve, one region, one dimension out of several, or one whole list element. This only ghosts geometry-carrying data (points, curves, regions, dimensions, images); a scalar, colour, or field line has nothing to highlight.
+Click a line in the Inspect node's body to highlight that specific piece of geometry in the Modeling window - one point out of a list, a single contour of a multi-contour curve, one region, one dimension out of several, or one whole list element. This only ghosts geometry-carrying data (points, curves, regions, dimensions, images); a scalar, color, or field line has nothing to highlight.
 
-The highlight is always drawn in blue, whatever style the geometry carries - a [Style](node-style) node upstream never recolours it, so it stays easy to spot. Only a [Preview](node-preview) node shows geometry in its styled look.
+The highlight is always drawn in blue, whatever style the geometry carries - a [Style](node-style) node upstream never recolors it, so it stays easy to spot. Only a [Preview](node-preview) node shows geometry in its styled look.
 
 With a line selected, the **Up** and **Down** arrow keys step the highlight to the previous or next line. The read-out scrolls to keep the selected line in view, and the highlight in the Modeling window moves with it. Hold **Shift** with Up or Down to extend the selection a line at a time from the line you started on; step back the other way and the selection shrinks again. The arrows act on Inspect only while one of them holds a line selection - if several do, the Inspect node that is itself selected takes the keys.
 

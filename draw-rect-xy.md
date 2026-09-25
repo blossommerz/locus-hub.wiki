@@ -17,6 +17,10 @@
 
 Click two opposite corners; the rectangle stays aligned to the X and Y axes.
 
+A rectangle parallel to the X and Y axes. Two clicks and you have it, with no angle to worry about.
+
+It is built from those two corner points, so moving either one resizes it. When you need a rectangle that can lean, use the [directed version](draw-rect-directed) instead.
+
 < Previous: [Elliptical Arc](draw-elliptical-arc) | Next: [Rectangle (directed)](draw-rect-directed) >
 
 ## Related

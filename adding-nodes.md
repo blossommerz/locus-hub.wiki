@@ -39,7 +39,7 @@ For speed, open the command palette and start typing. It searches **everything**
 > **Quick-entry for value sources.** Type a bare number and press Enter to drop a **Number** node holding it. You can also type a **named constant** - they're fuzzy-matched, so a few letters find them - to drop a Number with that value:
 >
 > - **Math:** `pi`, `tau`, `e`, `phi`, `sqrt 2` / `sqrt 3` / `sqrt 5`, `silver`, and `goldenAngle` (137.5 degrees, in the same degrees Rotate uses).
-> - **Unit conversions:** because [node numbers are always millimetres](preferences#the-node-graph-is-always-millimeters), these constants convert to and from your working unit. `intomm` (25.4) and `mmtoin`, plus `fttomm` / `mmtoft` and `mtomm` / `mmtom` - and the **area** versions `sqintosqmm` / `sqmmtosqin` (and the ft/m equivalents). Multiply by one to move a value across units: a Math node doing `value x mmtoin` reads an mm length out in inches, `area x sqmmtosqin` turns mm2 into in2. New units added to the app get their four constants automatically.
+> - **Unit conversions:** because [node numbers are always millimeters](preferences#the-node-graph-is-always-millimeters), these constants convert to and from your working unit. `intomm` (25.4) and `mmtoin`, plus `fttomm` / `mmtoft` and `mtomm` / `mmtom` - and the **area** versions `sqintosqmm` / `sqmmtosqin` (and the ft/m equivalents). Multiply by one to move a value across units: a Math node doing `value x mmtoin` reads an mm length out in inches, `area x sqmmtosqin` turns mm2 into in2. New units added to the app get their four constants automatically.
 >
 > The full list, with worked examples, is on the [Constants & unit conversions](constants) page.
 
@@ -65,6 +65,12 @@ To wire two nodes, drag from an **output** socket to an **input** socket. The co
 You don't have to disconnect and reconnect to insert a node mid-stream. Drag a node over an existing wire and, if it has a compatible input and output for what that wire carries, the wire lights up with a dashed halo to preview the splice. Drop it there and Locus rewires the connection to run **through** your new node - the original link is replaced by two, one into the node and one out.
 
 This is the fast way to drop a Rotate or a Style into the middle of a finished chain.
+
+### Unplug a wire and carry it
+
+An input holds one wire, so there is nothing to add to it - only something to replace. Press a **wired input** and that wire comes away in hand, still attached to the **output it came from**. Drop it on another input to replug it, or on empty canvas to leave it disconnected.
+
+Outputs work as they always did: a press there starts a new wire. Hold **Alt** while pressing a wired input for the old behavior, and locked nodes stay put.
 
 ## Small time-savers
 

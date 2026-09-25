@@ -17,7 +17,7 @@ A **cluster** collapses a whole sub-recipe into a single node. Instead of a tang
 
 <p align="center"><a href="images/diagrams/cluster-before.png"><img src="images/diagrams/cluster-before.png" width="100%" alt="A node graph building a perpendicular bisector: a reference segment s1 feeds Explode Segment, whose Start and End points feed two Circle: Center Point nodes; the two circles feed Intersection Points, whose two points are pulled out by two Item at Index nodes and joined by a Line node."></a></p>
 
-<p align="center"><a href="images/diagrams/cluster-after.png"><img src="images/diagrams/cluster-after.png" width="100%" alt="The same graph after Group Selection: the eight construction nodes are replaced by a single stacked cluster card labelled Perp Bisector with a Cluster tag, exposing just a Segment input and a Line output, wired from s1 to a Preview."></a></p>
+<p align="center"><a href="images/diagrams/cluster-after.png"><img src="images/diagrams/cluster-after.png" width="100%" alt="The same graph after Group Selection: the eight construction nodes are replaced by a single stacked cluster card labeled Perp Bisector with a Cluster tag, exposing just a Segment input and a Line output, wired from s1 to a Preview."></a></p>
 
 Select the nodes you want to bundle and run **Group Selection** - from the **Cluster menu** (buttons at the top of the menu, both in the native menu bar and the in-window menu) or from the node search. Locus wraps them into one cluster node, keeping every connection to the rest of the node graph intact. To take it apart again, select the cluster and run **Ungroup Selection** - you get the original nodes back, wired exactly as before.
 
@@ -51,7 +51,7 @@ Dropped instances are fully self-contained - the recipe travels inside the clust
 
 ### User vs. Library
 
-The Cluster menu's Library flyout is split into two labelled sections:
+The Cluster menu's Library flyout is split into two labeled sections:
 
 - **User**: clusters you've saved yourself, on top.
 - **Library**: the built-in clusters Locus ships with (the 17 wallpaper-group clusters and their `rand` variants, the compass-and-straightedge construction clusters, and two layout helpers, [Auto Mirror](auto-mirror) and [Auto Array](auto-array)), below.
@@ -77,7 +77,7 @@ The weld isn't exposed on the cluster's face - it's set on the internal tiling n
 Two things sound similar but do different jobs:
 
 - A **cluster** is functional: it packages real nodes into one reusable node with its own sockets, editable inside and saveable to the library.
-- A **Group** is cosmetic: a coloured backdrop that tidies the canvas without collapsing anything. See [Keeping the node graph tidy](organizing).
+- A **Group** is cosmetic: a colored backdrop that tidies the canvas without collapsing anything. See [Keeping the node graph tidy](organizing).
 
 ## The cluster Input and Output nodes
 

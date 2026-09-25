@@ -25,6 +25,13 @@ _None._
 
 - **Pulse** (trigger): fires once each time the button is pressed.
 
+## What it is for
+
+Most of the graph recomputes on its own the moment anything upstream changes. A few nodes do not, because their work should happen when you say so rather than on every edit. Button is how you say so.
+
+Press it and the nodes wired to it run once.
+
+
 < Previous: [Random](node-random) | Next: [Primitives](nodes-primitives) >
 
 ## Related

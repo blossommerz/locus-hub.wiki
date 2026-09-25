@@ -29,9 +29,9 @@ Neither replaces the other. You typically **draw a motif by construction** and t
 
 <p align="center"><a href="images/diagrams/two-ways.png"><img src="images/diagrams/two-ways.png" width="100%" alt="Two panels side by side. Left, the Modeling window: a compass-and-straightedge construction - points A and B, the segment between them, two compass arcs crossing, and the perpendicular bisector through their midpoint, built by hand. Right, the Nodes window: a small node graph, a Segment node wired into a Rotate node, describing geometry as a flow of data."></a></p>
 
-## Colour tells you the type
+## Color tells you the type
 
-Locus colour-codes every **kind of data**, and the same colour means the same type
+Locus color-codes every **kind of data**, and the same color means the same type
 *everywhere you look* - so once the palette clicks, you can read the whole interface at
 a glance.
 
@@ -41,24 +41,24 @@ booleans) are orange.
 
 <p align="center"><a href="images/diagrams/colour-menus.png"><img src="images/diagrams/colour-menus.png" width="80%" alt="Two open menus. In Draw, the Point and Midpoint tools have blue icons (they make points) while Segment, Circle, and Rectangle are green (they make curves). In Combine, Union, Intersect, Difference, and Fill are all orange (they make regions)."></a></p>
 
-Pick a tool and that colour carries straight through. The **node** it creates wears the
-colour on its **header**; its output **socket** is the same colour; and any **wire**
-leaving it is drawn in that colour too.
+Pick a tool and that color carries straight through. The **node** it creates wears the
+color on its **header**; its output **socket** is the same color; and any **wire**
+leaving it is drawn in that color too.
 
-<p align="center"><a href="images/diagrams/colour-headers.png"><img src="images/diagrams/colour-headers.png" width="88%" alt="Three mini nodes. A Point node has a blue header, a blue round output socket, and a blue wire; a Segment node is green with a green triangular socket and green wire; a Union node is orange with a square socket and orange wire - the same colour on the header, the socket, and the wire in each case."></a></p>
+<p align="center"><a href="images/diagrams/colour-headers.png"><img src="images/diagrams/colour-headers.png" width="88%" alt="Three mini nodes. A Point node has a blue header, a blue round output socket, and a blue wire; a Segment node is green with a green triangular socket and green wire; a Union node is orange with a square socket and orange wire - the same color on the header, the socket, and the wire in each case."></a></p>
 
 So a green header, a green socket, and a green wire are all saying the same thing:
-*this is a curve*. Sockets add a **shape** on top of the colour - a colourblind-safe
-backup - so you can still tell types apart without relying on colour alone. See the
+*this is a curve*. Sockets add a **shape** on top of the color - a colorblind-safe
+backup - so you can still tell types apart without relying on color alone. See the
 full palette on [Data types](data-types), and how wires read on
 [Sockets & wires](sockets-and-wires).
 
 ## Shape tells you how a point was made
 
-Colour tells you a point's type. Its **shape** tells you two things at once: **how the
+Color tells you a point's type. Its **shape** tells you two things at once: **how the
 point was created**, and **whether you can drag it**.
 
-<p align="center"><a href="images/diagrams/point-glyphs.png"><img src="images/diagrams/point-glyphs.png" width="100%" alt="Three panels. Free: a filled dark disc with grey arrows radiating in every direction. On an object: a green ring with a dot at its centre sitting on a black circle, with a green double-headed arrow curving along the circle beside it. Calculated: a hollow blue ring on the crossing of two black lines, with no arrows at all."></a></p>
+<p align="center"><a href="images/diagrams/point-glyphs.png"><img src="images/diagrams/point-glyphs.png" width="100%" alt="Three panels. Free: a filled dark disc with grey arrows radiating in every direction. On an object: a green ring with a dot at its center sitting on a black circle, with a green double-headed arrow curving along the circle beside it. Calculated: a hollow blue ring on the crossing of two black lines, with no arrows at all."></a></p>
 
 - **Filled disc.** You placed it yourself, on empty canvas. Nothing holds it, so drag it
   anywhere.

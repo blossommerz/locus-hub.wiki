@@ -29,4 +29,10 @@ the coincident copies a Rotate leaves at a pattern's symmetry
 
 - **Geometry** (any): the geometry with duplicates removed.
 
+## What counts as a duplicate
+
+Dedupe matches **shapes**, not the pieces an outline is made of. Two copies of the same tile are caught even when a boolean has cut one of their outlines into more arcs than the other. Circles drawn from different start angles, wound the opposite way, or arriving split into two arcs all count as the same circle.
+
+The tolerance is the only knob: how far apart two copies can sit and still count as the same one.
+
 < Previous: [Group by Shape](node-group-by-shape) | Next: [Weld Vertices](node-weld-vertices) >

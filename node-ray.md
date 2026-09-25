@@ -27,6 +27,13 @@
 
 - **Ray** (curve): the half-line from the start through the second point.
 
+## What it is for
+
+A half-line: it starts at a point, passes through a second, and carries on forever that way. Mostly used as scaffolding, something for other geometry to meet or be measured against.
+
+A ray is infinite, so it is not a shape you can fill or thicken. It will not bound a region, and nodes like [Fillet](node-fillet) and [Offset](node-offset) have nothing to bite on. Give one point and a list on the other socket and you get a fan of rays, one per point.
+
+
 < Previous: [Line](node-line) | Next: [Circle: Center Point](node-circle-center-point) >
 
 ## Related

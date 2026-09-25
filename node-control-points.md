@@ -29,7 +29,7 @@
 
 Where [Vertices](node-vertices) gives you a shape's *corners*, Control Points gives you its *curve handles* - the off-curve Bézier control points that shape each cubic edge. Straight and arc edges carry no handles, so it returns nothing for purely line/arc geometry (clean [Split](node-split) output, say).
 
-Colour it apart from Vertices and preview the two together to read a curve: corners on the path, handles pulling off it.
+Color it apart from Vertices and preview the two together to read a curve: corners on the path, handles pulling off it.
 
 < Previous: [Vertices](node-vertices) | Next: [Separate by Type](node-separate-by-type) >
 

@@ -20,7 +20,7 @@
 - **Geometry** (any): what to put heads on. A **dimension** gets its arrowhead set; **any open curve** gets heads **baked** onto its endpoints. Closed shapes (regions, circles) and points have no ends, so they pass straight through.
 - **Head**: the head style: **Triangle** (filled), **Open** (a plain V), or **Tick** (an architectural slash). A wired integer overrides by index.
 - **Start** (boolean) / **End** (boolean): turn the head on or off at each end.
-- **Length** (number, editable) / **Width** (number, editable): the head size, in **millimetres**. What you set is what draws and exports.
+- **Length** (number, editable) / **Width** (number, editable): the head size, in **millimeters**. What you set is what draws and exports.
 
 ## Outputs
 
@@ -28,7 +28,7 @@
 
 ## How it works
 
-Like [Style](node-style), Arrow Style sits **inline** in the wire. For a dimension it stamps the head onto the dimension, which the dimension's own draw and export then honour. For any other open curve it bakes the head as a real filled contour on the endpoint, oriented along the end's tangent - so exported arrows survive the trip into Illustrator, DXF, and whatever reads the file next.
+Like [Style](node-style), Arrow Style sits **inline** in the wire. For a dimension it stamps the head onto the dimension, which the dimension's own draw and export then honor. For any other open curve it bakes the head as a real filled contour on the endpoint, oriented along the end's tangent - so exported arrows survive the trip into Illustrator, DXF, and whatever reads the file next.
 
 < Previous: [Dimension: Radial](node-dimension-radial) | Next: [Transform](nodes-transform) >
 

@@ -11,13 +11,13 @@
 
 *Turn a hand-built construction into a live, parametric node graph.*
 
-<p align="center"><a href="images/diagrams/convert-before-after.png"><img src="images/diagrams/convert-before-after.png" width="100%" alt="Left, the Modeling window: a hand construction - points, a faint compass circle, and a highlighted selected shape. An arrow labelled Convert to Nodes points right, to the Nodes window: two Reference nodes (A and B) and a Slider feed a Macro cluster, whose output runs into a Realize node."></a></p>
+<p align="center"><a href="images/diagrams/convert-before-after.png"><img src="images/diagrams/convert-before-after.png" width="100%" alt="Left, the Modeling window: a hand construction - points, a faint compass circle, and a highlighted selected shape. An arrow labeled Convert to Nodes points right, to the Nodes window: two Reference nodes (A and B) and a Slider feed a Macro cluster, whose output runs into a Realize node."></a></p>
 
 You draw a motif by hand on the Modeling canvas - points, lines, circles, an entire construction. **Convert to Nodes** takes the object(s) you select and rebuilds *them* as a **node graph** you can drive with sliders and reference points. Whatever your selection leans on but you didn't select - the points, lines, or curves upstream of it - stays live on the canvas and feeds in as a **reference**. The selection is the boundary: select more to convert more; leave something unselected and it stays a live input. It's the parametric counterpart to drawing by hand: sketch it once, then repeat and vary it in the node system.
 
 ## What you get
 
-<p align="center"><a href="images/diagrams/convert-anatomy.png"><img src="images/diagrams/convert-anatomy.png" width="100%" alt="The generated node graph. On the left, inside a dashed box labelled 'roots, sliders & toggles - kept on the canvas, drive the graph', two Reference nodes (A, B), a Slider, and a Toggle. They feed a stacked Macro cluster node in the middle ('the construction, packaged') - its inputs include a number t from the Slider and a boolean 'side' from the Toggle - whose Pattern output runs to a Realize node on the right ('one Realize per selected object')."></a></p>
+<p align="center"><a href="images/diagrams/convert-anatomy.png"><img src="images/diagrams/convert-anatomy.png" width="100%" alt="The generated node graph. On the left, inside a dashed box labeled 'roots, sliders & toggles - kept on the canvas, drive the graph', two Reference nodes (A, B), a Slider, and a Toggle. They feed a stacked Macro cluster node in the middle ('the construction, packaged') - its inputs include a number t from the Slider and a boolean 'side' from the Toggle - whose Pattern output runs to a Realize node on the right ('one Realize per selected object')."></a></p>
 
 The result comes in three parts:
 

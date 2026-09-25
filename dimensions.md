@@ -33,7 +33,7 @@ With **Dimension: Linear**, work in three clicks:
 2. Click the end of the span, the same way.
 3. Click where you want the dimension line to sit - this sets how far it floats off to the side of what it measures.
 
-A live preview follows your cursor as you go. The finished dimension shows extension lines, the dimension line with arrowheads, and the value on a small chip, upright along the line. The number reads in your current working unit (**millimetres**), rounded to **up to four decimal places with trailing zeros trimmed** - so a clean 25 mm reads as `25`, not `25.0000`, while a value that needs the precision shows it. The same rule applies to a radial dimension's radius/diameter and an angular dimension's degree read-out.
+A live preview follows your cursor as you go. The finished dimension shows extension lines, the dimension line with arrowheads, and the value on a small chip, upright along the line. The number reads in your current working unit (**millimeters**), rounded to **up to four decimal places with trailing zeros trimmed** - so a clean 25 mm reads as `25`, not `25.0000`, while a value that needs the precision shows it. The same rule applies to a radial dimension's radius/diameter and an angular dimension's degree read-out.
 
 **Radial** and **Angular** each have their own click sequence - see their pages.
 
@@ -67,10 +67,10 @@ The value chip and its label follow the new type. (Switching *across* families -
 
 A radius dimension has two standard placements, and Locus picks between them by **where you place the label**:
 
-- Place the label **inside** the arc and the dimension line runs from the centre out to the arc, with the arrowhead on the arc pointing outward and the text sitting inside.
+- Place the label **inside** the arc and the dimension line runs from the center out to the arc, with the arrowhead on the arc pointing outward and the text sitting inside.
 - Place it **outside** and a leader runs from outside in to the arc, the arrowhead points inward, and the text sits outside.
 
-Drag the label across that boundary to flip between the two. A small **centre mark** and a dashed radial guide show the geometry the radius is read from.
+Drag the label across that boundary to flip between the two. A small **center mark** and a dashed radial guide show the geometry the radius is read from.
 
 ## Live and associative
 
@@ -87,12 +87,12 @@ Select a dimension and grips appear. Drag the dimension line (or its ends) to ch
 
 Select a dimension and the style strip lets you restyle it like any other object:
 
-- **Colour** of the line, arrowheads, and number.
+- **Color** of the line, arrowheads, and number.
 - **Line weight**: how thick the dimension line draws.
 - **Dash**: a dashed measurement line if you want it. Only the measurement line dashes; the extension lines, arrowheads, and number stay solid. (Dashes are honoured in SVG; DXF collapses them to solid, matching how Illustrator and most DXF readers treat them.)
-- **Heads**: the arrowheads themselves: pick the **style** (filled triangle, open arrow, or architectural tick), turn a head **on or off per end**, and set its **length x width in millimetres**. What you set is what exports.
+- **Heads**: the arrowheads themselves: pick the **style** (filled triangle, open arrow, or architectural tick), turn a head **on or off per end**, and set its **length x width in millimeters**. What you set is what exports.
 
-Colour, weight, dash, and heads all ride along with undo and are saved with your file.
+Color, weight, dash, and heads all ride along with undo and are saved with your file.
 
 ## Faithful export
 

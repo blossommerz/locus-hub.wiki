@@ -9,7 +9,7 @@
 
 # Constants & unit conversions
 
-*Named values you can drop straight into the node graph - math constants and millimetre <-> working-unit conversions - just by typing their name.*
+*Named values you can drop straight into the node graph - math constants and millimeter <-> working-unit conversions - just by typing their name.*
 
 In the node palette, type a constant's **name** and press Enter: Locus drops a [Number](node-number) node holding that value, named after the constant. The names are **fuzzy-matched**, so a few letters find them (`gold` -> `goldenAngle`, `mmto` -> the mm-to-unit family). See [Adding & connecting nodes](adding-nodes) for the quick-entry palette.
 
@@ -29,14 +29,14 @@ In the node palette, type a constant's **name** and press Enter: Locus drops a [
 
 ## Unit-conversion constants
 
-Because [node numbers are always millimetres](preferences#the-node-graph-is-always-millimeters), these constants convert to and from your **working unit**. Multiply a value by one to move it across units.
+Because [node numbers are always millimeters](preferences#the-node-graph-is-always-millimeters), these constants convert to and from your **working unit**. Multiply a value by one to move it across units.
 
 | Name | Value | Use |
 |---|---|---|
 | `intomm` | 25.4 | inches -> mm |
 | `mmtoin` | 0.03937... | mm -> inches |
 | `fttomm` / `mmtoft` | 304.8 / 0.00328... | feet <-> mm |
-| `mtomm` / `mmtom` | 1000 / 0.001 | metres <-> mm |
+| `mtomm` / `mmtom` | 1000 / 0.001 | meters <-> mm |
 | `sqintosqmm` / `sqmmtosqin` | 645.16 / 0.00155... | square inches <-> mm2 |
 
 The same four (length both ways, area both ways) exist for every non-mm unit, and any new unit added to the app gets its set automatically.
@@ -61,7 +61,7 @@ A full turn is `tau`, so `tau / N` divides the circle into exactly N - no typing
 
 <p align="center"><a href="images/diagrams/const-unit-convert.png"><img src="images/diagrams/const-unit-convert.png" width="80%" alt="A 25.4 mm value multiplied by mmtoin gives 1.00 in"></a></p>
 
-The node graph is always in millimetres; multiply a value by `mmtoin` to read or export it in inches (`intomm` goes the other way, `sqmmtosqin` for areas). **Node setup:** the value -> [Math](node-math) (x `mmtoin`).
+The node graph is always in millimeters; multiply a value by `mmtoin` to read or export it in inches (`intomm` goes the other way, `sqmmtosqin` for areas). **Node setup:** the value -> [Math](node-math) (x `mmtoin`).
 
 < Previous: [Lists & collections](lists-collections) | Next: [Overview](node-library) >
 

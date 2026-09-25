@@ -33,4 +33,11 @@
 
 - **Geometry** (any): the grid of copies as a list, each cell its own group.
 
+## What it is for
+
+The workhorse for repeats. Count X and Count Y say how many, Spacing X and Y say how far apart, and each copy arrives as its own group so later nodes can treat cells separately.
+
+Cells sit on a fixed grid rather than being numbered from wherever the block starts, so a given cell stays the same cell as you change the counts, and anything you built on it holds. The grid is capped at 250,000 cells.
+
+
 < Previous: [Chamfer](node-chamfer) | Next: [Array: Directed](node-array-directed) >

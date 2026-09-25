@@ -17,6 +17,8 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center in View](canvas)** - center the window on the selection without changing zoom.
 
+<img src="images/icons/cmd-view-actual.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Actual Size](canvas#actual-size)** - zoom so one millimeter of drawing is one millimeter on screen.
+
 <img src="images/icons/cmd-view-show-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Grid](canvas)** - draw the background world grid.
 
 <img src="images/icons/cmd-view-show-axes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Axes](canvas)** - draw the X and Y axes through the origin.

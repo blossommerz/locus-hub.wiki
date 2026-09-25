@@ -29,6 +29,13 @@ Feed it three points and it finds the one circle that passes through all three -
 
 - **Geometry** (region): the circle through each triple of points.
 
+## What it is for
+
+Reach for this when you know where a circle has to pass but not where its center is. Three points on the circle are often what a construction gives you, and this turns them into the circle without you working the center out.
+
+The other circle nodes start from the center. This one starts from the circle itself.
+
+
 < Previous: [Circle Tangent to...](node-circle-tangent-to) | Next: [Arc](node-arc) >
 
 ## Related

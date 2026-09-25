@@ -41,7 +41,7 @@ Locus has two windows - Modeling (the drawing canvas) and Nodes (the node graph 
 | `⌘;` | Show / hide all guides |
 | `⌘⇧;` | Lock / unlock all guides |
 | `⌘9` | Zoom to Fit - frame all geometry in view |
-| `⌘0` | Reset zoom to 100% |
+| `⌘0` | [Actual Size](canvas#actual-size) - one drawing millimeter is one screen millimeter |
 | `⌘8` | Zoom to Fit Selection |
 | `⌘=` / `⌘-` | Zoom in / out |
 | Arrow keys | Nudge selected free points |

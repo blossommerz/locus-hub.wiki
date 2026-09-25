@@ -21,9 +21,9 @@ Connections can't loop back on themselves. The node graph always flows forward, 
 
 ## Typed sockets and wires
 
-Sockets are **typed** so that only compatible things connect, and Locus encodes the type into how the socket and wire *look*: each type has its own colour and shape, a **wire is drawn in the colour of the type it carries**, and a wire's **thickness** tells you how many things it's carrying - thin for a single value, thick (a translucent casing around a solid core) for a whole list. An **any** socket adopts the *live* type of whatever flows through it, so you can trace what any wire carries just by looking.
+Sockets are **typed** so that only compatible things connect, and Locus encodes the type into how the socket and wire *look*: each type has its own color and shape, a **wire is drawn in the color of the type it carries**, and a wire's **thickness** tells you how many things it's carrying - thin for a single value, thick (a translucent casing around a solid core) for a whole list. An **any** socket adopts the *live* type of whatever flows through it, so you can trace what any wire carries just by looking.
 
-The full legend - every socket colour and shape, and the thin-vs-fat wire - is on the **[Sockets & wires](sockets-and-wires)** page.
+The full legend - every socket color and shape, and the thin-vs-fat wire - is on the **[Sockets & wires](sockets-and-wires)** page.
 
 ## Getting geometry in and out
 

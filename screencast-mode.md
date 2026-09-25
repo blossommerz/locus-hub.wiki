@@ -25,7 +25,7 @@ It is off by default and lives only in **Preferences**, under **Screencast**. Th
 
 **A drag.** Press and hold and the ring grows to about half, then stays open and follows the cursor until you let go.
 
-The colours say which button: **left is blue, right is amber, the wheel is magenta**. They follow your theme, so the overlay stays legible on a dark canvas and on a light one.
+The colors say which button: **left is blue, right is amber, the wheel is magenta**. They follow your theme, so the overlay stays legible on a dark canvas and on a light one.
 
 ## The second preference
 
@@ -49,5 +49,5 @@ The keystroke chips move with it. With the indicator shown they sit above it; wi
 ## Related
 
 - [Preferences](preferences): where both settings live, and everything else on that dialog.
-- [Themes](themes): the overlay colours follow your theme, so pick it before you record.
+- [Themes](themes): the overlay colors follow your theme, so pick it before you record.
 - [Videos](videos): the tutorials on the Algorista channel, recorded this way.

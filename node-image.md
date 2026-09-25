@@ -28,6 +28,13 @@
 
 - **Image** (any): the placed reference image.
 
+## What it is for
+
+Puts a reference image into the model to trace or measure against. Double-click the node to load a file, then wire the output to [Realize](node-realize) to see it.
+
+Two points pin it: Lower Left places it, Lower Right sets its size and tilt. The image keeps its own proportions, so those two points cannot stretch or squash it. Alpha fades it back so your drawing stays readable on top.
+
+
 < Previous: [Image & Fields](nodes-image-fields) | Next: [Image Sample](node-image-sample) >
 
 ## Related

@@ -15,10 +15,10 @@ A pattern recipe grows quickly. These tools keep a dense node graph readable - a
 
 ## Groups
 
-Wrap a set of nodes in a **Group**: a coloured, labelled box drawn behind them that fits itself around its members. Press **⌘G** to group your selection and **⌘⇧G** to remove a group (on Windows, use **Ctrl** wherever these pages show **⌘**). Recolour or rename it from its label chip or right-click menu. Groups are saved with your file, and moving a group carries its members with it.
+Wrap a set of nodes in a **Group**: a colored, labeled box drawn behind them that fits itself around its members. Press **⌘G** to group your selection and **⌘⇧G** to remove a group (on Windows, use **Ctrl** wherever these pages show **⌘**). Recolor or rename it from its label chip or right-click menu. Groups are saved with your file, and moving a group carries its members with it.
 
 > [!NOTE]
-> A Group here is purely a visual backdrop for organising the canvas. It's different from a cluster, which collapses nodes into one reusable node - see [Clusters](clusters).
+> A Group here is purely a visual backdrop for organizing the canvas. It's different from a cluster, which collapses nodes into one reusable node - see [Clusters](clusters).
 
 ## Relays
 
@@ -85,6 +85,6 @@ Right-click a node and choose **Disable** to bypass it without deleting it. A di
 
 **Unwire** pulls a node out of a wire without deleting it: whatever feeds the node's first input is joined straight to its first output's destinations, so the flow closes up as if the node had stepped aside. It's the exact inverse of dropping a node onto a wire. You'll find it on a node's right-click menu, next to Disable.
 
-Unwire keeps the node - it only detaches it from the pass-through path, leaving it on the canvas to drag onto another wire rather than rebuild. A source wired into one of its *other* inputs (a Slider on an Offset's Distance, say) travels with it. And the rejoin is type-checked like a hand-drawn wire: if the node's input and output are different types - Length takes geometry and gives a number - its neighbours are left unconnected rather than mis-wired.
+Unwire keeps the node - it only detaches it from the pass-through path, leaving it on the canvas to drag onto another wire rather than rebuild. A source wired into one of its *other* inputs (a Slider on an Offset's Distance, say) travels with it. And the rejoin is type-checked like a hand-drawn wire: if the node's input and output are different types - Length takes geometry and gives a number - its neighbors are left unconnected rather than mis-wired.
 
 < Previous: [Sliders & number inputs](sliders) | Next: [Lists & collections](lists-collections) >

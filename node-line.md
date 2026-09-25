@@ -29,6 +29,13 @@ Point lists pair index-for-index. Wire a *list* of points into one side and a *s
 
 - **Line** (curve): the infinite line through each pair of points - a single line, or a list of lines when a list is wired in.
 
+## What it is for
+
+Scaffolding rather than shape. An infinite line has no ends, so it is not something to fill or thicken; it is there to be crossed, met, or measured against.
+
+The usual use is finding a position you cannot place by eye: cross two lines with [Intersection Points](node-intersection-points) and build on the point that falls out. Reach for [Segment](node-segment) when you want an edge that stops, and can bound a region.
+
+
 < Previous: [Segment](node-segment) | Next: [Ray](node-ray) >
 
 ## Related

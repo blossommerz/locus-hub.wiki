@@ -28,6 +28,11 @@ Give it two adjacent corners - one side of the square - and it builds the full s
 
 - **Geometry** (region): one square per pair of corners.
 
+## What it is for
+
+Defined by one side rather than by a size, which is what makes it useful in a construction: lay the two corners on something you have already drawn and the square inherits its position, its size and its angle in one go.
+
+
 < Previous: [Rectangle: Directed](node-rectangle-directed) | Next: [Polygon](node-polygon) >
 
 ## Related

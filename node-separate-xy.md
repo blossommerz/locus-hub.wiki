@@ -27,4 +27,11 @@
 - **X** (number): the point's horizontal coordinate, in **mm**.
 - **Y** (number): the point's vertical coordinate, in **mm**.
 
+## What it is for
+
+Pulls a point apart into its two numbers, so a coordinate can be used as a value: feed X into a spacing, or into [Math](node-math) to derive something from where a point sits.
+
+It reads one point, the first, so wiring a list in gives you the coordinates of its first point and nothing else.
+
+
 < Previous: [Math](node-math) | Next: [Distance](node-distance) >

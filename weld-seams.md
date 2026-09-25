@@ -46,6 +46,9 @@ The same rule applies to line work. If a tile is drawn as loose segments or open
 > [!TIP]
 > The **Weld Tol** setting is a small slack knob for minor float misalignment between two sides of a seam. Keep it small - it's not a "weld anything" dial. Widening it too far makes unrelated edges collide and breaks the merge.
 
+> [!NOTE]
+> **Groups weld against themselves.** A plain group - a tile's fills, a folder of curves - reads as one set of members, so its seams can dissolve against each other and across arrayed copies of it. A group of groups still reads as a list of whole tiles.
+
 ## Why the domain has to be square
 
 <p align="center"><a href="images/diagrams/weld-seams-polar.png"><img src="images/diagrams/weld-seams-polar.png" width="560" alt="Two Polar Warp rings. An askew domain warps into a ring that fails to close: a radial seam splays open into a gap that widens toward the outer radius, so the seam stays unwelded. A squared, axis-aligned domain warps into a continuous ring with the seams dissolved."></a></p>

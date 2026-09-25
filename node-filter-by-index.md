@@ -36,4 +36,11 @@ Every and Offset are inline-editable on the node face - double-click and type, n
 - **Kept** (any): the items at every Nth position
 - **Rejected** (any): the items in between
 
+## What it is for
+
+The point is usually two treatments rather than one selection. Feed Kept and Rejected into different [Style](node-style) nodes and a plain grid becomes a checkerboard, or every third tile picks up an accent, without you drawing two patterns.
+
+Offset is how you line that up: same step, different phase, so two of these on the same list can divide it between them.
+
+
 < Previous: [Filter by Area](node-filter-by-area) | Next: [Keep Range](node-keep-range) >

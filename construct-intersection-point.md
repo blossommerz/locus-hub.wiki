@@ -17,6 +17,12 @@
 
 Click the two objects; Locus drops a point at each crossing and keeps them live as the objects move.
 
+Puts a real point where two objects cross, so the crossing becomes something you can build on rather than somewhere you have to aim.
+
+That is most of what a construction is: two curves cross, the point where they meet anchors the next step, and because it is derived rather than placed it stays correct when anything upstream moves.
+
+Two objects can cross in more than one place. You get a point at each one.
+
 < Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Combine](menu-combine) >
 
 ## Related

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Vertices
 
-< Previous: [Explode Rectangle / Polygon](node-explode-polygon) | Next: [Control Points](node-control-points) >
+< Previous: [Select by Condition](node-select-by-condition) | Next: [Control Points](node-control-points) >
 
 # Node Library
 
@@ -29,9 +29,9 @@
 
 Vertices pulls out the corner points of whatever you feed it. It's chiefly an **inspection** tool: wire it into a [Preview](node-preview) with **Numbers** on and you can read a construction back - count its corners, or spot **coincident/duplicate vertices** sitting on top of each other, the kind that make [Fillet](node-fillet) or a boolean misbehave. (When you find them, [Weld Vertices](node-weld-vertices) is the fix.)
 
-Colour it apart from [Control Points](node-control-points) to tell a shape's corners from its curve handles.
+Color it apart from [Control Points](node-control-points) to tell a shape's corners from its curve handles.
 
-< Previous: [Explode Rectangle / Polygon](node-explode-polygon) | Next: [Control Points](node-control-points) >
+< Previous: [Select by Condition](node-select-by-condition) | Next: [Control Points](node-control-points) >
 
 ## Related
 

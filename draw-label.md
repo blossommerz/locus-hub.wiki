@@ -31,7 +31,7 @@ That also means a label behaves like the rest of your geometry: it appears in th
 
 Double-click a label to put the cursor back in it and edit the text in place.
 
-Type **size** is in millimetres, like everything else on the canvas, so a label keeps its size against the drawing rather than against the zoom. Size and the text style, the font, **bold**, *italic*, underline, strike, and the horizontal and vertical alignment inside the box, are all set from the [Layers panel](layers-panel).
+Type **size** is in millimeters, like everything else on the canvas, so a label keeps its size against the drawing rather than against the zoom. Size and the text style, the font, **bold**, *italic*, underline, strike, and the horizontal and vertical alignment inside the box, are all set from the [Layers panel](layers-panel).
 
 ## Labels and text nodes
 

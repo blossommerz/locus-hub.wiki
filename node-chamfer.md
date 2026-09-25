@@ -28,4 +28,13 @@
 
 - **Geometry** (any): the corner-beveled geometry.
 
+## What it is for
+
+Cuts each corner back by Distance and bridges it with straight edges. Edges sets how many: 1 is a single flat bevel, higher values make a faceted curve.
+
+It is not limited to corners between two straight edges. A corner where an arc meets a line, or two arcs meet, bevels the same way. A corner too tight to fit the Distance is left sharp rather than mangled, a Distance of zero or less passes the geometry through untouched, and an open contour keeps its two endpoints.
+
+A path that comes back on itself gets its closing joint bevelled too. Weld a run of open strokes into a loop and the point where it meets itself is a corner like any other, not the one sharp spot left over.
+
+
 < Previous: [Fillet](node-fillet) | Next: [Array](node-array) >

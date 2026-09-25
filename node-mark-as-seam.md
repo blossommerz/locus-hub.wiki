@@ -27,4 +27,11 @@
 
 - **Geometry** (any): the geometry with matching straight edges flagged as seams.
 
+## What it is for
+
+Tags edges as seams. A seam is a boundary between copies, and [Weld](weld-seams) dissolves a seam only when it meets another seam, so this is how you tell Weld which edges are allowed to disappear.
+
+Wire the edges you want tagged, usually from [Select Outer Edges](node-select-outer-edges), along with the geometry they belong to. Only straight lines can be seams; arcs and curves are ignored.
+
+
 < Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Display](nodes-display) >

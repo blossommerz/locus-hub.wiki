@@ -17,6 +17,10 @@
 
 Pick a center, then drag a handle to resize the selected free points around that center.
 
+Scale moves points, not objects. It takes the free points in your selection and pushes them toward or away from the center, and everything built on them re-solves and follows. Run **Select Roots** on an object to find the points you can actually move.
+
+You can type an exact factor instead of dragging: press a number key during the flow to open a value box.
+
 < Previous: [Move](transform-move) | Next: [Rotate](transform-rotate) >
 
 ## Related

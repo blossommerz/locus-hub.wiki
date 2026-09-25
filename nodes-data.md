@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Data
 
-< Previous: [Intersection Points](node-intersection-points) | Next: [Explode Segment](node-explode-segment) >
+< Previous: [Intersection Points](node-intersection-points) | Next: [Explode](node-explode) >
 
 # Node Library
 
@@ -13,17 +13,11 @@
 
 Add these from **Data** in the node menu. Each links to its own page.
 
-<img src="images/icons/node-explode-segment.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Segment](node-explode-segment)** - a segment's two endpoints (Start, End).
+<img src="images/icons/node-explode.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode](node-explode)** - take a shape apart into the inputs of whatever made it; the sockets follow what is wired in.
 
-<img src="images/icons/node-explode-line.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Line](node-explode-line)** - an infinite line's two defining points.
+**[Compare](node-compare)** - ask a question about a number, true or false out; the question half of a filter.
 
-<img src="images/icons/node-explode-ray.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Ray](node-explode-ray)** - a ray's origin and a point along it.
-
-<img src="images/icons/node-explode-arc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Arc](node-explode-arc)** - an arc's center, endpoints, and radius.
-
-<img src="images/icons/node-explode-circle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Circle](node-explode-circle)** - a circle's center and radius.
-
-<img src="images/icons/node-explode-polygon.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode Rectangle / Polygon](node-explode-polygon)** - a closed shape's corner points and edge segments.
+**[Select by Condition](node-select-by-condition)** - split geometry into Selected and Unselected on a true/false.
 
 <img src="images/icons/node-vertices.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Vertices](node-vertices)** - the corner points of a region or curve, as points; wire to Preview to inspect corners or spot duplicates.
 
@@ -52,7 +46,7 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Area](node-area)** - the total enclosed area of the input regions as a number (holes subtracted, arcs exact); the area twin of Length.
 
-<img src="images/icons/node-bounding-box.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Bounding Box](node-bounding-box)** - the axis-aligned box around the whole input: the rectangle as a curve, its four edges as segments, its centre as a point, and its width and height as numbers.
+<img src="images/icons/node-bounding-box.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Bounding Box](node-bounding-box)** - the axis-aligned box around the whole input: the rectangle as a curve, its four edges as segments, its center as a point, and its width and height as numbers.
 
 <img src="images/icons/node-collect.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Collect](node-collect)** - gather inputs into one list; each item stays separate (grows a socket as you connect).
 
@@ -74,8 +68,8 @@ Add these from **Data** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-cleanup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Cleanup](node-cleanup)** - remove needle/sliver artifacts: weld coincident vertices, remove spikes (the whiskers a near-tangent boolean clip leaves), and drop contours below a minimum area.
 
-<img src="images/icons/node-select-outer-edges.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Outer Edges](node-select-outer-edges)** - the perimeter of the input: every edge with only one neighbour (interior/shared edges have two).
+<img src="images/icons/node-select-outer-edges.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Outer Edges](node-select-outer-edges)** - the perimeter of the input: every edge with only one neighbor (interior/shared edges have two).
 
 <img src="images/icons/node-mark-as-seam.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Mark as Seam](node-mark-as-seam)** - flag the given edges (e.g. from Select Outer Edges) as seams so Weld can dissolve tile/copy boundaries.
 
-< Previous: [Intersection Points](node-intersection-points) | Next: [Explode Segment](node-explode-segment) >
+< Previous: [Intersection Points](node-intersection-points) | Next: [Explode](node-explode) >

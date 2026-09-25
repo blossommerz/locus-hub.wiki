@@ -75,6 +75,46 @@ only the roots reachable from the sub-tree you started with.
 
 <p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="80%" alt="A construction that builds a square from two free points A and B - a large circle and perpendicular lines yield the computed points C, D, and E (blue). A smaller circle c2 (gold, the selection) sits at the end of that chain. Select Roots walks the whole history back and selects the only free points it rests on, A and B (gold); the computed points are skipped."></a></p>
 
+### Select Parents
+
+Selects what the current selection is built from, one step back. A segment gives
+you its two end points. A circle drawn through three points gives you those three
+points. A tangent line gives the point it starts from and the circle it touches. A
+region gives its edges.
+
+### Select Children
+
+Selects what is built directly on the current selection, one step forward. Select
+a point and you get the segments, circles and arcs that use it. It is the exact
+reverse of Select Parents.
+
+### One step at a time
+
+Neither command walks the whole tree. Each run moves exactly one step, so run it
+again to walk another: press Return, or right-click on blank canvas. That is how
+you reach a grandparent: run Select Parents twice. Select Roots is still the way
+to go all the way back in one move.
+
+Both add to the selection rather than replacing it. What you already had stays
+selected and the next step piles on top, so walking back two steps leaves you
+holding the whole chain.
+
+Like Select Roots, both reach hidden objects. The construction under a drawing is
+often hidden, and a command that skipped it would give you the wrong answer rather
+than a shorter one.
+
+A group is a folder, not a dependency. Select Parents on an object does not give
+you the group it sits in, and Select Children on a group does not give you its
+members. The Layers panel is where that relationship lives.
+
+Dimensions, guides and imported outline geometry have no parents. They refer to
+other objects, but nothing depends on them, so Select Parents on a dimension comes
+back with nothing.
+
+When there is nothing to find, the selection is left alone and the status line
+says so. Select Parents on a hand placed free point is the ordinary case: there is
+nothing behind it, and that is what makes it a root.
+
 > [!NOTE]
 > Selection stays in sync everywhere. Whatever you pick on the canvas is reflected
 > in the Layers panel and in the node graph, so you always see the same selection

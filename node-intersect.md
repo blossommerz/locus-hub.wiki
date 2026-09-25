@@ -26,6 +26,13 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 - **Region** (region): the overlapping area of A and B.
 
+## What it is for
+
+Keeps only the area two regions share, discarding everything outside the overlap. The usual way to trim a pattern to a frame: wire the pattern and the outline you want it to fit inside, and everything beyond the outline is gone.
+
+Order does not matter, unlike [Difference](node-difference). Both inputs have to be regions, so run [Region](node-region) first if you have loose curves. No overlap means no output.
+
+
 < Previous: [Union](node-union) | Next: [Difference](node-difference) >
 
 ## Related

@@ -37,7 +37,7 @@ It has two outputs, and the difference is the key to random patterns:
 
 **Seed** takes a list as well as a single number. Feed a list in and Random draws one value per seed and hands back the whole list, still snapped to the same **Min + k x Step** series.
 
-This is the second way to get a value that varies per item, and unlike **Per-Point** it produces an ordinary list rather than a field, so it connects to anything that reads a list. A [Series](node-series) of seeds through Random gives a list of random numbers; that list through [Item at Index](node-item-at-index) picks a different item per position, which is how a collection gets a random colour per item.
+This is the second way to get a value that varies per item, and unlike **Per-Point** it produces an ordinary list rather than a field, so it connects to anything that reads a list. A [Series](node-series) of seeds through Random gives a list of random numbers; that list through [Item at Index](node-item-at-index) picks a different item per position, which is how a collection gets a random color per item.
 
 Use **Per-Point** when you want a draw per lattice **site** that survives transforms, and a seed list when you want a draw per **item** in a list.
 

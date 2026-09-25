@@ -17,4 +17,8 @@
 
 Select the objects, then Group - they collapse into a single folder in the Layers panel that you can move, hide, or duplicate as a unit.
 
+A group is housekeeping, not geometry. Nothing about the shapes changes and nothing new gets built. You get one row in the Layers panel instead of a dozen, and you can hide, show or lock the whole set from that one row. Cmd-G, or Ctrl-G on Windows, does the same thing from the keyboard.
+
+It is a folder, not a dependency. Grouping ties nothing together, and groups can sit inside groups.
+
 < Previous: [Edit](menu-edit) | Next: [Ungroup](edit-ungroup) >

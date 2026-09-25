@@ -17,7 +17,7 @@
 
 Where [Grid](node-grid) steps along X and Y, Oblique Grid steps along two directions you choose. The angle between those two directions is what shapes the cell: 90 degrees gives a rectangular lattice, 60 gives the rhombic one that underlies hexagonal patterns, and anything else shears the cell into a general parallelogram.
 
-With both vector inputs unwired it behaves exactly like Grid: axis 1 is +X, axis 2 is perpendicular to it, and the lattice is centred on the origin. Wire the vectors in and the lattice tilts to follow them.
+With both vector inputs unwired it behaves exactly like Grid: axis 1 is +X, axis 2 is perpendicular to it, and the lattice is centered on the origin. Wire the vectors in and the lattice tilts to follow them.
 
 ## Inputs
 
@@ -34,7 +34,7 @@ With both vector inputs unwired it behaves exactly like Grid: axis 1 is +X, axis
 - **Points** (point): the bare lattice of points.
 - **Segments** (curve): the lattice lines along both axes.
 
-Both outputs are live at once, so you can take **Points** as centres for circles, **Segments** to draw the lattice itself, or both from the same node.
+Both outputs are live at once, so you can take **Points** as centers for circles, **Segments** to draw the lattice itself, or both from the same node.
 
 ## Lattice V1 does two jobs
 

@@ -26,6 +26,13 @@
 
 - **Count** (number): how many items the list holds.
 
+## What it is for
+
+Counts the items in a list, so the graph can react to how much geometry there is instead of you typing a number that goes stale.
+
+An item is one region, curve, point or ray, the same split [Item at Index](node-item-at-index) uses. Points inside a group count with their member rather than on their own; see [Lists & collections](lists-collections#points-inside-a-group). The usual pairing is a count that feeds a [Random](node-random) Max or an [Array](node-array) count, so a pattern resizes itself when the geometry upstream changes.
+
+
 < Previous: [Item at Index](node-item-at-index) | Next: [Switch](node-switch) >
 
 ## Related

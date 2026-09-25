@@ -11,7 +11,7 @@
 
 *Free points, sliders on objects, intersections, midpoints, dividing spans, and nudging with the arrow keys.*
 
-<p align="center"><a href="images/diagrams/points-kinds.png"><img src="images/diagrams/points-kinds.png" width="100%" alt="Five point kinds side by side: a free point with four drag arrows; a glider on a circle with a green travel arc riding along the curve; an intersection point where two lines cross; a midpoint between points A and B; and a span from A to B divided into four equal parts by three interior points. The shape says what you can move: a free point is a filled disc, a glider is a ring with a dot at its centre, and a computed point (intersection, midpoint, the divisions along a segment) is a hollow ring."></a></p>
+<p align="center"><a href="images/diagrams/points-kinds.png"><img src="images/diagrams/points-kinds.png" width="100%" alt="Five point kinds side by side: a free point with four drag arrows; a glider on a circle with a green travel arc riding along the curve; an intersection point where two lines cross; a midpoint between points A and B; and a span from A to B divided into four equal parts by three interior points. The shape says what you can move: a free point is a filled disc, a glider is a ring with a dot at its center, and a computed point (intersection, midpoint, the divisions along a segment) is a hollow ring."></a></p>
 
 Points are the anchors everything else is built on. Locus keeps several kinds of point, and the difference between them is *how each one is positioned* - some you drag freely, some are pinned to a curve, some are computed from other objects and update on their own.
 

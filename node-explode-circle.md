@@ -7,6 +7,10 @@
 
 <!-- /breadcrumb -->
 
+> [!IMPORTANT]
+> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which answers for every shape and takes a group apart a layer at a time. Documents built with this node still open and still work.
+
+
 <h1>Explode Circle (node)</h1>
 <!-- icon pending: images/icons/node-explode-circle.png - Blossom to design + upload -->
 
@@ -30,5 +34,12 @@
 
 - **Center** (point): the circle's center point.
 - **Radius** (number): the circle's radius, in **mm**.
+
+## What it is for
+
+Pulls a circle apart into its center point and its radius, the two things anything else needs to be built concentric with it or sized from it.
+
+Two things to watch. It matches any arc, so an open arc will explode here as though it were a circle. And with several wired in, Center comes out as a list but Radius is only the first one's.
+
 
 < Previous: [Explode Arc](node-explode-arc) | Next: [Explode Rectangle / Polygon](node-explode-polygon) >

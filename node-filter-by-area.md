@@ -34,4 +34,11 @@ Min and Max are inline-editable on the node face - double-click and type, no wir
 - **Kept** (any): regions in range, plus all points and open curves
 - **Rejected** (region): regions out of range
 
+## What it is for
+
+Sorts a pile of regions into the ones worth keeping and the ones that are not, usually after a boolean has left slivers behind that are too small to matter.
+
+Both outputs are live, so nothing is thrown away. Wire Rejected up as well to see exactly what the threshold is catching before you commit to a number.
+
+
 < Previous: [Separate by Type](node-separate-by-type) | Next: [Keep Every Nth](node-filter-by-index) >

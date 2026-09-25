@@ -29,6 +29,15 @@ Point lists pair index-for-index. Wire a *list* of points into one side and a *s
 
 - **Segment** (curve): the finite straight edge between the two points - a single segment, or a list of segments when a list is wired in.
 
+## What it is for
+
+A straight edge with two ends, the simplest thing in the graph that is a shape rather than a position.
+
+Segments are the usual raw material: wire several into [Region](node-region) to make something fillable, into [Offset](node-offset) to thicken them, or into [Mark as Seam](node-mark-as-seam) to tag a boundary. The pairing rule above is what makes a fan or a star easy, one point shared against a list of others.
+
+Unlike a [Line](node-line) or a [Ray](node-ray), a segment stops where you put it, so it can bound a region.
+
+
 < Previous: [Point: Polar](node-point-polar) | Next: [Line](node-line) >
 
 ## Related

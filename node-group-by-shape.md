@@ -39,4 +39,4 @@ Two regions are the same shape when their boundaries are **congruent** - the sam
 
 - [Auto Region](node-auto-region): turn a tiling's curves into the regions you then group.
 - [Item at Index](node-item-at-index): pull one shape-group out of the list.
-- [Sort](node-sort) | [Dedupe](node-dedupe): the neighbouring list operations.
+- [Sort](node-sort) | [Dedupe](node-dedupe): the neighboring list operations.

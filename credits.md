@@ -31,7 +31,7 @@ Locus Studio stands on work other people gave away. Some of it does the hardest 
 
 ## Desktop app
 
-- **[Tauri](https://tauri.app)** - the shell that makes Locus a native macOS and Windows application: windows, menus, file dialogs, remembering where you left a window, and logging. Including its dialog, opener, window-state and log plugins. By the Tauri Programme within the Commons Conservancy. Apache-2.0 or MIT.
+- **[Tauri](https://tauri.app)** - the shell that makes Locus a native macOS and Windows application: windows, menus, file dialogs, remembering where you left a window, and logging. Including its dialog, opener, window-state and log plugins. By the Tauri Program within the Commons Conservancy. Apache-2.0 or MIT.
 - **[serde](https://serde.rs)** and **serde_json** - how designs are written to and read from disk. By David Tolnay and contributors. MIT or Apache-2.0.
 
 ## Licensing

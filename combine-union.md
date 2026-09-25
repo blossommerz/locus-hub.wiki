@@ -17,6 +17,10 @@
 
 Pick two overlapping regions; Union merges them into a single region bounded by their outer edge.
 
+The other way to build a complicated shape from simple ones: overlap them and fuse them, so the shared boundary between them disappears and one outline runs all the way round.
+
+Order does not matter, and both selections have to be regions. If you have loose curves, make a region out of them first.
+
 < Previous: [Auto Region](combine-autoregion) | Next: [Intersect](combine-intersect) >
 
 ## Related

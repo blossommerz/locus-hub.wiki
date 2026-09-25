@@ -38,6 +38,6 @@ The node graph is built from **nodes** - boxes with typed input and output socke
 <img src="images/icons/clusters.png" width="44" align="middle" alt="">&nbsp;&nbsp;Clusters bundle a sub-node graph behind one node. See the **[Clusters](clusters)** section, including the cluster **[Input](node-cluster-input)** and **[Output](node-cluster-output)** nodes.
 
 > [!NOTE]
-> Socket types are colour-coded in the node graph. See [How the node graph works](overview) and the [Data-type reference](data-types).
+> Socket types are color-coded in the node graph. See [How the node graph works](overview) and the [Data-type reference](data-types).
 
 < Previous: [Constants & unit conversions](constants) | Next: [Input](nodes-input) >

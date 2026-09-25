@@ -25,6 +25,13 @@
 
 - **Dimension** (any): a **dimension** payload, materialized into a real model dimension by [Realize](node-realize). The output is a **list** (each entry indexes its own points), so wire it through [Collect](node-collect) to gather many dimensions at once.
 
+## What it is for
+
+The same idea across a span rather than around a corner. Point 1 and Point 2 set what is measured, Distance sets how far the dimension line floats off it, and Type chooses whether that reads along the span or as pure horizontal or vertical.
+
+Like the other dimension nodes it produces an annotation, not geometry, and stays invisible until [Realize](node-realize).
+
+
 < Previous: [Tick](node-tick) | Next: [Dimension: Angle](node-dimension-angle) >
 
 ## Related

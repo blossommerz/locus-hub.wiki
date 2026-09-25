@@ -28,6 +28,15 @@
 
 - **Geometry** (any): the offset geometry.
 
+## What it is for
+
+Grows or shrinks an outline, keeping it a set distance from the original all the way round.
+
+The distance is signed: positive moves the outline in one direction, negative moves it in the other. If it goes the wrong way, put a minus in front. Zero passes the geometry through unchanged.
+
+Corner decides what happens where the offset outline turns: Sharp carries the edges out to a point, Round arcs across, Chamfer cuts a flat, None leaves the gap.
+
+
 ## The Distance input - number vs field
 
 - **A number**: one offset distance for the whole geometry.

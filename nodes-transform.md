@@ -17,9 +17,9 @@ Add these from **Transform** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-translate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Translate XY](node-translate-xy)** - copy geometry stepped by a typed X/Y offset (n copies), each a distinct group; the numeric twin of Move.
 
-<img src="images/icons/node-rotate.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rotate](node-rotate)** - n rotated copies of geometry about a centre point; or wire a value Field into Angle to rotate each item in place by the image (a flow/orientation field).
+<img src="images/icons/node-rotate.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rotate](node-rotate)** - n rotated copies of geometry about a center point; or wire a value Field into Angle to rotate each item in place by the image (a flow/orientation field).
 
-<img src="images/icons/node-scale.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Scale](node-scale)** - resize geometry by a uniform factor about a centre (its own centroid if no Center is wired); wire a value Field into Scale for per-item image-driven halftones.
+<img src="images/icons/node-scale.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Scale](node-scale)** - resize geometry by a uniform factor about a center (its own centroid if no Center is wired); wire a value Field into Scale for per-item image-driven halftones.
 
 <img src="images/icons/node-mirror.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Mirror](node-mirror)** - reflect geometry across an axis line through Axis Start -> Axis End; Add OG keeps the original alongside the mirror.
 

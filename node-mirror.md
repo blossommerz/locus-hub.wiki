@@ -30,6 +30,13 @@
 
 - **Geometry** (any): the reflected copy (plus the original with Add OG), each its own group.
 
+## What it is for
+
+Reflects geometry across an axis, giving you the flipped copy.
+
+Wire an Axis Segment, or set Axis Start and Axis End, and the segment wins if both are given. Left alone, the axis is the Y axis. Add OG keeps the original alongside the reflection, which is what you want when the mirror is half of a symmetric motif rather than a replacement.
+
+
 < Previous: [Scale](node-scale) | Next: [Offset](node-offset) >
 
 ## Related

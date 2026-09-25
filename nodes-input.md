@@ -25,7 +25,7 @@ Add these from **Input** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-toggle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Toggle](node-toggle)** - a true/false source; wire it into a boolean input like Add OG.
 
-<img src="images/icons/node-color.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Color](node-color)** - an RGBA colour source; outputs the colour as a vector.
+<img src="images/icons/node-color.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Color](node-color)** - an RGBA color source; outputs the color as a vector.
 
 <img src="images/icons/node-random.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Random](node-random)** - a seeded random number, the random cousin of Slider.
 

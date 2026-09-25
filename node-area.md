@@ -12,7 +12,7 @@
 
 *The total enclosed area of the input regions - holes subtracted, arcs exact. The area twin of [Length](node-length).*
 
-<p align="center"><a href="images/diagrams/node-area-effect.png"><img src="images/diagrams/node-area-effect.png" width="440" alt="A region with a cut-out, its enclosed area read out as an accent value in square millimetres."></a></p>
+<p align="center"><a href="images/diagrams/node-area-effect.png"><img src="images/diagrams/node-area-effect.png" width="440" alt="A region with a cut-out, its enclosed area read out as an accent value in square millimeters."></a></p>
 
 <p align="center"><a href="images/diagrams/node-area.png"><img src="images/diagrams/node-area.png" width="334" alt="Area node diagram"></a></p>
 
@@ -25,7 +25,7 @@
 
 ## Outputs
 
-- **Area** (number): the total enclosed area of the input regions, in **square millimetres (mm2)**. (Node geometry is always in millimetres, so an area comes out in mm2.)
+- **Area** (number): the total enclosed area of the input regions, in **square millimeters (mm2)**. (Node geometry is always in millimeters, so an area comes out in mm2.)
 
 ## What Area measures
 

@@ -7,6 +7,10 @@
 
 <!-- /breadcrumb -->
 
+> [!IMPORTANT]
+> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which answers for every shape and takes a group apart a layer at a time. Documents built with this node still open and still work.
+
+
 <h1>Explode Line (node)</h1>
 <!-- icon pending: images/icons/node-explode-line.png - Blossom to design + upload -->
 
@@ -32,5 +36,12 @@ An infinite construction line is drawn far past its two defining points, but it 
 
 - **Point 1** (point): the line's first defining point.
 - **Point 2** (point): the line's second defining point.
+
+## What it is for
+
+Recovers the two points behind an infinite line, so the graph can build from where it was defined rather than from where it happens to be drawn to.
+
+The points come out as matching lists, one pair per line, so a whole set of construction lines explodes at once.
+
 
 < Previous: [Explode Segment](node-explode-segment) | Next: [Explode Ray](node-explode-ray) >

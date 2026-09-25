@@ -49,7 +49,7 @@ This is why Locus pairs the node graph with the hand-drawing side. You typically
 ## Where to go next
 
 - **[How the node graph works](overview)**: nodes, sockets, wires, and live evaluation in more detail
-- **[Sockets & wires](sockets-and-wires)**: how colour and thickness tell you what a wire carries
+- **[Sockets & wires](sockets-and-wires)**: how color and thickness tell you what a wire carries
 - **[Adding & connecting nodes](adding-nodes)**: placing nodes and wiring them fast
 - **[Your first pattern](first-pattern)**: a short end-to-end walkthrough
 

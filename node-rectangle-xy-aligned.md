@@ -28,6 +28,13 @@ Two diagonally opposite corners define an upright rectangle whose sides run alon
 
 - **Geometry** (region): one rectangle per pair of corners.
 
+## What it is for
+
+The everyday rectangle: two corners, sides square to the axes. Most useful as a frame or a boundary, something to trim a pattern against with [Intersect](node-intersect), or a tile to repeat.
+
+Because the corners are point sockets, the rectangle can be driven by the drawing rather than typed. Wire two points measured off your construction and it resizes with them.
+
+
 < Previous: [Elliptical Arc](node-elliptical-arc) | Next: [Rectangle: Directed](node-rectangle-directed) >
 
 ## Related

@@ -27,6 +27,13 @@ Polygon joins an ordered list of **points** into a closed, filled **region** - e
 
 - **Region** (region): the closed filled shape.
 
+## What it is for
+
+Polygon builds a shape out of positions, so the shape follows wherever those positions go. Points from a [Grid](node-grid), a [Divide](node-divide) or an Explode drive it directly, and moving them reshapes the region without you redrawing anything.
+
+Use [Region](node-region) instead when you already have curves and just want them closed.
+
+
 < Previous: [Square](node-square) | Next: [Grid](node-grid) >
 
 ## Related

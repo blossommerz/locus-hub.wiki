@@ -24,4 +24,11 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 _See the description above._
 
+## What it is for
+
+The other half of the pair. Wire a result to this node inside a cluster and it becomes a socket on the outside, so the parent graph can take that result out.
+
+Only available while editing a cluster. Add one per value the cluster should hand back.
+
+
 < Previous: [Input](node-cluster-input) | Next: [Auto Mirror](auto-mirror) >

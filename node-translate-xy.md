@@ -30,4 +30,11 @@
 
 - **Geometry** (any): the copies as a list, each a distinct group.
 
+## What it is for
+
+Steps geometry into a row of copies by a typed offset. X and Y set how far each copy lands from the one before, and Count says how many.
+
+The same job as [Move](node-move), with numbers instead of two points. Reach for this when you know the spacing, and for Move when the step should be measured off geometry you have already drawn. Add OG keeps the original in place alongside the copies.
+
+
 < Previous: [Move](node-move) | Next: [Rotate](node-rotate) >

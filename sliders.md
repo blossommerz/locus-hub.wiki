@@ -43,7 +43,7 @@ The number of decimal places you type in the **default** sets the step:
 - `5` has none, so the step is `1`
 - `0.050` has three, so the step is `0.001`
 
-If you enter the range backwards (min larger than max) Locus swaps them, and it clamps the default into range.
+If you enter the range backward (min larger than max) Locus swaps them, and it clamps the default into range.
 
 ## Snap to step
 

@@ -28,21 +28,21 @@ Each shape is written as its true vector form:
 - **Arcs** export as real arcs.
 - **Regions and booleans** export as exact outline paths (a full-circle outline collapses back to a plain circle).
 
-The result is measured in **millimetres**, so it drops into any workflow at real size. Because the paths are exact rather than faceted, edges come out smooth - this is what keeps output quality high.
+The result is measured in **millimeters**, so it drops into any workflow at real size. Because the paths are exact rather than faceted, edges come out smooth - this is what keeps output quality high.
 
 > [!NOTE]
 > A couple of object types can't be exported and are simply skipped: **points**, **infinite lines**, and **rays**. A count of what was skipped comes back with the export, so you'll know if anything was left out. Elliptical arcs are the one exception to "exact" - they come across as a fine multi-point curve.
 
 ## Fills export too
 
-Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or region exports with its fill colour, and its opacity comes along as an `fill-opacity` attribute (written only when it's below full). Open shapes have nothing to fill and export as strokes only.
+Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or region exports with its fill color, and its opacity comes along as an `fill-opacity` attribute (written only when it's below full). Open shapes have nothing to fill and export as strokes only.
 
 > [!NOTE]
 > Each region contour exports as its own path, so a **boolean-difference hole** would fill solid rather than punching through. For a single filled circle or a simple region - the common case - the fill comes out exactly as you see it.
 
 ## Line weights export per shape
 
-Each shape keeps its **own stroke width** in the file, in millimetres, so a drawing whose line weights vary comes out looking the way it does on screen - a heavy outline stays heavy next to a fine one. This holds for the model window, where each object's stroke width is its own, and for a [single node's export](#exporting-a-single-nodes-output), where the widths a [Style](node-style) node sets per object - including widths driven by a field - travel with each shape. A shape that has no width of its own takes the export's default width.
+Each shape keeps its **own stroke width** in the file, in millimeters, so a drawing whose line weights vary comes out looking the way it does on screen - a heavy outline stays heavy next to a fine one. This holds for the model window, where each object's stroke width is its own, and for a [single node's export](#exporting-a-single-nodes-output), where the widths a [Style](node-style) node sets per object - including widths driven by a field - travel with each shape. A shape that has no width of its own takes the export's default width.
 
 ## Groups and layers in the file
 
@@ -70,9 +70,14 @@ You don't have to realize a node onto the drawing first to export it. Right-clic
 
 ## Hairline-black export
 
-For a purely vector destination, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke colour, and stroke weight and comes out as a single thin **black hairline** - the form a downstream vector toolchain expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
+For a purely vector destination, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke color, and stroke weight and comes out as a single thin **black hairline** - the form a downstream vector toolchain expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
 
 < Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) >
+
+
+## Export grouping
+
+Layers in the exported file follow the **Export grouping** setting. By default each object keeps its own grouping. Switch to **Group by Outline Color** and shapes are sorted by outline color instead, one layer per color. See [Export grouping](preferences#export-grouping).
 
 ## Related
 

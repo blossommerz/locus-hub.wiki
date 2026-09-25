@@ -24,10 +24,17 @@
 
 To tint the ghost, style the geometry *before* it reaches Preview with a [Style](node-style) node - Preview itself no longer carries Fill / Stroke inputs.
 
-Preview is the one ghost that shows a style. A selected node's own ghost and an [Inspect](node-data-box) highlight keep their usual colours whatever style the geometry carries - they are there to say *which* geometry, while Preview shows what [Realize](node-realize) will produce. A styled stroke width is in mm, so the ghost draws at the same on-screen width the realized line would have at the current zoom, with the same minimum legible width; a width of 0 draws no stroke.
+Preview is the one ghost that shows a style. A selected node's own ghost and an [Inspect](node-data-box) highlight keep their usual colors whatever style the geometry carries - they are there to say *which* geometry, while Preview shows what [Realize](node-realize) will produce. A styled stroke width is in mm, so the ghost draws at the same on-screen width the realized line would have at the current zoom, with the same minimum legible width; a width of 0 draws no stroke.
 
 ## Outputs
 
 - **Geometry** (any): the input passed straight through.
+
+## What it is for
+
+Lets you see what you are working on without creating real geometry in the Modeling window. Select a node and its output lights up, but only while it is selected; wire it to Preview and it stays visible while you work.
+
+Preview is the end of a branch: it takes geometry and shows it, and nothing carries on past it. What it draws is a ghost, so you can see it but cannot click, select or build on it. To make real geometry, use a [Realize](node-realize) node.
+
 
 < Previous: [Style](node-style) | Next: [Realize](node-realize) >

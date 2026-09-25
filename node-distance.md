@@ -27,4 +27,11 @@
 
 - **Distance** (number): the straight-line distance between them, in **mm**.
 
+## What it is for
+
+The span between two points as a number, for when a later step needs a measurement rather than a shape. Handy for deriving one dimension from another: the width of a tile from two corners you already built, fed into a Spacing input so the repeat always fits.
+
+It reads one point from each socket, the first, so a list of points still gives a single number.
+
+
 < Previous: [Separate XY](node-separate-xy) | Next: [Length](node-length) >

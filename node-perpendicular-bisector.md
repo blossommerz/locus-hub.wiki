@@ -28,6 +28,13 @@ There are two ways to hand it the segment to bisect, and you use **one or the ot
 
 - **Line** (curve): the perpendicular bisector line.
 
+## What it is for
+
+Every point on this line is the same distance from both ends of the segment, which is what makes it the classical way to find a center. Cross the bisectors of two chords and you have the center of the circle they belong to.
+
+It is also the axis to reflect across when you want two points to swap places, so it feeds [Mirror](node-mirror) when the symmetry comes from the geometry rather than from an axis you drew.
+
+
 < Previous: [Parallel](node-parallel) | Next: [Angle Bisector](node-angle-bisector) >
 
 ## Related

@@ -71,6 +71,10 @@ Reorder the whole list:
 
 These compose: **Sort** by Area, then **Keep Range** `Start 0, Count 3`, and you've kept the three largest items - no loop, no manual indexing.
 
+## Points inside a group
+
+Loose points inside a group travel with the member they belong to, not as items of their own. A group of four tiles, each holding its own corner points, reads as four items rather than twenty, so [List Length](node-list-length), [Item at Index](node-item-at-index) and the variant nodes all see the tiles.
+
 ## One level of nesting: a list of groups
 
 Sometimes an item is itself made of several parts - a tile built from several regions. Locus supports **one level of nesting** so a list can hold whole multi-region tiles as its members, rather than flattening everything into loose regions.

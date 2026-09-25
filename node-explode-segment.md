@@ -7,6 +7,10 @@
 
 <!-- /breadcrumb -->
 
+> [!IMPORTANT]
+> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which answers for every shape and takes a group apart a layer at a time. Documents built with this node still open and still work.
+
+
 <h1>Explode Segment (node)</h1>
 <!-- icon pending: images/icons/node-explode-segment.png - Blossom to design + upload -->
 
@@ -29,5 +33,12 @@
 
 - **Start** (point): the segment's first endpoint.
 - **End** (point): the segment's other endpoint.
+
+## What it is for
+
+Hands back a segment's two endpoints, so the graph can build from where a line already is rather than from typed coordinates: a circle centered on one end, a midpoint between two segments' ends, a measurement taken across them.
+
+Start and End come out as matching lists, one entry per segment, so a whole set explodes at once.
+
 
 < Previous: [Data](nodes-data) | Next: [Explode Line](node-explode-line) >

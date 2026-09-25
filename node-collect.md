@@ -32,7 +32,9 @@ Collect handles two kinds of input and never mixes them.
 
 **Geometry** merges into one branched Geometry, each connected input becoming its own branch, which is how a collection keeps its items separate downstream.
 
-**Plain values** - colours, numbers, strings - come out as an ordinary list instead. A Collect of [Color](node-color) nodes gives you a **colour list**, which [Item at Index](node-item-at-index) can index and which the [Style](node-style) node's Fill and Stroke accept directly. If both kinds are wired in, geometry wins.
+A collection holding a region counts as a region, even when the rest of it is open curves. A Collect of curves alone cannot.
+
+**Plain values** - colors, numbers, strings - come out as an ordinary list instead. A Collect of [Color](node-color) nodes gives you a **color list**, which [Item at Index](node-item-at-index) can index and which the [Style](node-style) node's Fill and Stroke accept directly. If both kinds are wired in, geometry wins.
 
 < Previous: [Series](node-series) | Next: [Item at Index](node-item-at-index) >
 

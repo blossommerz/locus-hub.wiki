@@ -17,11 +17,11 @@
 
 **Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Elliptical Arc
 
-The centre, major-axis point, and minor-axis point define an underlying ellipse exactly as in [Ellipse](node-ellipse); the **Start** and **End** points then mark where the arc begins and ends along that ellipse. The result is an open **curve**, not a closed region. It pairs all five point lists index-for-index, one arc per set.
+The center, major-axis point, and minor-axis point define an underlying ellipse exactly as in [Ellipse](node-ellipse); the **Start** and **End** points then mark where the arc begins and ends along that ellipse. The result is an open **curve**, not a closed region. It pairs all five point lists index-for-index, one arc per set.
 
 ## Inputs
 
-- **Center** (point): the centre of the underlying ellipse.
+- **Center** (point): the center of the underlying ellipse.
 - **Major Axis** (point): a point on the long axis (major radius + tilt).
 - **Minor Axis** (point): a point on the short axis (minor radius).
 - **Start** (point): where the arc begins along the ellipse.
@@ -31,6 +31,13 @@ The centre, major-axis point, and minor-axis point define an underlying ellipse 
 ## Outputs
 
 - **Arc** (curve): one open elliptical arc per set of points.
+
+## What it is for
+
+A slice of an ellipse, for the curves a circular arc cannot make: anything that has to be wider one way than the other, or to lean.
+
+Five points is a lot to wire, so the practical route is usually to get the ellipse looking right first, then decide where the arc should start and stop. Start and End say where along the ellipse, and Long Way picks which of the two ways round it takes.
+
 
 < Previous: [Ellipse](node-ellipse) | Next: [Rectangle: XY-Aligned](node-rectangle-xy-aligned) >
 

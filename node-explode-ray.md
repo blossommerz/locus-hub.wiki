@@ -7,6 +7,10 @@
 
 <!-- /breadcrumb -->
 
+> [!IMPORTANT]
+> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which answers for every shape and takes a group apart a layer at a time. Documents built with this node still open and still work.
+
+
 <h1>Explode Ray (node)</h1>
 <!-- icon pending: images/icons/node-explode-ray.png - Blossom to design + upload -->
 
@@ -32,5 +36,12 @@ A ray remembers the real second point it was drawn through, so Explode Ray retur
 
 - **Origin** (point): the ray's start point.
 - **Through** (point): a point along the ray's direction.
+
+## What it is for
+
+Hands back the two points a ray was built from, so the graph can reuse its direction: draw a segment along the same line, build a parallel, or measure the angle it leaves at.
+
+Both come out as matching lists, one entry per ray, so a fan of rays explodes at once.
+
 
 < Previous: [Explode Line](node-explode-line) | Next: [Explode Arc](node-explode-arc) >

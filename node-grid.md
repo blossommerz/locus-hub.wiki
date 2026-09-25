@@ -17,7 +17,7 @@
 
 **Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Grid
 
-Four numbers - two counts and two spacings - define a rectangular lattice. Each is an input **port**: it shows an editable value when nothing is wired, or it can be driven by a [Slider](node-slider) so the grid resizes live. It has **two outputs**: **Points**, the bare lattice (feed it into a [Circle: Center Radius](node-circle-center-radius) as centres, into a rectangle's corners, or on to Realize), and **Segments**, the same lattice drawn with its row and column lines.
+Four numbers - two counts and two spacings - define a rectangular lattice. Each is an input **port**: it shows an editable value when nothing is wired, or it can be driven by a [Slider](node-slider) so the grid resizes live. It has **two outputs**: **Points**, the bare lattice (feed it into a [Circle: Center Radius](node-circle-center-radius) as centers, into a rectangle's corners, or on to Realize), and **Segments**, the same lattice drawn with its row and column lines.
 
 ## Inputs
 
@@ -36,7 +36,7 @@ Four numbers - two counts and two spacings - define a rectangular lattice. Each 
 
 ## Placing the lattice on a vector
 
-Wire a vector into **Lattice V1** and the lattice moves onto it: the first point lands on the vector's start and the first axis runs along the vector, so the whole grid follows the vector as you drag it. Unwired, the lattice stays axis-aligned on the origin, which is the behaviour it has always had.
+Wire a vector into **Lattice V1** and the lattice moves onto it: the first point lands on the vector's start and the first axis runs along the vector, so the whole grid follows the vector as you drag it. Unwired, the lattice stays axis-aligned on the origin, which is the behavior it has always had.
 
 **Lattice V2** is different here. Grid reads it for its length and ignores its direction, because the second axis always stays on V1's left perpendicular. That is deliberate: a Rectangular Grid cell stays a rectangle. To shear the cell into a parallelogram, use [Oblique Grid](node-oblique-grid), which reads V2's direction too.
 

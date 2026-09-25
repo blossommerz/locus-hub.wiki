@@ -15,7 +15,7 @@
 
 <p align="center"><a href="images/diagrams/node-polar-warp.png"><img src="images/diagrams/node-polar-warp.png" width="334" alt="Polar Warp node diagram"></a></p>
 
-Endpoints move, lines stay straight. Power eases the radial spacing; wire a Graph Mapper into Radial to shape it by hand
+Endpoints move, lines stay straight. Power eases the radial spacing.
 
 **Category:** [Transform](nodes-transform) | **Add menu:** Transform > Polar Warp
 
@@ -34,15 +34,23 @@ Endpoints move, lines stay straight. Power eases the radial spacing; wire a Grap
 - **Clockwise** (on/off): sweeps clockwise when on.
 - **Weld Seams** (on/off): dissolves shared edges between copies.
 - **Weld Tol** (number): the distance tolerance for welding seams.
-- **Radial** (any): a Graph Mapper field that shapes the radial spacing.
+- **Radial** (any): reserved for shaping the radial spacing by hand; it has no effect at present.
 
 ## Outputs
 
 - **Geometry** (any): the warped geometry on the annulus.
 
+## What it is for
+
+Bends a rectangular strip of drawing around a ring. The shape's bounding box sets what gets mapped: its left and right edges wrap round to meet each other, and its bottom and top edges land on the inner and outer radius.
+
+That makes it the tool for turning a straight band of pattern into a ring of it, and Repeat sets how many times the band goes round.
+
+Straight edges stay straight chords unless you turn on Bend Edges, which refits them as arcs that follow the ring. Power eases how the rows space out between the two radii.
+
+
 < Previous: [RotateMirrorVariant](node-rotatemirrorvariant) | Next: [Image & Fields](nodes-image-fields) >
 
 ## Related
 
-- [Graph Mapper](node-graph-mapper): the curve the **Radial** input reads to shape the warp.
 - [Field-aware nodes](field-nodes): which inputs can read a field

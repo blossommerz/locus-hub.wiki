@@ -28,6 +28,13 @@
 
 - **Point** (point): the point halfway between A and B.
 
+## What it is for
+
+The point halfway along a span. Wire a Segment, or give it two points.
+
+A wired Segment wins over Point A and Point B. The output is a list, one midpoint per segment, or per index-matched pair of points, so it drops straight into anything that takes a point list.
+
+
 < Previous: [Tangent](node-tangent) | Next: [Divide](node-divide) >
 
 ## Related

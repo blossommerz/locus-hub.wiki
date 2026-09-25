@@ -30,7 +30,7 @@
 
 ## The operations
 
-Pick one from the pulldown on the node body. **Add**, **Subtract**, **Multiply**, **Divide**, **Modulo**, **Power**, **Min** and **Max** use both operands. **Round**, **Floor**, **Ceiling**, **Square Root**, **Sine** and **Cosine** read **A** and ignore **B**, so they fit the same two-input node with no socket changes.
+Pick one from the pulldown on the node body. **Add**, **Subtract**, **Multiply**, **Divide**, **Modulo**, **Power**, **Min** and **Max** use both operands. **Round**, **Floor**, **Ceiling**, **Square Root**, **Sine**, **Cosine** and **Absolute Value** read **A** and ignore **B**, so they fit the same two-input node with no socket changes.
 
 - **Add** (`+`), **Subtract** (`-`), **Multiply** (`x`), **Divide** (`/`): the four you would expect. Divide guards against a zero divisor.
 - **Modulo** (`mod`): the remainder of A divided by B, always **wrapping positive** unlike a raw `%`, so it is safe for wrapping an index or a negative offset back into range. A value just below 0 comes out just below B, not negative.
@@ -38,6 +38,7 @@ Pick one from the pulldown on the node body. **Add**, **Subtract**, **Multiply**
 - **Round**, **Floor**, **Ceiling**: round A to a whole number, to nearest, down, or up.
 - **Min**, **Max**: the smaller or larger of A and B.
 - **Square Root**: the square root of A. This is the same value as `A ^ 0.5`, which is how the [Phyllotaxis](phyllotaxis) recipe grew its radius before there was a dedicated operation; either works.
+- **Absolute Value** (`abs`): the size of A without its sign, so -4 and 4 both come out as 4. Useful when a distance or an offset has come out the wrong way round and you only care how far, not which way.
 - **Sine**, **Cosine**: the sine or cosine of A, with **A in degrees**, matching every other angle field in the interface.
 
 ## List-aware

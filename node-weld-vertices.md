@@ -20,7 +20,7 @@
 ## Inputs
 
 - **Geometry** (any): the geometry to clean.
-- **Tolerance** (number, editable: default 0.02) - how close two vertices must be, in millimetres, to be merged into one.
+- **Tolerance** (number, editable: default 0.02) - how close two vertices must be, in millimeters, to be merged into one.
 
 ## Outputs
 

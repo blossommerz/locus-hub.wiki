@@ -15,7 +15,7 @@ DXF is the common exchange format for CAD and CAM tools and many machine control
 
 ## How to export
 
-Select what you want, then choose **File > Export > DXF** and pick a flavor. Like SVG, only the selected objects are exported, and the file is written straight to disk - a native Save panel in the desktop app (Finder on macOS, File Explorer on Windows), or a direct download in the browser. The export is in millimetres.
+Select what you want, then choose **File > Export > DXF** and pick a flavor. Like SVG, only the selected objects are exported, and the file is written straight to disk - a native Save panel in the desktop app (Finder on macOS, File Explorer on Windows), or a direct download in the browser. The export is in millimeters.
 
 ## The two flavors
 
@@ -29,9 +29,9 @@ Select what you want, then choose **File > Export > DXF** and pick a flavor. Lik
 
 Each object's top-level group name becomes its **layer** in the DXF file. Organizing your work into named groups before exporting gives you a tidy, layered file on the CAD/CAM side - no extra step needed.
 
-## Groups, colour, and coverage
+## Groups, color, and coverage
 
-Groups export as DXF **blocks** inside their layer, so the file keeps the hierarchy you built. Each entity carries its own **colour**, and angular values use a proper degree glyph. As with SVG, **points** and **dimensions** come across too - not just closed shapes.
+Groups export as DXF **blocks** inside their layer, so the file keeps the hierarchy you built. Each entity carries its own **color**, and angular values use a proper degree glyph. As with SVG, **points** and **dimensions** come across too - not just closed shapes.
 
 **Dimensions** export as baked geometry - extension lines, dimension line, value text, and filled arrowheads - all placed on a dedicated **`Annotations`** layer, so whatever reads the file next can ignore that layer. Arrowheads are real filled shapes (not markers), matching the SVG export; a dashed dimension line collapses to solid in DXF (the form Illustrator and most DXF readers expect), so keep dashes for SVG if you need them.
 
@@ -41,7 +41,7 @@ Groups export as DXF **blocks** inside their layer, so the file keeps the hierar
 - Your machine or CAD tool reads DXF but not SVG.
 - You want the geometry organized onto named layers for a downstream toolchain.
 
-For most uses and for handing art to illustration tools, [SVG](export-svg) is usually simpler. Both come out exact and in millimetres - the choice is about what the other program prefers.
+For most uses and for handing art to illustration tools, [SVG](export-svg) is usually simpler. Both come out exact and in millimeters - the choice is about what the other program prefers.
 
 > [!NOTE]
 > You can also export a single node's geometry directly: right-click a node and choose **Export as... > DXF (polyline)** or **DXF (spline)**, without realizing it onto the drawing first.
@@ -51,6 +51,11 @@ For most uses and for handing art to illustration tools, [SVG](export-svg) is us
 The **Hairline-black export** Settings option applies to DXF as well as SVG: with it on, every exported entity comes out as a single thin black line with no fill or weight - the form a downstream vector toolchain expects. See [Hairline-black export](export-svg#hairline-black-export).
 
 < Previous: [Exporting SVG](export-svg) | Next: [Importing artwork](import) >
+
+
+## Export grouping
+
+DXF layers follow the **Export grouping** setting, the same as SVG. See [Export grouping](export-svg#export-grouping).
 
 ## Related
 

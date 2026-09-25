@@ -32,10 +32,10 @@ Each cluster gives you two outputs:
 
 ## The four lattices
 
-Every wallpaper group is built on an underlying **lattice** - the shape of its repeating cell - and the seventeen sort into **four lattice families**. Each family has its own page, with every group in it shown as three figures apiece: the **tiling** view (the motif repeated, with the fundamental-domain tile tinted and the `V1`/`V2` cell vectors marked and a legend of what the cluster makes), the group's **cluster node**, and the **symmetry-elements** view in standard international notation (mirror lines as double lines, glide lines dashed, and rotation centres as hexagon = 6-fold, square = 4-fold, triangle = 3-fold, diamond = 2-fold). The tiling and its tinted domain are the **Pattern**/**Domain** outputs; the notation view is a reference figure, so you can see which mirrors and rotation centres the group carries and place your motif against them.
+Every wallpaper group is built on an underlying **lattice** - the shape of its repeating cell - and the seventeen sort into **four lattice families**. Each family has its own page, with every group in it shown as three figures apiece: the **tiling** view (the motif repeated, with the fundamental-domain tile tinted and the `V1`/`V2` cell vectors marked and a legend of what the cluster makes), the group's **cluster node**, and the **symmetry-elements** view in standard international notation (mirror lines as double lines, glide lines dashed, and rotation centers as hexagon = 6-fold, square = 4-fold, triangle = 3-fold, diamond = 2-fold). The tiling and its tinted domain are the **Pattern**/**Domain** outputs; the notation view is a reference figure, so you can see which mirrors and rotation centers the group carries and place your motif against them.
 
 - **[Oblique lattice](oblique-lattice)**: `p1`, `p2`. A general parallelogram cell; only translations and half-turns, no mirrors or glides.
-- **[Rectangular lattice](rectangular-lattice)**: `pm`, `pg`, `pmm`, `pmg`, `pgg`, plus the centred-rectangular (rhombic) `cm` and `cmm`. Mirror and glide lines along the cell edges.
+- **[Rectangular lattice](rectangular-lattice)**: `pm`, `pg`, `pmm`, `pmg`, `pgg`, plus the centered-rectangular (rhombic) `cm` and `cmm`. Mirror and glide lines along the cell edges.
 - **[Square lattice](square-lattice)**: `p4`, `p4m`, `p4g`. 4-fold rotations, with or without mirrors.
 - **[Hexagonal lattice](hexagonal-lattice)**: `p3`, `p3m1`, `p31m`, `p6`, `p6m`. 3- and 6-fold rotations, with mirrors in three of the five groups.
 

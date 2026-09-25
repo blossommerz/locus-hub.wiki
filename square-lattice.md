@@ -21,7 +21,7 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <p align="center"><a href="images/wallpaper-groups/p4_node.png"><img src="images/wallpaper-groups/p4_node.png" width="325" alt="p4 cluster node - Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain outputs"></a></p>
 
-<a href="symmetry-notation"><img src="images/wallpaper-groups/p4_notation.png" width="100%" alt="p4 symmetry elements - 4-fold and 2-fold rotations, no mirrors: mirror lines, glide lines and rotation centres in international notation"></a>
+<a href="symmetry-notation"><img src="images/wallpaper-groups/p4_notation.png" width="100%" alt="p4 symmetry elements - 4-fold and 2-fold rotations, no mirrors: mirror lines, glide lines and rotation centers in international notation"></a>
 
 **`p4m`** - 4-folds sitting on mirror lines
 
@@ -29,7 +29,7 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <p align="center"><a href="images/wallpaper-groups/p4m_node.png"><img src="images/wallpaper-groups/p4m_node.png" width="325" alt="p4m cluster node - Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain outputs"></a></p>
 
-<a href="symmetry-notation"><img src="images/wallpaper-groups/p4m_notation.png" width="100%" alt="p4m symmetry elements - 4-folds sitting on mirror lines: mirror lines, glide lines and rotation centres in international notation"></a>
+<a href="symmetry-notation"><img src="images/wallpaper-groups/p4m_notation.png" width="100%" alt="p4m symmetry elements - 4-folds sitting on mirror lines: mirror lines, glide lines and rotation centers in international notation"></a>
 
 **`p4g`** - 4-folds off the mirrors; diagonal mirrors, axial glides
 
@@ -37,7 +37,7 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <p align="center"><a href="images/wallpaper-groups/p4g_node.png"><img src="images/wallpaper-groups/p4g_node.png" width="325" alt="p4g cluster node - Motif and V1 inputs, RepeatX / RepeatY, and Pattern / Domain outputs"></a></p>
 
-<a href="symmetry-notation"><img src="images/wallpaper-groups/p4g_notation.png" width="100%" alt="p4g symmetry elements - 4-folds off the mirrors; diagonal mirrors, axial glides: mirror lines, glide lines and rotation centres in international notation"></a>
+<a href="symmetry-notation"><img src="images/wallpaper-groups/p4g_notation.png" width="100%" alt="p4g symmetry elements - 4-folds off the mirrors; diagonal mirrors, axial glides: mirror lines, glide lines and rotation centers in international notation"></a>
 
 < Previous: [Rectangular lattice](rectangular-lattice) | Next: [Hexagonal lattice](hexagonal-lattice) >
 

@@ -31,7 +31,7 @@ Split is the boolean that keeps *everything*. Where Union, Intersect, and Differ
 
 It hands back a group of **independent regions** - each face as its own object rather than a single live boolean result - so you can style, keep, transform, or hand-edit the pieces individually. Arcs stay arcs - no sampling.
 
-Each face is its own region, so the output is a list you can act on piece by piece: wire it into a keep-family node to drop some faces, or into [Style](node-style) to colour them apart. The same operation is on the drawing canvas as **Combine > Split** (see [Regions & booleans](regions-booleans)).
+Each face is its own region, so the output is a list you can act on piece by piece: wire it into a keep-family node to drop some faces, or into [Style](node-style) to color them apart. The same operation is on the drawing canvas as **Combine > Split** (see [Regions & booleans](regions-booleans)).
 
 > [!TIP]
 > A big shatter - hundreds of overlapping regions - is expensive to solve. Reach for [Split (Manual)](node-split-manual) when you want it to run only on a trigger, parking the result between pulses.

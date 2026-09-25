@@ -14,7 +14,7 @@
 Locus keeps a small set of preferences that shape how the app looks and behaves as you work. You reach them from **Settings...** in the app menu, or with **⌘,** (**Ctrl+,** on Windows).
 
 > [!TIP]
-> Settings is for *behaviour* - units, nudge step, the command palette. To change the app's **colours**, use the separate **Themes...** dialog (just under Settings... in the app menu). See [Themes](themes).
+> Settings is for *behavior* - units, nudge step, the command palette. To change the app's **colors**, use the separate **Themes...** dialog (just under Settings... in the app menu). See [Themes](themes).
 
 > [!CAUTION]
 > **Confirm against the build**
@@ -27,7 +27,7 @@ The Settings dialog groups its rows into named sections, listed down the left si
 - **General**: language, working units, auto-save interval
 - **Interface**: cursor style, tool tips, command descriptions, selection numbers
 - **Drawing**: nudge step, command sort cap, tick lengths, auto-hide points, locked-object roots
-- **Export**: SVG/DXF hairline export
+- **Export**: SVG/DXF hairline export, export grouping
 - **Video**: video recording mode, mouse visualizer
 
 Settings remembers which section you had open last, on this machine. Everything below is grouped the same way; each setting's own heading notes its section.
@@ -60,6 +60,10 @@ drawn in your theme's Selection Highlight so it's hard to miss. It's only there 
 On by default. Select two or more objects and Locus draws a small badge over each one - 0, 1, 2, ... - in the order you picked them. That's the same order the **Item at Index** node and boolean-operation operands use, so you can see at a glance which selected object is which without guessing.
 
 Turn it off in Settings if you'd rather keep the canvas clean of badges - it doesn't change how selection order works, only whether you see it.
+
+## Screen calibration *(Interface)*
+
+How big a millimeter is on your screen decides what **Actual Size** shows. The row names the monitor this window is on, says where the density came from - calibrated, reported by the system, or a guess - and draws a bar you match against a real ruler. Each monitor keeps its own setting. See [Actual size](canvas#actual-size).
 
 ## Nudge step *(Drawing)*
 
@@ -96,6 +100,18 @@ Three rules keep it from hiding anything you meant to keep:
 - Points that were already there before the operation are never touched.
 - A created point that something *outside* the operation depends on stays visible: it's part of the drawing now, not scaffolding.
 - A bare **free point**: the Point tool, and only the Point tool - is left alone, since placing it *is* the whole action. A **Midpoint** or **Intersection** point, though, hides even when it's the only thing the operation made: they're construction aids, not the drawing itself. See [Points](points#auto-hide).
+
+## Export grouping *(Export)*
+
+Decides how an exported SVG or DXF is split into layers.
+
+**Group by Layers** keeps each object's own grouping: the panel group it belongs to, or the node it came from. This is the default and it matches what you see in the Layers panel.
+
+**Group by Outline Color** ignores that and puts every shape sharing an outline color on one layer instead, so each color arrives as its own layer downstream.
+
+What sorts a shape is its **outline**, not its fill. A filled shape lands on its outline's layer, and the fill has no say in it.
+
+This works alongside **Hairline black**: the colors are read before they are stripped, so you can have color-sorted layers and plain black output at once.
 
 ## Grid and axis display
 

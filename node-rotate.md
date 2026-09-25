@@ -9,7 +9,7 @@
 
 <h1><img src="images/icons/node-rotate.png" width="60" alt="Rotate node icon">&nbsp;&nbsp;&nbsp;Rotate (node)</h1>
 
-*N rotated copies of geometry about a centre point; or wire a value Field into Angle to rotate each item in place by the image (a flow/orientation field).*
+*N rotated copies of geometry about a center point; or wire a value Field into Angle to rotate each item in place by the image (a flow/orientation field).*
 
 <p align="center"><a href="images/diagrams/node-rotate-effect.png"><img src="images/diagrams/node-rotate-effect.png" width="420" alt="An L-shape at 9 o'clock rotated clockwise about a center through 90-degree steps."></a></p>
 
@@ -32,7 +32,7 @@
 
 ## The Angle input - number vs field
 
-**Angle** is typed *any*, and the whole node changes behaviour with it:
+**Angle** is typed *any*, and the whole node changes behavior with it:
 
 - **A number**: the rotational array: **Repeat** copies of the geometry, each turned a further Angle about the **Center** point (**Add OG** keeps the original alongside them).
 - **A value field**: each item is instead rotated **in place**, about its own centroid, by the field's value there. **Repeat**, **Center**, and **Add OG** are ignored - this is a flow/orientation field off an image. (A rotationally symmetric item like a circle shows no change.)

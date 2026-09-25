@@ -20,6 +20,13 @@
 
 - **Geometry** (any): the procedural geometry to bake into real, editable objects.
 
+## What it is for
+
+Turns the graph's output into real objects in the Modeling window. Until you realize something, what you see there is a preview: it cannot be clicked, selected or built on.
+
+It stays live. Change anything upstream and the realized objects are remade to match, which also means anything you build on top of them can be rebuilt out from under you.
+
+
 ## Outputs
 
 _See the description above._

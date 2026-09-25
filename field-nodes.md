@@ -18,7 +18,7 @@ A **value field** is a number that varies across space (see
 place of a single number - when they do, the node samples the field **once per item**,
 so every shape in a list gets its own value based on its position.
 
-*One image, six outcomes - the same field wired into a different node in each panel. Every shape samples the field at its own position, so the effect swells toward the bright centre and fades at the dark edges.*
+*One image, six outcomes - the same field wired into a different node in each panel. Every shape samples the field at its own position, so the effect swells toward the bright center and fades at the dark edges.*
 
 ## Inputs that read a field
 
@@ -30,7 +30,7 @@ so every shape in a list gets its own value based on its position.
 - **Rectangle**: directed width per item.
 - **Place**: the rotation and scale applied to each stamp, sampled at each target
   point.
-- **Style**: the stroke width per object, sampled at each object's centre - so line
+- **Style**: the stroke width per object, sampled at each object's center - so line
   weight can follow an image's tone across a tiling (see [Style](node-style)).
 
 ## How to tell

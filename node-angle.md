@@ -28,4 +28,11 @@
 
 - **Angle** (number): the interior angle in degrees (0-180).
 
+## What it is for
+
+Wire three points and read the corner between them. Useful when a later step needs a number rather than a shape: feed it into [Rotate](node-rotate), or into [Math](node-math) to work out a step angle from geometry you have already drawn.
+
+It reads one point from each socket, the first, so a list of points gives you a single angle, not one per item. With any socket empty the output is 0.
+
+
 < Previous: [Length](node-length) | Next: [Radius](node-radius) >

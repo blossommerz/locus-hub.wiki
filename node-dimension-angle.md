@@ -26,6 +26,13 @@
 
 - **Dimension** (any): a **dimension** payload, materialized by [Realize](node-realize). It's a **list**, so [Collect](node-collect) gathers many.
 
+## What it is for
+
+Builds an angular dimension from three points instead of drawing one by hand, so the annotation tracks whatever the graph produces.
+
+Nothing appears in the model until the output runs into [Realize](node-realize). The output is a list, so use [Collect](node-collect) to gather several into one stream.
+
+
 < Previous: [Dimension: Linear](node-dimension-linear) | Next: [Dimension: Radial](node-dimension-radial) >
 
 ## Related

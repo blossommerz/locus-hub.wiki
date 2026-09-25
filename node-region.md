@@ -27,6 +27,11 @@ Region takes loose **curves** you built in the node graph - segments and arcs - 
 
 - **Region** (region): the filled region(s).
 
+## What it is for
+
+The gateway to the boolean nodes. [Union](node-union), [Intersect](node-intersect) and [Difference](node-difference) all want regions, so curves have to come through here first.
+
+
 < Previous: [Combine](nodes-combine) | Next: [Auto Region](node-auto-region) >
 
 ## Related

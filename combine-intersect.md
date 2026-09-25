@@ -17,6 +17,10 @@
 
 Pick two overlapping regions; Intersect keeps only the area they share.
 
+A way to build a complicated shape out of simple ones. Overlap two easy shapes, keep what they share, and the result is an outline you would not want to draw by hand: a lens from two circles, a pointed leaf, a petal.
+
+Order does not matter, and both selections have to be regions. If you have loose curves, make a region out of them first.
+
 < Previous: [Union](combine-union) | Next: [Difference](combine-difference) >
 
 ## Related

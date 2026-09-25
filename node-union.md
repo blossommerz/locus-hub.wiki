@@ -26,6 +26,13 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 - **Region** (region): A and B merged into one region.
 
+## What it is for
+
+Fuses overlapping regions into one. Where they overlap the shared boundary disappears, so what comes out has a single outline rather than two stacked shapes.
+
+Order does not matter. Both inputs have to be regions, so run [Region](node-region) first if you have loose curves. Regions that do not touch come through as separate pieces rather than being forced together.
+
+
 < Previous: [Auto Region](node-auto-region) | Next: [Intersect](node-intersect) >
 
 ## Related

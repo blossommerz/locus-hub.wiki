@@ -15,7 +15,7 @@
 
 **Menu:** Draw > Dimension: Linear  |  **In depth:** [Dimensions](dimensions)
 
-Click the two points to measure - or pick a **segment or edge** to dimension its length - then click to place the dimension line. The value updates live as the geometry changes - Locus works in **millimetres**.
+Click the two points to measure - or pick a **segment or edge** to dimension its length - then click to place the dimension line. The value updates live as the geometry changes - Locus works in **millimeters**.
 
 A linear dimension measures one of three ways: **Aligned** (the default - the straight distance along the line joining the two points), **Horizontal** (the X span only), or **Vertical** (the Y span only). **Right-click an existing dimension** to switch between the three; the number re-reads from the same picks.
 

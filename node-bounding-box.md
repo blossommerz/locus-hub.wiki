@@ -10,13 +10,13 @@
 <!-- assets pending: images/icons/node-bounding-box.png (icon - Vera to draw) -->
 <h1><img src="images/icons/node-bounding-box.png" width="60" alt="Bounding Box node icon">&nbsp;&nbsp;&nbsp;Bounding Box (node)</h1>
 
-*The axis-aligned box around whatever comes in: the rectangle, its four edges, its centre, and its width and height.*
+*The axis-aligned box around whatever comes in: the rectangle, its four edges, its center, and its width and height.*
 
 <p align="center"><a href="images/diagrams/node-bounding-box.png"><img src="images/diagrams/node-bounding-box.png" width="334" alt="Bounding Box node diagram"></a></p>
 
 **Category:** [Data](nodes-data) | **Add menu:** Data > Bounding Box
 
-Feed it any geometry and it hands back the smallest upright rectangle that contains all of it - one box for the whole input, not one per object. The box comes out several ways at once, so you can take whichever piece the next node needs: the rectangle itself as a curve, each of its four edges as its own segment, the centre as a point, and the width and height as numbers.
+Feed it any geometry and it hands back the smallest upright rectangle that contains all of it - one box for the whole input, not one per object. The box comes out several ways at once, so you can take whichever piece the next node needs: the rectangle itself as a curve, each of its four edges as its own segment, the center as a point, and the width and height as numbers.
 
 ## Inputs
 
@@ -35,7 +35,7 @@ Feed it any geometry and it hands back the smallest upright rectangle that conta
 The box is exact, not a rough guess from a few sample points:
 
 - An **arc** is measured at its true extremes. Where an arc sweeps through the top, bottom, left or right of its circle, the box reaches out to that point; where it doesn't, it stops at the arc's ends.
-- An **infinite line** (a construction line, as opposed to a segment) has no extent and does not stretch the box. Only its finite neighbours do.
+- An **infinite line** (a construction line, as opposed to a segment) has no extent and does not stretch the box. Only its finite neighbors do.
 - A placed **image** counts as its whole picture, corners and all.
 - With **nothing** wired in, every output is empty and Width and Height read 0.
 

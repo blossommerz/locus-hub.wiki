@@ -30,6 +30,13 @@
 
 - **Geometry** (any): the copies as a list, each its own group.
 
+## What it is for
+
+Steps geometry along a vector, making a row of copies rather than shifting one thing. From and To set the direction and the distance of a single step; Count says how many steps to take.
+
+Two points define the vector, so the step can be measured off geometry you already drew instead of typed. [Translate XY](node-translate-xy) is the same idea with numbers instead of points. Add OG keeps the original alongside the copies.
+
+
 < Previous: [Transform](nodes-transform) | Next: [Translate XY](node-translate-xy) >
 
 ## Related

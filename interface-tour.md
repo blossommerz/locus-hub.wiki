@@ -68,14 +68,14 @@ Every icon, chip, and style option is broken down on the full **[Layers panel](l
 
 ## The Nodes window
 
-<a href="images/interface-tour/nodes-window.png"><img src="images/interface-tour/nodes-window.png" width="100%" alt="The Nodes window: a Tile node and an Offset Distance slider feed an Offset node, whose output runs into a p1 Cluster (a stacked cluster node), then into a Style node, and finally into a Preview node (Geometry, Visible, Numbers). Two Color nodes wire into the Style node's Fill and Stroke inputs. Wires are colour-coded orange for geometry (regions), grape for numbers, and yellow for colour."></a>
+<a href="images/interface-tour/nodes-window.png"><img src="images/interface-tour/nodes-window.png" width="100%" alt="The Nodes window: a Tile node and an Offset Distance slider feed an Offset node, whose output runs into a p1 Cluster (a stacked cluster node), then into a Style node, and finally into a Preview node (Geometry, Visible, Numbers). Two Color nodes wire into the Style node's Fill and Stroke inputs. Wires are color-coded orange for geometry (regions), grape for numbers, and yellow for color."></a>
 
 The dataflow node graph, usually on the right. Nodes are boxes with **input sockets** on
 one side and **output sockets** on the other; you drag a **wire** from an output to
 an input to send data along it. The node graph evaluates live - change a value upstream
 and everything downstream recomputes.
 
-Sockets and their wires are **colour-coded by data type** - geometry, numbers, colour - so you can read what each connection carries at a glance.
+Sockets and their wires are **color-coded by data type** - geometry, numbers, color - so you can read what each connection carries at a glance.
 
 ## The command palette
 

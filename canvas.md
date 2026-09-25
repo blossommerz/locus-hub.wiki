@@ -21,6 +21,16 @@ The scroll wheel zooms, and it zooms **toward the cursor**: point at the detail 
 
 The window is split down the middle, with the modeling surface on the left and the node editor on the right. The divider between them is draggable: grab it and slide to give either side more room. Both canvases re-fit their contents live as you drag, which is handy when you want to frame a design for a screenshot.
 
+## Actual size
+
+<a id="actual-size"></a>
+
+**View > Actual Size**, or **Cmd-0**, zooms so one millimeter of your drawing is one millimeter of glass. Hold a ruler up to the screen and the drawing measures true. The view center stays where it was.
+
+To do that, Locus has to know how big a pixel is on your monitor. It asks the system, which usually knows from the monitor's own data, and the status bar reports the density it used. When the system gives nothing usable, Locus falls back to a nominal 96 pixels per inch and tells you the size is a guess.
+
+Fix that in **Preferences > Interface > Screen calibration**. A bar is drawn at what Locus believes is 100 mm, or 4 inches if that is your unit. Hold a ruler to it and drag the slider until the bar measures true. Each monitor keeps its own setting, and the row follows the window when you drag it to another screen. **Reset** returns to what the system reports.
+
 ## The grid and axes
 
 The background shows a world-space grid with light minor lines and emphasized major lines, plus the two axes through the origin - the X axis is a muted red, the Y axis a muted green. The grid is **adaptive and unit-aware**: its spacing follows the same tidy 1 / 2 / 5 steps as the rulers, in your current display unit (mm, in, ft, or m), so a grid line always lands on a round number. As you zoom in it subdivides to a finer step and as you zoom out it coarsens, and the grid lines line up exactly with the ruler ticks - so the grid doubles as a real-world ruler at any zoom.
@@ -30,16 +40,16 @@ The background shows a world-space grid with light minor lines and emphasized ma
 
 ## Schematic mode
 
-<p align="center"><a href="images/diagrams/schematic-mode.png"><img src="images/diagrams/schematic-mode.png" width="72%" alt="The same rosette shown twice. On the left, in normal mode: filled regions, coloured strokes of varying weight, and a dashed guide circle. On the right, in schematic mode: every filled shape washed a flat light grey, every edge reduced to a single thin black hairline of one constant width, dashes gone - the drawing read as plain grey placeholders with clean boundaries."></a></p>
+<p align="center"><a href="images/diagrams/schematic-mode.png"><img src="images/diagrams/schematic-mode.png" width="72%" alt="The same rosette shown twice. On the left, in normal mode: filled regions, colored strokes of varying weight, and a dashed guide circle. On the right, in schematic mode: every filled shape washed a flat light grey, every edge reduced to a single thin black hairline of one constant width, dashes gone - the drawing read as plain grey placeholders with clean boundaries."></a></p>
 
 **Schematic mode** (View > Schematic, **⌘Y**) reduces the drawing to a simplified schematic - filled shapes become flat grey placeholders with clean hairline edges, so you read *structure* over styling. While it's on:
 
-- **Grey placeholder fills.** Every filled shape is washed a flat, light neutral grey: its own fill and colour set aside - so solids read as plain filled blocks, not styled artwork.
+- **Grey placeholder fills.** Every filled shape is washed a flat, light neutral grey: its own fill and color set aside - so solids read as plain filled blocks, not styled artwork.
 - **One constant hairline.** Every edge becomes a single thin line of the same width, ignoring each object's stored weight *and* the zoom level: so a 0.13 mm nib and a 2 mm nib read identically, and nothing thickens as you zoom in.
 - **No dashes.** Dashed styles draw solid; schematic mode is about the shape, not its decoration.
 - **Reads against the theme.** The hairline is black on a light canvas and white on a dark one, and ghost previews turn plain grey: so it always stands out.
 
-Selection still recolours a line, so you can pick and edit as normal with schematic on. It's a *view* - it changes nothing about your geometry or styles, and toggling it back off restores every fill, weight, and dash exactly as they were.
+Selection still recolors a line, so you can pick and edit as normal with schematic on. It's a *view* - it changes nothing about your geometry or styles, and toggling it back off restores every fill, weight, and dash exactly as they were.
 
 ## Snapping while you draw
 

@@ -9,7 +9,7 @@
 
 <h1><img src="images/icons/node-scale.png" width="60" alt="Scale node icon">&nbsp;&nbsp;&nbsp;Scale (node)</h1>
 
-*Resize geometry by a uniform factor about a centre (its own centroid if no Center is wired); wire a value Field into Scale for per-item image-driven halftones.*
+*Resize geometry by a uniform factor about a center (its own centroid if no Center is wired); wire a value Field into Scale for per-item image-driven halftones.*
 
 <p align="center"><a href="images/diagrams/node-scale-effect.png"><img src="images/diagrams/node-scale-effect.png" width="500" alt="Scale effect: an L-shape enlarged from a center point, with projection rays running from the center through its corners out to the scaled copy."></a></p>
 

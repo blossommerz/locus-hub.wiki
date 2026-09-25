@@ -28,6 +28,13 @@
 
 - **Point** (point): the point at `t` on the curve. One point per curve; wire a list of curves, or drive `t` from a [Slider](node-slider), to sweep many.
 
+## What it is for
+
+Pins a point onto a curve so it slides along it instead of sitting at a fixed spot. The node-graph version of a glider.
+
+The catch is that `t` means different things on different hosts, and the socket list above spells out which. Wire it to a [Slider](node-slider) and drag: whatever the host, you will see straight away which end `t` is counting from.
+
+
 < Previous: [Divide](node-divide) | Next: [Point on Ellipse](node-point-on-ellipse) >
 
 ## Related

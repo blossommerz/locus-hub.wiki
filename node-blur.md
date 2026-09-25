@@ -20,7 +20,7 @@ Blur averages what comes in over a disc around each point it is asked about. Sof
 ## Inputs
 
 - **In** (any): the image, the field, or the plain number to soften.
-- **Radius** (number): how far the averaging reaches, in millimetres of model space. Default 5.
+- **Radius** (number): how far the averaging reaches, in millimeters of model space. Default 5.
 - **Strength** (number): how much of the blurred result to keep, from 0 to 1. Default 1.
 
 ## Outputs
@@ -37,7 +37,7 @@ Blur averages what comes in over a disc around each point it is asked about. Sof
 
 ## Radius is in model units
 
-Radius is measured in **millimetres on the canvas**, not in pixels, so the same Radius softens by the same visible amount whatever resolution the image happens to be. For an image, Locus converts it to pixels using the image's own baseline, the two corner points you pinned it by, which means scaling the image on the canvas does not change how soft it looks.
+Radius is measured in **millimeters on the canvas**, not in pixels, so the same Radius softens by the same visible amount whatever resolution the image happens to be. For an image, Locus converts it to pixels using the image's own baseline, the two corner points you pinned it by, which means scaling the image on the canvas does not change how soft it looks.
 
 ## Strength
 
@@ -45,11 +45,11 @@ Strength mixes the blurred result back over the original: **0** leaves the input
 
 ## What it costs, and what it will not touch
 
-The average is taken over a fixed disc: the centre point plus three rings of samples, Gaussian-weighted so the middle counts most. The count is fixed, so blurring a lattice of hundreds of points costs the same per point no matter how large the Radius is.
+The average is taken over a fixed disc: the center point plus three rings of samples, Gaussian-weighted so the middle counts most. The count is fixed, so blurring a lattice of hundreds of points costs the same per point no matter how large the Radius is.
 
 Two things do not blur, by construction:
 
-- **Index-seeded fields.** The Per point output of [Random](node-random) gives every copy its own draw by index rather than by position, so there is no neighbourhood to average over and the field passes through unchanged.
+- **Index-seeded fields.** The Per point output of [Random](node-random) gives every copy its own draw by index rather than by position, so there is no neighborhood to average over and the field passes through unchanged.
 - **The preview thumbnail on the node.** The small picture on the node face is a per-pixel lookup and cannot show a blur, so it keeps showing the source. The model ghost and everything downstream do show the blur.
 
 < Previous: [Graph Mapper](node-graph-mapper) | Next: [Combine](nodes-combine) >
