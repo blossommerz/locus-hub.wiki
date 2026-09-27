@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Angle
 
-< Previous: [Length](node-length) | Next: [Radius](node-radius) >
+< Previous: [Area](node-area) | Next: [Radius](node-radius) >
 
 # Node Library
 
@@ -35,4 +35,4 @@ Wire three points and read the corner between them. Useful when a later step nee
 It reads one point from each socket, the first, so a list of points gives you a single angle, not one per item. With any socket empty the output is 0.
 
 
-< Previous: [Length](node-length) | Next: [Radius](node-radius) >
+< Previous: [Area](node-area) | Next: [Radius](node-radius) >

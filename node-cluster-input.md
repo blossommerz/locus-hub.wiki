@@ -13,6 +13,8 @@
 
 Only available inside a cluster.
 
+<p align="center"><a href="images/diagrams/node-cluster-input.png"><img src="images/diagrams/node-cluster-input.png" width="334" alt="Cluster Input node diagram"></a></p>
+
 **Category:** [Cluster](clusters) | **Add menu:** Cluster > Input
 
 

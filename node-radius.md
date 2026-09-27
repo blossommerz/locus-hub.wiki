@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Radius
 
-< Previous: [Angle](node-angle) | Next: [Area](node-area) >
+< Previous: [Angle](node-angle) | Next: [Bounding Box](node-bounding-box) >
 
 # Node Library
 
@@ -34,4 +34,4 @@
 - **A segment, or two points**: the distance between the ends.
 - **Three or more points**: their average distance from the centroid.
 
-< Previous: [Angle](node-angle) | Next: [Area](node-area) >
+< Previous: [Angle](node-angle) | Next: [Bounding Box](node-bounding-box) >

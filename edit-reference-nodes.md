@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Reference in Nodes
 
-< Previous: [Clean Up](edit-cleanup) | Next: [Snap to Points](edit-snap-points) >
+< Previous: [Copy Style](edit-copy-style) | Next: [Snap to Points](edit-snap-points) >
 
 # Modeling Menus
 
@@ -21,4 +21,4 @@ You can also reference a **dimension**. A Reference node pointing at a dimension
 
 A **reference image** can be referenced too. The Reference node then carries the picture itself - not its rectangular frame - and its output reads Image, so [Image Sample](node-image-sample) and [Blur](node-blur) can work from an image you placed by hand.
 
-< Previous: [Clean Up](edit-cleanup) | Next: [Snap to Points](edit-snap-points) >
+< Previous: [Copy Style](edit-copy-style) | Next: [Snap to Points](edit-snap-points) >

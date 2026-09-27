@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Clean Up
 
-< Previous: [Bake](edit-bake) | Next: [Reference in Nodes](edit-reference-nodes) >
+< Previous: [Bake](edit-bake) | Next: [Copy Style](edit-copy-style) >
 
 # Modeling Menus
 
@@ -17,7 +17,7 @@
 
 Clean Up merges points that sit on top of each other into one, so edges that should share a vertex actually join.
 
-< Previous: [Bake](edit-bake) | Next: [Reference in Nodes](edit-reference-nodes) >
+< Previous: [Bake](edit-bake) | Next: [Copy Style](edit-copy-style) >
 
 ## Related
 

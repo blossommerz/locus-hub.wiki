@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Keep by Pattern
 
-< Previous: [Keep Range](node-keep-range) | Next: [Math](node-math) >
+< Previous: [Keep Every Nth](node-filter-by-index) | Next: [Select Alternating](node-select-alternating) >
 
 # Node Library
 
@@ -31,7 +31,7 @@ The most expressive of the keep family - you spell out exactly which items to ke
 
 Reach for it when the selection isn't a simple step ([Keep Every Nth](node-filter-by-index)) or a solid block ([Keep Range](node-keep-range)) - when you want an arbitrary, repeating, or hand-picked set.
 
-< Previous: [Keep Range](node-keep-range) | Next: [Math](node-math) >
+< Previous: [Keep Every Nth](node-filter-by-index) | Next: [Select Alternating](node-select-alternating) >
 
 ## Related
 

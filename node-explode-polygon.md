@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Explode Rectangle / Polygon
 
-< Previous: [Explode Circle](node-explode-circle) | Next: [Vertices](node-vertices) >
+< Previous: [Explode Circle](node-explode-circle) | Next: [Explode](node-explode) >
 
 # Node Library
 
@@ -12,7 +12,6 @@
 
 
 <h1>Explode Rectangle / Polygon (node)</h1>
-<!-- icon pending: images/icons/node-explode-polygon.png - Blossom to design + upload -->
 
 *A closed shape's corner points and edge segments.*
 
@@ -42,4 +41,4 @@ Breaks a rectangle, square, or other straight-edged closed shape into its parts:
 Corners and Edges come out as separate lists, so you can work on one and ignore the other. Feed Edges into [Mark as Seam](node-mark-as-seam) to flag a tile's boundary, or into [Offset](node-offset) to thicken only the sides. Feed Corners into [Circle](node-circle-center-radius) or [Point on Curve](node-point-on-curve) to build something at every vertex.
 
 
-< Previous: [Explode Circle](node-explode-circle) | Next: [Vertices](node-vertices) >
+< Previous: [Explode Circle](node-explode-circle) | Next: [Explode](node-explode) >

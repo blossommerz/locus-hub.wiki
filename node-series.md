@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Series
 
-< Previous: [Bounding Box](node-bounding-box) | Next: [Collect](node-collect) >
+< Previous: [Switch](node-switch) | Next: [Collect](node-collect) >
 
 # Node Library
 
@@ -13,7 +13,7 @@
 
 <p align="center"><a href="images/diagrams/node-series.png"><img src="images/diagrams/node-series.png" width="334" alt="Series node diagram"></a></p>
 
-**Category:** [Data](nodes-data) | **Add menu:** Data > Series
+**Category:** [Data](nodes-data) | **Add menu:** Data > Numbers > Series
 
 
 ## Inputs
@@ -32,7 +32,7 @@
 
 A list travels on a **thick wire**. That's what makes index-driven, parametric-count patterns possible - change **Count** and the whole pattern scales.
 
-< Previous: [Bounding Box](node-bounding-box) | Next: [Collect](node-collect) >
+< Previous: [Switch](node-switch) | Next: [Collect](node-collect) >
 
 ## Related
 

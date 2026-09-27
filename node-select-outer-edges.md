@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) > [Data](nodes-data) > Select Outer Edges
+[Home](Home) > [Construct](nodes-construct) > Select Outer Edges
 
-< Previous: [Cleanup](node-cleanup) | Next: [Mark as Seam](node-mark-as-seam) >
+< Previous: [Control Points](node-control-points) | Next: [Transform](nodes-transform) >
 
 # Node Library
 
@@ -17,7 +17,7 @@
 
 Outputs the boundary edges; feed into Mark as Seam.
 
-**Category:** [Data](nodes-data) | **Add menu:** Data > Select Outer Edges
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Select Outer Edges
 
 
 ## Inputs
@@ -35,4 +35,4 @@ Finds the outside of a shape or tile. An edge shared between two neighbors has a
 It comes before tiling, not after. Select a tile's outer edges, mark them as seams, then tile it however you like: where two copies meet, seam lands on seam, and [Weld](weld-seams) can dissolve the doubled line. Mark the edges first and the boundaries disappear cleanly once the copies are in place.
 
 
-< Previous: [Cleanup](node-cleanup) | Next: [Mark as Seam](node-mark-as-seam) >
+< Previous: [Control Points](node-control-points) | Next: [Transform](nodes-transform) >

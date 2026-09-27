@@ -17,4 +17,8 @@
 
 With Snap to Intersections on, a dragged point jumps onto the exact crossing of two objects - the cue is a **blue ring with an x**.
 
+Crossings are where constructions want to land, and snapping puts your point exactly on one rather than a hair off.
+
+Better than exact, it is live: the point belongs to the crossing and follows it when either object moves. If a point is already there, you get that one rather than a second on top.
+
 < Previous: [Snap to Objects](edit-snap-objects) | Next: [Snap to Guides](edit-snap-guides) >

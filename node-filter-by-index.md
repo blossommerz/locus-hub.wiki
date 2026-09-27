@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Keep Every Nth
 
-< Previous: [Filter by Area](node-filter-by-area) | Next: [Keep Range](node-keep-range) >
+< Previous: [Filter by Area](node-filter-by-area) | Next: [Keep by Pattern](node-keep-by-pattern) >
 
 # Node Library
 
@@ -43,4 +43,4 @@ The point is usually two treatments rather than one selection. Feed Kept and Rej
 Offset is how you line that up: same step, different phase, so two of these on the same list can divide it between them.
 
 
-< Previous: [Filter by Area](node-filter-by-area) | Next: [Keep Range](node-keep-range) >
+< Previous: [Filter by Area](node-filter-by-area) | Next: [Keep by Pattern](node-keep-by-pattern) >

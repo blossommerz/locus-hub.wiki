@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Transform
 
-< Previous: [Arrow Style](node-arrow-style) | Next: [Move](node-move) >
+< Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Move](node-move) >
 
 # Node Library
 
@@ -45,4 +45,4 @@ Add these from **Transform** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-polar-warp.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Polar Warp](node-polar-warp)** - wrap a geometry's bounding-box domain onto an annulus (inner/outer radius); its X becomes angle (edges meet on +Y), its Y becomes radius.
 
-< Previous: [Arrow Style](node-arrow-style) | Next: [Move](node-move) >
+< Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Move](node-move) >

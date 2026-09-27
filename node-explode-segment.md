@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Explode Segment
 
-< Previous: [Data](nodes-data) | Next: [Explode Line](node-explode-line) >
+< Previous: [Explode](node-explode) | Next: [Explode Line](node-explode-line) >
 
 # Node Library
 
@@ -12,7 +12,6 @@
 
 
 <h1>Explode Segment (node)</h1>
-<!-- icon pending: images/icons/node-explode-segment.png - Blossom to design + upload -->
 
 *A segment's two endpoints (Start, End).*
 
@@ -41,4 +40,4 @@ Hands back a segment's two endpoints, so the graph can build from where a line a
 Start and End come out as matching lists, one entry per segment, so a whole set explodes at once.
 
 
-< Previous: [Data](nodes-data) | Next: [Explode Line](node-explode-line) >
+< Previous: [Explode](node-explode) | Next: [Explode Line](node-explode-line) >

@@ -33,6 +33,10 @@ Each object's top-level group name becomes its **layer** in the DXF file. Organi
 
 Groups export as DXF **blocks** inside their layer, so the file keeps the hierarchy you built. Each entity carries its own **color**, and angular values use a proper degree glyph. As with SVG, **points** and **dimensions** come across too - not just closed shapes.
 
+DXF stores color as an index into a fixed palette of 255 slots rather than as a free value, so two colors in your drawing can land on the same slot. Where that happens the layers are merged into one rather than shipping two layers that draw identically, and the first one keeps its name. Only layers Locus named itself are ever merged, so a layer you named by hand keeps its own identity, and the annotation layers never fold in with the drawing colors.
+
+A color written with an alpha channel keeps its color. The transparency itself is dropped, because DXF has nowhere to carry it, so the shape comes across fully opaque in the right color rather than losing the color and falling back to its layer's default.
+
 **Dimensions** export as baked geometry - extension lines, dimension line, value text, and filled arrowheads - all placed on a dedicated **`Annotations`** layer, so whatever reads the file next can ignore that layer. Arrowheads are real filled shapes (not markers), matching the SVG export; a dashed dimension line collapses to solid in DXF (the form Illustrator and most DXF readers expect), so keep dashes for SVG if you need them.
 
 ## When to choose DXF over SVG

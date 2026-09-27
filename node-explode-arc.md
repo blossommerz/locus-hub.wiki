@@ -12,7 +12,6 @@
 
 
 <h1>Explode Arc (node)</h1>
-<!-- icon pending: images/icons/node-explode-arc.png - Blossom to design + upload -->
 
 *An arc's center, endpoints, and radius.*
 

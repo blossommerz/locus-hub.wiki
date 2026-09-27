@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Switch
 
-< Previous: [List Length](node-list-length) | Next: [Reverse](node-reverse) >
+< Previous: [Compare](node-compare) | Next: [Series](node-series) >
 
 # Node Library
 
@@ -13,7 +13,7 @@
 
 <p align="center"><a href="images/diagrams/node-switch.png"><img src="images/diagrams/node-switch.png" width="334" alt="Switch node diagram"></a></p>
 
-**Category:** [Data](nodes-data) | **Add menu:** Data > Switch
+**Category:** [Data](nodes-data) | **Add menu:** Data > Numbers > Switch
 
 **Switch** is a routing node. It takes two inputs and passes exactly one of them through, chosen by a boolean: with **Toggle** off the output is **A**, with it on the output is **B**. Nothing is converted, merged or combined, so whatever arrives on the winning input leaves the node unchanged.
 
@@ -34,7 +34,7 @@ It is type-agnostic. Geometry, numbers, colors, strings and whole collections al
 
 If the chosen input has nothing wired to it, the output is empty geometry rather than an error or a missing value, so downstream nodes see exactly what they would see from any other empty source.
 
-< Previous: [List Length](node-list-length) | Next: [Reverse](node-reverse) >
+< Previous: [Compare](node-compare) | Next: [Series](node-series) >
 
 ## Related
 

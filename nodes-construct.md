@@ -45,4 +45,12 @@ Add these from **Construct** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-arrow-style.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Arrow Style](node-arrow-style)** - put arrowheads on a dimension, or bake them onto any open curve's ends; the dimension twin of Style.
 
+<img src="images/icons/node-explode.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Explode](node-explode)** - take a shape apart into the inputs of whatever made it; the sockets follow what is wired in.
+
+<img src="images/icons/node-vertices.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Vertices](node-vertices)** - the corner points of a region or curve, as points; wire to Preview to inspect corners or spot duplicates.
+
+<img src="images/icons/node-control-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Control Points](node-control-points)** - the Bézier control points of any cubic edges, as points (empty for line/arc edges).
+
+<img src="images/icons/node-select-outer-edges.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Outer Edges](node-select-outer-edges)** - the perimeter of the input: every edge with only one neighbor (interior/shared edges have two).
+
 < Previous: [Triangular Grid](node-triangular-grid) | Next: [Perpendicular](node-perpendicular) >

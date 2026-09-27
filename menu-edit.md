@@ -17,7 +17,11 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-ungroup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ungroup](edit-ungroup)** - dissolve the selected group(s), freeing their members.
 
-<img src="images/icons/cmd-edit-duplicate.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Duplicate](edit-duplicate)** - copy the selected group, sharing its underlying points and edges.
+<img src="images/icons/cmd-edit-copy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Copy](edit-copy)** - put the selected objects on the clipboard.
+<img src="images/icons/cmd-edit-paste.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Paste](edit-paste)** - drop the copies in beside the originals.
+<img src="images/icons/cmd-edit-paste-in-place.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Paste in Place](edit-paste-in-place)** - the same, laid exactly over the originals.
+<img src="images/icons/cmd-edit-duplicate.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Duplicate](edit-duplicate)** - an independent copy beside the original, in a folder of its own.
+<img src="images/icons/cmd-edit-duplicate-in-place.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Duplicate in Place](edit-duplicate-in-place)** - the same copy, laid exactly over the original.
 
 <img src="images/icons/cmd-edit-hide.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Hide](edit-hide)** - hide the selected objects; bring them back with the eye toggle.
 
@@ -26,6 +30,8 @@ Each command has its own page - the command in depth, its diagram, and a link to
 <img src="images/icons/cmd-edit-bake.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Bake](edit-bake)** - turn a Realize node output into free, editable geometry.
 
 <img src="images/icons/cmd-edit-cleanup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Clean Up](edit-cleanup)** - merge points sitting on top of each other so shared vertices join.
+
+<img src="images/icons/cmd-edit-copy-style.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Copy Style](edit-copy-style)** - hand one object's fill, stroke, width and dash to your selection.
 
 <img src="images/icons/cmd-edit-reference-nodes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reference in Nodes](edit-reference-nodes)** - add a Reference node in the node graph for each selected object.
 

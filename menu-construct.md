@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Construct
 
-< Previous: [Dimension](draw-dimension) | Next: [Perpendicular](construct-perpendicular) >
+< Previous: [Label](draw-label) | Next: [Perpendicular](construct-perpendicular) >
 
 # Modeling Menus
 
@@ -29,10 +29,12 @@ Each command has its own page - with the tool in depth, its diagram, and links t
 
 <img src="images/icons/cmd-tool-tangent.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Tangent](construct-tangent)** - the tangent line from a point to a circle or arc.
 
+<img src="images/icons/cmd-tool-tangent2.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Line: Tangent to Two Circles](construct-tangent-two-circles)** - a line that touches two circles at once; the cursor picks among the ghosted answers.
+
 <img src="images/icons/cmd-tool-circle-tangent.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: Apollonius](construct-circle-tangent)** - the circle that touches or passes through three things you pick.
 
 <img src="images/icons/cmd-tool-circleTangentTo.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle Tangent to...](draw-circle-tangent-to)** - a circle at a center you pick, sized to touch one other object; the cursor picks among the ghosted answers.
 
 <img src="images/icons/cmd-construct-intersection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Point](construct-intersection-point)** - a point where two objects cross.
 
-< Previous: [Dimension](draw-dimension) | Next: [Perpendicular](construct-perpendicular) >
+< Previous: [Label](draw-label) | Next: [Perpendicular](construct-perpendicular) >

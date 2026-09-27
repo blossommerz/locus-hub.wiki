@@ -1,17 +1,17 @@
 <!-- breadcrumb -->
-[Home](Home) > [Data](nodes-data) > Explode
+[Home](Home) > [Construct](nodes-construct) > Explode
 
-< Previous: [Data](nodes-data) | Next: [Compare](node-compare) >
+< Previous: [Arrow Style](node-arrow-style) | Next: [Vertices](node-vertices) >
 
 # Node Library
 
 <!-- /breadcrumb -->
 
-# Explode (node)
+<h1><img src="images/icons/node-explode.png" width="60" alt="Explode node icon">&nbsp;&nbsp;&nbsp;Explode (node)</h1>
 
 *Take a shape apart into the inputs of whatever made it.*
 
-**Category:** [Data](nodes-data) | **Add menu:** Data > Explode
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Explode
 
 ## Inputs
 
@@ -25,19 +25,80 @@ The sockets are not fixed. They follow whatever is wired in, because exploding i
 
 Constructing runs one way: points and numbers go in, a shape comes out. Explode runs it backwards and hands you what the shape was built from, so you can build something new on the same foundations without redrawing them.
 
-The sockets change to match. A circle drawn from a center and a point on it gives those two points back. The same circle drawn from a center and a radius gives a point and a number instead. A segment gives its two ends. It handles segments, lines, rays, arcs, circles, ellipses, elliptical arcs and polygons.
+Because the sockets change, the node looks different for every kind of thing you feed it. The sections below show each one. In all of them the header stays the same neutral grey, because it is always the same node.
 
-A shape with no record of how it was made is measured instead, so you still get something usable.
+## A segment
 
-## Groups peel one layer
+<p align="center"><a href="images/diagrams/node-explode-kind-segment.png"><img src="images/diagrams/node-explode-kind-segment.png" width="334" alt="Explode with a segment wired in: Start and End points out."></a></p>
 
-Wire a group in and Explode takes off a single layer rather than flattening it.
+The two ends, as points.
 
-- A group all of one kind gives that kind's sockets, each carrying a list.
-- A mixed group gives one socket per kind present, and each of those is itself a group. Wire it into another Explode to go a layer deeper.
+## A line
+
+<p align="center"><a href="images/diagrams/node-explode-kind-line.png"><img src="images/diagrams/node-explode-kind-line.png" width="334" alt="Explode with a line wired in: Point 1 and Point 2 out."></a></p>
+
+The two points the line runs through. A line has no ends, so they are not called Start and End.
+
+## A ray
+
+<p align="center"><a href="images/diagrams/node-explode-kind-ray.png"><img src="images/diagrams/node-explode-kind-ray.png" width="334" alt="Explode with a ray wired in: Origin and Through points out."></a></p>
+
+Where it starts, and a point it passes through. The far end runs on forever, so there is nothing there to hand back.
+
+## An arc
+
+<p align="center"><a href="images/diagrams/node-explode-kind-arc.png"><img src="images/diagrams/node-explode-kind-arc.png" width="334" alt="Explode with an arc wired in: Center, Start and End points plus a Radius number."></a></p>
+
+Center, start and end as points, and the radius as a number. The radius comes out separately because it is a measurement, not a place.
+
+## A circle
+
+<p align="center"><a href="images/diagrams/node-explode-kind-circle.png"><img src="images/diagrams/node-explode-kind-circle.png" width="334" alt="Explode with a circle wired in: Center point and Radius number."></a></p>
+
+Center and radius.
+
+## An ellipse
+
+<p align="center"><a href="images/diagrams/node-explode-kind-ellipse.png"><img src="images/diagrams/node-explode-kind-ellipse.png" width="334" alt="Explode with an ellipse wired in: Center, Major Axis and Minor Axis points."></a></p>
+
+The three points that define it: center, major axis, minor axis. Not the hundreds of points it is drawn with, which would be useless to build on.
+
+## An elliptical arc
+
+<p align="center"><a href="images/diagrams/node-explode-kind-elliptical-arc.png"><img src="images/diagrams/node-explode-kind-elliptical-arc.png" width="334" alt="Explode with an elliptical arc wired in: Center, Major Axis, Minor Axis, Start and End points."></a></p>
+
+The same three, plus where the arc starts and ends.
+
+## A rectangle or polygon
+
+<p align="center"><a href="images/diagrams/node-explode-kind-polygon.png"><img src="images/diagrams/node-explode-kind-polygon.png" width="334" alt="Explode with a polygon wired in: Corners as points and Edges as curves."></a></p>
+
+Corners as points, edges as curves. Two views of the same shape, so you can build on whichever suits.
+
+## A mixed group
+
+<p align="center"><a href="images/diagrams/node-explode-kind-mixed.png"><img src="images/diagrams/node-explode-kind-mixed.png" width="334" alt="Explode with a mixed group wired in: Segments, Arcs and Points sockets, each holding a group."></a></p>
+
+One socket per kind present, named in the plural, each holding a group of just that kind. The example shows segments, arcs and points; you get whichever kinds are actually there.
+
+Explode peels one layer at a time rather than flattening. Wire one of these sockets into another Explode to go a layer deeper.
+
+## Something a node made
+
+<p align="center"><a href="images/diagrams/node-explode-kind-made.png"><img src="images/diagrams/node-explode-kind-made.png" width="334" alt="Explode with node-made geometry wired in: the maker's own inputs, here Count X, Count Y, Spacing X and Spacing Y."></a></p>
+
+Geometry that came from a node is taken apart by that node's own record, so the sockets become the maker's inputs. The example is geometry from a Rectangular Grid, which gives back its counts and spacings. Those are things the shape alone could never tell you.
+
+## A lone point, or nothing
+
+<p align="center"><a href="images/diagrams/node-explode-kind-point.png"><img src="images/diagrams/node-explode-kind-point.png" width="334" alt="Explode with a single point wired in: one Geometry socket out."></a></p>
+
+A point is already as simple as it gets, so it passes straight through. Empty geometry does the same rather than failing.
 
 ## Replaces the six per-type nodes
 
-Explode Segment, Line, Ray, Arc, Circle and Rectangle / Polygon are **retired**. They are gone from the menus, but they still load, so documents built with them keep working. Use Explode for anything new: it answers for every shape and takes a group apart a layer at a time.
+Explode Segment, Line, Ray, Arc, Circle and Rectangle / Polygon are **retired**. They are gone from the menus, but they still load, so documents built with them keep working. Use Explode for anything new: it answers for every shape, including ellipses and elliptical arcs, which none of the six ever did.
 
-< Previous: [Data](nodes-data) | Next: [Compare](node-compare) >
+[Segment](node-explode-segment) | [Line](node-explode-line) | [Ray](node-explode-ray) | [Arc](node-explode-arc) | [Circle](node-explode-circle) | [Rectangle / Polygon](node-explode-polygon)
+
+< Previous: [Arrow Style](node-arrow-style) | Next: [Vertices](node-vertices) >

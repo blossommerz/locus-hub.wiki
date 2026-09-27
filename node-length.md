@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Length
 
-< Previous: [Distance](node-distance) | Next: [Angle](node-angle) >
+< Previous: [Data](nodes-data) | Next: [Distance](node-distance) >
 
 # Node Library
 
@@ -36,4 +36,4 @@
 
 Loose points contribute nothing.
 
-< Previous: [Distance](node-distance) | Next: [Angle](node-angle) >
+< Previous: [Data](nodes-data) | Next: [Distance](node-distance) >

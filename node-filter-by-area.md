@@ -8,7 +8,6 @@
 <!-- /breadcrumb -->
 
 <h1>Filter by Area (node)</h1>
-<!-- icon pending: images/icons/node-filter-by-area.png - Blossom to design + upload -->
 
 *Keep or reject closed regions by area. Points and open curves always pass through to Kept.*
 

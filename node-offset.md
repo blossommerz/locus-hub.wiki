@@ -9,7 +9,7 @@
 
 <h1><img src="images/icons/node-offset.png" width="60" alt="Offset node icon">&nbsp;&nbsp;&nbsp;Offset (node)</h1>
 
-*Offset geometry by a signed distance; corner 0 Sharp/1 Round/2 Chamfer/3 None.*
+*Grow or shrink an outline by a set distance, with a choice of what happens at the corners.*
 
 <p align="center"><a href="images/diagrams/node-offset-effect.png"><img src="images/diagrams/node-offset-effect.png" width="470" alt="Offset effect: a pentagon and its outward offset outline, with the Distance between them marked at the center of the bottom edge."></a></p>
 
@@ -34,7 +34,9 @@ Grows or shrinks an outline, keeping it a set distance from the original all the
 
 The distance is signed: positive moves the outline in one direction, negative moves it in the other. If it goes the wrong way, put a minus in front. Zero passes the geometry through unchanged.
 
-Corner decides what happens where the offset outline turns: Sharp carries the edges out to a point, Round arcs across, Chamfer cuts a flat, None leaves the gap.
+Corner decides what happens where the offset outline turns: Sharp carries the edges out to a point, Round arcs across, Chamfer cuts a flat, None leaves the two edges unmet. With None, an offset that happens to bring the two edges to the same point closes up and stays a single piece rather than breaking apart there.
+
+Sharp has a limit worth knowing: on a very tight corner the point would run away to infinity, so beyond a certain sharpness it falls back to a chamfer.
 
 
 ## The Distance input - number vs field

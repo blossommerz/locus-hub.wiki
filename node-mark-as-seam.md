@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Mark as Seam
 
-< Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Display](nodes-display) >
+< Previous: [Weld Seams](node-weld-seams) | Next: [Cleanup](node-cleanup) >
 
 # Node Library
 
@@ -34,4 +34,4 @@ Tags edges as seams. A seam is a boundary between copies, and [Weld](weld-seams)
 Wire the edges you want tagged, usually from [Select Outer Edges](node-select-outer-edges), along with the geometry they belong to. Only straight lines can be seams; arcs and curves are ignored.
 
 
-< Previous: [Select Outer Edges](node-select-outer-edges) | Next: [Display](nodes-display) >
+< Previous: [Weld Seams](node-weld-seams) | Next: [Cleanup](node-cleanup) >

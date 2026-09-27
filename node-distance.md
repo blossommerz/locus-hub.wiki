@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Distance
 
-< Previous: [Separate XY](node-separate-xy) | Next: [Length](node-length) >
+< Previous: [Length](node-length) | Next: [Area](node-area) >
 
 # Node Library
 
@@ -34,4 +34,4 @@ The span between two points as a number, for when a later step needs a measureme
 It reads one point from each socket, the first, so a list of points still gives a single number.
 
 
-< Previous: [Separate XY](node-separate-xy) | Next: [Length](node-length) >
+< Previous: [Length](node-length) | Next: [Area](node-area) >

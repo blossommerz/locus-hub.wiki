@@ -1,17 +1,17 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Compare
 
-< Previous: [Explode](node-explode) | Next: [Select by Condition](node-select-by-condition) >
+< Previous: [Math](node-math) | Next: [Switch](node-switch) >
 
 # Node Library
 
 <!-- /breadcrumb -->
 
-<!-- icon pending: images/icons/node-compare.png - Vera to design + upload -->
-
-# Compare (node)
+<h1><img src="images/icons/node-compare.png" width="60" alt="Compare node icon">&nbsp;&nbsp;&nbsp;Compare (node)</h1>
 
 *Ask a question about a number and get a true or false back.*
+
+<p align="center"><a href="images/diagrams/node-compare.png"><img src="images/diagrams/node-compare.png" width="334" alt="Compare node diagram"></a></p>
 
 **Category:** [Data](nodes-data) | **Add menu:** Data > Compare
 
@@ -19,7 +19,7 @@
 
 - **A** (number, editable): the value being asked about.
 - **B** (number, editable): what to measure it against.
-- **Operator**: a pulldown. Less Than, Less or Equal, Equal, Not Equal, Greater or Equal, Greater Than. Wire something in and the node graph picks the operator instead.
+- **Operator**: a pulldown, set to Less Than until you change it. Less Than, Less or Equal, Equal, Not Equal, Greater or Equal, Greater Than. Wire something in and the node graph picks the operator instead.
 - **Tolerance** (number, editable, default 0.001): how close counts as equal.
 
 ## Outputs
@@ -36,4 +36,4 @@ A and B each take a list as well as a single number, so feeding a per-item measu
 
 Comparing computed numbers for exact equality is a trap: two values that should match often differ in the last decimal place. Tolerance is the slack that makes Equal usable. It applies to **Equal** and **Not Equal** only, and it is the same slack either way, so Not Equal is exactly the opposite of Equal.
 
-< Previous: [Explode](node-explode) | Next: [Select by Condition](node-select-by-condition) >
+< Previous: [Math](node-math) | Next: [Switch](node-switch) >

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Cleanup
 
-< Previous: [Weld Vertices](node-weld-vertices) | Next: [Select Outer Edges](node-select-outer-edges) >
+< Previous: [Mark as Seam](node-mark-as-seam) | Next: [Display](nodes-display) >
 
 # Node Library
 
@@ -43,7 +43,7 @@ Tidies up the debris booleans leave behind: vertices that should be one but are 
 Each pass has its own toggle and its own size, so you can turn on just the one you need and leave the rest alone.
 
 
-< Previous: [Weld Vertices](node-weld-vertices) | Next: [Select Outer Edges](node-select-outer-edges) >
+< Previous: [Mark as Seam](node-mark-as-seam) | Next: [Display](nodes-display) >
 
 ## Related
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Ungroup
 
-< Previous: [Group](edit-group) | Next: [Duplicate](edit-duplicate) >
+< Previous: [Group](edit-group) | Next: [Copy](edit-copy) >
 
 # Modeling Menus
 
@@ -17,4 +17,4 @@
 
 Ungroup dissolves the folder and returns its members to the top level, each selectable on its own again.
 
-< Previous: [Group](edit-group) | Next: [Duplicate](edit-duplicate) >
+< Previous: [Group](edit-group) | Next: [Copy](edit-copy) >

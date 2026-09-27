@@ -1,17 +1,19 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Select by Condition
 
-< Previous: [Compare](node-compare) | Next: [Vertices](node-vertices) >
+< Previous: [Select Alternating](node-select-alternating) | Next: [Group by Shape](node-group-by-shape) >
 
 # Node Library
 
 <!-- /breadcrumb -->
 
-<!-- icon pending: images/icons/node-select-by-condition.png - Vera to design + upload -->
-
-# Select by Condition (node)
+<h1><img src="images/icons/node-select-by-condition.png" width="60" alt="Select by Condition node icon">&nbsp;&nbsp;&nbsp;Select by Condition (node)</h1>
 
 *Split geometry into two streams on a true or false.*
+
+<p align="center"><a href="images/diagrams/node-select-by-condition-effect.png"><img src="images/diagrams/node-select-by-condition-effect.png" width="500" alt="Five squares of mixed sizes splitting into an accent Selected row and a grey Unselected row."></a></p>
+
+<p align="center"><a href="images/diagrams/node-select-by-condition.png"><img src="images/diagrams/node-select-by-condition.png" width="334" alt="Select by Condition node diagram"></a></p>
 
 **Category:** [Data](nodes-data) | **Add menu:** Data > Select by Condition
 
@@ -35,4 +37,6 @@ Both outputs are live, so nothing is thrown away. Style the two streams differen
 
 One value applies to everything. A list is read item by item, and if the list is shorter than the geometry it repeats, the same way a pattern mask does.
 
-< Previous: [Compare](node-compare) | Next: [Vertices](node-vertices) >
+An item is a top-level member, the same split [Item at Index](node-item-at-index) and [List Length](node-list-length) use. So a member holding several shapes counts as one item and goes to one side whole, rather than being taken apart and scattered across both. Geometry with no members is read shape by shape, which is the same thing said another way.
+
+< Previous: [Select Alternating](node-select-alternating) | Next: [Group by Shape](node-group-by-shape) >

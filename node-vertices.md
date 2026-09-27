@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) > [Data](nodes-data) > Vertices
+[Home](Home) > [Construct](nodes-construct) > Vertices
 
-< Previous: [Select by Condition](node-select-by-condition) | Next: [Control Points](node-control-points) >
+< Previous: [Explode](node-explode) | Next: [Control Points](node-control-points) >
 
 # Node Library
 
@@ -15,7 +15,7 @@
 
 <p align="center"><a href="images/diagrams/node-vertices.png"><img src="images/diagrams/node-vertices.png" width="334" alt="Vertices node diagram"></a></p>
 
-**Category:** [Data](nodes-data) | **Add menu:** Data > Vertices
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Vertices
 
 ## Inputs
 
@@ -31,7 +31,7 @@ Vertices pulls out the corner points of whatever you feed it. It's chiefly an **
 
 Color it apart from [Control Points](node-control-points) to tell a shape's corners from its curve handles.
 
-< Previous: [Select by Condition](node-select-by-condition) | Next: [Control Points](node-control-points) >
+< Previous: [Explode](node-explode) | Next: [Control Points](node-control-points) >
 
 ## Related
 

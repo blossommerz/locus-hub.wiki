@@ -50,7 +50,7 @@ The sticky swatch starts as **Graphite 4H**, the lightest pencil grade. That is 
 
 ## Copy Style - the eyedropper
 
-To make one object look like another, use **Copy Style** (the eyedropper - from the command palette). Select the object or objects you want to change first, run Copy Style, then click the object whose look you want: its whole style - **fill, stroke color, width, and dash** - is handed to your selection in one step. A field the source doesn't carry (say it has no fill) is *cleared* on the targets rather than left behind, so the result really matches the source. It lands as a single undo, and **Esc** cancels the pick.
+To make one object look like another, use **Copy Style** (the eyedropper - Edit > Copy Style, or the command palette). Select the object or objects you want to change first, run Copy Style, then click the object whose look you want: its whole style - **fill, stroke color, width, and dash** - is handed to your selection in one step. A field the source doesn't carry (say it has no fill) is *cleared* on the targets rather than left behind, so the result really matches the source. It lands as a single undo, and **Esc** cancels the pick.
 
 ## Re-ink - restyle a whole drawing
 

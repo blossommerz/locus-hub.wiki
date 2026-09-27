@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Hide
 
-< Previous: [Duplicate](edit-duplicate) | Next: [Detach](edit-detach) >
+< Previous: [Duplicate in Place](edit-duplicate-in-place) | Next: [Detach](edit-detach) >
 
 # Modeling Menus
 
@@ -17,4 +17,4 @@
 
 Hide removes the selection from view without deleting it; click the eye toggle in the Layers panel to bring it back.
 
-< Previous: [Duplicate](edit-duplicate) | Next: [Detach](edit-detach) >
+< Previous: [Duplicate in Place](edit-duplicate-in-place) | Next: [Detach](edit-detach) >

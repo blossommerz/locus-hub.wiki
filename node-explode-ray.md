@@ -12,7 +12,6 @@
 
 
 <h1>Explode Ray (node)</h1>
-<!-- icon pending: images/icons/node-explode-ray.png - Blossom to design + upload -->
 
 *A ray's origin and a point along it (Origin, Through).*
 

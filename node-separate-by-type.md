@@ -1,14 +1,13 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Separate by Type
 
-< Previous: [Control Points](node-control-points) | Next: [Filter by Area](node-filter-by-area) >
+< Previous: [Separate XY](node-separate-xy) | Next: [Filter by Area](node-filter-by-area) >
 
 # Node Library
 
 <!-- /breadcrumb -->
 
 <h1>Separate by Type (node)</h1>
-<!-- icon pending: images/icons/node-separate-by-type.png - Blossom to design + upload -->
 
 *Split geometry into its loose points, open curves, and closed regions.*
 
@@ -38,4 +37,4 @@ Most of the tangles in a graph come from geometry arriving mixed when a node dow
 Any of the three outputs can be left unwired, and that part of the geometry simply goes no further.
 
 
-< Previous: [Control Points](node-control-points) | Next: [Filter by Area](node-filter-by-area) >
+< Previous: [Separate XY](node-separate-xy) | Next: [Filter by Area](node-filter-by-area) >

@@ -17,6 +17,10 @@
 
 Define the ellipse first - center, major-axis point, minor-axis point - then click a start and an end to trim it to an arc. Five clicks in all.
 
+The two axis points do more than set the size. The first fixes which way the ellipse leans, so a tilted ellipse comes from placing that point off the horizontal rather than from rotating afterwards.
+
+The start and end clicks are read as directions from the center, not as exact positions, so the arc's ends land on the ellipse wherever you click. Both remain real points: drag one later and the arc opens or closes to follow.
+
 < Previous: [Ellipse](draw-ellipse) | Next: [Rectangle (XY-aligned)](draw-rect-xy) >
 
 ## Related

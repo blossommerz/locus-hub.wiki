@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
-[Home](Home) > [Data](nodes-data) > Control Points
+[Home](Home) > [Construct](nodes-construct) > Control Points
 
-< Previous: [Vertices](node-vertices) | Next: [Separate by Type](node-separate-by-type) >
+< Previous: [Vertices](node-vertices) | Next: [Select Outer Edges](node-select-outer-edges) >
 
 # Node Library
 
@@ -15,7 +15,7 @@
 
 <p align="center"><a href="images/diagrams/node-control-points.png"><img src="images/diagrams/node-control-points.png" width="334" alt="Control Points node diagram"></a></p>
 
-**Category:** [Data](nodes-data) | **Add menu:** Data > Control Points
+**Category:** [Construct](nodes-construct) | **Add menu:** Construct > Control Points
 
 ## Inputs
 
@@ -31,7 +31,7 @@ Where [Vertices](node-vertices) gives you a shape's *corners*, Control Points gi
 
 Color it apart from Vertices and preview the two together to read a curve: corners on the path, handles pulling off it.
 
-< Previous: [Vertices](node-vertices) | Next: [Separate by Type](node-separate-by-type) >
+< Previous: [Vertices](node-vertices) | Next: [Select Outer Edges](node-select-outer-edges) >
 
 ## Related
 

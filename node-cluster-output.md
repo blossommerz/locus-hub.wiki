@@ -13,6 +13,8 @@
 
 Only available inside a cluster.
 
+<p align="center"><a href="images/diagrams/node-cluster-output.png"><img src="images/diagrams/node-cluster-output.png" width="334" alt="Cluster Output node diagram"></a></p>
+
 **Category:** [Cluster](clusters) | **Add menu:** Cluster > Output
 
 

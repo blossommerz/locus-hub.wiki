@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](nodes-construct) > Arrow Style
 
-< Previous: [Dimension: Radial](node-dimension-radial) | Next: [Transform](nodes-transform) >
+< Previous: [Dimension: Radial](node-dimension-radial) | Next: [Explode](node-explode) >
 
 # Node Library
 
@@ -30,7 +30,7 @@
 
 Like [Style](node-style), Arrow Style sits **inline** in the wire. For a dimension it stamps the head onto the dimension, which the dimension's own draw and export then honor. For any other open curve it bakes the head as a real filled contour on the endpoint, oriented along the end's tangent - so exported arrows survive the trip into Illustrator, DXF, and whatever reads the file next.
 
-< Previous: [Dimension: Radial](node-dimension-radial) | Next: [Transform](nodes-transform) >
+< Previous: [Dimension: Radial](node-dimension-radial) | Next: [Explode](node-explode) >
 
 ## Related
 

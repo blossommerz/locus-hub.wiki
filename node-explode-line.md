@@ -12,7 +12,6 @@
 
 
 <h1>Explode Line (node)</h1>
-<!-- icon pending: images/icons/node-explode-line.png - Blossom to design + upload -->
 
 *An infinite line's two defining points (Point 1, Point 2).*
 

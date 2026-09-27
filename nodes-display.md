@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Display
 
-< Previous: [Mark as Seam](node-mark-as-seam) | Next: [Style](node-style) >
+< Previous: [Cleanup](node-cleanup) | Next: [Style](node-style) >
 
 # Node Library
 
@@ -21,4 +21,4 @@ Add these from **Display** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-data-box.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Inspect](node-data-box)** - show a text read-out of whatever data flows in.
 
-< Previous: [Mark as Seam](node-mark-as-seam) | Next: [Style](node-style) >
+< Previous: [Cleanup](node-cleanup) | Next: [Style](node-style) >
