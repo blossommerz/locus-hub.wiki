@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Dimension: Linear
 
-< Previous: [Square](draw-square) | Next: [Dimension: Angle](draw-dimension-angle) >
+< Previous: [Regular Polygon: Center, Edge Midpoint](draw-polygon-center-midpoint) | Next: [Dimension: Angle](draw-dimension-angle) >
 
 # Modeling Menus
 
@@ -21,4 +21,4 @@ A linear dimension measures one of three ways: **Aligned** (the default - the st
 
 For a circle's radius use [Dimension: Radial](draw-dimension-radial); for the angle between two edges use [Dimension: Angle](draw-dimension-angle). See [Dimensions](dimensions) for the whole family, styling, and export.
 
-< Previous: [Square](draw-square) | Next: [Dimension: Angle](draw-dimension-angle) >
+< Previous: [Regular Polygon: Center, Edge Midpoint](draw-polygon-center-midpoint) | Next: [Dimension: Angle](draw-dimension-angle) >

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Square
 
-< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Dimension](draw-dimension) >
+< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Regular Polygon: Edge](draw-polygon-edge) >
 
 # Modeling Menus
 
@@ -17,7 +17,7 @@
 
 Click two adjacent corners; the side length and right angles are locked, so the second click sets the whole square.
 
-< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Dimension](draw-dimension) >
+< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Regular Polygon: Edge](draw-polygon-edge) >
 
 ## Related
 
