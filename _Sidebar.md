@@ -84,6 +84,8 @@
   - [Show Guides](view-show-guides)
   - [Lock Guides](view-lock-guides)
   - [View Seams](view-seams)
+  - [Show Region Direction](view-show-region-direction)
+  - [Show Curve Direction](view-show-curve-direction)
   - [Alignment Snaps](view-alignment-snaps)
   - [Schematic](view-schematic)
   - [Command Descriptions](view-command-descriptions)

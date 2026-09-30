@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [View](menu-view) > View Seams
 
-< Previous: [Lock Guides](view-lock-guides) | Next: [Alignment Snaps](view-alignment-snaps) >
+< Previous: [Lock Guides](view-lock-guides) | Next: [Show Region Direction](view-show-region-direction) >
 
 # Modeling Menus
 
@@ -23,4 +23,4 @@ Turn this on and every marked segment traces bright green. It is the check to ru
 
 The green is loud enough that you want it only while you are working on seams, which is why it starts off. See [Mark as Seam](node-mark-as-seam) and [Weld Seams](node-weld-seams).
 
-< Previous: [Lock Guides](view-lock-guides) | Next: [Alignment Snaps](view-alignment-snaps) >
+< Previous: [Lock Guides](view-lock-guides) | Next: [Show Region Direction](view-show-region-direction) >

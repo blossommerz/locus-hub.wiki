@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Lock Guides (command)</h1>
+<h1><img src="images/icons/cmd-view-lock-guides.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Lock Guides (command)</h1>
 
 *Stop guides from being dragged.*
 

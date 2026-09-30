@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [View](menu-view) > Alignment Snaps
 
-< Previous: [View Seams](view-seams) | Next: [Schematic](view-schematic) >
+< Previous: [Show Curve Direction](view-show-curve-direction) | Next: [Schematic](view-schematic) >
 
 # Modeling Menus
 
@@ -23,4 +23,4 @@ Move the cursor near the same height or the same column as an existing point and
 
 It is remembered between sessions, so it never turns itself on under someone who has not asked for it.
 
-< Previous: [View Seams](view-seams) | Next: [Schematic](view-schematic) >
+< Previous: [Show Curve Direction](view-show-curve-direction) | Next: [Schematic](view-schematic) >
