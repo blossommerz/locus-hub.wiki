@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Primitives](nodes-primitives) > Oblique Grid
 
-< Previous: [Grid](node-grid) | Next: [Triangular Grid](node-triangular-grid) >
+< Previous: [Rectangular Grid](node-grid) | Next: [Triangular Grid](node-triangular-grid) >
 
 # Node Library
 
@@ -15,7 +15,7 @@
 
 **Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Oblique Grid
 
-Where [Grid](node-grid) steps along X and Y, Oblique Grid steps along two directions you choose. The angle between those two directions is what shapes the cell: 90 degrees gives a rectangular lattice, 60 gives the rhombic one that underlies hexagonal patterns, and anything else shears the cell into a general parallelogram.
+Where [Rectangular Grid](node-grid) steps along X and Y, Oblique Grid steps along two directions you choose. The angle between those two directions is what shapes the cell: 90 degrees gives a rectangular lattice, 60 gives the rhombic one that underlies hexagonal patterns, and anything else shears the cell into a general parallelogram.
 
 With both vector inputs unwired it behaves exactly like Grid: axis 1 is +X, axis 2 is perpendicular to it, and the lattice is centered on the origin. Wire the vectors in and the lattice tilts to follow them.
 
@@ -31,8 +31,8 @@ With both vector inputs unwired it behaves exactly like Grid: axis 1 is +X, axis
 
 ## Outputs
 
-- **Points** (point): the bare lattice of points.
 - **Segments** (curve): the lattice lines along both axes.
+- **Points** (point): the bare lattice of points.
 
 Both outputs are live at once, so you can take **Points** as centers for circles, **Segments** to draw the lattice itself, or both from the same node.
 
@@ -59,11 +59,11 @@ Off, the **Spacing 1** and **Spacing 2** numbers set the steps. On, each axis st
 > [!NOTE]
 > Counts are rounded to whole numbers and floored at 1, and the total is capped at 250,000 sites, so a runaway slider cannot lock the app up.
 
-< Previous: [Grid](node-grid) | Next: [Triangular Grid](node-triangular-grid) >
+< Previous: [Rectangular Grid](node-grid) | Next: [Triangular Grid](node-triangular-grid) >
 
 ## Related
 
-- [Grid](node-grid): the rectangular case, and what this node reduces to with no vectors wired.
+- [Rectangular Grid](node-grid): the rectangular case, and what this node reduces to with no vectors wired.
 - [Triangular Grid](node-triangular-grid): one vector, equilateral stagger.
 - [Array: Directed](node-array-directed): the same two-vector idea, but copying geometry rather than making points.
 - [The 17 wallpaper groups](wallpaper-groups) | [Primitive nodes](nodes-primitives)

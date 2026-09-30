@@ -21,6 +21,8 @@ Draws the line from a point that just touches a circle, grazing it rather than c
 
 There are always two such lines from a point outside the circle, one on each side. Both are ghosted while you move the cursor, and the one you are nearest is the one a click keeps. This is the same way [Apollonius](construct-circle-tangent) picks among its answers.
 
+Each thing you pick lights up as you take it, the point after the first click and the circle after the second, so you can always see what the tool is holding before it commits.
+
 A point inside the circle has no tangent through it, and a point exactly on the circle has only one.
 
 < Previous: [Angle Bisector](construct-angle-bisector) | Next: [Line: Tangent to Two Circles](construct-tangent-two-circles) >

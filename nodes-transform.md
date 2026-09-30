@@ -15,6 +15,8 @@ Add these from **Transform** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-move.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Move](node-move)** - copy geometry stepped along a from->to vector (n copies); the geometry-vector twin of Translate XY.
 
+<img src="images/icons/node-reverse-direction.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reverse Direction](node-reverse-direction)** - flip which way a curve runs; not the same as Reverse, which reorders a list.
+
 <img src="images/icons/node-translate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Translate XY](node-translate-xy)** - copy geometry stepped by a typed X/Y offset (n copies), each a distinct group; the numeric twin of Move.
 
 <img src="images/icons/node-rotate.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rotate](node-rotate)** - n rotated copies of geometry about a center point; or wire a value Field into Angle to rotate each item in place by the image (a flow/orientation field).

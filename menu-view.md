@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > View
 
-< Previous: [Snap to Guides](edit-snap-guides) | Next: [Draw](menu-draw) >
+< Previous: [Snap to Guides](edit-snap-guides) | Next: [Show Grid](view-show-grid) >
 
 # Modeling Menus
 
@@ -19,27 +19,29 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-view-actual.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Actual Size](canvas#actual-size)** - zoom so one millimeter of drawing is one millimeter on screen.
 
-<img src="images/icons/cmd-view-show-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Grid](canvas)** - draw the background world grid.
+<img src="images/icons/cmd-view-show-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Grid](view-show-grid)** - draw the background world grid.
 
-<img src="images/icons/cmd-view-show-axes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Axes](canvas)** - draw the X and Y axes through the origin.
+<img src="images/icons/cmd-view-show-axes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Axes](view-show-axes)** - draw the X and Y axes through the origin.
 
-<img src="images/icons/cmd-view-show-labels.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Point Labels](points)** - draw the name beside each point (on by default).
+<img src="images/icons/cmd-view-show-labels.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Point Labels](view-show-point-labels)** - draw the name beside each point (on by default).
 
-<img src="images/icons/cmd-view-show-dimensions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Dimensions](dimensions)** - draw dimension annotations.
+<img src="images/icons/cmd-view-show-dimensions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Dimensions](view-show-dimensions)** - draw dimension annotations.
 
-<img src="images/icons/cmd-view-show-rulers.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Rulers](rulers)** - measurement rulers along the top and left edges.
+<img src="images/icons/cmd-view-show-rulers.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Rulers](view-show-rulers)** - measurement rulers along the top and left edges.
 
-<img src="images/icons/cmd-view-show-guides.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Guides](guides)** - non-printing reference lines dragged out from the rulers.
+<img src="images/icons/cmd-view-show-guides.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Guides](view-show-guides)** - non-printing reference lines dragged out from the rulers.
 
-<img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](weld-seams)** - highlight every segment marked as a seam.
+**[Lock Guides](view-lock-guides)** - guides cannot be dragged; they stay selectable, and new guides come out locked too.
 
-<img src="images/icons/cmd-view-align-snaps.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Alignment Snaps](canvas#alignment-snaps)** - dotted snap lines that line the cursor up with points already on the canvas.
+<img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](view-seams)** - highlight every segment marked as a seam.
 
-**[Schematic](canvas#schematic-mode)** - a checkable toggle (**⌘Y**). Draws every shape as a flat grey placeholder with a constant-width hairline boundary - a simplified schematic that sets aside fills, dashes, and stored weight to show structure over styling.
+<img src="images/icons/cmd-view-align-snaps.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Alignment Snaps](view-alignment-snaps)** - dotted snap lines that line the cursor up with points already on the canvas.
 
-<img src="images/icons/cmd-view-command-descriptions.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Command Descriptions](preferences)** - show or hide the one-line description under each palette row.
+**[Schematic](view-schematic)** - a checkable toggle (**⌘Y**). Draws every shape as a flat grey placeholder with a constant-width hairline boundary - a simplified schematic that sets aside fills, dashes, and stored weight to show structure over styling.
+
+**[Command Descriptions](view-command-descriptions)** - show or hide the one-line description under each palette row.
 
 > [!NOTE]
 > The model window's grid options live here too - the **lattice** choice and grid **snapping** are set from the View menu.
 
-< Previous: [Snap to Guides](edit-snap-guides) | Next: [Draw](menu-draw) >
+< Previous: [Snap to Guides](edit-snap-guides) | Next: [Show Grid](view-show-grid) >

@@ -17,7 +17,7 @@
 
 **Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Tri Grid
 
-Like [Grid](node-grid), but with a **single** spacing: each row is staggered by half a step and set at the equilateral height, so every cell is an equilateral triangle. Like Grid it has **two outputs**: **Points**, the bare lattice, and **Segments**, the mesh edges in all three directions.
+Like [Rectangular Grid](node-grid), but with a **single** spacing: each row is staggered by half a step and set at the equilateral height, so every cell is an equilateral triangle. Like Grid it has **two outputs**: **Points**, the bare lattice, and **Segments**, the mesh edges in all three directions.
 
 ## Inputs
 
@@ -29,8 +29,8 @@ Like [Grid](node-grid), but with a **single** spacing: each row is staggered by 
 
 ## Outputs
 
-- **Points** (point): the bare triangular lattice.
 - **Segments** (curve): the mesh edges, all three directions.
+- **Points** (point): the bare triangular lattice.
 
 ## Placing the lattice on a vector
 
@@ -47,5 +47,5 @@ There is only one lattice vector here, because there is only one spacing: the eq
 
 ## Related
 
-- [Grid](node-grid): the rectangular case.
+- [Rectangular Grid](node-grid): the rectangular case.
 - [Oblique Grid](node-oblique-grid): two arbitrary directions, for parallelogram, rhombic and hexagonal cells.

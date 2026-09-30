@@ -21,6 +21,24 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-edit-transform.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Scale & Rotate](transform-scale-rotate)** - scale and rotate at once so a reference point lands on the handle.
 
-<img src="images/icons/cmd-tool-mirror.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Mirror](transform-mirror)** - reflect the selected objects across a mirror axis (a line, segment, ray, or two points).
+**[Align Left](align-distribute)** - line the selected objects up on a shared edge or centre.
+
+**[Align Horizontal Center](align-distribute)** - line the selected objects up on a shared edge or centre.
+
+**[Align Right](align-distribute)** - line the selected objects up on a shared edge or centre.
+
+**[Align Top](align-distribute)** - line the selected objects up on a shared edge or centre.
+
+**[Align Vertical Center](align-distribute)** - line the selected objects up on a shared edge or centre.
+
+**[Align Bottom](align-distribute)** - line the selected objects up on a shared edge or centre.
+
+**[Distribute Horizontally](align-distribute)** - space the selected objects evenly; the Spacing pair evens the GAPS instead, which is what reads as even when the objects are different sizes.
+
+**[Distribute Vertically](align-distribute)** - space the selected objects evenly; the Spacing pair evens the GAPS instead, which is what reads as even when the objects are different sizes.
+
+**[Distribute Horizontal Spacing](align-distribute)** - space the selected objects evenly; the Spacing pair evens the GAPS instead, which is what reads as even when the objects are different sizes.
+
+**[Distribute Vertical Spacing](align-distribute)** - space the selected objects evenly; the Spacing pair evens the GAPS instead, which is what reads as even when the objects are different sizes.
 
 < Previous: [Split (Bake)](combine-split) | Next: [Move](transform-move) >

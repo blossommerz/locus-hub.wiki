@@ -57,7 +57,7 @@ Handling several items at once. A node graph carries collections rather than sin
 
 <img src="images/icons/node-sort.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Sort](node-sort)** - order items by Area, X, Y, Radius, or Angle; Descending flips it.
 
-<img src="images/icons/node-keep-range.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Keep Range](node-keep-range)** - keep a contiguous run of items (Start to Start+Count); the rest go to Rejected.
+<img src="images/icons/node-keep-range.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Range](node-keep-range)** - keep a contiguous run of items (Start to Start+Count); the rest go to Unselected.
 
 <img src="images/icons/node-separate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate XY](node-separate-xy)** - split a point into its X and Y numbers (two number outputs).
 
@@ -67,11 +67,11 @@ Picking a subset out of what is flowing through. Each keeps some items and passe
 
 <img src="images/icons/node-separate-by-type.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate by Type](node-separate-by-type)** - split geometry into its loose points, open curves, and closed regions.
 
-<img src="images/icons/node-filter-by-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Filter by Area](node-filter-by-area)** - keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Kept.
+<img src="images/icons/node-filter-by-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select by Area](node-filter-by-area)** - keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Selected.
 
-<img src="images/icons/node-filter-by-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Keep Every Nth](node-filter-by-index)** - keep every Nth item and reject the rest (Every sets the step, Offset the phase); both outputs live.
+<img src="images/icons/node-filter-by-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Every Nth](node-filter-by-index)** - keep every Nth item and reject the rest (Every sets the step, Offset the phase); both outputs live.
 
-<img src="images/icons/node-keep-by-pattern.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Keep by Pattern](node-keep-by-pattern)** - keep items by a text mask (0/1 or T/F) or an index list, wired from a Text node; the rest go to Rejected.
+<img src="images/icons/node-keep-by-pattern.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select by Pattern](node-keep-by-pattern)** - keep items by a text mask (0/1 or T/F) or an index list, wired from a Text node; the rest go to Unselected.
 
 <img src="images/icons/node-select-alternating.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Alternating](node-select-alternating)** - sort the faces of a pattern so no two that touch are alike; a counterchange where one exists, three or four classes where it cannot.
 

@@ -33,8 +33,8 @@ Breaks a rectangle, square, or other straight-edged closed shape into its parts:
 
 ## Outputs
 
-- **Corners** (point): the shape's corner points.
 - **Edges** (curve): each side as its own segment.
+- **Corners** (point): the shape's corner points.
 
 ## What it is for
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Edit
 
-< Previous: [File](menu-file) | Next: [Group](edit-group) >
+< Previous: [Export DXF](file-export-dxf) | Next: [Group](edit-group) >
 
 # Modeling Menus
 
@@ -25,6 +25,8 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-hide.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Hide](edit-hide)** - hide the selected objects; bring them back with the eye toggle.
 
+<img src="images/icons/cmd-edit-unhide-all.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Unhide All](edit-unhide-all)** - show everything hidden, at every level, in one undo step.
+
 <img src="images/icons/cmd-edit-detach.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Detach](edit-detach)** - copy the selection's defining points to new free points.
 
 <img src="images/icons/cmd-edit-bake.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Bake](edit-bake)** - turn a Realize node output into free, editable geometry.
@@ -43,4 +45,4 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-snap-guides.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Guides](edit-snap-guides)** - snap points onto guides while drawing and dragging.
 
-< Previous: [File](menu-file) | Next: [Group](edit-group) >
+< Previous: [Export DXF](file-export-dxf) | Next: [Group](edit-group) >

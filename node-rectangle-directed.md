@@ -46,7 +46,11 @@ Wire a value field into **Width** (for example [Image Sample](node-image-sample)
 
 ## Outputs
 
-- **Geometry** (region): one rectangle per pair of corners.
+- **Region** (region): one rectangle per pair of corners.
+- **Edges** (curve): its sides, as separate curves, grouped per shape.
+- **Points** (point): its corners, grouped the same way.
+
+The three are views of the same shape, so build on whichever suits. For what the shape was **built from**, rather than what it is, use [Explode](node-explode).
 
 < Previous: [Rectangle: XY-Aligned](node-rectangle-xy-aligned) | Next: [Square](node-square) >
 

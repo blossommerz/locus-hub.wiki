@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Primitives](nodes-primitives) > Square
 
-< Previous: [Rectangle: Directed](node-rectangle-directed) | Next: [Polygon](node-polygon) >
+< Previous: [Rectangle: Directed](node-rectangle-directed) | Next: [Regular Polygon: Edge](node-regular-polygon-edge) >
 
 # Node Library
 
@@ -26,14 +26,18 @@ Give it two adjacent corners - one side of the square - and it builds the full s
 
 ## Outputs
 
-- **Geometry** (region): one square per pair of corners.
+- **Region** (region): one square per pair of corners.
+- **Edges** (curve): its sides, as separate curves, grouped per shape.
+- **Points** (point): its corners, grouped the same way.
+
+The three are views of the same shape, so build on whichever suits. For what the shape was **built from**, rather than what it is, use [Explode](node-explode).
 
 ## What it is for
 
 Defined by one side rather than by a size, which is what makes it useful in a construction: lay the two corners on something you have already drawn and the square inherits its position, its size and its angle in one go.
 
 
-< Previous: [Rectangle: Directed](node-rectangle-directed) | Next: [Polygon](node-polygon) >
+< Previous: [Rectangle: Directed](node-rectangle-directed) | Next: [Regular Polygon: Edge](node-regular-polygon-edge) >
 
 ## Related
 

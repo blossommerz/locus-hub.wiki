@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Transform](nodes-transform) > Move
 
-< Previous: [Transform](nodes-transform) | Next: [Translate XY](node-translate-xy) >
+< Previous: [Transform](nodes-transform) | Next: [Reverse Direction](node-reverse-direction) >
 
 # Node Library
 
@@ -23,8 +23,16 @@
 - **Geometry** (any): the shape to step into copies.
 - **From** (point): the start of the step vector.
 - **To** (point): the end of the step vector; the step is To - From.
+- **Vector** (any): the step given as one object instead of two points. Wire a **segment** in and its own start-to-end is the displacement, so where the segment sits is irrelevant and only its direction and length count.
 - **Count** (number): how many copies to make; copy k is offset by k x the step.
 - **Add OG** (on/off): also keep the original alongside the copies.
+
+## A segment is a displacement
+
+Two points say where the step starts and ends. A **segment** says the same thing in one
+object, with its base and tip built in, so you can build the step geometrically and wire
+it straight in. [Reverse Direction](node-reverse-direction) then turns a segment around,
+and the move goes the other way with no wires to swap.
 
 ## Outputs
 
@@ -37,7 +45,7 @@ Steps geometry along a vector, making a row of copies rather than shifting one t
 Two points define the vector, so the step can be measured off geometry you already drew instead of typed. [Translate XY](node-translate-xy) is the same idea with numbers instead of points. Add OG keeps the original alongside the copies.
 
 
-< Previous: [Transform](nodes-transform) | Next: [Translate XY](node-translate-xy) >
+< Previous: [Transform](nodes-transform) | Next: [Reverse Direction](node-reverse-direction) >
 
 ## Related
 

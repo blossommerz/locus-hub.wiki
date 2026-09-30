@@ -24,7 +24,7 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 ## Outputs
 
-_See the description above._
+- **Line** (curve): the parallel line.
 
 ## The Line input
 

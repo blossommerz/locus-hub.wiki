@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Sort
 
-< Previous: [Shift](node-shift) | Next: [Keep Range](node-keep-range) >
+< Previous: [Shift](node-shift) | Next: [Select Range](node-keep-range) >
 
 # Node Library
 
@@ -29,13 +29,13 @@
 
 Reorders a list by a **measured property** rather than by position: area, position (X or Y), distance from the origin, or angle around it. Type the key's number into **By**; flip **Descending** to reverse the direction.
 
-Sorting **by Angle** is the quick way to put a scattered set of points or tiles into a clean go-around order before wiring them into a [Polygon](node-polygon) or [Place](node-place) - the difference between a tidy ring and a tangle. Sorting **by Area** lets a downstream [Keep Range](node-keep-range) grab, say, the three biggest faces.
+Sorting **by Angle** is the quick way to put a scattered set of points or tiles into a clean go-around order before wiring them into a [Region: Points](node-polygon) or [Place](node-place) - the difference between a tidy ring and a tangle. Sorting **by Area** lets a downstream [Select Range](node-keep-range) grab, say, the three biggest faces.
 
-< Previous: [Shift](node-shift) | Next: [Keep Range](node-keep-range) >
+< Previous: [Shift](node-shift) | Next: [Select Range](node-keep-range) >
 
 ## Related
 
 - [Reverse](node-reverse) | [Shift](node-shift): the other list-order nodes
 - [Area](node-area): the measure behind the Area key
-- [Keep Range](node-keep-range): take the top-N after sorting
+- [Select Range](node-keep-range): take the top-N after sorting
 - [Lists & collections](lists-collections): how a list travels one wire

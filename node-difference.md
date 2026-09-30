@@ -30,7 +30,7 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 Cuts one region out of another: whatever B covers is removed from A, and what is left of A comes out.
 
-Order matters here, unlike [Union](node-union) and [Intersect](node-intersect). The first region wired in is the one being cut; swap the two and you get the opposite piece. Both inputs have to be regions, so run [Region](node-region) first if you have loose curves.
+Order matters here, unlike [Union](node-union) and [Intersect](node-intersect). The first region wired in is the one being cut; swap the two and you get the opposite piece. Both inputs have to be regions, so run [Region: Curves](node-region) first if you have loose curves.
 
 
 < Previous: [Intersect](node-intersect) | Next: [Split (Bake)](node-split) >
@@ -38,5 +38,5 @@ Order matters here, unlike [Union](node-union) and [Intersect](node-intersect). 
 ## Related
 
 - **In the modeling view:** [Difference](combine-difference) - apply the same difference directly on the canvas.
-- [Union](node-union): merge both | [Intersect](node-intersect) - keep only the overlap | [Region](node-region) - make the regions to combine.
+- [Union](node-union): merge both | [Intersect](node-intersect) - keep only the overlap | [Region: Curves](node-region) - make the regions to combine.
 - [Regions & booleans](regions-booleans) | [Combine nodes](nodes-combine)

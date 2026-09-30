@@ -37,4 +37,6 @@ Each command has its own page - with the tool in depth, its diagram, and links t
 
 <img src="images/icons/cmd-construct-intersection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Point](construct-intersection-point)** - a point where two objects cross.
 
+<img src="images/icons/cmd-tool-mirror.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Mirror](transform-mirror)** - reflect the selected objects across a mirror axis.
+
 < Previous: [Label](draw-label) | Next: [Perpendicular](construct-perpendicular) >

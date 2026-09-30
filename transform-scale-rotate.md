@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Transform](menu-transform) > Scale & Rotate
 
-< Previous: [Rotate](transform-rotate) | Next: [Mirror](transform-mirror) >
+< Previous: [Rotate](transform-rotate) | Next: [Select](menu-select) >
 
 # Modeling Menus
 
@@ -17,4 +17,4 @@
 
 Pick a center and a reference point on the selection, then drag the handle - Locus scales and rotates in one gesture so the reference point lands exactly on the handle.
 
-< Previous: [Rotate](transform-rotate) | Next: [Mirror](transform-mirror) >
+< Previous: [Rotate](transform-rotate) | Next: [Select](menu-select) >

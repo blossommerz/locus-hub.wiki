@@ -99,6 +99,14 @@ A point is already as simple as it gets, so it passes straight through. Empty ge
 
 Explode Segment, Line, Ray, Arc, Circle and Rectangle / Polygon are **retired**. They are gone from the menus, but they still load, so documents built with them keep working. Use Explode for anything new: it answers for every shape, including ellipses and elliptical arcs, which none of the six ever did.
 
+One thing the retirement note used to blur: Explode Rectangle / Polygon handed back a
+shape's **edges**, and Explode does not, because those are different questions. Explode
+answers what a shape was **built from**, which for a square is the two corners it was
+drawn from. If you want its sides, take them from the **Edges** output on the node that
+made the shape: [Square](node-square), the two [Rectangles](node-rectangle-directed),
+[Region: Points](node-polygon) and both Regular Polygon nodes all hand back their region,
+their edges and their corners together.
+
 [Segment](node-explode-segment) | [Line](node-explode-line) | [Ray](node-explode-ray) | [Arc](node-explode-arc) | [Circle](node-explode-circle) | [Rectangle / Polygon](node-explode-polygon)
 
 < Previous: [Arrow Style](node-arrow-style) | Next: [Vertices](node-vertices) >

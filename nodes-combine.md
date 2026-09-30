@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Combine
 
-< Previous: [Blur](node-blur) | Next: [Region](node-region) >
+< Previous: [Blur](node-blur) | Next: [Region: Curves](node-region) >
 
 # Node Library
 
@@ -13,7 +13,9 @@
 
 Add these from **Combine** in the node menu. Each links to its own page.
 
-<img src="images/icons/node-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region](node-region)** - close a set of curves into a filled region so it can feed the booleans; arcs stay arcs.
+<img src="images/icons/node-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region: Curves](node-region)** - close a set of curves into a filled region so it can feed the booleans; arcs stay arcs.
+
+<img src="images/icons/node-polygon.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region: Points](node-polygon)** - close an ordered list of points into a filled region; the order is the shape.
 
 <img src="images/icons/node-auto-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Auto Region](node-auto-region)** - turn a pile of crossing curves into every enclosed region at once; the automatic sibling of Region.
 
@@ -29,4 +31,4 @@ Add these from **Combine** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-intersection-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Intersection Points](node-intersection-points)** - a point wherever the boundaries of the two inputs cross (lines, circles, arcs, regions).
 
-< Previous: [Blur](node-blur) | Next: [Region](node-region) >
+< Previous: [Blur](node-blur) | Next: [Region: Curves](node-region) >

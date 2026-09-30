@@ -1,13 +1,13 @@
 <!-- breadcrumb -->
-[Home](Home) > [Primitives](nodes-primitives) > Grid
+[Home](Home) > [Primitives](nodes-primitives) > Rectangular Grid
 
-< Previous: [Polygon](node-polygon) | Next: [Oblique Grid](node-oblique-grid) >
+< Previous: [Regular Polygon: Center](node-regular-polygon-center) | Next: [Oblique Grid](node-oblique-grid) >
 
 # Node Library
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/node-grid.png" width="60" alt="Grid node icon">&nbsp;&nbsp;&nbsp;Grid (node)</h1>
+<h1><img src="images/icons/node-grid.png" width="60" alt="Grid node icon">&nbsp;&nbsp;&nbsp;Rectangular Grid (node)</h1>
 
 *A parametric rectangular lattice of points.*
 
@@ -15,7 +15,7 @@
 
 <p align="center"><a href="images/diagrams/node-grid.png"><img src="images/diagrams/node-grid.png" width="360" alt="Grid node diagram"></a></p>
 
-**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Grid
+**Category:** [Primitives](nodes-primitives) | **Add menu:** Primitives > Rectangular Grid
 
 Four numbers - two counts and two spacings - define a rectangular lattice. Each is an input **port**: it shows an editable value when nothing is wired, or it can be driven by a [Slider](node-slider) so the grid resizes live. It has **two outputs**: **Points**, the bare lattice (feed it into a [Circle: Center Radius](node-circle-center-radius) as centers, into a rectangle's corners, or on to Realize), and **Segments**, the same lattice drawn with its row and column lines.
 
@@ -31,8 +31,8 @@ Four numbers - two counts and two spacings - define a rectangular lattice. Each 
 
 ## Outputs
 
-- **Points** (point): the bare lattice of points.
 - **Segments** (curve): the row and column lines through the lattice.
+- **Points** (point): the bare lattice of points.
 
 ## Placing the lattice on a vector
 
@@ -47,7 +47,7 @@ With **Spacing Override** on, the horizontal step comes from V1's length and the
 > [!NOTE]
 > Counts are rounded to whole numbers and floored at 1, and the total is capped at 250,000 sites, so a runaway slider cannot lock the app up.
 
-< Previous: [Polygon](node-polygon) | Next: [Oblique Grid](node-oblique-grid) >
+< Previous: [Regular Polygon: Center](node-regular-polygon-center) | Next: [Oblique Grid](node-oblique-grid) >
 
 ## Related
 

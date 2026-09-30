@@ -30,7 +30,7 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 Fuses overlapping regions into one. Where they overlap the shared boundary disappears, so what comes out has a single outline rather than two stacked shapes.
 
-Order does not matter. Both inputs have to be regions, so run [Region](node-region) first if you have loose curves. Regions that do not touch come through as separate pieces rather than being forced together.
+Order does not matter. Both inputs have to be regions, so run [Region: Curves](node-region) first if you have loose curves. Regions that do not touch come through as separate pieces rather than being forced together.
 
 
 < Previous: [Auto Region](node-auto-region) | Next: [Intersect](node-intersect) >
@@ -38,5 +38,5 @@ Order does not matter. Both inputs have to be regions, so run [Region](node-regi
 ## Related
 
 - **In the modeling view:** [Union](combine-union) - apply the same union directly on the canvas.
-- [Intersect](node-intersect): keep only the overlap | [Difference](node-difference) - subtract one from the other | [Region](node-region) - make the regions to combine.
+- [Intersect](node-intersect): keep only the overlap | [Difference](node-difference) - subtract one from the other | [Region: Curves](node-region) - make the regions to combine.
 - [Regions & booleans](regions-booleans) | [Combine nodes](nodes-combine)

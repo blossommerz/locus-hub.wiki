@@ -30,7 +30,7 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 Keeps only the area two regions share, discarding everything outside the overlap. The usual way to trim a pattern to a frame: wire the pattern and the outline you want it to fit inside, and everything beyond the outline is gone.
 
-Order does not matter, unlike [Difference](node-difference). Both inputs have to be regions, so run [Region](node-region) first if you have loose curves. No overlap means no output.
+Order does not matter, unlike [Difference](node-difference). Both inputs have to be regions, so run [Region: Curves](node-region) first if you have loose curves. No overlap means no output.
 
 
 < Previous: [Union](node-union) | Next: [Difference](node-difference) >
@@ -38,5 +38,5 @@ Order does not matter, unlike [Difference](node-difference). Both inputs have to
 ## Related
 
 - **In the modeling view:** [Intersect](combine-intersect) - apply the same intersection directly on the canvas.
-- [Union](node-union): merge both | [Difference](node-difference) - subtract one from the other | [Region](node-region) - make the regions to combine.
+- [Union](node-union): merge both | [Difference](node-difference) - subtract one from the other | [Region: Curves](node-region) - make the regions to combine.
 - [Regions & booleans](regions-booleans) | [Combine nodes](nodes-combine)

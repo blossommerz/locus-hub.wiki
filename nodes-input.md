@@ -21,7 +21,7 @@ Add these from **Input** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-number.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Number](node-number)** - a number constant; click its value to type a new one.
 
-<img src="images/icons/node-text.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Text](node-text)** - a text-string source; double-click to type. Feeds string inputs like Keep by Pattern's Pattern.
+<img src="images/icons/node-text.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Text](node-text)** - a text-string source; double-click to type. Feeds string inputs like Select by Pattern's Pattern.
 
 <img src="images/icons/node-toggle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Toggle](node-toggle)** - a true/false source; wire it into a boolean input like Add OG.
 

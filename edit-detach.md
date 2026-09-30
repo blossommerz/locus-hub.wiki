@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Detach
 
-< Previous: [Hide](edit-hide) | Next: [Bake](edit-bake) >
+< Previous: [Unhide All](edit-unhide-all) | Next: [Bake](edit-bake) >
 
 # Modeling Menus
 
@@ -19,4 +19,4 @@ Detach copies the selection's defining points to brand-new free points, cutting 
 
 Use it when the scaffolding has done its job: Detach frees the object so the construction underneath can be deleted and the object survives unchanged. It frees what is there rather than making a copy, which is where it differs from Duplicate.
 
-< Previous: [Hide](edit-hide) | Next: [Bake](edit-bake) >
+< Previous: [Unhide All](edit-unhide-all) | Next: [Bake](edit-bake) >

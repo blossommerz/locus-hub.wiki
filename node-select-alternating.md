@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Select Alternating
 
-< Previous: [Keep by Pattern](node-keep-by-pattern) | Next: [Select by Condition](node-select-by-condition) >
+< Previous: [Select by Pattern](node-keep-by-pattern) | Next: [Select by Condition](node-select-by-condition) >
 
 # Node Library
 
@@ -47,7 +47,7 @@ Ask for more classes than the pattern needs and it splits them further to reach 
 
 Two faces that meet along an edge always count as touching. Two that meet at a single point are the awkward case, and this switch decides. Turn it on and a checkerboard's diagonal neighbors are forced apart, which usually costs you more classes.
 
-< Previous: [Keep by Pattern](node-keep-by-pattern) | Next: [Select by Condition](node-select-by-condition) >
+< Previous: [Select by Pattern](node-keep-by-pattern) | Next: [Select by Condition](node-select-by-condition) >
 
 ## Related
 

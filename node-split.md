@@ -43,4 +43,4 @@ Each face is its own region, so the output is a list you can act on piece by pie
 - [Split (Manual)](node-split-manual): the same shatter, run only when a trigger fires
 - [Union](node-union) | [Intersect](node-intersect) | [Difference](node-difference): the booleans that keep one part of the overlap
 - [Regions & booleans](regions-booleans): the overview, and the model-window Split tool
-- [Keep by Area](node-filter-by-area): drop the tiny sliver faces a shatter can leave
+- [Select by Area](node-filter-by-area): drop the tiny sliver faces a shatter can leave

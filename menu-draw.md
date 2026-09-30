@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Draw
 
-< Previous: [View](menu-view) | Next: [Select / Move](draw-select) >
+< Previous: [Command Descriptions](view-command-descriptions) | Next: [Select / Move](draw-select) >
 
 # Modeling Menus
 
@@ -57,4 +57,4 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-label.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Label](draw-label)** - a box of text on the canvas, typed in place and wrapped to the box you drew.
 
-< Previous: [View](menu-view) | Next: [Select / Move](draw-select) >
+< Previous: [Command Descriptions](view-command-descriptions) | Next: [Select / Move](draw-select) >

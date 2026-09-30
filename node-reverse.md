@@ -31,6 +31,7 @@ Flips a list end-for-end. Handy just before an index-driven map when you want th
 
 ## Related
 
+- [Reverse Direction](node-reverse-direction): turns each CURVE around instead of reordering the list
 - [Shift](node-shift): rotate the order instead of reversing it
 - [Sort](node-sort): reorder by a measured key
 - [Lists & collections](lists-collections): how a list travels one wire

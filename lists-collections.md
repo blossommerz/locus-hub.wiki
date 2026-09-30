@@ -56,12 +56,12 @@ Because the count is a live number, it tracks the list: add or remove an item up
 
 Once a list is flowing, a small family of nodes lets you **choose which items to keep** and **what order they're in** - without ever unpacking the list by hand.
 
-Keep some, drop the rest (each has a live **Rejected** output, so nothing is lost):
+Keep some, drop the rest (each has a live **Unselected** output, so nothing is lost):
 
-- **[Keep Every Nth](node-filter-by-index)**: thin the list by a fixed step (every 2nd, every 3rd...).
-- **[Keep Range](node-keep-range)**: take a contiguous block, from Start to Start + Count.
-- **[Keep by Pattern](node-keep-by-pattern)**: select by a text mask (`110`, `FTF`) or an index list (`0,2,5`), fed from a **[Text](node-text)** node.
-- **[Keep by Area](node-filter-by-area)**: keep regions whose area falls in a range.
+- **[Select Every Nth](node-filter-by-index)**: thin the list by a fixed step (every 2nd, every 3rd...).
+- **[Select Range](node-keep-range)**: take a contiguous block, from Start to Start + Count.
+- **[Select by Pattern](node-keep-by-pattern)**: select by a text mask (`110`, `FTF`) or an index list (`0,2,5`), fed from a **[Text](node-text)** node.
+- **[Select by Area](node-filter-by-area)**: keep regions whose area falls in a range.
 
 Reorder the whole list:
 
@@ -69,7 +69,7 @@ Reorder the whole list:
 - **[Shift](node-shift)**: rotate the order, wrapping around, to re-phase a pattern.
 - **[Sort](node-sort)**: order by a measured key: Area, X, Y, Radius, or Angle.
 
-These compose: **Sort** by Area, then **Keep Range** `Start 0, Count 3`, and you've kept the three largest items - no loop, no manual indexing.
+These compose: **Sort** by Area, then **Select Range** `Start 0, Count 3`, and you've kept the three largest items - no loop, no manual indexing.
 
 ## Points inside a group
 

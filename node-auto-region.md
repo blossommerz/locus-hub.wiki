@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](nodes-combine) > Auto Region
 
-< Previous: [Region](node-region) | Next: [Union](node-union) >
+< Previous: [Region: Points](node-polygon) | Next: [Union](node-union) >
 
 # Node Library
 
@@ -26,14 +26,14 @@
 
 ## What Auto Region does
 
-Where [Region](node-region) needs a single, tidy closed loop, **Auto Region** takes a messy pile of curves and finds *all* the regions in it automatically. It **nodes every crossing** (splitting curves where they meet), **welds** endpoints within Tolerance, and returns **every enclosed face** as its own filled region. Curves that dangle and bound nothing are ignored, and **arcs stay arcs** - no sampling.
+Where [Region: Curves](node-region) needs a single, tidy closed loop, **Auto Region** takes a messy pile of curves and finds *all* the regions in it automatically. It **nodes every crossing** (splitting curves where they meet), **welds** endpoints within Tolerance, and returns **every enclosed face** as its own filled region. Curves that dangle and bound nothing are ignored, and **arcs stay arcs** - no sampling.
 
 It's the same operation as the modeling canvas's paint-bucket [Fill](regions-booleans), except it hands back *all* the faces at once instead of just the one you click.
 
-< Previous: [Region](node-region) | Next: [Union](node-union) >
+< Previous: [Region: Points](node-polygon) | Next: [Union](node-union) >
 
 ## Related
 
-- [Region](node-region): the manual sibling: one closed loop of edges -> one region.
+- [Region: Curves](node-region): the manual sibling: one closed loop of edges -> one region.
 - [Group by Shape](node-group-by-shape): sort the resulting regions into groups of the same shape.
 - [Regions & booleans](regions-booleans): the modeling-view Fill and the region model.

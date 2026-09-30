@@ -39,9 +39,11 @@ Add these from **Primitives** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-square.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Square](node-square)** - a square from two adjacent corners (one side); width = the side length; pairs point lists index-for-index.
 
-<img src="images/icons/node-polygon.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Polygon](node-polygon)** - a closed filled region through an ordered list of points.
+<img src="images/icons/node-regular-polygon-edge.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Regular Polygon: Edge](node-regular-polygon-edge)** - a regular polygon whose first side is the two points you give it.
 
-<img src="images/icons/node-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Grid](node-grid)** - points + segments outputs.
+<img src="images/icons/node-regular-polygon-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Regular Polygon: Center](node-regular-polygon-center)** - a regular polygon around a center, sized by a second point read as a corner or as the middle of a side.
+
+<img src="images/icons/node-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rectangular Grid](node-grid)** - points + segments outputs.
 
 <img src="images/icons/node-triangular-grid.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Triangular Grid](node-triangular-grid)** - an equilateral triangular lattice; like Grid but with a single spacing (points + segments outputs).
 

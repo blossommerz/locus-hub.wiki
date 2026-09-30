@@ -34,6 +34,21 @@ Double-click the slider's number to open its config and set:
 - **Min** / **Max**: the ends of the range.
 - **Step**: the increment between allowed values.
 
+## Letting the node graph set the range
+
+Right-click the node and choose **Show Sockets** and the Slider grows three input
+sockets: **Min**, **Max** and **Step**. Wire something into them and the node graph works
+out how far the slider reaches and how finely it moves, instead of you typing it.
+
+The **value** is deliberately not among them. A slider whose value arrived from upstream
+would be a clamp with a handle stuck to it, and dragging the handle would do nothing. So
+the node graph sets the range; you still set the value.
+
+One switch covers the whole node, so the three sockets appear and disappear together
+rather than a row at a time. Leave it off and the Slider is the one-row source it has
+always been. A socket and its field in the config are two views of the same number, so
+they cannot drift apart.
+
 > [!TIP]
 > Reach for a **Number** node instead when you want a fixed constant you rarely change, and a **Random** node when you want a value picked from a series for you. See [Input nodes](nodes-input).
 

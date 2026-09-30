@@ -1,9 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Combine
 
-<img src="images/icons/cmd-bool-split.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split (Bake)](combine-split)** - shatter overlapping regions into a group of separate, editable regions.
-
-< Previous: [Intersection Point](construct-intersection-point) | Next: [Region](combine-region) >
+< Previous: [Mirror](transform-mirror) | Next: [Region](combine-region) >
 
 # Modeling Menus
 
@@ -31,4 +29,4 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-bool-split.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split (Bake)](combine-split)** - shatter overlapping regions into a group of separate, editable regions.
 
-< Previous: [Intersection Point](construct-intersection-point) | Next: [Region](combine-region) >
+< Previous: [Mirror](transform-mirror) | Next: [Region](combine-region) >

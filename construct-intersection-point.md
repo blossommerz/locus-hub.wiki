@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Intersection Point
 
-< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Combine](menu-combine) >
+< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Mirror](transform-mirror) >
 
 # Modeling Menus
 
@@ -23,7 +23,7 @@ That is most of what a construction is: two curves cross, the point where they m
 
 Two objects can cross in more than one place. You get a point at each one.
 
-< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Combine](menu-combine) >
+< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Mirror](transform-mirror) >
 
 ## Related
 
