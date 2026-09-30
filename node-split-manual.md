@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](nodes-combine) > Split (Manual)
 
-< Previous: [Split (Bake)](node-split) | Next: [Intersection Points](node-intersection-points) >
+< Previous: [Split (Bake)](node-split) | Next: [Split Curves](node-split-curves) >
 
 # Node Library
 
@@ -32,7 +32,7 @@ Split (Manual) waits. It recomputes only when its **Run** trigger pulses, and ho
 
 For the picture of what the shatter produces, see [Split](node-split).
 
-< Previous: [Split (Bake)](node-split) | Next: [Intersection Points](node-intersection-points) >
+< Previous: [Split (Bake)](node-split) | Next: [Split Curves](node-split-curves) >
 
 ## Related
 

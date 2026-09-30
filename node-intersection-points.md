@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](nodes-combine) > Intersection Points
 
-< Previous: [Split (Manual)](node-split-manual) | Next: [Data](nodes-data) >
+< Previous: [Split Curves](node-split-curves) | Next: [Data](nodes-data) >
 
 # Node Library
 
@@ -35,7 +35,7 @@ Gives you a point wherever two shapes' boundaries cross. Not the shared area, wh
 It reads boundaries, so it works on lines, circles, arcs and regions alike, and a region contributes its outline rather than its fill. The output is a list, since two shapes usually cross in more than one place.
 
 
-< Previous: [Split (Manual)](node-split-manual) | Next: [Data](nodes-data) >
+< Previous: [Split Curves](node-split-curves) | Next: [Data](nodes-data) >
 
 ## Related
 

@@ -240,6 +240,7 @@
   - [Difference](node-difference)
   - [Split (Bake)](node-split)
   - [Split (Manual)](node-split-manual)
+  - [Split Curves](node-split-curves)
   - [Intersection Points](node-intersection-points)
 - [Data](nodes-data)
   - **Measure**
