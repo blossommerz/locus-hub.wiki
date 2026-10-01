@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Circle Tangent to...
 
-< Previous: [Circle: Apollonius](construct-circle-tangent) | Next: [Intersection Point](construct-intersection-point) >
+< Previous: [Circle: Apollonius](construct-circle-tangent) | Next: [Points: Intersection](construct-intersection-point) >
 
 # Modeling Menus
 
@@ -38,7 +38,7 @@ Both tools make tangent circles, and they answer different questions:
 - **This tool** fixes the **center** and finds the radius. One object to touch.
 - **[Circle: Apollonius](construct-circle-tangent)** fixes **three things to touch** and finds the center and radius. That is the classical problem, and it can have up to eight answers.
 
-< Previous: [Circle: Apollonius](construct-circle-tangent) | Next: [Intersection Point](construct-intersection-point) >
+< Previous: [Circle: Apollonius](construct-circle-tangent) | Next: [Points: Intersection](construct-intersection-point) >
 
 ## Related
 

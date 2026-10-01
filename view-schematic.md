@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Schematic (command)</h1>
+<h1><img src="images/icons/cmd-view-schematic.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Schematic (command)</h1>
 
 *Draw the artwork as constant hairlines with regions in a muted tint.*
 

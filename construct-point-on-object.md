@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Point on Object
 
-< Previous: [Divide](construct-divide) | Next: [Perpendicular Bisector](construct-perpendicular-bisector) >
+< Previous: [Divide](construct-divide) | Next: [Center of Circle](construct-center-of-circle) >
 
 # Modeling Menus
 
@@ -21,4 +21,4 @@ The point is owned by the object, not just resting on it, so moving or resizing 
 
 That ownership is the whole point of the command. Anything you build on the point stays tied to the curve, so a construction rides along a circle as the circle changes.
 
-< Previous: [Divide](construct-divide) | Next: [Perpendicular Bisector](construct-perpendicular-bisector) >
+< Previous: [Divide](construct-divide) | Next: [Center of Circle](construct-center-of-circle) >

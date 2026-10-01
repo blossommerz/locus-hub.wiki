@@ -9,21 +9,21 @@
 
 <h1>Regular Polygon: Center, Vertex (tool)</h1>
 
-*A regular polygon around a centre, sized out to a corner.*
+*A regular polygon around a center, sized out to a corner.*
 
 **Menu:** Draw > Regular Polygon: Center, Vertex  |  **In depth:** [Rectangles & squares](rectangles)
 
-The tool asks how many sides first, then takes the centre and one corner. The distance between them is the circumradius - the reach from the middle to a point of the shape.
+The tool asks how many sides first, then takes the center and one corner. The distance between them is the circumradius - the reach from the middle to a point of the shape.
 
 CAD calls this *inscribed*, meaning the polygon sits inside a circle through its corners. The button says what you click instead, because the two CAD words describe the polygon's relation to a circle you cannot see, and the one called *circumscribed* is the one with the **smaller** radius - which is the wrong way round from how most people read it.
 
-## The difference from the other centre tool
+## The difference from the other center tool
 
-[Regular Polygon: Center, Edge Midpoint](draw-polygon-center-midpoint) takes the same two clicks and reads the second one as the middle of a side instead. A corner is further from the centre than a side's middle, so the same two points give a **smaller** polygon here than they do there.
+[Regular Polygon: Center, Edge Midpoint](draw-polygon-center-midpoint) takes the same two clicks and reads the second one as the middle of a side instead. A corner is further from the center than a side's middle, so the same two points give a **smaller** polygon here than they do there.
 
 ## What it keeps live
 
-The centre and the corner you clicked stay yours. Every other corner is derived from them, so dragging either one keeps the shape regular instead of shearing it.
+The center and the corner you clicked stay yours. Every other corner is derived from them, so dragging either one keeps the shape regular instead of shearing it.
 
 ## Which side counts are exact
 

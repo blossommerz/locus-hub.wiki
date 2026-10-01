@@ -115,6 +115,49 @@ When there is nothing to find, the selection is left alone and the status line
 says so. Select Parents on a hand placed free point is the ordinary case: there is
 nothing behind it, and that is what makes it a root.
 
+## Select Same
+
+Six commands that take what you have picked and extend the selection to everything
+else in the drawing that matches it in one respect. They sit together in the Select
+menu and behave alike, so the differences between them are small and the shared
+rules matter more.
+
+- **Same Type** matches the kind of object. Lines, rays, circles and arcs each
+  count as their own type rather than all reading as curves.
+- **Same Fill Color** and **Same Stroke Color** match one color each, and only
+  look at objects that can carry that color.
+- **Same Radius** matches circles and arcs by radius, to four decimal places, so
+  two circles built different ways still match when they really are the same size.
+- **Same Source** matches everything a single Realize node made, which is how you
+  grab one node-built batch out of a canvas holding several.
+- **Same Style** matches the whole look at once: fill, stroke, width and dash
+  together. It is the one to reach for after [Copy Style](edit-copy-style), since
+  it finds exactly the set that a style swatch would have set.
+
+### The rules all six share
+
+**They replace the selection rather than adding to it.** This is the opposite of
+Select Parents and Select Children, which pile on. Run Same Style and you are
+holding the matches, not the matches plus what you started from.
+
+**Something has to be selected first.** With nothing picked there is nothing to
+match against, and the status line says so rather than selecting the whole drawing.
+
+**A mixed selection widens the net rather than narrowing it.** Pick two objects
+styled differently and Same Style finds everything matching either one. It is a
+union, not an intersection, which makes "select one of each and extend" a quick way
+to gather several styles at once.
+
+**Objects that cannot carry the property are passed over.** Same Fill Color
+ignores anything unfillable; Same Radius ignores everything that is not a circle or
+an arc. If nothing in your selection carries the property at all, the command says
+so and leaves the selection alone.
+
+**Hidden, locked and scaffolding objects are never matched.** These commands work
+on what you can see and touch, exactly like a marquee drag, which is the one real
+difference from Select Roots and Select Parents: those two deliberately reach into
+hidden construction, and these six deliberately do not.
+
 > [!NOTE]
 > Selection stays in sync everywhere. Whatever you pick on the canvas is reflected
 > in the Layers panel and in the node graph, so you always see the same selection

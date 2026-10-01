@@ -9,23 +9,23 @@
 
 <h1>Regular Polygon: Center, Edge Midpoint (tool)</h1>
 
-*A regular polygon around a centre, sized out to the middle of a side.*
+*A regular polygon around a center, sized out to the middle of a side.*
 
 **Menu:** Draw > Regular Polygon: Center, Edge Midpoint  |  **In depth:** [Rectangles & squares](rectangles)
 
-The tool asks how many sides first, then takes the centre and the middle of one side. The distance between them is the apothem - the reach from the middle to a flat rather than to a point.
+The tool asks how many sides first, then takes the center and the middle of one side. The distance between them is the apothem - the reach from the middle to a flat rather than to a point.
 
 CAD calls this *circumscribed*, meaning the polygon sits outside a circle that touches its sides. The button says what you click instead: those words describe a circle you cannot see, and this one - the *circumscribed* case - has the smaller radius of the two, which is the opposite of how the name reads.
 
 Use it when what matters is how wide the shape is across its flats: a nut, a tile that has to meet its neighbours edge to edge, a piece cut to a given width.
 
-## The difference from the other centre tool
+## The difference from the other center tool
 
 [Regular Polygon: Center, Vertex](draw-polygon-center-vertex) takes the same two clicks and reads the second one as a corner. A corner is further out than a side's middle, so the same two points give a **larger** polygon here than they do there.
 
 ## What it keeps live
 
-The centre and the point you clicked stay yours. Every corner is derived from them - none of them is the point you clicked, since that one sits on a side rather than at a corner - so dragging either driver keeps the shape regular.
+The center and the point you clicked stay yours. Every corner is derived from them - none of them is the point you clicked, since that one sits on a side rather than at a corner - so dragging either driver keeps the shape regular.
 
 ## Which side counts are exact
 

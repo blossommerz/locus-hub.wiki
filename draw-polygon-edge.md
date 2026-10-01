@@ -33,6 +33,6 @@ This tool places corners by angle, so it will draw any count from 3 up, construc
 
 ## Related
 
-- [Regular Polygon: Center, Vertex](draw-polygon-center-vertex) - size it from the centre out to a corner.
-- [Regular Polygon: Center, Edge Midpoint](draw-polygon-center-midpoint) - size it from the centre out to a flat.
+- [Regular Polygon: Center, Vertex](draw-polygon-center-vertex) - size it from the center out to a corner.
+- [Regular Polygon: Center, Edge Midpoint](draw-polygon-center-midpoint) - size it from the center out to a flat.
 - [Square](draw-square) - the four-sided case, from two adjacent corners.

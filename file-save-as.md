@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [File](menu-file) > Save As
 
-< Previous: [Save](file-save) | Next: [Import Image](file-import-image) >
+< Previous: [Save](file-save) | Next: [Revert to Saved](file-revert) >
 
 # Modeling Menus
 
@@ -21,4 +21,4 @@ Saving is one of the licensed commands.
 
 This command has no icon in the app yet, so this page carries none rather than borrowing one.
 
-< Previous: [Save](file-save) | Next: [Import Image](file-import-image) >
+< Previous: [Save](file-save) | Next: [Revert to Saved](file-revert) >

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Math
 
-< Previous: [Bounding Box](node-bounding-box) | Next: [Compare](node-compare) >
+< Previous: [Bounding Box](node-bounding-box) | Next: [Vector Math](node-vector-math) >
 
 # Node Library
 
@@ -45,4 +45,4 @@ Pick one from the pulldown on the node body. **Add**, **Subtract**, **Multiply**
 
 A and B don't have to be single numbers. Feed a **list** into either and Math maps the operation over it: a list against a scalar **broadcasts** (the scalar applies to every element), and two lists **pair index-for-index** (to the shorter one). That's what turns a [Series](node-series) of indices into a whole list of angles or radii in one node. See [Lists & collections](lists-collections).
 
-< Previous: [Bounding Box](node-bounding-box) | Next: [Compare](node-compare) >
+< Previous: [Bounding Box](node-bounding-box) | Next: [Vector Math](node-vector-math) >

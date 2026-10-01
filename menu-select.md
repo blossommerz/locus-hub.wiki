@@ -41,4 +41,5 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-select-same-radius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Radius](selection)** - select all circles and arcs with the same radius.
 
+<img src="images/icons/cmd-select-same-style.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Style](selection)** - select all objects with the same fill, stroke, width and dash.
 < Previous: [Mirror](transform-mirror) | Next: [Nodes](menu-nodes) >

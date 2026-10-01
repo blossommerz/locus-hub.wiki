@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Group
 
-< Previous: [Edit](menu-edit) | Next: [Ungroup](edit-ungroup) >
+< Previous: [Undo and Redo](edit-undo-redo) | Next: [Ungroup](edit-ungroup) >
 
 # Modeling Menus
 
@@ -21,4 +21,4 @@ A group is housekeeping, not geometry. Nothing about the shapes changes and noth
 
 It is a folder, not a dependency. Grouping ties nothing together, and groups can sit inside groups.
 
-< Previous: [Edit](menu-edit) | Next: [Ungroup](edit-ungroup) >
+< Previous: [Undo and Redo](edit-undo-redo) | Next: [Ungroup](edit-ungroup) >

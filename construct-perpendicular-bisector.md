@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Perpendicular Bisector
 
-< Previous: [Point on Object](construct-point-on-object) | Next: [Angle Bisector](construct-angle-bisector) >
+< Previous: [Center of Circle](construct-center-of-circle) | Next: [Angle Bisector](construct-angle-bisector) >
 
 # Modeling Menus
 
@@ -21,7 +21,7 @@ Every point on this line sits the same distance from both ends of the span, whic
 
 It is also the axis two points reflect across, so it gives you the mirror line when the symmetry comes from the geometry rather than from an axis you drew.
 
-< Previous: [Point on Object](construct-point-on-object) | Next: [Angle Bisector](construct-angle-bisector) >
+< Previous: [Center of Circle](construct-center-of-circle) | Next: [Angle Bisector](construct-angle-bisector) >
 
 ## Related
 

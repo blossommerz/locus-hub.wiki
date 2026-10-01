@@ -21,13 +21,13 @@ Add these from **Input** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-number.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Number](node-number)** - a number constant; click its value to type a new one.
 
-<img src="images/icons/node-text.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Text](node-text)** - a text-string source; double-click to type. Feeds string inputs like Select by Pattern's Pattern.
+<img src="images/icons/node-random.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Random](node-random)** - a seeded random number, the random cousin of Slider.
 
 <img src="images/icons/node-toggle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Toggle](node-toggle)** - a true/false source; wire it into a boolean input like Add OG.
 
-<img src="images/icons/node-color.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Color](node-color)** - an RGBA color source; outputs the color as a vector.
+<img src="images/icons/node-text.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Text](node-text)** - a text-string source; double-click to type. Feeds string inputs like Select by Pattern's Pattern.
 
-<img src="images/icons/node-random.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Random](node-random)** - a seeded random number, the random cousin of Slider.
+<img src="images/icons/node-color.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Color](node-color)** - an RGBA color source; outputs the color as a vector.
 
 <img src="images/icons/node-button.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Button](node-button)** - emits a pulse when pressed; wire it into a trigger input to run that node.
 

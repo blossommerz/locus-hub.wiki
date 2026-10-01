@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [File](menu-file) > Import Image
 
-< Previous: [Save As](file-save-as) | Next: [Import SVG](file-import-svg) >
+< Previous: [Revert to Saved](file-revert) | Next: [Import SVG](file-import-svg) >
 
 # Modeling Menus
 
@@ -19,4 +19,4 @@ Dragging either point scales and rotates the image together, which is how you li
 
 The image is reference only. It is not geometry, nothing snaps to it, and it is not part of the construction.
 
-< Previous: [Save As](file-save-as) | Next: [Import SVG](file-import-svg) >
+< Previous: [Revert to Saved](file-revert) | Next: [Import SVG](file-import-svg) >

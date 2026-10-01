@@ -35,6 +35,8 @@ Arithmetic and decisions. These never touch geometry. Numbers go in, and a numbe
 
 <img src="images/icons/node-math.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Math](node-math)** - combine two numbers (Add / Subtract / Multiply / Divide) from an inline pulldown; guards divide-by-zero and non-finite results.
 
+<img src="images/icons/node-vector-math.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Vector Math](node-vector-math)** - arithmetic on vectors given as segments: Add, Subtract, Scale, Normalize, Dot and Cross, with the result as a segment from Base plus its tip and a number.
+
 <img src="images/icons/node-compare.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Compare](node-compare)** - ask a question about a number, true or false out; the question half of a filter.
 
 <img src="images/icons/node-switch.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Switch](node-switch)** - route one of two inputs to the output; the toggle off takes A, on takes B.

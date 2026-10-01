@@ -49,6 +49,12 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-square.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Square](draw-square)** - a square from two adjacent corners.
 
+**[Regular Polygon: Edge](draw-polygon-edge)** - a regular polygon whose first side is the two points you click.
+
+**[Regular Polygon: Center, Vertex](draw-polygon-center-vertex)** - a regular polygon around a center, sized out to a corner.
+
+**[Regular Polygon: Center, Edge Midpoint](draw-polygon-center-midpoint)** - a regular polygon around a center, sized out to the middle of a side.
+
 <img src="images/icons/cmd-tool-dimension.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Linear](draw-dimension)** - a linear dimension annotation (aligned, horizontal, or vertical) that follows the geometry.
 
 <img src="images/icons/cmd-tool-dimension.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Dimension: Angle](draw-dimension-angle)** - an angular dimension between two edges (or three points).

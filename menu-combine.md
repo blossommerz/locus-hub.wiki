@@ -13,11 +13,11 @@
 
 Each command has its own page - the tool in depth, its diagram, and links to the matching node and guide.
 
-<img src="images/icons/cmd-combine-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region](combine-region)** - make a filled region from an enclosed set of edges or points.
-
 <img src="images/icons/cmd-combine-fill.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Fill](combine-fill)** - fill an enclosed area.
 
 <img src="images/icons/cmd-tool-paint.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Paint Region](combine-paint)** - drag across the enclosed spaces you want and every one the cursor crosses joins a single fill.
+
+<img src="images/icons/cmd-combine-region.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Region](combine-region)** - make a filled region from an enclosed set of edges or points.
 
 <img src="images/icons/cmd-combine-autoregion.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Auto Region](combine-autoregion)** - select crossing curves and get one live region for every enclosed face, all at once.
 

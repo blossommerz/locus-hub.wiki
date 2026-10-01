@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Compare
 
-< Previous: [Math](node-math) | Next: [Switch](node-switch) >
+< Previous: [Vector Math](node-vector-math) | Next: [Switch](node-switch) >
 
 # Node Library
 
@@ -36,4 +36,4 @@ A and B each take a list as well as a single number, so feeding a per-item measu
 
 Comparing computed numbers for exact equality is a trap: two values that should match often differ in the last decimal place. Tolerance is the slack that makes Equal usable. It applies to **Equal** and **Not Equal** only, and it is the same slack either way, so Not Equal is exactly the opposite of Equal.
 
-< Previous: [Math](node-math) | Next: [Switch](node-switch) >
+< Previous: [Vector Math](node-vector-math) | Next: [Switch](node-switch) >

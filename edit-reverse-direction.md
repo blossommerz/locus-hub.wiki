@@ -1,0 +1,54 @@
+<!-- breadcrumb -->
+[Home](Home) > [Edit](menu-edit) > Reverse Direction
+
+< Previous: [Hide](edit-hide) | Next: [Unhide All](edit-unhide-all) >
+
+# Modeling Menus
+
+<!-- /breadcrumb -->
+
+<h1><img src="images/icons/cmd-edit-reverseDirection.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Reverse Direction (command)</h1>
+
+*Flip which way the selected objects run. Nothing moves.*
+
+**Menu:** Edit > Reverse Direction  |  **Node:** [Reverse Direction](node-reverse-direction)  |  **In depth:** [Show Curve Direction](view-show-curve-direction)
+
+Select whatever you want turned round and run it. One undo step covers the lot.
+
+Reversing changes no shape. The same geometry is simply travelled the other way, so the drawing looks identical before and after. Turn on [Show Curve Direction](view-show-curve-direction) if you want to watch it happen.
+
+## Why direction is worth changing
+
+It is not decoration. Three things read it:
+
+- **Offset** uses it to tell one side of a curve from the other, so which side an offset falls on follows which way the curve runs.
+- **Weave** reads it the same way when working out an over and under.
+- **A segment used as a displacement** means the opposite thing reversed. Wire one into a Vector input and the result goes the other way.
+
+For a region, direction is the **winding** of its boundary, and the winding is what tells an outer boundary from a hole.
+
+## What happens to each kind of object
+
+- **Segment.** Its two ends swap.
+- **Arc and elliptical arc.** The ends swap *and* the sweep turns round, together. Swapping the ends on their own would send the arc the long way round instead, which is a different shape.
+- **Path.** Every contour is walked the other way.
+- **Region and boolean.** The winding turns round.
+- **Circle and ellipse** are left alone. A closed circle stores no direction to flip, so it is skipped rather than refused.
+- **Managed and locked objects** are skipped too.
+
+It acts on whole objects only. Reversing half of something would leave a chain disagreeing with itself about which way it runs.
+
+## Two things that catch people
+
+**A glider on a segment stays where it is.** It holds its position as a fraction along the segment, so swapping the ends without touching that fraction would slide every glider to the mirror position: the curve would look unchanged while the points sitting on it jumped. The command corrects for it. A glider on an arc holds an angle instead, which the reversal does not move, so arcs need no such correction.
+
+**Division points swap identity.** Divide a segment into six and reverse it, and the six points are in exactly the same places, because the set of positions is the same either way. Nothing looks different. But the first division is now the fifth, so anything you attached to division one is now attached to what used to be division five. The same goes for divisions along an arc. This one is easy to miss precisely because the picture does not change.
+
+< Previous: [Hide](edit-hide) | Next: [Unhide All](edit-unhide-all) >
+
+## Related
+
+- [Reverse Direction](node-reverse-direction): the same operation as a node.
+- [Reverse](node-reverse): a different thing entirely, which reorders a list rather than turning geometry round.
+- [Show Curve Direction](view-show-curve-direction): see which way things run before and after.
+- [Offset](node-offset): the clearest case of direction changing a result.

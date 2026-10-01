@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Edit
 
-< Previous: [Export DXF](file-export-dxf) | Next: [Group](edit-group) >
+< Previous: [Export DXF](file-export-dxf) | Next: [Undo and Redo](edit-undo-redo) >
 
 # Modeling Menus
 
@@ -13,17 +13,25 @@
 
 Each command has its own page - the command in depth, its diagram, and a link to the guide that covers it.
 
+**[Undo and Redo](edit-undo-redo)** - step back through what you have done, and forward again.
+
 <img src="images/icons/cmd-edit-group.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Group](edit-group)** - group selected objects into a folder in the Layers panel.
 
 <img src="images/icons/cmd-edit-ungroup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ungroup](edit-ungroup)** - dissolve the selected group(s), freeing their members.
 
 <img src="images/icons/cmd-edit-copy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Copy](edit-copy)** - put the selected objects on the clipboard.
+
 <img src="images/icons/cmd-edit-paste.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Paste](edit-paste)** - drop the copies in beside the originals.
+
 <img src="images/icons/cmd-edit-paste-in-place.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Paste in Place](edit-paste-in-place)** - the same, laid exactly over the originals.
+
 <img src="images/icons/cmd-edit-duplicate.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Duplicate](edit-duplicate)** - an independent copy beside the original, in a folder of its own.
+
 <img src="images/icons/cmd-edit-duplicate-in-place.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Duplicate in Place](edit-duplicate-in-place)** - the same copy, laid exactly over the original.
 
 <img src="images/icons/cmd-edit-hide.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Hide](edit-hide)** - hide the selected objects; bring them back with the eye toggle.
+
+<img src="images/icons/cmd-edit-reverseDirection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reverse Direction](edit-reverse-direction)** - flip which way the selected objects run; nothing moves.
 
 <img src="images/icons/cmd-edit-unhide-all.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Unhide All](edit-unhide-all)** - show everything hidden, at every level, in one undo step.
 
@@ -37,6 +45,8 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-reference-nodes.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reference in Nodes](edit-reference-nodes)** - add a Reference node in the node graph for each selected object.
 
+**[Convert to Nodes](convert-to-nodes)** - turn a hand-built construction into a live, parametric node graph.
+
 <img src="images/icons/cmd-edit-snap-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Points](edit-snap-points)** - while dragging, snap a point onto existing points.
 
 <img src="images/icons/cmd-edit-snap-objects.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Objects](edit-snap-objects)** - while dragging, snap a point onto a curve to bind it as a glider.
@@ -45,4 +55,4 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-snap-guides.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Snap to Guides](edit-snap-guides)** - snap points onto guides while drawing and dragging.
 
-< Previous: [Export DXF](file-export-dxf) | Next: [Group](edit-group) >
+< Previous: [Export DXF](file-export-dxf) | Next: [Undo and Redo](edit-undo-redo) >

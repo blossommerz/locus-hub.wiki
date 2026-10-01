@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](nodes-combine) > Intersection Points
 
-< Previous: [Split Curves](node-split-curves) | Next: [Data](nodes-data) >
+< Previous: [Split Curves](node-split-curves) | Next: [Weave](node-weave) >
 
 # Node Library
 
@@ -34,9 +34,13 @@ Gives you a point wherever two shapes' boundaries cross. Not the shared area, wh
 
 It reads boundaries, so it works on lines, circles, arcs and regions alike, and a region contributes its outline rather than its fill. The output is a list, since two shapes usually cross in more than one place.
 
+**Drawn extent only.** Every curve of A is solved against every curve of B and a hit is kept only where both are actually drawn. Nothing is extended: two segments that miss each other produce no point here, and an arc answers only along its own sweep.
 
-< Previous: [Split Curves](node-split-curves) | Next: [Data](nodes-data) >
+That is where this node and the modeling window part company. [Points: Intersection](construct-intersection-point) on the canvas reads a segment or a ray as the whole line it lies on, so it will name a crossing out beyond the ends. The node will not. If you want that crossing in the node graph, extend the geometry yourself.
+
+
+< Previous: [Split Curves](node-split-curves) | Next: [Weave](node-weave) >
 
 ## Related
 
-- **In the modeling view:** [Intersection Point](construct-intersection-point) - construct the same intersection points directly on the canvas.
+- **In the modeling view:** [Points: Intersection](construct-intersection-point) - the same crossings on the canvas, except that it extends segments and rays to their carrier lines and this node does not.
