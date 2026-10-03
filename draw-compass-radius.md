@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Compass: Radius
 
-< Previous: [Compass](draw-compass) | Next: [Ellipse](draw-ellipse) >
+< Previous: [Compass](draw-compass) | Next: [Ellipse: Center + Axes](draw-ellipse) >
 
 # Modeling Menus
 
@@ -19,4 +19,4 @@ Place the center, then pick an existing circle, arc, or segment to set the radiu
 
 Select a compass-radius circle afterward and the status bar names its source - **"Radius from ..."** followed by that object's name - with the source object itself faintly highlighted on the canvas, so the link between the two stays visible even after the circle is finished and its host tidied away.
 
-< Previous: [Compass](draw-compass) | Next: [Ellipse](draw-ellipse) >
+< Previous: [Compass](draw-compass) | Next: [Ellipse: Center + Axes](draw-ellipse) >

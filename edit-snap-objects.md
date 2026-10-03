@@ -15,6 +15,6 @@
 
 **Menu:** Edit > Snap to Objects  |  **In depth:** [Canvas basics](canvas)
 
-With Snap to Objects on, a dragged point lands **on** a segment, line, arc, or circle and binds to it as a **glider** - a point that then slides along that curve. The cue is a **green ring with a center dot**. See [Point on Object](construct-point-on-object) for the glider tool itself.
+With Snap to Objects on, a dragged point lands **on** a segment, line, arc, or circle and binds to it as a **glider** - a point that then slides along that curve. The cue is a **green ring with a center dot**. See [Point: On Object](construct-point-on-object) for the glider tool itself.
 
 < Previous: [Snap to Points](edit-snap-points) | Next: [Snap to Intersections](edit-snap-intersections) >

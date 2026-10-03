@@ -34,6 +34,6 @@ An ellipse isn't carried as an analytic curve the way a segment or circle is, so
 
 ## Related
 
-- **In the modeling view:** [Point on Object](construct-point-on-object) on an ellipse or elliptical arc.
+- **In the modeling view:** [Point: On Object](construct-point-on-object) on an ellipse or elliptical arc.
 - [Ellipse](node-ellipse): build the ellipse these axis points describe.
 - [Convert to Nodes](convert-to-nodes) emits this for a glider on an ellipse or elliptical arc; `Angle` comes out as an outside **Slider**.

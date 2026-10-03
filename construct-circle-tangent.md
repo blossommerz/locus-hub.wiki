@@ -17,7 +17,7 @@ Click three things for the circle to touch or pass through: a point, circle, arc
 
 You can also select first. Pick up to three objects before running the command and they become the tool's picks instead of being discarded. Select fewer than three and it asks for the rest. Select exactly three and it goes straight to the ghost preview, or tells you at once that nothing fits. It never finishes on its own, because which of the answers to keep is decided by where your cursor is.
 
-After the third pick a ghost preview appears and the cursor chooses among the answers. There is usually more than one circle that fits, so move the cursor until the one you want is showing and click to keep it. This mirrors the way the [Tangent](construct-tangent) line tool picks its side.
+After the third pick a ghost preview appears and the cursor chooses among the answers. There is usually more than one circle that fits, so move the cursor until the one you want is showing and click to keep it. This mirrors the way the [Line: Tangent to Circle](construct-tangent) line tool picks its side.
 
 If nothing can meet all three, Locus says so on the third click rather than leaving you hunting a ghost that will never appear.
 
@@ -36,5 +36,5 @@ Deleting any of the three objects deletes the tangent circle with it.
 ## Related
 
 - **In the node graph:** [Circle: Apollonius](node-circle-tangent) builds the same circle as a node, and returns **every** solution as a collection rather than asking you to pick one.
-- [Tangent](construct-tangent): the tangent line from a point to a circle.
+- [Line: Tangent to Circle](construct-tangent): the tangent line from a point to a circle.
 - [Circles & arcs](circles-arcs) | [Construct menu](menu-construct)

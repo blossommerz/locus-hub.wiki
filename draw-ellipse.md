@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > [Draw](menu-draw) > Ellipse
+[Home](Home) > [Draw](menu-draw) > Ellipse: Center + Axes
 
 < Previous: [Compass: Radius](draw-compass-radius) | Next: [Elliptical Arc](draw-elliptical-arc) >
 
@@ -7,13 +7,13 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-ellipse.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Ellipse (tool)</h1>
+<h1><img src="images/icons/cmd-tool-ellipse.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Ellipse: Center + Axes (tool)</h1>
 
 *An ellipse from center, a major-axis point, and a minor-axis point.*
 
 <p align="center"><a href="images/diagrams/node-draw-ellipse-effect.png"><img src="images/diagrams/node-draw-ellipse-effect.png" width="420" alt="An ellipse defined by three clicks: center, a major-axis point, and a minor-axis point, with dashed axes."></a></p>
 
-**Menu:** Draw > Ellipse  |  **Node:** [Ellipse](node-ellipse)  |  **In depth:** [Ellipses](ellipses)
+**Menu:** Draw > Ellipse: Center + Axes  |  **Node:** [Ellipse](node-ellipse)  |  **In depth:** [Ellipses](ellipses)
 
 Three clicks: the center, a point out along one axis, then a point that sets the other.
 

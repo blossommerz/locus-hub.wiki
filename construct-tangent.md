@@ -1,19 +1,19 @@
 <!-- breadcrumb -->
-[Home](Home) > [Construct](menu-construct) > Tangent
+[Home](Home) > [Construct](menu-construct) > Line: Tangent to Circle
 
-< Previous: [Angle Bisector](construct-angle-bisector) | Next: [Line: Tangent to Two Circles](construct-tangent-two-circles) >
+< Previous: [Line: Angle Bisector](construct-angle-bisector) | Next: [Line: Tangent to Two Circles](construct-tangent-two-circles) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-tangent.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Tangent (tool)</h1>
+<h1><img src="images/icons/cmd-tool-tangent.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Line: Tangent to Circle (tool)</h1>
 
 *The tangent line from a point to a circle or arc.*
 
 <p align="center"><a href="images/diagrams/node-tangent-effect.png"><img src="images/diagrams/node-tangent-effect.png" width="480" alt="A circle and an external From point, with the tangent line touching the circle at a right angle to the radius; the other side's tangent shown ghosted."></a></p>
 
-**Menu:** Construct > Tangent  |  **Node:** [Tangent](node-tangent)  |  **In depth:** [Lines, rays & segments](lines)
+**Menu:** Construct > Line: Tangent to Circle  |  **Node:** [Tangent](node-tangent)  |  **In depth:** [Lines, rays & segments](lines)
 
 Click the outside point, then the circle.
 
@@ -25,7 +25,7 @@ Each thing you pick lights up as you take it, the point after the first click an
 
 A point inside the circle has no tangent through it, and a point exactly on the circle has only one.
 
-< Previous: [Angle Bisector](construct-angle-bisector) | Next: [Line: Tangent to Two Circles](construct-tangent-two-circles) >
+< Previous: [Line: Angle Bisector](construct-angle-bisector) | Next: [Line: Tangent to Two Circles](construct-tangent-two-circles) >
 
 ## Related
 

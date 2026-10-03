@@ -11,7 +11,7 @@
 
 *The circle through three points - the circumcircle.*
 
-<p align="center"><a href="images/diagrams/node-circle-3-points-effect.png"><img src="images/diagrams/node-circle-3-points-effect.png" width="340" alt="The unique circle through three input points, drawn in accent."></a></p>
+<p align="center"><a href="images/diagrams/node-circle-3-points-effect.png"><img src="images/diagrams/node-circle-3-points-effect.png" width="340" alt="The unique circle through three numbered input points, filled in region orange, with a legend naming the sockets Point 1, Point 2 and Point 3."></a></p>
 
 <p align="center"><a href="images/diagrams/node-circle-3-points.png"><img src="images/diagrams/node-circle-3-points.png" width="334" alt="Circle: 3 Points node diagram"></a></p>
 
@@ -40,4 +40,4 @@ The other circle nodes start from the center. This one starts from the circle it
 
 ## Related
 
-- **In the modeling view:** [Circle through 3 Points](draw-circle-3) - draw the same circle directly on the canvas.
+- **In the modeling view:** [Circle: Through 3 Points](draw-circle-3) - draw the same circle directly on the canvas.

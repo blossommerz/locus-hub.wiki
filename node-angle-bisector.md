@@ -46,4 +46,4 @@ Turn on **Only Ray** to emit a ray from the anchor instead of a full line.
 
 ## Related
 
-- **In the modeling view:** [Angle Bisector](construct-angle-bisector) - construct the same angle bisector directly on the canvas.
+- **In the modeling view:** [Line: Angle Bisector](construct-angle-bisector) - construct the same angle bisector directly on the canvas.

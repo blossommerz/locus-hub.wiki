@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Draw
 
-< Previous: [Command Descriptions](view-command-descriptions) | Next: [Select / Move](draw-select) >
+< Previous: [Command Descriptions](view-command-descriptions) | Next: [Select](draw-select) >
 
 # Modeling Menus
 
@@ -13,7 +13,7 @@
 
 Each command has its own page - the tool in depth, its diagram, and links to the matching node and guide.
 
-<img src="images/icons/cmd-tool-select.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select / Move](draw-select)** - select and move objects; shift-click to multi-select.
+<img src="images/icons/cmd-tool-select.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select](draw-select)** - select and move objects; shift-click to multi-select.
 
 <img src="images/icons/cmd-tool-point.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Point](draw-point)** - place a point.
 
@@ -23,13 +23,13 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-ray.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ray](draw-ray)** - a half-line from a start point through a second point.
 
-<img src="images/icons/cmd-tool-circle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle](draw-circle)** - a circle by its center and a point on it.
+<img src="images/icons/cmd-tool-circle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: Center Point](draw-circle)** - a circle by its center and a point on it.
 
-<img src="images/icons/cmd-tool-circleRadius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Compass Circle](draw-compass-circle)** - a circle whose radius tracks another object's size.
+<img src="images/icons/cmd-tool-circleRadius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: Center Radius](draw-compass-circle)** - a circle whose radius tracks another object's size.
 
-<img src="images/icons/cmd-tool-circle3.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle through 3 Points](draw-circle-3)** - the unique circle passing through three points.
+<img src="images/icons/cmd-tool-circle3.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Circle: Through 3 Points](draw-circle-3)** - the unique circle passing through three points.
 
-<img src="images/icons/cmd-tool-arc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Arc](draw-arc)** - a circular arc from center, start, and end points.
+<img src="images/icons/cmd-tool-arc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Arc: Center, Start, End](draw-arc)** - a circular arc from center, start, and end points.
 
 <!-- icons pending: cmd-tool-straightedge.png, cmd-tool-compass.png, cmd-tool-compassRadius.png - Blossom to design + upload -->
 
@@ -39,13 +39,13 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-compassRadius.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Compass: Radius](draw-compass-radius)** - a construction circle whose radius is taken from an existing circle, arc, or segment.
 
-<img src="images/icons/cmd-tool-ellipse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ellipse](draw-ellipse)** - an ellipse from center, a major-axis point, and a minor-axis point.
+<img src="images/icons/cmd-tool-ellipse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Ellipse: Center + Axes](draw-ellipse)** - an ellipse from center, a major-axis point, and a minor-axis point.
 
 <img src="images/icons/cmd-tool-ellipseArc.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Elliptical Arc](draw-elliptical-arc)** - an arc of an ellipse.
 
-<img src="images/icons/cmd-tool-rectXY.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rectangle (XY-aligned)](draw-rect-xy)** - an axis-aligned rectangle from two opposite corners.
+<img src="images/icons/cmd-tool-rectXY.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rectangle: XY-Aligned](draw-rect-xy)** - an axis-aligned rectangle from two opposite corners.
 
-<img src="images/icons/cmd-tool-rectDir.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rectangle (directed)](draw-rect-directed)** - a rectangle at any angle from two adjacent corners and a width.
+<img src="images/icons/cmd-tool-rectDir.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Rectangle: Directed](draw-rect-directed)** - a rectangle at any angle from two adjacent corners and a width.
 
 <img src="images/icons/cmd-tool-square.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Square](draw-square)** - a square from two adjacent corners.
 
@@ -63,4 +63,4 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-label.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Label](draw-label)** - a box of text on the canvas, typed in place and wrapped to the box you drew.
 
-< Previous: [Command Descriptions](view-command-descriptions) | Next: [Select / Move](draw-select) >
+< Previous: [Command Descriptions](view-command-descriptions) | Next: [Select](draw-select) >

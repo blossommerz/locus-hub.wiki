@@ -34,4 +34,4 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 ## Related
 
-- **In the modeling view:** [Perpendicular](construct-perpendicular) - construct the same perpendicular directly on the canvas.
+- **In the modeling view:** [Line: Perpendicular Through Point](construct-perpendicular) - construct the same perpendicular directly on the canvas.

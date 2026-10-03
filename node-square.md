@@ -11,7 +11,7 @@
 
 *A square from one side - two adjacent corners.*
 
-<p align="center"><a href="images/diagrams/node-square-effect.png"><img src="images/diagrams/node-square-effect.png" width="400" alt="A square from two adjacent corner points, accent, with a right-angle mark."></a></p>
+<p align="center"><a href="images/diagrams/node-square-effect.png"><img src="images/diagrams/node-square-effect.png" width="400" alt="A square from two numbered corner points, filled in region orange, with a right-angle mark and a legend naming the sockets Corner 1 and Corner 2."></a></p>
 
 <p align="center"><a href="images/diagrams/node-square.png"><img src="images/diagrams/node-square.png" width="334" alt="Square node diagram"></a></p>
 

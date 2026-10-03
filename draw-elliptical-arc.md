@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Elliptical Arc
 
-< Previous: [Ellipse](draw-ellipse) | Next: [Rectangle (XY-aligned)](draw-rect-xy) >
+< Previous: [Ellipse: Center + Axes](draw-ellipse) | Next: [Rectangle: XY-Aligned](draw-rect-xy) >
 
 # Modeling Menus
 
@@ -21,7 +21,7 @@ The two axis points do more than set the size. The first fixes which way the ell
 
 The start and end clicks are read as directions from the center, not as exact positions, so the arc's ends land on the ellipse wherever you click. Both remain real points: drag one later and the arc opens or closes to follow.
 
-< Previous: [Ellipse](draw-ellipse) | Next: [Rectangle (XY-aligned)](draw-rect-xy) >
+< Previous: [Ellipse: Center + Axes](draw-ellipse) | Next: [Rectangle: XY-Aligned](draw-rect-xy) >
 
 ## Related
 

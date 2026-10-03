@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [File](menu-file) > Import SVG
 
-< Previous: [Import Image](file-import-image) | Next: [Export SVG](file-export-svg) >
+< Previous: [Import Image](file-import-image) | Next: [Export Selected as SVG](file-export-svg) >
 
 # Modeling Menus
 
@@ -19,4 +19,4 @@ Baked means the paths arrive as finished geometry rather than as a live construc
 
 It adds to the design you have open rather than replacing it. See [Append](file-append) for the same idea with a `.locus` file.
 
-< Previous: [Import Image](file-import-image) | Next: [Export SVG](file-export-svg) >
+< Previous: [Import Image](file-import-image) | Next: [Export Selected as SVG](file-export-svg) >

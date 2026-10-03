@@ -11,6 +11,8 @@
 
 *Chevrons along each region boundary, showing which way it winds.*
 
+<p align="center"><a href="images/diagrams/node-view-show-region-direction-effect.png"><img src="images/diagrams/node-view-show-region-direction-effect.png" width="560" alt="Three regions with orange direction marks around their boundaries: a ring whose hole runs the opposite way from its outside, which is what makes it a hole; a plain circle; and a regular pentagon with a mark at the middle of each side."></a></p>
+
 **Menu:** View > Show Region Direction  |  **In depth:** [Regions and booleans](regions-booleans)
 
 A cycling toggle with **three** states rather than two, **off by default**.

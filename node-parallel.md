@@ -34,4 +34,4 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 ## Related
 
-- **In the modeling view:** [Parallel](construct-parallel) - construct the same parallel directly on the canvas.
+- **In the modeling view:** [Line: Parallel](construct-parallel) - construct the same parallel directly on the canvas.

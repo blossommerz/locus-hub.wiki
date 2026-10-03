@@ -29,7 +29,7 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-file-import-svg.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Import SVG](file-import-svg)** - import an SVG as baked outline paths (exact lines, arcs, and Béziers).
 
-<img src="images/icons/cmd-file-export.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Export SVG](file-export-svg)** - write the selected shapes out as SVG, in millimetres.
+<img src="images/icons/cmd-file-export.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Export Selected as SVG](file-export-svg)** - write the selected shapes out as SVG, in millimetres.
 
 **[Export DXF](file-export-dxf)** - the same, as DXF, in either R12 or AutoCAD 2000.
 

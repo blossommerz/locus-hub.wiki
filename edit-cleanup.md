@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > [Edit](menu-edit) > Clean Up
+[Home](Home) > [Edit](menu-edit) > Clean Up: Merge Coincident Points
 
 < Previous: [Bake](edit-bake) | Next: [Copy Style](edit-copy-style) >
 
@@ -7,13 +7,13 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-edit-cleanup.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Clean Up (command)</h1>
+<h1><img src="images/icons/cmd-edit-cleanup.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Clean Up: Merge Coincident Points (command)</h1>
 
 *Merge points sitting on top of each other so shared vertices join.*
 
 <p align="center"><a href="images/diagrams/node-edit-cleanup-effect.png"><img src="images/diagrams/node-edit-cleanup-effect.png" width="460" alt="Two coincident points merged by an arrow into a single accent point."></a></p>
 
-**Menu:** Edit > Clean Up  |  **In depth:** [Cleanup](cleanup)
+**Menu:** Edit > Clean Up: Merge Coincident Points  |  **In depth:** [Cleanup](cleanup)
 
 Two points sitting on top of each other look like one point and behave like two. Clean Up merges them, so the edges that were supposed to share a corner actually share it.
 

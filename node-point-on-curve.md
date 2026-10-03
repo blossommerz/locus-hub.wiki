@@ -39,6 +39,6 @@ The catch is that `t` means different things on different hosts, and the socket 
 
 ## Related
 
-- **In the modeling view:** [Point on Object](construct-point-on-object) - place the same gliding point directly on the canvas.
+- **In the modeling view:** [Point: On Object](construct-point-on-object) - place the same gliding point directly on the canvas.
 - [Convert to Nodes](convert-to-nodes) emits this node when it rebuilds a glider; the `t` value comes out as an outside **Slider**, so the point stays adjustable.
 - For a point riding an **ellipse**, see [Point on Ellipse](node-point-on-ellipse): an ellipse has no analytic curve to ride, so it takes the three axis points instead.

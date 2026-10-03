@@ -38,12 +38,6 @@ So Revert to Saved is the wrong tool for stepping back a little way. Undo is for
 
 The design keeps its path and its name. Reverting is not Open: you are not switching documents, you are reloading the one you have, so nothing changes in [Open Recent](file-open-recent) and the title bar does not move.
 
-## If you switch documents mid-revert
-
-Reading the file takes a moment, and in that moment you could open something else. If you do, the revert is abandoned rather than applied to whatever is now on screen, and it says so: *Revert cancelled: a different design is open now.*
-
-The check is stricter than it looks, and deliberately so. Matching the file path alone is not enough, because New followed by Save As onto that same path gives a different design with the same path. The command pins the document itself, not just where it lives.
-
 < Previous: [Save As](file-save-as) | Next: [Import Image](file-import-image) >
 
 ## Related

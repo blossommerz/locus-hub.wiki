@@ -11,6 +11,8 @@
 
 *A regular polygon around a center, sized out to the middle of a side.*
 
+<p align="center"><a href="images/diagrams/node-draw-polygon-center-midpoint-effect.png"><img src="images/diagrams/node-draw-polygon-center-midpoint-effect.png" width="400" alt="A hexagon around a clicked center, sized out to the middle of a side, with a dashed circle touching the sides and every corner drawn as a hollow ring."></a></p>
+
 **Menu:** Draw > Regular Polygon: Center, Edge Midpoint  |  **In depth:** [Rectangles & squares](rectangles)
 
 The tool asks how many sides first, then takes the center and the middle of one side. The distance between them is the apothem - the reach from the middle to a flat rather than to a point.

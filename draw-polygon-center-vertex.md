@@ -11,6 +11,8 @@
 
 *A regular polygon around a center, sized out to a corner.*
 
+<p align="center"><a href="images/diagrams/node-draw-polygon-center-vertex-effect.png"><img src="images/diagrams/node-draw-polygon-center-vertex-effect.png" width="400" alt="A hexagon around a clicked center, sized out to a clicked corner, with a dashed circle running through the corners and the remaining corners as hollow rings."></a></p>
+
 **Menu:** Draw > Regular Polygon: Center, Vertex  |  **In depth:** [Rectangles & squares](rectangles)
 
 The tool asks how many sides first, then takes the center and one corner. The distance between them is the circumradius - the reach from the middle to a point of the shape.

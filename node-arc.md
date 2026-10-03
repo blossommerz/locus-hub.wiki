@@ -41,4 +41,4 @@ The three points are a center and two ends, so the arc is built the way a compas
 
 ## Related
 
-- **In the modeling view:** [Arc](draw-arc) - draw the same arc directly on the canvas.
+- **In the modeling view:** [Arc: Center, Start, End](draw-arc) - draw the same arc directly on the canvas.

@@ -1,19 +1,19 @@
 <!-- breadcrumb -->
-[Home](Home) > [Draw](menu-draw) > Circle through 3 Points
+[Home](Home) > [Draw](menu-draw) > Circle: Through 3 Points
 
-< Previous: [Compass Circle](draw-compass-circle) | Next: [Arc](draw-arc) >
+< Previous: [Circle: Center Radius](draw-compass-circle) | Next: [Arc: Center, Start, End](draw-arc) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-circle3.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle through 3 Points (tool)</h1>
+<h1><img src="images/icons/cmd-tool-circle3.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle: Through 3 Points (tool)</h1>
 
 *The unique circle passing through three points.*
 
 <p align="center"><a href="images/diagrams/node-draw-circle-3-effect.png"><img src="images/diagrams/node-draw-circle-3-effect.png" width="340" alt="A circle passing through three clicked points, badges 1, 2, 3."></a></p>
 
-**Menu:** Draw > Circle through 3 Points  |  **Node:** [Circle: 3 Points](node-circle-3-points)  |  **In depth:** [Circles & arcs](circles-arcs)
+**Menu:** Draw > Circle: Through 3 Points  |  **Node:** [Circle: 3 Points](node-circle-3-points)  |  **In depth:** [Circles & arcs](circles-arcs)
 
 Click three points. There is exactly one circle through any three points that are not in a straight line, so the third click finishes the job with nothing left to decide.
 
@@ -33,9 +33,9 @@ All three points, and the circle re-fits whenever any of them moves. Since they 
 
 Each click places its point the way the [Point](draw-point) tool does, so a 3-point circle can be fitted through existing crossings, and once fitted it keeps up with them.
 
-Three ways to a circle live in the Draw menu, and they differ only in what you know when you start: this one from three points on the rim, [Circle](draw-circle) from a center and a rim point, and [Compass Circle](draw-compass-circle) from a center and a size borrowed from something else.
+Three ways to a circle live in the Draw menu, and they differ only in what you know when you start: this one from three points on the rim, [Circle: Center Point](draw-circle) from a center and a rim point, and [Circle: Center Radius](draw-compass-circle) from a center and a size borrowed from something else.
 
-< Previous: [Compass Circle](draw-compass-circle) | Next: [Arc](draw-arc) >
+< Previous: [Circle: Center Radius](draw-compass-circle) | Next: [Arc: Center, Start, End](draw-arc) >
 
 ## Related
 

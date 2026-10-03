@@ -1,13 +1,13 @@
 <!-- breadcrumb -->
-[Home](Home) > [Draw](menu-draw) > Compass Circle
+[Home](Home) > [Draw](menu-draw) > Circle: Center Radius
 
-< Previous: [Circle](draw-circle) | Next: [Circle through 3 Points](draw-circle-3) >
+< Previous: [Circle: Center Point](draw-circle) | Next: [Circle: Through 3 Points](draw-circle-3) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-circleRadius.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Compass Circle (tool)</h1>
+<h1><img src="images/icons/cmd-tool-circleRadius.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Circle: Center Radius (tool)</h1>
 
 *A circle whose radius tracks another object's size.*
 
@@ -37,14 +37,14 @@ It also works straight from a selection: select a point and a segment, circle, o
 
 ## A note on the name
 
-The app calls this **Circle: Center Radius** in the Draw menu, and the node is **Circle: Center Radius** too. The wiki has called the page Compass Circle since before that name settled. It is the same tool; only the label differs.
+The wiki called this page **Compass Circle** for a long time, and its address still does, so older links and bookmarks keep working. The title now matches the app, which calls the tool and the node **Circle: Center Radius**.
 
 Not to be confused with [Compass: Radius](draw-compass-radius), which is a construction tool: it also sizes itself from an existing object, but then goes straight into tick mode and retires the circle when you finish.
 
-< Previous: [Circle](draw-circle) | Next: [Circle through 3 Points](draw-circle-3) >
+< Previous: [Circle: Center Point](draw-circle) | Next: [Circle: Through 3 Points](draw-circle-3) >
 
 ## Related
 
 - **In the node graph:** [Circle: Center Radius](node-circle-center-radius) - build the same circle as a node.
-- [Circle](draw-circle): a radius of its own, set by a rim point.
+- [Circle: Center Point](draw-circle): a radius of its own, set by a rim point.
 - [Compass: Radius](draw-compass-radius): the construction-tool version, with ticks.

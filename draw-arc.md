@@ -1,19 +1,19 @@
 <!-- breadcrumb -->
-[Home](Home) > [Draw](menu-draw) > Arc
+[Home](Home) > [Draw](menu-draw) > Arc: Center, Start, End
 
-< Previous: [Circle through 3 Points](draw-circle-3) | Next: [Straightedge](draw-straightedge) >
+< Previous: [Circle: Through 3 Points](draw-circle-3) | Next: [Straightedge](draw-straightedge) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-arc.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Arc (tool)</h1>
+<h1><img src="images/icons/cmd-tool-arc.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Arc: Center, Start, End (tool)</h1>
 
 *A circular arc from center, start, and end points.*
 
 <p align="center"><a href="images/diagrams/arc-winding.png"><img src="images/diagrams/arc-winding.png" width="400" alt="A minor and a major arc between the same two endpoints, with a winding arrow showing the sweep direction."></a></p>
 
-**Menu:** Draw > Arc  |  **Node:** [Arc](node-arc)  |  **In depth:** [Circles & arcs](circles-arcs)
+**Menu:** Draw > Arc: Center, Start, End  |  **Node:** [Arc](node-arc)  |  **In depth:** [Circles & arcs](circles-arcs)
 
 Click the center, then the start point, then wind to the end - the direction you wind sets whether you get the minor or major arc.
 
@@ -23,7 +23,7 @@ Which side you come around from decides which of the two arcs you get, the short
 
 The arc stays tied to those points. Move the center and the arc moves with it, and move the start point and the radius changes.
 
-< Previous: [Circle through 3 Points](draw-circle-3) | Next: [Straightedge](draw-straightedge) >
+< Previous: [Circle: Through 3 Points](draw-circle-3) | Next: [Straightedge](draw-straightedge) >
 
 ## Related
 

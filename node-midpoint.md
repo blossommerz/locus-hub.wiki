@@ -39,4 +39,4 @@ A wired Segment wins over Point A and Point B. The output is a list, one midpoin
 
 ## Related
 
-- **In the modeling view:** [Midpoint](construct-midpoint) - construct the same midpoint directly on the canvas.
+- **In the modeling view:** [Point: Midpoint](construct-midpoint) - construct the same midpoint directly on the canvas.

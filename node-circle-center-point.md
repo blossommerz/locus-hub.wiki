@@ -11,7 +11,7 @@
 
 *A circle at each center, through a second point on it - the radius is the distance between them.*
 
-<p align="center"><a href="images/diagrams/node-circle-center-point-effect.png"><img src="images/diagrams/node-circle-center-point-effect.png" width="340" alt="A circle produced from a Center and a Point on it; accent, with a dashed radius spoke."></a></p>
+<p align="center"><a href="images/diagrams/node-circle-center-point-effect.png"><img src="images/diagrams/node-circle-center-point-effect.png" width="340" alt="A circle from two numbered points with a dashed radius spoke, filled in region orange, with a legend naming the sockets Center and On Circle."></a></p>
 
 <p align="center"><a href="images/diagrams/node-circle-center-point.png"><img src="images/diagrams/node-circle-center-point.png" width="334" alt="Circle: Center Point node diagram"></a></p>
 
@@ -39,4 +39,4 @@ Choose [Circle: Center Radius](node-circle-center-radius) instead when the size 
 
 ## Related
 
-- **In the modeling view:** [Circle](draw-circle) - draw the same circle directly on the canvas.
+- **In the modeling view:** [Circle: Center Point](draw-circle) - draw the same circle directly on the canvas.

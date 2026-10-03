@@ -1,19 +1,19 @@
 <!-- breadcrumb -->
-[Home](Home) > [Draw](menu-draw) > Rectangle (directed)
+[Home](Home) > [Draw](menu-draw) > Rectangle: Directed
 
-< Previous: [Rectangle (XY-aligned)](draw-rect-xy) | Next: [Square](draw-square) >
+< Previous: [Rectangle: XY-Aligned](draw-rect-xy) | Next: [Square](draw-square) >
 
 # Modeling Menus
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-tool-rectDir.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Rectangle (directed) (tool)</h1>
+<h1><img src="images/icons/cmd-tool-rectDir.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Rectangle: Directed (tool)</h1>
 
 *A rectangle at any angle from two adjacent corners and a width.*
 
 <p align="center"><a href="images/diagrams/node-draw-rect-directed-effect.png"><img src="images/diagrams/node-draw-rect-directed-effect.png" width="440" alt="A rotated rectangle from two adjacent corner clicks that set the base edge, then a third click that sets the width."></a></p>
 
-**Menu:** Draw > Rectangle (directed)  |  **Node:** [Rectangle (directed)](node-rectangle-directed)  |  **In depth:** [Rectangles & squares](rectangles)
+**Menu:** Draw > Rectangle: Directed  |  **Node:** [Rectangle: Directed](node-rectangle-directed)  |  **In depth:** [Rectangles & squares](rectangles)
 
 Three clicks. The first two are adjacent corners and give the base edge, at whatever angle you like. The third sets how wide the rectangle is.
 
@@ -36,7 +36,7 @@ The result is a group holding four segments, the far corners, and the handle. It
 
 The two corners you clicked are a special case worth knowing. If the tool **made** them, the group owns them and they go when the rectangle goes. If you clicked corners that already existed, they are not the rectangle's to own, and deleting the rectangle leaves them exactly where they were with whatever else was built on them intact.
 
-< Previous: [Rectangle (XY-aligned)](draw-rect-xy) | Next: [Square](draw-square) >
+< Previous: [Rectangle: XY-Aligned](draw-rect-xy) | Next: [Square](draw-square) >
 
 ## Related
 

@@ -39,10 +39,10 @@ From any external point there are **two** tangent lines to a circle - one touchi
 - **off** (default): the tangent on the counter-clockwise side (the +φ touch point).
 - **on**: the other one (the -φ side).
 
-Flip the toggle to swap to the other tangent; wire a [Toggle](node-toggle) node into **Side** to drive the choice from elsewhere in the graph, or to sweep both. (In the Modeling [Tangent](construct-tangent) tool you pick the side by dragging the tangent point instead - this toggle is the node's stand-in for that.)
+Flip the toggle to swap to the other tangent; wire a [Toggle](node-toggle) node into **Side** to drive the choice from elsewhere in the graph, or to sweep both. (In the Modeling [Line: Tangent to Circle](construct-tangent) tool you pick the side by dragging the tangent point instead - this toggle is the node's stand-in for that.)
 
 < Previous: [Angle Bisector](node-angle-bisector) | Next: [Midpoint](node-midpoint) >
 
 ## Related
 
-- **In the modeling view:** [Tangent](construct-tangent) - construct the same tangent directly on the canvas.
+- **In the modeling view:** [Line: Tangent to Circle](construct-tangent) - construct the same tangent directly on the canvas.

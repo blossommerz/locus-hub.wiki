@@ -11,7 +11,7 @@
 
 *An axis-aligned rectangle from two opposite corners.*
 
-<p align="center"><a href="images/diagrams/node-rectangle-xy-aligned-effect.png"><img src="images/diagrams/node-rectangle-xy-aligned-effect.png" width="400" alt="An axis-aligned rectangle from two opposite corner points, drawn in accent."></a></p>
+<p align="center"><a href="images/diagrams/node-rectangle-xy-aligned-effect.png"><img src="images/diagrams/node-rectangle-xy-aligned-effect.png" width="400" alt="An axis-aligned rectangle from two numbered opposite corners, filled in region orange, with a legend naming the sockets Corner and Opposite."></a></p>
 
 <p align="center"><a href="images/diagrams/node-rectangle-xy-aligned.png"><img src="images/diagrams/node-rectangle-xy-aligned.png" width="334" alt="Rectangle: XY-Aligned node diagram"></a></p>
 
@@ -43,4 +43,4 @@ Because the corners are point sockets, the rectangle can be driven by the drawin
 
 ## Related
 
-- **In the modeling view:** [Rectangle (XY-aligned)](draw-rect-xy) - draw the same rectangle directly on the canvas.
+- **In the modeling view:** [Rectangle: XY-Aligned](draw-rect-xy) - draw the same rectangle directly on the canvas.

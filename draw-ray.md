@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Ray
 
-< Previous: [Line](draw-line) | Next: [Circle](draw-circle) >
+< Previous: [Line](draw-line) | Next: [Circle: Center Point](draw-circle) >
 
 # Modeling Menus
 
@@ -21,7 +21,7 @@ A half-line: it starts somewhere and carries on forever in one direction. Scaffo
 
 The forward-only rule is the thing to watch. A ray ignores anything behind its start point, so if a crossing you expect does not appear, the geometry is probably behind the ray rather than ahead of it. Swap the two clicks to turn it round.
 
-< Previous: [Line](draw-line) | Next: [Circle](draw-circle) >
+< Previous: [Line](draw-line) | Next: [Circle: Center Point](draw-circle) >
 
 ## Related
 

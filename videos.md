@@ -51,7 +51,7 @@ File: [T05_CNS_Square.locus](https://algoristanm.com/tutorials/T05_CNS_Square.lo
 
 **6. [Points That Live on Things](https://www.youtube.com/watch?v=6NlzbmnSdJM)**
 Points that ride on a curve, and points the geometry works out for you.
-Read: [Points](points), [Point on Object](construct-point-on-object)
+Read: [Points](points), [Point: On Object](construct-point-on-object)
 
 < Previous: [How Locus came to be](history) | Next: [Community & support](community) >
 

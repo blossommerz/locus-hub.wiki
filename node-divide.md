@@ -39,4 +39,4 @@ The output is always a list, even when there is one span, so reach for [Item at 
 
 ## Related
 
-- **In the modeling view:** [Divide](construct-divide) - construct the same division points directly on the canvas.
+- **In the modeling view:** [Point: Divide](construct-divide) - construct the same division points directly on the canvas.

@@ -11,6 +11,8 @@
 
 *Drag across enclosed spaces to sweep them into one fill.*
 
+<p align="center"><a href="images/diagrams/node-combine-paint-effect.png"><img src="images/diagrams/node-combine-paint-effect.png" width="620" alt="Three panes of the same lattice of lines crossed by a circle. A zigzag drag paints four faces into one shape, a Shift drag adds two more, and an Alt press takes one away."></a></p>
+
 **Menu:** Combine > Paint Region  |  **In depth:** [Regions & booleans](regions-booleans)
 
 Pick up the tool and drag across the enclosed spaces you want. Every space the cursor crosses joins a single fill, cut from the surrounding curves. It is the fast way to paint a shape out of a crossing lattice: one stroke instead of a click per cell.

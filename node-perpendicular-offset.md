@@ -39,5 +39,5 @@ The point is `From + perpUnit(a->b) | d`. The distance `d` is, in order:
 
 ## Related
 
-- **In the modeling view:** the far corners of a [Rectangle (directed)](draw-rect-directed) and a [Square](draw-square) are perpendicular offsets from the base edge - this node is their twin.
+- **In the modeling view:** the far corners of a [Rectangle: Directed](draw-rect-directed) and a [Square](draw-square) are perpendicular offsets from the base edge - this node is their twin.
 - [Convert to Nodes](convert-to-nodes) emits it for a directed-rectangle or square corner. Distance stays a fixed value there, not a slider: a corner's width is the rectangle's, not a free degree of freedom.

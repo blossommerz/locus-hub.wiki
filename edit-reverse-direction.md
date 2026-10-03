@@ -11,6 +11,8 @@
 
 *Flip which way the selected objects run. Nothing moves.*
 
+<p align="center"><a href="images/diagrams/node-edit-reverse-direction-effect.png"><img src="images/diagrams/node-edit-reverse-direction-effect.png" width="500" alt="The same arc twice. In the first the chevrons run left to right with start on the left; in the second they run right to left and start has moved to the other end. The shape is identical in both."></a></p>
+
 **Menu:** Edit > Reverse Direction  |  **Node:** [Reverse Direction](node-reverse-direction)  |  **In depth:** [Show Curve Direction](view-show-curve-direction)
 
 Select whatever you want turned round and run it. One undo step covers the lot.

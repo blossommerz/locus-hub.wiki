@@ -11,7 +11,7 @@
 
 *A filled ellipse from a center and two axis points.*
 
-<p align="center"><a href="images/diagrams/node-ellipse-effect.png"><img src="images/diagrams/node-ellipse-effect.png" width="420" alt="An ellipse from Center, Major-axis and Minor-axis points; accent, with dashed axes."></a></p>
+<p align="center"><a href="images/diagrams/node-ellipse-effect.png"><img src="images/diagrams/node-ellipse-effect.png" width="420" alt="An ellipse from three numbered points with dashed axes, filled in region orange, with a legend naming the sockets Center, Major Axis and Minor Axis."></a></p>
 
 <p align="center"><a href="images/diagrams/node-ellipse.png"><img src="images/diagrams/node-ellipse.png" width="334" alt="Ellipse node diagram"></a></p>
 
@@ -40,4 +40,4 @@ All three inputs are points, so an ellipse can be pinned to a construction and w
 
 ## Related
 
-- **In the modeling view:** [Ellipse](draw-ellipse) - draw the same ellipse directly on the canvas.
+- **In the modeling view:** [Ellipse: Center + Axes](draw-ellipse) - draw the same ellipse directly on the canvas.

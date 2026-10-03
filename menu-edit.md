@@ -39,7 +39,7 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-bake.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Bake](edit-bake)** - turn a Realize node output into free, editable geometry.
 
-<img src="images/icons/cmd-edit-cleanup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Clean Up](edit-cleanup)** - merge points sitting on top of each other so shared vertices join.
+<img src="images/icons/cmd-edit-cleanup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Clean Up: Merge Coincident Points](edit-cleanup)** - merge points sitting on top of each other so shared vertices join.
 
 <img src="images/icons/cmd-edit-copy-style.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Copy Style](edit-copy-style)** - hand one object's fill, stroke, width and dash to your selection.
 

@@ -11,13 +11,15 @@
 
 *A regular polygon whose first side is the two points you click.*
 
+<p align="center"><a href="images/diagrams/node-draw-polygon-edge-effect.png"><img src="images/diagrams/node-draw-polygon-edge-effect.png" width="400" alt="A hexagon whose first side is the two clicked points, with the corners the tool works out drawn as hollow rings and an equal-length tick on every side."></a></p>
+
 **Menu:** Draw > Regular Polygon: Edge  |  **In depth:** [Rectangles & squares](rectangles)
 
 The tool asks how many sides first, then takes two points - or one selected segment - as the first edge. Every other corner follows from those two, so the second click finishes the shape.
 
 It remembers the side count between runs. A pattern is usually several polygons of the same kind, and re-typing 8 for every octagon is the wrong default.
 
-The body is built on the same side of that edge as [Square](draw-square) and [Rectangle (directed)](draw-rect-directed) extrude to, so a square and a hexagon drawn on the same edge land together instead of opposite ways.
+The body is built on the same side of that edge as [Square](draw-square) and [Rectangle: Directed](draw-rect-directed) extrude to, so a square and a hexagon drawn on the same edge land together instead of opposite ways.
 
 ## What it keeps live
 

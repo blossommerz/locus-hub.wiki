@@ -11,7 +11,7 @@
 
 *Chevrons along each curve, pointing the way it runs.*
 
-<p align="center"><a href="images/diagrams/node-view-show-curve-direction-effect.png"><img src="images/diagrams/node-view-show-curve-direction-effect.png" width="620" alt="A curve carrying six blue chevrons that point from its start to its end, and below it the same run of short segments: left clean at one zoom, and marked once each at the next."></a></p>
+<p align="center"><a href="images/diagrams/node-view-show-curve-direction-effect.png"><img src="images/diagrams/node-view-show-curve-direction-effect.png" width="620" alt="A curve carrying six green chevrons that point from its start to its end, and below it the same run of short segments: left clean at one zoom, and marked once each at the next."></a></p>
 
 **Menu:** View > Show Curve Direction  |  **In depth:** [The canvas](canvas)
 

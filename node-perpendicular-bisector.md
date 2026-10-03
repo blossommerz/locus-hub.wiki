@@ -39,4 +39,4 @@ It is also the axis to reflect across when you want two points to swap places, s
 
 ## Related
 
-- **In the modeling view:** [Perpendicular Bisector](construct-perpendicular-bisector) - construct the same perpendicular bisector directly on the canvas.
+- **In the modeling view:** [Line: Perpendicular Bisector](construct-perpendicular-bisector) - construct the same perpendicular bisector directly on the canvas.

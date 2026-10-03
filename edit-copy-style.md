@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Copy Style
 
-< Previous: [Clean Up](edit-cleanup) | Next: [Reference in Nodes](edit-reference-nodes) >
+< Previous: [Clean Up: Merge Coincident Points](edit-cleanup) | Next: [Reference in Nodes](edit-reference-nodes) >
 
 # Modeling Menus
 
@@ -21,7 +21,7 @@ It copies the whole style, including what the source does not have. If the sourc
 
 One undo step covers the whole thing, and Esc cancels while you are picking.
 
-< Previous: [Clean Up](edit-cleanup) | Next: [Reference in Nodes](edit-reference-nodes) >
+< Previous: [Clean Up: Merge Coincident Points](edit-cleanup) | Next: [Reference in Nodes](edit-reference-nodes) >
 
 ## Related
 

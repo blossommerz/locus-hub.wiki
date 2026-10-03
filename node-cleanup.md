@@ -47,4 +47,4 @@ Each pass has its own toggle and its own size, so you can turn on just the one y
 
 ## Related
 
-- **In the modeling view:** [Clean Up](edit-cleanup) - run the same cleanup from the Edit menu.
+- **In the modeling view:** [Clean Up: Merge Coincident Points](edit-cleanup) - run the same cleanup from the Edit menu.

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Square
 
-< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Regular Polygon: Edge](draw-polygon-edge) >
+< Previous: [Rectangle: Directed](draw-rect-directed) | Next: [Regular Polygon: Edge](draw-polygon-edge) >
 
 # Modeling Menus
 
@@ -27,7 +27,7 @@ Both clicks place points the way the [Point](draw-point) tool does, so a square 
 
 There is a second way to a square, worth knowing because it behaves differently: hold Shift while drawing [Rectangle: XY-Aligned](draw-rect-xy) and the rectangle locks square. That one stays aligned to the axes and its far corner does not hunt for a crossing, where this tool will take any orientation you like and snaps like everything else. [Constraining with Shift](constrain) has the difference in full.
 
-< Previous: [Rectangle (directed)](draw-rect-directed) | Next: [Regular Polygon: Edge](draw-polygon-edge) >
+< Previous: [Rectangle: Directed](draw-rect-directed) | Next: [Regular Polygon: Edge](draw-polygon-edge) >
 
 ## Related
 

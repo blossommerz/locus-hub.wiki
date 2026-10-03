@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Bake
 
-< Previous: [Detach](edit-detach) | Next: [Clean Up](edit-cleanup) >
+< Previous: [Detach](edit-detach) | Next: [Clean Up: Merge Coincident Points](edit-cleanup) >
 
 # Modeling Menus
 
@@ -23,4 +23,4 @@ Bake ends that. The geometry stays where it is and stops listening, so you can d
 
 It is one way. Nothing reconnects a baked shape to the node that made it, so bake when you are done experimenting, not before.
 
-< Previous: [Detach](edit-detach) | Next: [Clean Up](edit-cleanup) >
+< Previous: [Detach](edit-detach) | Next: [Clean Up: Merge Coincident Points](edit-cleanup) >

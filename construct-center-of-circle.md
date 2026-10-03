@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Center of Circle
 
-< Previous: [Point on Object](construct-point-on-object) | Next: [Perpendicular Bisector](construct-perpendicular-bisector) >
+< Previous: [Point: On Object](construct-point-on-object) | Next: [Line: Perpendicular Bisector](construct-perpendicular-bisector) >
 
 # Modeling Menus
 
@@ -10,6 +10,8 @@
 <h1><img src="images/icons/cmd-construct-circleCenter.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Point: Center of Circle (command)</h1>
 
 *The center point of each selected circle, made if it is not already there.*
+
+<p align="center"><a href="images/diagrams/node-construct-center-of-circle-effect.png"><img src="images/diagrams/node-construct-center-of-circle-effect.png" width="480" alt="Two circles. The left one was drawn from a center, so that point is already there as a solid dot. The right one was drawn through three points, so its center is worked out and the command mints it as a hollow ring. Both centers come back selected."></a></p>
 
 **Menu:** Construct > Point: Center of Circle  |  **In depth:** [Points](points)
 
@@ -38,7 +40,7 @@ Once a derived circle has been given its center, the command hands back the same
 
 The selection you are left with afterward is exactly the centers, in the order the circles were in, so whatever you do next acts on those points and nothing else.
 
-< Previous: [Point on Object](construct-point-on-object) | Next: [Perpendicular Bisector](construct-perpendicular-bisector) >
+< Previous: [Point: On Object](construct-point-on-object) | Next: [Line: Perpendicular Bisector](construct-perpendicular-bisector) >
 
 ## Related
 

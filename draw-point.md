@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Point
 
-< Previous: [Select / Move](draw-select) | Next: [Segment](draw-segment) >
+< Previous: [Select](draw-select) | Next: [Segment](draw-segment) >
 
 # Modeling Menus
 
@@ -27,7 +27,7 @@ Two other cases worth knowing. **Select two objects first** and the point lands 
 
 Alignment snaps sit between the two: below a real point or a crossing, above a guide. The position is worked out again from where you clicked rather than from where you hovered, so the point cannot land a hair off the line that was showing you where it would go.
 
-< Previous: [Select / Move](draw-select) | Next: [Segment](draw-segment) >
+< Previous: [Select](draw-select) | Next: [Segment](draw-segment) >
 
 ## Related
 

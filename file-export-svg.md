@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > [File](menu-file) > Export SVG
+[Home](Home) > [File](menu-file) > Export Selected as SVG
 
 < Previous: [Import SVG](file-import-svg) | Next: [Export DXF](file-export-dxf) >
 
@@ -7,11 +7,11 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-file-export.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Export SVG (command)</h1>
+<h1><img src="images/icons/cmd-file-export.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Export Selected as SVG (command)</h1>
 
 *Write the selected shapes out as SVG.*
 
-**Menu:** File > Export SVG  |  **In depth:** [Exporting SVG](export-svg)
+**Menu:** File > Export Selected as SVG  |  **In depth:** [Exporting SVG](export-svg)
 
 Writes the **selected** shapes as SVG, in millimetres, through a native Save panel.
 

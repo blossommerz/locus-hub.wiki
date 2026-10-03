@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Straightedge
 
-< Previous: [Arc](draw-arc) | Next: [Compass](draw-compass) >
+< Previous: [Arc: Center, Start, End](draw-arc) | Next: [Compass](draw-compass) >
 
 # Modeling Menus
 
@@ -39,7 +39,7 @@ Retired does not mean gone. A hidden host is still a live snap target, so you ca
 
 The result is a drawing that reads like a finished construction instead of a worksheet, while every measurement in it is still live and still tied to what produced it.
 
-< Previous: [Arc](draw-arc) | Next: [Compass](draw-compass) >
+< Previous: [Arc: Center, Start, End](draw-arc) | Next: [Compass](draw-compass) >
 
 ## Related
 
