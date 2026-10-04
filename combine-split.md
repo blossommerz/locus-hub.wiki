@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](menu-combine) > Split (Bake)
 
-< Previous: [Difference](combine-difference) | Next: [Transform](menu-transform) >
+< Previous: [Difference](combine-difference) | Next: [Split Curves](combine-split-curves) >
 
 # Modeling Menus
 
@@ -18,4 +18,4 @@ Select two or more overlapping regions, or click them in turn, then run Split. E
 > [!IMPORTANT]
 > **Split is a bake, not a live operation.** Unlike [Union](combine-union), [Intersect](combine-intersect) and [Difference](combine-difference), the pieces do not track their sources. Move the originals and the pieces stay where they are. To take the change, run Split again. See [Baking](bake).
 
-< Previous: [Difference](combine-difference) | Next: [Transform](menu-transform) >
+< Previous: [Difference](combine-difference) | Next: [Split Curves](combine-split-curves) >

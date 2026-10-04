@@ -79,7 +79,7 @@ Corners as points, edges as curves. Two views of the same shape, so you can buil
 
 <p align="center"><a href="images/diagrams/node-explode-kind-mixed.png"><img src="images/diagrams/node-explode-kind-mixed.png" width="334" alt="Explode with a mixed group wired in: Segments, Arcs and Points sockets, each holding a group."></a></p>
 
-One socket per kind present, named in the plural, each holding a group of just that kind. The example shows segments, arcs and points; you get whichever kinds are actually there.
+One socket per kind present, named in the plural, each holding a group of just that kind. The example shows segments, arcs and points; you get whichever kinds are actually there, in the order those kinds first appear in the group. So the sockets follow the group's own order rather than a fixed one, and rearranging what is inside the group rearranges them.
 
 Explode peels one layer at a time rather than flattening. Wire one of these sockets into another Explode to go a layer deeper.
 

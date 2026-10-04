@@ -29,9 +29,8 @@ Add these from **Combine** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-difference.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Difference](node-difference)** - region A minus region B.
 
-<img src="images/icons/node-split.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split (Bake)](node-split)** - shatter overlapping regions into a group of separate, editable regions (a one-shot bake).
+<img src="images/icons/node-split.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split Regions](node-split)** - shatter overlapping regions into a group of separate, editable regions.
 
-<img src="images/icons/node-split-manual.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split (Manual)](node-split-manual)** - the same shatter, run only when a trigger fires; parks the result between pulses.
 
 <img src="images/icons/node-weave.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Weave](node-weave)** - decide which strand passes over which at every crossing, and draw the shadow that says so.
 

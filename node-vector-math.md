@@ -44,18 +44,36 @@ The node will still take one. A point handed to a vector input is read as the di
 
 Pick one from the pulldown on the node body, the same way [Math](node-math) works. The default is **Add**.
 
-| Operation | What it gives back | Value carries |
-| --- | --- | --- |
-| **Add** | Vector 1 plus Vector 2 | the length of the result |
-| **Subtract** | Vector 1 minus Vector 2 | the length of the result |
-| **Scale** | Vector 1 times Scalar | the length of the result |
-| **Normalize** | Vector 1 at length 1, same direction | the length of the result, which is 1 |
-| **Dot** | nothing | the dot product |
-| **Cross** | nothing | the cross product |
+| Operation | Reads | What it gives back | Value carries |
+| --- | --- | --- | --- |
+| **Add** | Vector 1, Vector 2 | Vector 1 plus Vector 2 | the length of the result |
+| **Subtract** | Vector 1, Vector 2 | Vector 1 minus Vector 2 | the length of the result |
+| **Scale** | Vector 1, Scalar | Vector 1 times Scalar | the length of the result |
+| **Normalize** | Vector 1 alone | Vector 1 at length 1, same direction | the length of the result, which is 1 |
+| **Dot** | Vector 1, Vector 2 | nothing | the dot product |
+| **Cross** | Vector 1, Vector 2 | nothing | the cross product |
 
 The first four are vector answers, so Vector and Tip carry the result and Value comes along free, which saves reaching for [Length](node-length).
 
 **Dot** and **Cross** are number answers. There is no vector to draw, so Vector and Tip come back empty and Value is the whole result.
+
+**Two of them work on one vector.** Scale and Normalize read Vector 1 alone and ignore Vector 2 entirely, so leaving it unwired changes nothing about what they give back. Scale is also the only operation that reads Scalar; the other five ignore it. Base is read by all six, because it is what a bare point input gets measured against, and it is where the four vector answers start from.
+
+## One diagram per operation
+
+The same Vector 1 and Vector 2 run through all six, so the diagrams can be read against each other: only the interaction changes. Each one shows the inputs it reads at the top, then what the operation makes of them, drawn from Base.
+
+<p align="center"><a href="images/diagrams/node-vector-math-add-effect.png"><img src="images/diagrams/node-vector-math-add-effect.png" width="400" alt="Add. The givens strip at the top shows Vector 1 and Vector 2 as two separate green arrows. Below the rule, Vector 1 runs from the navy Base point, a dashed green copy of Vector 2 carries on from its head, and the heavy green answer runs from Base to the far end, where a hollow blue ring marks Tip."></a></p>
+
+<p align="center"><a href="images/diagrams/node-vector-math-subtract-effect.png"><img src="images/diagrams/node-vector-math-subtract-effect.png" width="400" alt="Subtract. The givens strip shows Vector 1 and Vector 2 as two separate green arrows. Below the rule, Vector 1 runs from the navy Base point and a dashed green copy of Vector 2 runs backwards from its head, so the heavy green answer from Base ends below the axis, with a hollow blue ring marking Tip."></a></p>
+
+<p align="center"><a href="images/diagrams/node-vector-math-scale-effect.png"><img src="images/diagrams/node-vector-math-scale-effect.png" width="400" alt="Scale. The givens strip shows Vector 1 alone, because Scale does not read Vector 2. Below the rule, the shorter green Vector 1 lies along the heavy green answer, which is twice as long and marked Scalar 2 in magenta, with a hollow blue ring marking Tip at its far end."></a></p>
+
+<p align="center"><a href="images/diagrams/node-vector-math-normalize-effect.png"><img src="images/diagrams/node-vector-math-normalize-effect.png" width="400" alt="Normalize. The givens strip shows Vector 1 alone, because Normalize does not read Vector 2. Below the rule, a dashed unit circle is centered on the navy Base point, green Vector 1 reaches well past it, and the heavy green answer stops exactly on the circle with a hollow blue ring marking Tip, its length marked 1 in magenta."></a></p>
+
+<p align="center"><a href="images/diagrams/node-vector-math-dot-effect.png"><img src="images/diagrams/node-vector-math-dot-effect.png" width="400" alt="Dot. The givens strip shows both vectors. Below the rule, both run from the navy Base point with the angle between them arced, a dashed line drops from the head of Vector 2 onto Vector 1, and the length it lands on is drawn as a heavy dark bar. There is no answer arrow, because the answer is a number, marked Value in magenta."></a></p>
+
+<p align="center"><a href="images/diagrams/node-vector-math-cross-effect.png"><img src="images/diagrams/node-vector-math-cross-effect.png" width="400" alt="Cross. The givens strip shows both vectors. Below the rule, both run from the navy Base point and the parallelogram they make between them is filled orange, because the answer is an area. The angle is arced, and a magenta plus sign above the word Value marks the answer as positive, which it is because Vector 2 turns counterclockwise from Vector 1."></a></p>
 
 ## Two details worth knowing
 

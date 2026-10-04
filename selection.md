@@ -73,7 +73,7 @@ selected.
 Where Select Free Points grabs every free point for scaling, Select Roots grabs
 only the roots reachable from the sub-tree you started with.
 
-<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="80%" alt="A construction that builds a square from two free points A and B - a large circle and perpendicular lines yield the computed points C, D, and E (blue). A smaller circle c2 (gold, the selection) sits at the end of that chain. Select Roots walks the whole history back and selects the only free points it rests on, A and B (gold); the computed points are skipped."></a></p>
+<p align="center"><a href="images/diagrams/selection-roots.png"><img src="images/diagrams/selection-roots.png" width="70%" alt="The construction that builds a square from two free points A and B: the line between them, a perpendicular through A, a circle centered on A through B, a perpendicular at B, C where the perpendicular through A meets the circle, a perpendicular at C, and D where that meets the perpendicular at B. A segment runs from A to D and crosses the circle at E, and the small circle at the end of the chain is drawn from D out to that crossing. C, D and E are hollow blue, because they are computed and Select Roots skips them. The small circle is the selection, in red, and Select Roots has walked the whole history back to A and B, the only free points it rests on, which are red too."></a></p>
 
 ### Select Parents
 
@@ -87,6 +87,11 @@ region gives its edges.
 Selects what is built directly on the current selection, one step forward. Select
 a point and you get the segments, circles and arcs that use it. It is the exact
 reverse of Select Parents.
+
+
+<p align="center"><a href="images/diagrams/selection-parents.png"><img src="images/diagrams/selection-parents.png" width="100%" alt="Four panes of the same construction, with an arrow between each, showing Select Parents walking up the chain one press at a time. In the first only the small circle is red. In the second the two points it was drawn from, D and E, have turned red as well. In the third their own parents join: the two perpendiculars behind D, and the segment and the big circle behind E. In the fourth C, the perpendicular through A, the line, and the free points A and B are all red too. Nothing ever goes back to grey, so the last pane holds the whole chain."></a></p>
+
+<p align="center"><a href="images/diagrams/selection-children.png"><img src="images/diagrams/selection-children.png" width="100%" alt="Four panes of the same construction, with an arrow between each, showing Select Children walking down the chain one press at a time, the reverse of Select Parents. In the first only the free point A is red. In the second everything built directly on it joins: the line, the perpendicular through A, the big circle and the segment to D. In the third the perpendiculars at B and C and the points C and D join. In the fourth E and the small circle complete it. As with Parents, each press adds and nothing is dropped."></a></p>
 
 ### One step at a time
 

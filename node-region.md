@@ -11,9 +11,9 @@
 
 *Close a set of curves into a filled region - the node twin of the model's Region tool.*
 
-<p align="center"><a href="images/diagrams/node-region-effect.png"><img src="images/diagrams/node-region-effect.png" width="500" alt="The Region node closes a set of curves that meet end to end into a filled region, arcs included (arcs stay arcs). Curves that do not close - shown as an open roof with a gap at one end - are dropped: not closed means not a region."></a></p>
+<p align="center"><a href="images/diagrams/node-region-effect.png"><img src="images/diagrams/node-region-effect.png" width="500" alt="Region: Curves closes a set of curves that meet end to end into a filled region, arcs included (arcs stay arcs). Curves that do not close - shown as an open roof with a gap at one end - are dropped: not closed means not a region."></a></p>
 
-<p align="center"><a href="images/diagrams/node-region.png"><img src="images/diagrams/node-region.png" width="334" alt="Region node diagram"></a></p>
+<p align="center"><a href="images/diagrams/node-region.png"><img src="images/diagrams/node-region.png" width="334" alt="Region: Curves node diagram"></a></p>
 
 **Category:** [Combine](nodes-combine) | **Add menu:** Combine > Region: Curves
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Transform
 
-< Previous: [Split (Bake)](combine-split) | Next: [Move](transform-move) >
+< Previous: [Split Curves](combine-split-curves) | Next: [Move](transform-move) >
 
 # Modeling Menus
 
@@ -41,4 +41,4 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 **[Distribute Vertical Spacing](align-distribute)** - space the selected objects evenly; the Spacing pair evens the GAPS instead, which is what reads as even when the objects are different sizes.
 
-< Previous: [Split (Bake)](combine-split) | Next: [Move](transform-move) >
+< Previous: [Split Curves](combine-split-curves) | Next: [Move](transform-move) >

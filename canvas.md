@@ -29,7 +29,7 @@ The window is split down the middle, with the modeling surface on the left and t
 
 To do that, Locus has to know how big a pixel is on your monitor. It asks the system, which usually knows from the monitor's own data, and the status bar reports the density it used. When the system gives nothing usable, Locus falls back to a nominal 96 pixels per inch and tells you the size is a guess.
 
-Fix that in **Preferences > Interface > Screen calibration**. A bar is drawn at what Locus believes is 100 mm, or 4 inches if that is your unit. Hold a ruler to it and drag the slider until the bar measures true. Each monitor keeps its own setting, and the row follows the window when you drag it to another screen. **Reset** returns to what the system reports.
+Fix that in **Preferences > Interface > Screen calibration**. A bar is drawn at what Locus believes is 100 mm, or 4 inches if that is your unit. Hold a ruler to it and drag the slider until the bar measures true. Each monitor keeps its own setting, and the row follows the window when you drag it to another screen. **Reset** returns to what the system reports, and is greyed out when there is nothing to return to. Dragging the bar back onto the system's own figure is read as not calibrated rather than as a calibration that agrees, so the override is dropped.
 
 ## The grid and axes
 

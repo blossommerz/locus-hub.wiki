@@ -11,7 +11,7 @@
 
 *A regular polygon around a center, sized by a second point.*
 
-<p align="center"><a href="images/diagrams/node-regular-polygon-center-effect.png"><img src="images/diagrams/node-regular-polygon-center-effect.png" width="560" alt="The same center and second point twice: on the left a corner reaches the point, on the right the middle of a side does, giving a larger polygon."></a></p>
+<p align="center"><a href="images/diagrams/node-regular-polygon-center-effect.png"><img src="images/diagrams/node-regular-polygon-center-effect.png" width="560" alt="The same navy center and second point twice. On the left, labeled Measured To: Vertex (0), a corner of the green and orange hexagon reaches the second point. On the right, labeled Measured To: Edge Midpoint (1), the middle of a side reaches it instead, giving a larger polygon."></a></p>
 
 <p align="center"><a href="images/diagrams/node-regular-polygon-center.png"><img src="images/diagrams/node-regular-polygon-center.png" width="334" alt="Regular Polygon: Center node diagram"></a></p>
 

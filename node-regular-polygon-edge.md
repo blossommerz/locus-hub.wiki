@@ -11,7 +11,7 @@
 
 *A regular polygon whose first side is the two points you give it.*
 
-<p align="center"><a href="images/diagrams/node-regular-polygon-edge-effect.png"><img src="images/diagrams/node-regular-polygon-edge-effect.png" width="360" alt="Two neutral points forming one side, with the rest of a hexagon built from them in accent."></a></p>
+<p align="center"><a href="images/diagrams/node-regular-polygon-edge-effect.png"><img src="images/diagrams/node-regular-polygon-edge-effect.png" width="360" alt="Two navy points, numbered 1 and 2 for Corner 1 and Corner 2, forming one side of a hexagon whose green outline and orange fill are built from them."></a></p>
 
 <p align="center"><a href="images/diagrams/node-regular-polygon-edge.png"><img src="images/diagrams/node-regular-polygon-edge.png" width="334" alt="Regular Polygon: Edge node diagram"></a></p>
 

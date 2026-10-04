@@ -59,7 +59,7 @@ The **Hairline-black export** Settings option applies to DXF as well as SVG: wit
 
 ## Export grouping
 
-DXF layers follow the **Export grouping** setting, the same as SVG. See [Export grouping](export-svg#export-grouping).
+DXF layers follow the **Export grouping** setting, the same as SVG. See [Export grouping](preferences#export-grouping).
 
 ## Related
 

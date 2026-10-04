@@ -11,6 +11,8 @@
 
 *Flip which way a curve runs.*
 
+<p align="center"><a href="images/diagrams/node-reverse-direction-effect.png"><img src="images/diagrams/node-reverse-direction-effect.png" width="520" alt="Two rows, each showing the same thing before and after, with an arrow between. The top row is an open green curve carrying green chevrons: on the left they run one way with start at the left end, on the right they run the other way and start has moved to the other end. The bottom row is a closed four-sided region with an orange fill and orange chevrons tracing its boundary: on the left they run one way round it, on the right the other way. The shape itself is identical in all four."></a></p>
+
 <p align="center"><a href="images/diagrams/node-reverse-direction.png"><img src="images/diagrams/node-reverse-direction.png" width="334" alt="Reverse Direction node diagram"></a></p>
 
 **Category:** [Transform](nodes-transform) | **Add menu:** Transform > Reverse Direction

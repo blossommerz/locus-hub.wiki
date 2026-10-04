@@ -19,7 +19,7 @@
 ## Inputs
 
 - **Geometry** (any): the shape to show as a ghost.
-- **Visible** (on/off): enables the ghost; off draws nothing.
+- **Visible** (on/off): enables the ghost; off draws nothing, unless the node is selected.
 - **Numbers** (on/off): shows the per-item number badges.
 
 To tint the ghost, style the geometry *before* it reaches Preview with a [Style](node-style) node - Preview itself no longer carries Fill / Stroke inputs.
@@ -31,6 +31,10 @@ Preview is the one ghost that shows a style. A selected node's own ghost and an 
 Lets you see what you are working on without creating real geometry in the Modeling window. Select a node and its output lights up, but only while it is selected; wire it to Preview and it stays visible while you work.
 
 Preview is the end of a branch: it takes geometry and shows it, and nothing carries on past it. What it draws is a ghost, so you can see it but cannot click, select or build on it. To make real geometry, use a [Realize](node-realize) node.
+
+**Selecting beats the eye.** A Preview with **Visible** turned off draws nothing, with one exception: select it, on the canvas or from its Layers row, and it draws as a highlight for as long as it stays selected. A Preview you have switched off is the one you most need to find again, so selecting it is how you ask what it holds. Deselect it and it goes quiet again.
+
+**An older file rewires itself on opening.** Preview used to pass its input straight out again, so it could sit in the middle of a chain. Opening a document built that way moves the Preview out of the chain: whatever it fed is connected directly to whatever fed it, and the Preview is left hanging off the side as the endpoint it now is. The construction is unchanged, only the wire is, and a Preview inside a [Cluster](node-cluster-input) is rewired the same way. Saving afterwards saves the new shape.
 
 
 < Previous: [Style](node-style) | Next: [Realize](node-realize) >

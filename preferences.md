@@ -28,7 +28,7 @@ The Settings dialog groups its rows into named sections, listed down the left si
 - **Interface**: cursor style, tool tips, command descriptions, selection numbers
 - **Drawing**: nudge step, command sort cap, tick lengths, auto-hide points, locked-object roots
 - **Export**: SVG/DXF hairline export, export grouping
-- **Video**: video recording mode, mouse visualizer
+- **Screencast**: screencast mode, full mouse visualizer
 
 Settings remembers which section you had open last, on this machine. Everything below is grouped the same way; each setting's own heading notes its section.
 
@@ -63,7 +63,7 @@ Turn it off in Settings if you'd rather keep the canvas clean of badges - it doe
 
 ## Screen calibration *(Interface)*
 
-How big a millimeter is on your screen decides what **Actual Size** shows. The row names the monitor this window is on, says where the density came from - calibrated, reported by the system, or a guess - and draws a bar you match against a real ruler. Each monitor keeps its own setting. See [Actual size](canvas#actual-size).
+How big a millimeter is on your screen decides what **Actual Size** shows. The row names the monitor this window is on, says where the density came from - calibrated, reported by the system, or a guess - and draws a bar you match against a real ruler. Each monitor keeps its own setting, and **Reset** puts it back to what the system reports; it is greyed out when there is nothing to put back. Dragging the bar back onto the system's own figure counts as not calibrated rather than as a calibration that happens to agree, so the override is dropped and Reset greys out again. See [Actual size](canvas#actual-size).
 
 ## Nudge step *(Drawing)*
 
@@ -117,11 +117,11 @@ This works alongside **Hairline black**: the colors are read before they are str
 
 Locus remembers your view settings - such as whether the grid and axes are shownsuch as whether the grid, axes, and point labels are shown - so your workspace comes back the way you left it between sessions.
 
-## Video
+## Screencast
 
-Off by default. Turn on **Video recording mode** and Locus overlays a small **keystroke chip** - key caps plus the command name - in the **lower-left corner** of the window every time you press a modifier shortcut, for recording screencasts and tutorials. It's a passive overlay: it never intercepts the keystroke, so the app behaves identically whether it's on or off. See [Keyboard shortcuts](shortcuts#keystroke-overlay-video-recording-mode) for what it looks like.
+Off by default. Turn on **Screencast mode** and Locus overlays a small **keystroke chip** - key caps plus the command name - in the **lower-left corner** of the window every time you press a modifier shortcut, for recording screencasts and tutorials. It's a passive overlay: it never intercepts the keystroke, so the app behaves identically whether it's on or off. See [Keyboard shortcuts](shortcuts#keystroke-overlay-screencast-mode) for what it looks like.
 
-A second toggle, **Full mouse visualizer**, only matters while Video recording mode is on: it pins a mouse-button indicator in the **lower-left corner** of the window alongside the keystroke chips. Turn it off and scrolling shows a small wheel icon at the cursor instead, and the keystroke chips drop down to take its place.
+A second toggle, **Full mouse visualizer**, only matters while Screencast mode is on: it pins a mouse-button indicator in the **lower-left corner** of the window alongside the keystroke chips. Turn it off and scrolling shows a small wheel icon at the cursor instead, and the keystroke chips drop down to take its place.
 
 > [!TIP]
 > Most preferences apply the moment you change them. The one exception is language, which reloads the window so every menu and label rebuilds - see [Language & internationalization](internationalization). Your drawing comes back with the reload, unsaved changes included, so switching the language never costs you work. In the rare case a drawing is too large to carry across (very large embedded images), Locus asks first with the same Save / Discard / Cancel choice as New and Open; Cancel keeps the current language.

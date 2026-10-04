@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](nodes-combine) > Difference
 
-< Previous: [Intersect](node-intersect) | Next: [Split (Bake)](node-split) >
+< Previous: [Intersect](node-intersect) | Next: [Split Regions](node-split) >
 
 # Node Library
 
@@ -33,7 +33,7 @@ Cuts one region out of another: whatever B covers is removed from A, and what is
 Order matters here, unlike [Union](node-union) and [Intersect](node-intersect). The first region wired in is the one being cut; swap the two and you get the opposite piece. Both inputs have to be regions, so run [Region: Curves](node-region) first if you have loose curves.
 
 
-< Previous: [Intersect](node-intersect) | Next: [Split (Bake)](node-split) >
+< Previous: [Intersect](node-intersect) | Next: [Split Regions](node-split) >
 
 ## Related
 
