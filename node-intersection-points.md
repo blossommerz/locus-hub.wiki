@@ -11,7 +11,7 @@
 
 *A point wherever the boundaries of the two inputs cross (lines, circles, arcs, regions).*
 
-<p align="center"><a href="images/diagrams/node-intersection-points-effect.png"><img src="images/diagrams/node-intersection-points-effect.png" width="440" alt="Two overlapping circles with accent dots at the two points where their boundaries cross, labeled intersection points - the node outputs the crossing points, not the shared area"></a></p>
+<p align="center"><a href="images/diagrams/node-intersection-points-effect.png"><img src="images/diagrams/node-intersection-points-effect.png" width="440" alt="Two overlapping circles with point blue dots at the two points where their boundaries cross, labeled intersection points - the node outputs the crossing points, not the shared area"></a></p>
 
 <p align="center"><a href="images/diagrams/node-intersection-points.png"><img src="images/diagrams/node-intersection-points.png" width="334" alt="Intersection Points node diagram"></a></p>
 

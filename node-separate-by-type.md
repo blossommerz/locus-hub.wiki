@@ -11,7 +11,7 @@
 
 *Split geometry into its loose points, open curves, and closed regions.*
 
-<p align="center"><a href="images/diagrams/node-separate-by-type-effect.png"><img src="images/diagrams/node-separate-by-type-effect.png" width="560" alt="A mixed bundle (a point, an open curve, a closed region) split into three accent streams labeled Points, Curves, Regions."></a></p>
+<p align="center"><a href="images/diagrams/node-separate-by-type-effect.png"><img src="images/diagrams/node-separate-by-type-effect.png" width="560" alt="A mixed bundle (a point, an open curve, a closed region) split into three streams labeled Points in point blue, Curves in curve green, and Regions in region orange."></a></p>
 
 <p align="center"><a href="images/diagrams/node-separate-by-type.png"><img src="images/diagrams/node-separate-by-type.png" width="334" alt="Separate by Type node diagram"></a></p>
 

@@ -18,8 +18,8 @@
 
 ## Inputs
 
-- **A** (number): the first operand.
-- **B** (number): the second operand.
+- **A** (number, editable): the first operand.
+- **B** (number, editable): the second operand.
 
 > [!NOTE]
 > Any operand that stands for a length is in **millimeters**, like every other number on the node side. To read a result out in another unit, multiply by one of the conversion constants: `value x mmtoin` gives inches, `area x sqmmtosqin` gives square inches. See [Constants & unit conversions](constants).

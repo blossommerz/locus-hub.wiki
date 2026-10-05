@@ -27,7 +27,7 @@ Like [Weave](node-weave), this node has a **Calculate** button and does nothing 
 
 - **Calculate** (trigger): the button.
 - **Geometry** (any): the lattice, broken at its crossings by [Split Curves](node-split-curves). Without that pass there are no meetings of ends to count and the census comes back empty.
-- **Tol** (number, 0.001): how close two ends must be to count as the same meeting point. The same meaning as Weave's Tol, with a tighter default, so a census run at the default is stricter than a weave run at its own.
+- **Tol** (number, editable, 0.001): how close two ends must be to count as the same meeting point. The same meaning as Weave's Tol, with a tighter default, so a census run at the default is stricter than a weave run at its own.
 
 ## Outputs
 

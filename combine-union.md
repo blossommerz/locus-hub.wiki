@@ -11,7 +11,7 @@
 
 *Merge two regions into one.*
 
-<p align="center"><a href="images/diagrams/node-combine-union-effect.png"><img src="images/diagrams/node-combine-union-effect.png" width="420" alt="Two overlapping circular regions merged into one; the outer boundary is the accent result, the original circles shown as neutral outlines."></a></p>
+<p align="center"><a href="images/diagrams/node-combine-union-effect.png"><img src="images/diagrams/node-combine-union-effect.png" width="420" alt="Two overlapping circular regions merged into one; the outer boundary is the result, in region orange, the original circles shown as neutral outlines."></a></p>
 
 **Menu:** Combine > Union  |  **Node:** [Union](node-union)  |  **In depth:** [Regions & booleans](regions-booleans)
 

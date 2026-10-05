@@ -44,7 +44,10 @@ Two things follow from the result being parked rather than computed. It is **not
 - **Overshoot TL, TR, BL, BR** (0.5 each): how far each of the shadow's four corners reaches past the crossing. At 0 they stop dead at the inset and the shadow reads as a stubby bar; pushed out a little, the strand beneath looks properly tucked under.
 - **Tangent Tol** (25 degrees): how tight a tangency has to be to be read as one. Explained below.
 - **Edge Cleanup** (0): a margin inside the Boundary. A shadow whose middle lands within it is dropped too, which is what clears the half-formed shadows along a border.
-- **Flip** (boolean): swap over and under everywhere at once.
+- **Flip** (on/off): swap over and under everywhere at once.
+
+Every number above is an **editable** field on the node, so you can type a value straight
+into it or wire one in; the figure in brackets is its default.
 
 ## Outputs
 

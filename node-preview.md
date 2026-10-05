@@ -19,8 +19,13 @@
 ## Inputs
 
 - **Geometry** (any): the shape to show as a ghost.
-- **Visible** (on/off): enables the ghost; off draws nothing, unless the node is selected.
-- **Numbers** (on/off): shows the per-item number badges.
+- **Visible** (on/off): enables the ghost; off draws nothing, unless the node is selected. On by default.
+- **Numbers** (on/off): shows the per-item number badges. Off by default.
+
+## Outputs
+
+None. Preview is an endpoint: it declares no output socket at all, so nothing can be wired
+onward from it. That is what makes it the end of a branch rather than a link in a chain.
 
 To tint the ghost, style the geometry *before* it reaches Preview with a [Style](node-style) node - Preview itself no longer carries Fill / Stroke inputs.
 

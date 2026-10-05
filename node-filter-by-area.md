@@ -11,7 +11,7 @@
 
 *Keep or reject closed regions by area. Points and open curves always pass through to Selected.*
 
-<p align="center"><a href="images/diagrams/node-filter-by-area-effect.png"><img src="images/diagrams/node-filter-by-area-effect.png" width="500" alt="Four regions of different sizes; the two mid-sized ones are kept in accent, the too-small and too-big ones greyed out."></a></p>
+<p align="center"><a href="images/diagrams/node-filter-by-area-effect.png"><img src="images/diagrams/node-filter-by-area-effect.png" width="500" alt="Four regions of different sizes; the two mid-sized ones are kept in region orange, the too-small and too-big ones greyed out."></a></p>
 
 <p align="center"><a href="images/diagrams/node-filter-by-area.png"><img src="images/diagrams/node-filter-by-area.png" width="334" alt="Select by Area node diagram"></a></p>
 

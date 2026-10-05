@@ -11,7 +11,7 @@
 
 *Remove needle/sliver artifacts: weld coincident vertices, remove spikes (the whiskers a near-tangent boolean clip leaves), and drop contours below a minimum area.*
 
-<p align="center"><a href="images/diagrams/node-cleanup-effect.png"><img src="images/diagrams/node-cleanup-effect.png" width="520" alt="A messy polygon with a thin whisker spike, cleaned into a tidy accent polygon."></a></p>
+<p align="center"><a href="images/diagrams/node-cleanup-effect.png"><img src="images/diagrams/node-cleanup-effect.png" width="520" alt="A messy polygon with a thin whisker spike, cleaned into a tidy region in region orange."></a></p>
 
 <p align="center"><a href="images/diagrams/node-cleanup.png"><img src="images/diagrams/node-cleanup.png" width="334" alt="Cleanup node diagram"></a></p>
 

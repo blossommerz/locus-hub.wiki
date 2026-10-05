@@ -22,7 +22,9 @@ Wrap a set of nodes in a **Group**: a colored, labeled box drawn behind them tha
 
 ## Relays
 
-A **Relay** is a small pass-through capsule that reroutes and labels a wire without changing its value. Double-click a wire to splice one in, then right-click it to Insert, Rename, or Delete. Use relays to give a long connection a name, or to bend it cleanly around other nodes.
+A **Relay** is a small pass-through capsule that reroutes and labels a wire without changing its value. Double-click a wire to splice one in, then right-click it to Insert, Rename, or Delete. Use relays to give a long connection a name, or to bend it cleanly around other nodes. A new relay arrives already named after the node feeding it, so splicing one into a long wire labels that connection without you typing anything; rename it when the upstream name is not what you want the wire called.
+
+A relay is the one node you cannot add from the node menu - splicing a wire is the only way to make one - which is why it lives here rather than in the [node library](node-library). It carries whatever the wire carries and passes it through unchanged, so adding or removing one never alters a result.
 
 ## Tidy Layout
 

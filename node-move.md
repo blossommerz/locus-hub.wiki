@@ -11,7 +11,7 @@
 
 *Copy geometry stepped along a from->to vector (n copies); the geometry-vector twin of Translate XY.*
 
-<p align="center"><a href="images/diagrams/node-move-effect.png"><img src="images/diagrams/node-move-effect.png" width="520" alt="Move effect: an L-shape stepped along a From-to-To vector into repeated copies, the original in neutral ink and the moved copies in accent."></a></p>
+<p align="center"><a href="images/diagrams/node-move-effect.png"><img src="images/diagrams/node-move-effect.png" width="520" alt="Move effect: an L-shape stepped along a From-to-To vector into repeated copies, the original in neutral ink and the moved copies in blue."></a></p>
 
 <p align="center"><a href="images/diagrams/node-move.png"><img src="images/diagrams/node-move.png" width="334" alt="Move node diagram"></a></p>
 
@@ -24,8 +24,8 @@
 - **From** (point): the start of the step vector.
 - **To** (point): the end of the step vector; the step is To - From.
 - **Vector** (any): the step given as one object instead of two points. Wire a **segment** in and its own start-to-end is the displacement, so where the segment sits is irrelevant and only its direction and length count. **Vector wins whenever it is wired**, which makes From and To the fallback. A bare **point** wired here is a location rather than a displacement, so it gets measured from **From**.
-- **Count** (number): how many copies to make; copy k is offset by k x the step.
-- **Add OG** (on/off): also keep the original alongside the copies.
+- **Count** (number, editable): how many copies to make; copy k is offset by k x the step. Default 1.
+- **Add OG** (on/off): also keep the original alongside the copies. Off by default.
 
 ## A segment is a displacement
 

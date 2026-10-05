@@ -11,7 +11,7 @@
 
 *A point where two objects cross.*
 
-<p align="center"><a href="images/diagrams/node-intersection-points-effect.png"><img src="images/diagrams/node-intersection-points-effect.png" width="440" alt="Two overlapping circles with accent dots at the two points where their boundaries cross."></a></p>
+<p align="center"><a href="images/diagrams/node-intersection-points-effect.png"><img src="images/diagrams/node-intersection-points-effect.png" width="440" alt="Two overlapping circles with point blue dots at the two points where their boundaries cross."></a></p>
 
 **Menu:** Construct > Points: Intersection  |  **Node:** [Intersection Points](node-intersection-points)  |  **In depth:** [Canvas basics](canvas)
 

@@ -11,7 +11,7 @@
 
 *Reflect geometry across an axis line through Axis Start -> Axis End; Add OG keeps the original alongside the mirror.*
 
-<p align="center"><a href="images/diagrams/node-mirror-effect.png"><img src="images/diagrams/node-mirror-effect.png" width="520" alt="Mirror effect: an input shape reflected across the axis into its handed twin - the original in neutral ink, the reflection in accent, and the axis running from Axis Start to Axis End."></a></p>
+<p align="center"><a href="images/diagrams/node-mirror-effect.png"><img src="images/diagrams/node-mirror-effect.png" width="520" alt="Mirror effect: an input shape reflected across the axis into its handed twin - the original in neutral ink, the reflection in blue, and the axis running from Axis Start to Axis End."></a></p>
 
 <p align="center"><a href="images/diagrams/node-mirror.png"><img src="images/diagrams/node-mirror.png" width="334" alt="Mirror node diagram"></a></p>
 

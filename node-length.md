@@ -11,7 +11,7 @@
 
 *The total length of the input curves: a segment, an arc, or a whole contour's perimeter (line + arc pieces summed).*
 
-<p align="center"><a href="images/diagrams/node-length-effect.png"><img src="images/diagrams/node-length-effect.png" width="440" alt="A wavy contour with its total length read out as an accent value, 41.2 mm."></a></p>
+<p align="center"><a href="images/diagrams/node-length-effect.png"><img src="images/diagrams/node-length-effect.png" width="440" alt="A wavy contour with its total length read out as a number purple value, 41.2 mm."></a></p>
 
 <p align="center"><a href="images/diagrams/node-length.png"><img src="images/diagrams/node-length.png" width="334" alt="Length node diagram"></a></p>
 

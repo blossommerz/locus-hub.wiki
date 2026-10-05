@@ -11,7 +11,7 @@
 
 *Put the selected objects on the clipboard.*
 
-<p align="center"><a href="images/diagrams/node-clipboard-paste-effect.png"><img src="images/diagrams/node-clipboard-paste-effect.png" width="480" alt="An L-shape and its copy dropped beside it in accent, joined by an arrow."></a></p>
+<p align="center"><a href="images/diagrams/node-clipboard-paste-effect.png"><img src="images/diagrams/node-clipboard-paste-effect.png" width="480" alt="An L-shape and its copy dropped beside it in blue, joined by an arrow."></a></p>
 
 **Menu:** Edit > Copy  |  **In depth:** [Duplicate, detach & ownership](duplicate-detach)
 

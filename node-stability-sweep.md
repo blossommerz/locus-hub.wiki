@@ -31,9 +31,9 @@ Like the other two weave nodes, this one has a **Calculate** button and does not
 
 - **Calculate** (trigger): the button.
 - **Geometry** (any): the lattice, broken at its crossings by [Split Curves](node-split-curves).
-- **Tol Min** (number, 0.001): the smallest tolerance to try. Must be zero or more.
-- **Tol Max** (number, 1): the largest. Must be greater than Tol Min.
-- **Steps** (number, 24): how many tolerances to try across that range, at least 2. Each step is a full pass over the lattice, so the count is capped at 500; a plateau shows up in tens of steps, not hundreds, and the default is plenty for most patterns.
+- **Tol Min** (number, editable, 0.001): the smallest tolerance to try. Must be zero or more.
+- **Tol Max** (number, editable, 1): the largest. Must be greater than Tol Min.
+- **Steps** (number, editable, 24): how many tolerances to try across that range, at least 2. Each step is a full pass over the lattice, so the count is capped at 500; a plateau shows up in tens of steps, not hundreds, and the default is plenty for most patterns.
 
 ## Outputs
 

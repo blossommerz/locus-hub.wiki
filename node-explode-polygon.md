@@ -15,7 +15,7 @@
 
 *A closed shape's corner points and edge segments.*
 
-<p align="center"><a href="images/diagrams/node-explode-polygon-effect.png"><img src="images/diagrams/node-explode-polygon-effect.png" width="460" alt="A rectangle exploded into its corner points and its edge segments, both accent."></a></p>
+<p align="center"><a href="images/diagrams/node-explode-polygon-effect.png"><img src="images/diagrams/node-explode-polygon-effect.png" width="460" alt="A pentagon region, its interior pale region orange, exploded into its five corner points in point blue and its five edge segments in curve green."></a></p>
 
 <p align="center"><a href="images/diagrams/node-explode-polygon.png"><img src="images/diagrams/node-explode-polygon.png" width="334" alt="Explode Rectangle / Polygon node diagram"></a></p>
 

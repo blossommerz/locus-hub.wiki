@@ -11,7 +11,7 @@
 
 *The point halfway between two points (pairs lists index-for-index).*
 
-<p align="center"><a href="images/diagrams/node-midpoint-effect.png"><img src="images/diagrams/node-midpoint-effect.png" width="400" alt="Two points with the accent midpoint marked exactly halfway between them."></a></p>
+<p align="center"><a href="images/diagrams/node-midpoint-effect.png"><img src="images/diagrams/node-midpoint-effect.png" width="400" alt="Two points with the midpoint marked in point blue exactly halfway between them."></a></p>
 
 <p align="center"><a href="images/diagrams/node-midpoint.png"><img src="images/diagrams/node-midpoint.png" width="334" alt="Midpoint node diagram"></a></p>
 

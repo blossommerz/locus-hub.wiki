@@ -11,7 +11,7 @@
 
 *The point halfway between two points.*
 
-<p align="center"><a href="images/diagrams/node-midpoint-effect.png"><img src="images/diagrams/node-midpoint-effect.png" width="440" alt="Two points A and B joined by a segment, with the accent midpoint at the center and equal ticks on each half."></a></p>
+<p align="center"><a href="images/diagrams/node-midpoint-effect.png"><img src="images/diagrams/node-midpoint-effect.png" width="440" alt="Two points A and B joined by a segment, with the point blue midpoint at the center and equal ticks on each half."></a></p>
 
 **Menu:** Construct > Point: Midpoint  |  **Node:** [Midpoint](node-midpoint)  |  **In depth:** [Points](points)
 

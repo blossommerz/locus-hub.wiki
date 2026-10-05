@@ -11,7 +11,7 @@
 
 *The radius of a circle or arc (exact), or a segment's length, pulled out as a number.*
 
-<p align="center"><a href="images/diagrams/node-radius-effect.png"><img src="images/diagrams/node-radius-effect.png" width="340" alt="A circle with an accent radius spoke and its radius read out as 14.0 mm."></a></p>
+<p align="center"><a href="images/diagrams/node-radius-effect.png"><img src="images/diagrams/node-radius-effect.png" width="340" alt="A circle with a number purple radius spoke and its radius read out as 14.0 mm."></a></p>
 
 <p align="center"><a href="images/diagrams/node-radius.png"><img src="images/diagrams/node-radius.png" width="334" alt="Radius node diagram"></a></p>
 

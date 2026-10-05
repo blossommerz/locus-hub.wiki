@@ -11,7 +11,7 @@
 
 *Split geometry into two streams on a true or false.*
 
-<p align="center"><a href="images/diagrams/node-select-by-condition-effect.png"><img src="images/diagrams/node-select-by-condition-effect.png" width="500" alt="Five squares of mixed sizes splitting into an accent Selected row and a grey Unselected row."></a></p>
+<p align="center"><a href="images/diagrams/node-select-by-condition-effect.png"><img src="images/diagrams/node-select-by-condition-effect.png" width="500" alt="Five squares of mixed sizes splitting into a Selected row in region orange and a grey Unselected row."></a></p>
 
 <p align="center"><a href="images/diagrams/node-select-by-condition.png"><img src="images/diagrams/node-select-by-condition.png" width="334" alt="Select by Condition node diagram"></a></p>
 

@@ -15,7 +15,7 @@
 
 *A circle's center and radius.*
 
-<p align="center"><a href="images/diagrams/node-explode-circle-effect.png"><img src="images/diagrams/node-explode-circle-effect.png" width="380" alt="A circle with its Center extracted as an accent point and a dashed Radius spoke."></a></p>
+<p align="center"><a href="images/diagrams/node-explode-circle-effect.png"><img src="images/diagrams/node-explode-circle-effect.png" width="380" alt="A circle with its Center extracted as a point blue point and a dashed Radius spoke."></a></p>
 
 <p align="center"><a href="images/diagrams/node-explode-circle.png"><img src="images/diagrams/node-explode-circle.png" width="334" alt="Explode Circle node diagram"></a></p>
 

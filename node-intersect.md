@@ -11,7 +11,7 @@
 
 *Keep only the area common to regions A and B.*
 
-<p align="center"><a href="images/diagrams/node-combine-intersect-effect.png"><img src="images/diagrams/node-combine-intersect-effect.png" width="420" alt="Two overlapping regions; only the lens-shaped overlap is kept as the accent result."></a></p>
+<p align="center"><a href="images/diagrams/node-combine-intersect-effect.png"><img src="images/diagrams/node-combine-intersect-effect.png" width="420" alt="Two overlapping regions; only the lens-shaped overlap is kept as the result in region orange."></a></p>
 
 <p align="center"><a href="images/diagrams/node-intersect.png"><img src="images/diagrams/node-intersect.png" width="334" alt="Intersect node diagram"></a></p>
 

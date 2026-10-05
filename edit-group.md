@@ -11,7 +11,7 @@
 
 *Group selected objects into a folder in the Layers panel.*
 
-<p align="center"><a href="images/diagrams/node-edit-group-effect.png"><img src="images/diagrams/node-edit-group-effect.png" width="470" alt="Three objects enclosed by a dashed accent box - bundled into one group folder."></a></p>
+<p align="center"><a href="images/diagrams/node-edit-group-effect.png"><img src="images/diagrams/node-edit-group-effect.png" width="470" alt="Three objects enclosed by a dashed group blue box, grouped into one."></a></p>
 
 **Menu:** Edit > Group  |  **In depth:** [The Layers panel](layers-panel)
 

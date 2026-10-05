@@ -11,7 +11,7 @@
 
 *Stamp a copy of a geometry onto every point in a list; its Base Point lands on each point (centroid if unwired).*
 
-<p align="center"><a href="images/diagrams/node-place-effect.png"><img src="images/diagrams/node-place-effect.png" width="540" alt="Place effect: one L-shaped geometry stamped unchanged onto every point of a 3-by-2 grid, the original in neutral ink and the placed copies in accent, each landing by its base point."></a></p>
+<p align="center"><a href="images/diagrams/node-place-effect.png"><img src="images/diagrams/node-place-effect.png" width="540" alt="Place effect: one L-shaped geometry stamped unchanged onto every point of a 3-by-2 grid, the original in neutral ink and the placed copies in blue, each landing by its base point."></a></p>
 
 <p align="center"><a href="images/diagrams/node-place.png"><img src="images/diagrams/node-place.png" width="334" alt="Place node diagram"></a></p>
 

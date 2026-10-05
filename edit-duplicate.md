@@ -11,7 +11,7 @@
 
 *An independent copy of the selection, beside the original.*
 
-<p align="center"><a href="images/diagrams/node-edit-duplicate-effect.png"><img src="images/diagrams/node-edit-duplicate-effect.png" width="470" alt="An original shape and an offset accent copy, joined by a short arrow."></a></p>
+<p align="center"><a href="images/diagrams/node-edit-duplicate-effect.png"><img src="images/diagrams/node-edit-duplicate-effect.png" width="470" alt="An original shape and an offset copy in blue, joined by a short arrow."></a></p>
 
 **Menu:** Edit > Duplicate  |  **In depth:** [Duplicate, detach & ownership](duplicate-detach)
 

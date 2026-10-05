@@ -11,7 +11,7 @@
 
 *The perimeter of the input: every edge with only one neighbor (interior/shared edges have two).*
 
-<p align="center"><a href="images/diagrams/node-select-outer-edges-effect.png"><img src="images/diagrams/node-select-outer-edges-effect.png" width="420" alt="A rectangle split into four cells; the outer perimeter edges are accent, the shared interior edges greyed."></a></p>
+<p align="center"><a href="images/diagrams/node-select-outer-edges-effect.png"><img src="images/diagrams/node-select-outer-edges-effect.png" width="420" alt="A rectangle split into four cells, each filled pale region orange with the shared interior edges in region orange; the outer perimeter edges, which are what the node hands back, are curve green."></a></p>
 
 <p align="center"><a href="images/diagrams/node-select-outer-edges.png"><img src="images/diagrams/node-select-outer-edges.png" width="334" alt="Select Outer Edges node diagram"></a></p>
 

@@ -87,7 +87,7 @@ A searchable list of every command and node, each with a short description. It a
 
 Pinned along the bottom of the Modeling viewport is a **status bar** with three zones:
 
-<p align="center"><a href="images/interface-tour/statusbar.png"><img src="images/interface-tour/statusbar.png" width="100%" alt="The status bar: a left zone filled with the theme accent reading 'Circle: Center Point - click a center', a middle zone reading 'Saved', and a right zone showing 'Locus Studio v0.1.335'"></a></p>
+<p align="center"><a href="images/interface-tour/statusbar.png"><img src="images/interface-tour/statusbar.png" width="100%" alt="The status bar: a highlighted left zone reading 'Circle: Center Point - click a center', a middle zone reading 'Saved', and a right zone showing 'Locus Studio v0.1.335'"></a></p>
 
 - **Left: the active command.** When a tool or command is live, this fills with your theme accent and shows the command and its next-input prompt ("click a center", "click the second point"). Idle, it reads a muted **Ready**. It's the at-a-glance answer to "is a command running, and what does it want next?"
 - **Middle: messages.** Transient notices - saved, exported, warnings - appear here and fade.
