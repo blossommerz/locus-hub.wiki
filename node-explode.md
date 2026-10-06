@@ -89,11 +89,20 @@ Explode peels one layer at a time rather than flattening. Wire one of these sock
 
 Geometry that came from a node is taken apart by that node's own record, so the sockets become the maker's inputs. The example is geometry from a Rectangular Grid, which gives back its counts and spacings. Those are things the shape alone could never tell you.
 
-## A lone point, or nothing
+## A point
 
-<p align="center"><a href="images/diagrams/node-explode-kind-point.png"><img src="images/diagrams/node-explode-kind-point.png" width="334" alt="Explode with a single point wired in: one Geometry socket out."></a></p>
+<p align="center"><a href="images/diagrams/node-explode-kind-point.png"><img src="images/diagrams/node-explode-kind-point.png" width="334" alt="Explode with a single point wired in: X and Y number sockets out."></a></p>
 
-A point is already as simple as it gets, so it passes straight through. Empty geometry does the same rather than failing.
+A point has no parts to take apart, but it does have a position, so that is what Explode
+hands back: **X** and **Y**, as two numbers.
+
+This is the same question [Separate XY](node-separate-xy) was built to answer, and asking it
+through Explode means one node answers it alongside every other shape. Separate XY is
+**retired** for that reason. It still loads, so documents built with it keep working, but use
+Explode for anything new.
+
+Empty geometry is the other end of the scale: nothing to report, so it passes through as
+Geometry rather than failing.
 
 ## Replaces the six per-type nodes
 

@@ -265,13 +265,13 @@
     - [Series](node-series)
   - **Lists**
     - [Collect](node-collect)
+    - [Flatten](node-flatten)
     - [Item at Index](node-item-at-index)
     - [List Length](node-list-length)
     - [Reverse](node-reverse)
     - [Shift](node-shift)
     - [Sort](node-sort)
     - [Select Range](node-keep-range)
-    - [Separate XY](node-separate-xy)
   - **Select**
     - [Separate by Type](node-separate-by-type)
     - [Select by Area](node-filter-by-area)

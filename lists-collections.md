@@ -75,14 +75,12 @@ These compose: **Sort** by Area, then **Select Range** `Start 0, Count 3`, and y
 
 Loose points inside a group travel with the member they belong to, not as items of their own. A group of four tiles, each holding its own corner points, reads as four items rather than twenty, so [List Length](node-list-length), [Item at Index](node-item-at-index) and the variant nodes all see the tiles.
 
-## One level of nesting: a list of groups
+## Nesting: groups inside groups
 
-Sometimes an item is itself made of several parts - a tile built from several regions. Locus supports **one level of nesting** so a list can hold whole multi-region tiles as its members, rather than flattening everything into loose regions.
+Sometimes an item is itself made of several parts - a tile built from several regions. A collection holds those whole tiles as its members rather than scattering everything into loose regions, and a group can itself hold a group, **as deep as you build it**. There is no fixed limit.
 
 This matters when your members are compound shapes. With nesting, List Length counts the **tiles** (not their inner regions), Item at Index hands you a whole tile intact, and a scatter keeps each tile's regions together as it places them. A flat, single-region collection behaves exactly as before.
 
-> [!CAUTION]
-> **Confirm against the build**
-> Nesting currently goes one level deep - a list of groups. Deeper trees, and paths on points and rays, may not be present in your version; confirm against what your node graph reports.
+Nesting is a structure, not a cage: [Flatten](node-flatten) takes it off again. Its **Levels** input is how far down to go, counting from the outside in, and 0 means all the way. So a collection of tiles flattened one level gives you the tiles' parts as items, while the parts that were themselves groups stay grouped.
 
 < Previous: [Keeping the node graph tidy](organizing) | Next: [Constants & unit conversions](constants) >

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Separate by Type
 
-< Previous: [Separate XY](node-separate-xy) | Next: [Select by Area](node-filter-by-area) >
+< Previous: [Select Range](node-keep-range) | Next: [Select by Area](node-filter-by-area) >
 
 # Node Library
 
@@ -37,4 +37,4 @@ Most of the tangles in a graph come from geometry arriving mixed when a node dow
 Any of the three outputs can be left unwired, and that part of the geometry simply goes no further.
 
 
-< Previous: [Separate XY](node-separate-xy) | Next: [Select by Area](node-filter-by-area) >
+< Previous: [Select Range](node-keep-range) | Next: [Select by Area](node-filter-by-area) >

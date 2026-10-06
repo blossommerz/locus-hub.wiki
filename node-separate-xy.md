@@ -1,11 +1,16 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Separate XY
 
-< Previous: [Select Range](node-keep-range) | Next: [Separate by Type](node-separate-by-type) >
+< Previous: [Explode](node-explode) | Next: [Explode](node-explode) >
 
 # Node Library
 
 <!-- /breadcrumb -->
+
+> [!IMPORTANT]
+> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which
+> takes a point apart into the same X and Y numbers and answers for every other shape as
+> well. Documents built with this node still open and still work.
 
 <h1><img src="images/icons/node-separate-xy.png" width="60" alt="Separate XY node icon">&nbsp;&nbsp;&nbsp;Separate XY (node)</h1>
 
@@ -34,4 +39,4 @@ Pulls a point apart into its two numbers, so a coordinate can be used as a value
 It reads one point, the first, so wiring a list in gives you the coordinates of its first point and nothing else.
 
 
-< Previous: [Select Range](node-keep-range) | Next: [Separate by Type](node-separate-by-type) >
+< Previous: [Explode](node-explode) | Next: [Explode](node-explode) >

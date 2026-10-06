@@ -49,6 +49,8 @@ Handling several items at once. A node graph carries collections rather than sin
 
 <img src="images/icons/node-collect.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Collect](node-collect)** - gather inputs into one list; each item stays separate (grows a socket as you connect).
 
+**[Flatten](node-flatten)** - dissolve groups so their parts become items of their own; Levels sets how many levels deep, 0 meaning all of them.
+
 <img src="images/icons/node-item-at-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Item at Index](node-item-at-index)** - pull one item out of a list by its position (0-based; negative counts from the end).
 
 <img src="images/icons/node-list-length.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[List Length](node-list-length)** - how many items a list/collection holds (each region, curve, point, or ray is one item, the same split Item at Index uses); feed it into a Random Max or an Array count.
@@ -61,7 +63,6 @@ Handling several items at once. A node graph carries collections rather than sin
 
 <img src="images/icons/node-keep-range.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Range](node-keep-range)** - keep a contiguous run of items (Start to Start+Count); the rest go to Unselected.
 
-<img src="images/icons/node-separate-xy.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Separate XY](node-separate-xy)** - split a point into its X and Y numbers (two number outputs).
 
 <h2><img src="images/icons/menu-select.png" width="44" align="middle" alt="">&nbsp;&nbsp;Select</h2>
 

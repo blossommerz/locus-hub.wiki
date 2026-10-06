@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Select Range
 
-< Previous: [Sort](node-sort) | Next: [Separate XY](node-separate-xy) >
+< Previous: [Sort](node-sort) | Next: [Separate by Type](node-separate-by-type) >
 
 # Node Library
 
@@ -32,7 +32,7 @@ Select Range takes a **slice** of a list by position - items Start through Start
 
 It's the contiguous-run member of the keep family: [Select Every Nth](node-filter-by-index) thins by a step, [Select by Pattern](node-keep-by-pattern) selects by a mask, and Select Range takes a solid block.
 
-< Previous: [Sort](node-sort) | Next: [Separate XY](node-separate-xy) >
+< Previous: [Sort](node-sort) | Next: [Separate by Type](node-separate-by-type) >
 
 ## Related
 
