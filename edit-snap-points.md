@@ -35,7 +35,7 @@ So a point wins over a crossing even when the crossing is nearer, which is delib
 
 **Hidden points still catch.** The construction under a figure is usually hidden, and snapping to it is how you keep building on it, so hiding something does not take it out of the snap set. If a drag keeps landing somewhere you cannot see, a hidden point is why.
 
-**A point cannot snap to its travelling companions.** When a drag moves several points at once, all of them are left out of the snap set, so the group cannot collapse onto itself and a point cannot chase its own old position.
+**A point cannot snap to its traveling companions.** When a drag moves several points at once, all of them are left out of the snap set, so the group cannot collapse onto itself and a point cannot chase its own old position.
 
 Guides snap to points too, with the same priority: drag a guide and it lands on a point or a crossing rather than wherever the cursor stopped.
 

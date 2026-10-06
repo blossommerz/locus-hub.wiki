@@ -19,7 +19,7 @@ The tool asks how many sides first, then takes the center and the middle of one 
 
 CAD calls this *circumscribed*, meaning the polygon sits outside a circle that touches its sides. The button says what you click instead: those words describe a circle you cannot see, and this one - the *circumscribed* case - has the smaller radius of the two, which is the opposite of how the name reads.
 
-Use it when what matters is how wide the shape is across its flats: a nut, a tile that has to meet its neighbours edge to edge, a piece cut to a given width.
+Use it when what matters is how wide the shape is across its flats: a nut, a tile that has to meet its neighbors edge to edge, a piece cut to a given width.
 
 ## The difference from the other center tool
 

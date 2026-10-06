@@ -15,7 +15,7 @@
 
 **Menu:** Edit > Paste  |  **In depth:** [Duplicate, detach & ownership](duplicate-detach)
 
-Paste drops the copies in beside the originals, in a folder of their own. They are independent from the moment they land: moving the originals afterwards does not move them.
+Paste drops the copies in beside the originals, in a folder of their own. They are independent from the moment they land: moving the originals afterward does not move them.
 
 The construction comes with them, hidden if the original's was hidden. So if you had tidied the scaffolding out of sight before copying, the copy arrives tidy too instead of putting it all back on screen.
 

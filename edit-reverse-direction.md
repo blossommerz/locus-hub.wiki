@@ -17,7 +17,7 @@
 
 Select whatever you want turned round and run it. One undo step covers the lot.
 
-Reversing changes no shape. The same geometry is simply travelled the other way, so the drawing looks identical before and after. Turn on [Show Curve Direction](view-show-curve-direction) if you want to watch it happen.
+Reversing changes no shape. The same geometry is simply traveled the other way, so the drawing looks identical before and after. Turn on [Show Curve Direction](view-show-curve-direction) if you want to watch it happen.
 
 ## Why direction is worth changing
 

@@ -55,7 +55,7 @@ Dimensions are exported as real, baked geometry - extension lines, the dimension
 - **Arrowheads are baked as actual filled shapes**, not SVG `<marker>` elements. Markers are a web-only convenience that import lossily into Illustrator and don't survive DXF or other vector importers; a baked filled triangle (or open arrow / tick) round-trips unchanged. The head style, per-end on/off, and size come from the dimension's **Heads** setting: see [Dimensions](dimensions).
 - **They sit on their own `Annotations` layer**, so a downstream toolchain can simply ignore them while your geometry goes through.
 
-A dashed dimension line is honoured in SVG; [DXF](export-dxf) collapses it to solid.
+A dashed dimension line is honored in SVG; [DXF](export-dxf) collapses it to solid.
 
 ## Reference images don't export
 

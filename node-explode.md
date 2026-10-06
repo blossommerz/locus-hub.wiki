@@ -23,7 +23,7 @@ The sockets are not fixed. They follow whatever is wired in, because exploding i
 
 ## What it is for
 
-Constructing runs one way: points and numbers go in, a shape comes out. Explode runs it backwards and hands you what the shape was built from, so you can build something new on the same foundations without redrawing them.
+Constructing runs one way: points and numbers go in, a shape comes out. Explode runs it backward and hands you what the shape was built from, so you can build something new on the same foundations without redrawing them.
 
 Because the sockets change, the node looks different for every kind of thing you feed it. The sections below show each one. In all of them the header stays the same neutral grey, because it is always the same node.
 

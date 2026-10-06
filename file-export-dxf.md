@@ -9,13 +9,13 @@
 
 <h1>Export DXF (command)</h1>
 
-*Write the selected shapes out as DXF, in either flavour.*
+*Write the selected shapes out as DXF, in either flavor.*
 
 **Menu:** File > Export DXF  |  **In depth:** [Exporting DXF](export-dxf)
 
 The same selection and save flow as [Export Selected as SVG](file-export-svg), writing DXF instead.
 
-Two flavours, chosen per export rather than set once in preferences: **R12** and **AutoCAD 2000**. R12 is the older and more widely accepted of the two; 2000 carries more.
+Two flavors, chosen per export rather than set once in preferences: **R12** and **AutoCAD 2000**. R12 is the older and more widely accepted of the two; 2000 carries more.
 
 As with SVG, only the selection is written, skipped geometry is counted and reported, and the node window can export directly from a node.
 

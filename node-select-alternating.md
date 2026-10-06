@@ -11,7 +11,7 @@
 
 *Sort the faces of a pattern so no two that touch are alike.*
 
-<p align="center"><a href="images/diagrams/node-select-alternating-effect.png"><img src="images/diagrams/node-select-alternating-effect.png" width="500" alt="A square grid two-coloured as a counterchange, beside a hex cluster needing three classes."></a></p>
+<p align="center"><a href="images/diagrams/node-select-alternating-effect.png"><img src="images/diagrams/node-select-alternating-effect.png" width="500" alt="A square grid two-colored as a counterchange, beside a hex cluster needing three classes."></a></p>
 
 <p align="center"><a href="images/diagrams/node-select-alternating.png"><img src="images/diagrams/node-select-alternating.png" width="334" alt="Select Alternating node diagram"></a></p>
 

@@ -89,7 +89,7 @@ Select a dimension and the style strip lets you restyle it like any other object
 
 - **Color** of the line, arrowheads, and number.
 - **Line weight**: how thick the dimension line draws.
-- **Dash**: a dashed measurement line if you want it. Only the measurement line dashes; the extension lines, arrowheads, and number stay solid. (Dashes are honoured in SVG; DXF collapses them to solid, matching how Illustrator and most DXF readers treat them.)
+- **Dash**: a dashed measurement line if you want it. Only the measurement line dashes; the extension lines, arrowheads, and number stay solid. (Dashes are honored in SVG; DXF collapses them to solid, matching how Illustrator and most DXF readers treat them.)
 - **Heads**: the arrowheads themselves: pick the **style** (filled triangle, open arrow, or architectural tick), turn a head **on or off per end**, and set its **length x width in millimeters**. What you set is what exports.
 
 Color, weight, dash, and heads all ride along with undo and are saved with your file.

@@ -18,7 +18,7 @@
 
 Brings another `.locus` design into the one you have open, as its own group, instead of replacing it.
 
-The appended design's filename becomes the group's name, so you can tell afterwards where each part came from.
+The appended design's filename becomes the group's name, so you can tell afterward where each part came from.
 
 It is the `.locus` counterpart of [Import SVG](file-import-svg): both add to the drawing rather than opening a new one.
 

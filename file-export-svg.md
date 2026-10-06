@@ -13,7 +13,7 @@
 
 **Menu:** File > Export Selected as SVG  |  **In depth:** [Exporting SVG](export-svg)
 
-Writes the **selected** shapes as SVG, in millimetres, through a native Save panel.
+Writes the **selected** shapes as SVG, in millimeters, through a native Save panel.
 
 Selection is the whole filter. Nothing selected means nothing to write, and it tells you so rather than writing an empty file.
 

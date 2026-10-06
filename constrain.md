@@ -31,7 +31,7 @@ The locked line also finds the geometry it runs into. When it crosses a segment,
 
 Shift-constrained placement applies to the multi-click tools that drop a **free point on a later click** - the ones where the next point could go anywhere and a lock is meaningful. That includes segments, lines through points, rays, circles, three-point circles, arcs, ellipses and elliptical arcs, the aligned rectangle (as a square), squares, midpoints, divide, perpendicular bisectors, and the angle bisector in its point mode.
 
-The plain **Point** tool honours Shift too, but relative to the **currently selected point** rather than a pending one: with a point selected, hold Shift as you drop the next point and it axis-locks to that selection - the same dotted guide, drawn over the crosshair.
+The plain **Point** tool honors Shift too, but relative to the **currently selected point** rather than a pending one: with a point selected, hold Shift as you drop the next point and it axis-locks to that selection - the same dotted guide, drawn over the crosshair.
 
 The **directed rectangle** is a partial case: Shift locks only its **second corner**. Its third click sets the rectangle's width - a perpendicular distance - which is deliberately left free so you can size it however you like.
 

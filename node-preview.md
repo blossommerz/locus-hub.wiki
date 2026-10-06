@@ -39,7 +39,7 @@ Preview is the end of a branch: it takes geometry and shows it, and nothing carr
 
 **Selecting beats the eye.** A Preview with **Visible** turned off draws nothing, with one exception: select it, on the canvas or from its Layers row, and it draws as a highlight for as long as it stays selected. A Preview you have switched off is the one you most need to find again, so selecting it is how you ask what it holds. Deselect it and it goes quiet again.
 
-**An older file rewires itself on opening.** Preview used to pass its input straight out again, so it could sit in the middle of a chain. Opening a document built that way moves the Preview out of the chain: whatever it fed is connected directly to whatever fed it, and the Preview is left hanging off the side as the endpoint it now is. The construction is unchanged, only the wire is, and a Preview inside a [Cluster](node-cluster-input) is rewired the same way. Saving afterwards saves the new shape.
+**An older file rewires itself on opening.** Preview used to pass its input straight out again, so it could sit in the middle of a chain. Opening a document built that way moves the Preview out of the chain: whatever it fed is connected directly to whatever fed it, and the Preview is left hanging off the side as the endpoint it now is. The construction is unchanged, only the wire is, and a Preview inside a [Cluster](node-cluster-input) is rewired the same way. Saving afterward saves the new shape.
 
 
 < Previous: [Style](node-style) | Next: [Realize](node-realize) >

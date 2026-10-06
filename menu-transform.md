@@ -21,17 +21,17 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-edit-transform.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Scale & Rotate](transform-scale-rotate)** - scale and rotate at once so a reference point lands on the handle.
 
-**[Align Left](align-distribute)** - line the selected objects up on a shared edge or centre.
+**[Align Left](align-distribute)** - line the selected objects up on a shared edge or center.
 
-**[Align Horizontal Center](align-distribute)** - line the selected objects up on a shared edge or centre.
+**[Align Horizontal Center](align-distribute)** - line the selected objects up on a shared edge or center.
 
-**[Align Right](align-distribute)** - line the selected objects up on a shared edge or centre.
+**[Align Right](align-distribute)** - line the selected objects up on a shared edge or center.
 
-**[Align Top](align-distribute)** - line the selected objects up on a shared edge or centre.
+**[Align Top](align-distribute)** - line the selected objects up on a shared edge or center.
 
-**[Align Vertical Center](align-distribute)** - line the selected objects up on a shared edge or centre.
+**[Align Vertical Center](align-distribute)** - line the selected objects up on a shared edge or center.
 
-**[Align Bottom](align-distribute)** - line the selected objects up on a shared edge or centre.
+**[Align Bottom](align-distribute)** - line the selected objects up on a shared edge or center.
 
 **[Distribute Horizontally](align-distribute)** - space the selected objects evenly; the Spacing pair evens the GAPS instead, which is what reads as even when the objects are different sizes.
 
