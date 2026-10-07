@@ -20,15 +20,16 @@ Only available inside a cluster.
 
 ## Inputs
 
-_Inputs grow as you wire them in - this node adds sockets as you connect._
+- **In** (any): the value inside the cluster that should come out. Whatever you wire here becomes the cluster's output on this socket.
+- **Order** (number, editable, default 1): where this socket sits on the cluster's face, counting from the top. Renumber it and the socket moves, and Tidy restacks the proxies inside to match.
 
 ## Outputs
 
-_See the description above._
+None on this node. Its socket appears on the outside of the cluster, not here.
 
 ## What it is for
 
-The other half of the pair. Wire a result to this node inside a cluster and it becomes a socket on the outside, so the parent graph can take that result out.
+The other half of the pair. Wire a result to this node inside a cluster and it becomes a socket on the outside, so the parent node graph can take that result out.
 
 Only available while editing a cluster. Add one per value the cluster should hand back.
 

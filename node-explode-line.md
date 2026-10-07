@@ -8,7 +8,7 @@
 <!-- /breadcrumb -->
 
 > [!IMPORTANT]
-> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which answers for every shape and takes a group apart a layer at a time. Documents built with this node still open and still work.
+> **Deprecated.** This node is no longer in the menus. Use **[Explode](node-explode)**, which answers for every shape and takes a group apart a layer at a time. Documents built with this node still open and still work.
 
 
 <h1>Explode Line (node)</h1>

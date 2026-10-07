@@ -65,7 +65,7 @@ It builds a **live mirror image** of the same kind: segments stay segments, arcs
 Don't confuse these with the array nodes in the node graph, which stamp out many copies on a grid:
 
 - **Array**: a plain orthogonal grid: a count and spacing in X and Y.
-- **Array: Directed**: tiles along two arbitrary directions instead of straight rows and columns, for sheared, oblique, hexagonal, or centered lattices. It also offers an **Upright** option to keep a slanted lattice from leaning, so the overall block trends rectangular while every cell still lands exactly on the lattice.
+- **Array: Directed**: tiles along two arbitrary directions instead of straight rows and columns, for sheared, oblique, hexagonal, or centered lattices. It also offers a **Deskew** option to keep a slanted lattice from leaning, so the overall block trends rectangular while every cell still lands exactly on the lattice.
 
 Reach for the Transform menu when you want to shift the points a drawing rests on and have everything follow; reach for the array nodes when you want a field of repeats. See the [node graph](node-library) for arrays.
 

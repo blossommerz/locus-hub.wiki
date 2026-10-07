@@ -61,28 +61,21 @@ that. Items come out the same objects they went in as.
 So flattening never welds anything together or pulls anything apart. It changes only how the
 list is nested.
 
-## Why it exists: the weld
+## What it is for
 
-This is the reason the node was added, and it is worth knowing even if you never flatten
-anything by hand.
+Any time a data stream arrives grouped and the next node needs it loose.
 
-[Weld Seams](node-weld-seams) keys every seam by its endpoints **and** by which part of the
-list it sits in, so a seam whose partner sits elsewhere in the list never dissolves. That
-guard is doing real work: it is what stops a genuine boundary between two separate parts being
-erased.
+A node that reads a list item by item sees a group as one item, so everything inside that
+group gets handled as a single thing. Put a Flatten in front of it and each item arrives on
+its own.
 
-The cost is that a tiling cluster whose orbit is a Collect arrives already divided. A `pgg`
-cluster, for instance, hands over its two glide cosets as two parts of a list, so seams that
-ought to cancel sit on opposite sides of that guard and cannot. Weld Seams looks at it and
-reports nothing to do.
-
-Put a Flatten in front of the weld and the same tolerance dissolves them.
+That is the whole job, and it costs nothing to try. The geometry is untouched either way, so
+when a node downstream is not seeing the items you expect, a Flatten is the first thing to
+reach for.
 
 ## Related
 
 - [Collect](node-collect): builds the list Flatten takes apart. They are inverses.
-- [Weld Seams](node-weld-seams): the node that needs this in front of it when a pattern
-  arrives as a list.
 - [List Length](node-list-length): the quickest way to see what a Flatten did to the count.
 - [Item at Index](node-item-at-index): reads the same nesting Flatten changes.
 - [Lists & collections](lists-collections): what nesting is, and how deep it goes.

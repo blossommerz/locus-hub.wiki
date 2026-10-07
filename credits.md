@@ -41,6 +41,24 @@ Locus Studio stands on work other people gave away. Some of it does the hardest 
 - **[RustCrypto sha2](https://github.com/RustCrypto/hashes)** - hashes a machine identity, so a license can bind to a computer without anything about that computer being sent anywhere. By the RustCrypto developers. MIT or Apache-2.0.
 - **[machine-uid](https://github.com/Hanaasagi/machine-uid)** - reads that machine identity. By Hanaasagi. MIT.
 
+## Ideas, not code
+
+Two debts on this page are not libraries. Nothing of either one is in the code. They are ways of working, and between them they set the direction of the whole program and the shape of its node editor.
+
+- **[C.a.R.](https://zirkel.sourceforge.net/)**, or **Zirkel und Lineal** - the interactive geometry program René Grothmann has written and maintained since 1996 at the Catholic University of Eichstätt-Ingolstadt. Java, GPL.
+
+  This is where Locus begins. C.a.R.'s own documentation states the whole model in one line: with each change in basic points, the construction is updated immediately. A figure is not a drawing of a result, it is the recipe that produced it, and dragging the points it was built from carries everything built on them along. Locus is that idea taken into pattern work. A great deal of how it behaves comes from decades of using C.a.R. rather than from anything decided at the start of this project.
+
+  None of Grothmann's code is in Locus. The conventions are his, and so is the direction that led here.
+
+- **[Orbi](https://www.food4rhino.com/en/app/orbi)** - a Grasshopper plug-in that generates patterns parametrically from symmetry groups, built by the Grasshopper Collective in the Faculty of Architecture at Nuremberg Tech. Credited in its manual to Thomas Alexander, Fabian Grohe, Leonhard Taglieber and Gunnar Tausch.
+
+  Open one of Orbi's clusters and the long connections do not cross the canvas as bare wires. They travel as **named buses**: a value leaves its source, hops along a chain of relays on one reserved lane, and taps off to each consumer as it passes, every relay named for the signal it carries. You follow a value by reading the lane rather than tracing a line through everything it crosses.
+
+  Locus takes that idea. A [Relay](organizing) carries a value through unchanged and names the connection, and a run of them is how a long haul stays readable instead of one wire crossing everything in its way.
+
+  None of Orbi's code is in Locus. The named bus is their idea, and it is the reason a big cluster in Locus is readable at all.
+
 ## Built with
 
 Locus Studio is written in TypeScript and Rust, built with Vite and wasm-bindgen, and compiled with the Rust and TypeScript toolchains.

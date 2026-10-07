@@ -8,9 +8,14 @@
 <!-- /breadcrumb -->
 
 > [!IMPORTANT]
-> **Retired.** This node is no longer in the menus. Use **[Explode](node-explode)**, which
-> takes a point apart into the same X and Y numbers and answers for every other shape as
-> well. Documents built with this node still open and still work.
+> **Deprecated.** This node is no longer in the menus. Use **[Explode](node-explode)** with its
+> **Kind** set to **Point**, which takes a point apart into the same X and Y numbers.
+>
+> The Kind matters. Left on Auto, Explode answers for whatever arrives, so a segment gives
+> its Start and End rather than an X and a Y. Pinned to Point it uses this node's rule
+> instead: every shape hands back its position.
+>
+> Documents built with this node still open. They are converted to Explode as they load.
 
 <h1><img src="images/icons/node-separate-xy.png" width="60" alt="Separate XY node icon">&nbsp;&nbsp;&nbsp;Separate XY (node)</h1>
 
@@ -20,7 +25,7 @@
 
 <p align="center"><a href="images/diagrams/node-separate-xy.png"><img src="images/diagrams/node-separate-xy.png" width="334" alt="Separate XY node diagram"></a></p>
 
-**Category:** [Data](nodes-data) | **Add menu:** Data > Separate XY
+**Category:** [Data](nodes-data) | **Add menu:** none, deprecated
 
 
 ## Inputs

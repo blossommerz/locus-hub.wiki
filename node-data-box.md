@@ -29,12 +29,37 @@ Inspect adapts its read-out to whatever kind of value arrives, single value or l
 - **String**: the text in quotes, or `(empty string)`.
 - **Point**: each point's `(x, y)` coordinates, one per line. A multi-point value also gets a bounding-box summary line.
 - **Curve**: each contour as `closed`/`open` | segment count | length, and each ray as its start point. An infinite construction line reads `infinite line` and is excluded from the summary's total length. The summary totals contour count, segment count, and total length.
-- **Region**: each contour as `fill`/`hole` | area | curve count. The summary totals groups, net area, gross area, and hole count.
+- **Region**: each contour as `fill`/`hole` | area | curve count, and a nested list reads as nested rather than flat - see [Nesting and names](#nesting-and-names) below. The summary totals net area, gross area and hole count, plus a count of what is in the list.
 - **Color**: hex plus `rgb(...)`, with an `α` percentage appended whenever the color isn't fully opaque.
 - **Image**: pixel dimensions and opacity percentage; the summary gives its world-space bounds.
 - **Dimension**: each dimension's type and measured value (a length, an angle in degrees, or a radius/diameter). A multi-dimension value gets a count in its summary.
 - **Field** (what [Image Sample](node-image-sample) outputs): its sample resolution; the summary gives its world-space bounds where a preview is available.
 - **Empty** (nothing wired, or an empty result): a dash.
+
+## Nesting and names
+
+A list of regions is read out the way it is built, not flattened into one run.
+
+- **A group inside a group reads as nested**, one line per level, each indented under the one above, so the read-out mirrors the Layers tree. A two-deep reference used to print exactly like a flat one, which is how structure went unnoticed.
+- **Each level carries its name in parentheses**, as the Layers panel shows it.
+- **A bucket counts as a group only when it holds more than one region.** A single shape is listed as the shape it is, under its own name, rather than as a folder with one thing in it. A top-level entry holding one region is that shape promoted, not a group of one.
+
+### Two kinds of name, and which one survives
+
+This is worth knowing before you go looking for a name that is no longer there.
+
+- **A shape's name rides with the shape.** It is carried on the geometry, so it survives any amount of flattening.
+- **A folder's name is keyed to its branch**, and goes when that branch goes. [Flatten](node-flatten) takes branches off, so folder names go with them while shape names stay.
+- **Names only come from the model window.** A list built entirely in the node graph never had names to show, and reads unnamed.
+- Where the parts of one region disagree about their name, an outer and its holes carrying different ones, the row stays unnamed rather than picking a winner.
+
+### What the summary counts
+
+When something is nested, the summary reads **items, then regions**. The first is how many entries sit at the top level; the second is every region in the whole payload, however deep. The two numbers differ exactly when something is nested, which makes the pair a quick way to tell that a list has structure you have not spotted.
+
+When nothing is nested there is no distinction to draw, and the summary gives a single group count instead.
+
+Either way it then gives net area, gross area and hole count.
 
 ## Lists
 

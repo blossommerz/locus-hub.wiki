@@ -16,16 +16,25 @@
 ## Inputs
 
 - **Geometry** (any): the shape, or group of shapes, to take apart.
+- **Kind** (pulldown, default **Auto**): Auto, Point, Segment, Line, Ray, Arc, Circle, Ellipse, Elliptical Arc, Shape. Which shape to read the input as.
 
 ## Outputs
 
-The sockets are not fixed. They follow whatever is wired in, because exploding is the inverse of constructing and different shapes are built from different things.
+On **Auto**, the sockets are not fixed. They follow whatever is wired in, because exploding is the inverse of constructing and different shapes are built from different things.
+
+Pinned to a kind, the sockets **stop depending on the data**. They are there whether anything is wired in or not, and whatever arrives is read as that kind.
+
+## Why you would pin the Kind
+
+A cluster is edited with its inputs empty. So a node whose sockets only appear once data arrives has nothing to wire to while you are building, which made Explode almost unusable inside a cluster. Pinning the Kind is the fix: the sockets exist from the start, so you can wire them before any geometry is flowing.
+
+Pinned to **Point**, every shape is read through one rule: give me its position. A segment hands back its start, a circle its center. That is exactly the rule the deprecated [Separate XY](node-separate-xy) used, which is why it is the replacement for it.
 
 ## What it is for
 
 Constructing runs one way: points and numbers go in, a shape comes out. Explode runs it backward and hands you what the shape was built from, so you can build something new on the same foundations without redrawing them.
 
-Because the sockets change, the node looks different for every kind of thing you feed it. The sections below show each one. In all of them the header stays the same neutral grey, because it is always the same node.
+On Auto, because the sockets change, the node looks different for every kind of thing you feed it. The sections below show each one. In all of them the header stays the same neutral grey, because it is always the same node.
 
 ## A segment
 
@@ -98,7 +107,7 @@ hands back: **X** and **Y**, as two numbers.
 
 This is the same question [Separate XY](node-separate-xy) was built to answer, and asking it
 through Explode means one node answers it alongside every other shape. Separate XY is
-**retired** for that reason. It still loads, so documents built with it keep working, but use
+**deprecated** for that reason. It still loads, so documents built with it keep working, but use
 Explode for anything new.
 
 Empty geometry is the other end of the scale: nothing to report, so it passes through as
@@ -106,9 +115,9 @@ Geometry rather than failing.
 
 ## Replaces the six per-type nodes
 
-Explode Segment, Line, Ray, Arc, Circle and Rectangle / Polygon are **retired**. They are gone from the menus, but they still load, so documents built with them keep working. Use Explode for anything new: it answers for every shape, including ellipses and elliptical arcs, which none of the six ever did.
+Explode Segment, Line, Ray, Arc, Circle and Rectangle / Polygon are **deprecated**. They are gone from the menus, but they still load, so documents built with them keep working. Use Explode for anything new: it answers for every shape, including ellipses and elliptical arcs, which none of the six ever did.
 
-One thing the retirement note used to blur: Explode Rectangle / Polygon handed back a
+One thing the deprecation note used to blur: Explode Rectangle / Polygon handed back a
 shape's **edges**, and Explode does not, because those are different questions. Explode
 answers what a shape was **built from**, which for a square is the two corners it was
 drawn from. If you want its sides, take them from the **Edges** output on the node that

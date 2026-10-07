@@ -11,7 +11,7 @@
 
 *Dissolve the seams where tiles meet and fuse the regions on either side.*
 
-<p align="center"><a href="images/diagrams/node-weld-seams-effect.png"><img src="images/diagrams/node-weld-seams-effect.png" width="500" alt="Two tiles sharing a dashed marked seam, then one fused region with the seam gone."></a></p>
+<p align="center"><a href="images/diagrams/node-weld-seams-effect.png"><img src="images/diagrams/node-weld-seams-effect.png" width="500" alt="Two tiles sharing a marked seam drawn as a solid green edge, then one fused region with the seam gone."></a></p>
 
 <p align="center"><a href="images/diagrams/node-weld-seams.png"><img src="images/diagrams/node-weld-seams.png" width="334" alt="Weld Seams node diagram"></a></p>
 
@@ -21,6 +21,7 @@
 
 - **Geometry** (any): the tiled geometry to weld.
 - **Tolerance** (number, editable, default 0.001): how close two endpoints must be to count as the same point.
+- **Across Groups** (boolean, editable, on by default): whether a seam may pair with a partner sitting in a different group.
 
 ## Outputs
 
@@ -44,6 +45,15 @@ A seam is only dissolved when it has exactly one partner, and that partner is al
 Endpoints have to match within **Tolerance** to count as a pair. Raise it when tiles that clearly meet are not welding.
 
 It works on line work as well as regions: a matched pair of seam segments is removed the same way.
+
+## Across Groups
+
+**On by default.** A tiling can hand you its tiles as one bag of geometry or as a list of
+groups, and with this on it makes no difference: a marked seam looks for its partner anywhere
+in the input, group boundaries included. The pattern welds either way.
+
+Switch it off when the groups are meant to stay apart. A seam then pairs only inside its own
+group, so the boundary where two groups meet survives even with both sides marked.
 
 < Previous: [Weld Vertices](node-weld-vertices) | Next: [Mark as Seam](node-mark-as-seam) >
 

@@ -26,6 +26,21 @@ A **Relay** is a small pass-through capsule that reroutes and labels a wire with
 
 A relay is the one node you cannot add from the node menu - splicing a wire is the only way to make one - which is why it lives here rather than in the [node library](node-library). It carries whatever the wire carries and passes it through unchanged, so adding or removing one never alters a result.
 
+## Buses
+
+A **bus** is what a run of named relays becomes. The value leaves its source, hops along a chain of relays on one reserved lane, and taps off to each consumer as it passes. Because a relay is a pass-through, none of this changes what the node graph produces - only how much of it you can read.
+
+A cluster with a dozen sockets is the case that needs it. Left alone, its wires run the whole width of the canvas and cross everything in between, which is most of what makes a big cluster unreadable.
+
+- **Bus Long Wires** takes every wire that skips a column and puts it on a lane, naming each relay after the signal it carries, so a bus reads as `V1` rather than as a row of anonymous ties.
+- **Dissolve Bus Relays** takes them back out and reconnects each consumer straight to its source.
+
+The two are a pair on purpose. Bussing **adds nodes**, which makes it unlike [Tidy](#tidy-layout): Tidy only moves what is already there, so undoing it is just a matter of moving things back, while relays once added have to be removed deliberately. Both are ordinary edits, so **⌘Z** reverses either.
+
+Dissolve also runs automatically at the start of every Bus, which is what keeps bussing repeatable: run it twice and you get one set of lanes, not two laid over each other.
+
+**A relay you placed by hand is never touched.** Bus marks the relays it creates, and Dissolve removes only those. Splice in your own relay anywhere and it survives both commands.
+
 ## Tidy Layout
 
 <p align="center"><a href="images/diagrams/asanoha-recipe.png"><img src="images/diagrams/asanoha-recipe.png" width="100%" alt="Five stages, left to right: a compass-circle construction holding a small triangle A-E-C; that triangle offset inward to a thin rib; the triangle rotated into a three-fold unit; rotated again into a six-fold rosette; and the rosette tiled into a continuous asanoha field."></a></p>
@@ -35,6 +50,8 @@ A relay is the one node you cannot add from the node menu - splicing a wire is t
 <p align="center"><a href="images/diagrams/organizing-after.png"><img src="images/diagrams/organizing-after.png" width="100%" alt="The same node graph after Tidy: the same cards and wires arranged in clean left-to-right layers, source nodes on the left flowing through Offset, Rotate, Segment and Array: Directed to a Preview on the right, with the wires routing cleanly between layers."></a></p>
 
 Press **⌘L** to auto-arrange the whole node graph. Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
+
+Tidy also routes any [buses](#buses) rather than treating their relays as loose nodes. It makes those placements deliberately: buses heading for the same destination are bundled to travel together, lanes are ordered to read in socket order, a lane is kept clear of the groups it would otherwise cross, and no two buses are left sharing one lane. Relays standing in a column line up on a shared right edge, so the taps read as a column rather than a stagger.
 
 Here's what that's worth on a real recipe. The node graph below builds an *asanoha* (hemp-leaf) pattern - one triangle, offset into a thin rib, rotated into a six-fold rosette, then tiled across the plane:
 

@@ -33,7 +33,7 @@ Add these from **Transform** in the node menu. Each links to its own page.
 
 <img src="images/icons/node-array.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Array](node-array)** - copy geometry into a countX x countY grid at Spacing X / Y.
 
-<img src="images/icons/node-array-directed.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Array: Directed](node-array-directed)** - lattice array along two basis vectors; Vector 1/2 as a segment (a->b) or a point tip + Base point (tip - base); for sheared / oblique / hex lattices; Upright (0/1/2) keeps it from leaning.
+<img src="images/icons/node-array-directed.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Array: Directed](node-array-directed)** - lattice array along two basis vectors; Vector 1/2 as a segment (a->b) or a point tip + Base point (tip - base); for sheared / oblique / hex lattices; Deskew (0/1/2) keeps it from leaning.
 
 <img src="images/icons/node-place.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Place](node-place)** - stamp a copy of a geometry onto every point in a list; its Base Point lands on each point (centroid if unwired).
 

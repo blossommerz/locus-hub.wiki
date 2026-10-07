@@ -23,12 +23,47 @@ To use one:
 
 1. Search the node palette for the group you want (for example, `p4m`) and drop its cluster in.
 2. Feed it your **motif** - the small drawing you want repeated.
-3. Set the cell size and how many times it repeats across and down.
+3. Give it its cell vectors, `V1` and `V2`, as **segments** drawn from one shared corner.
+4. Set how many times it repeats across and down.
+
+### Draw the cell vectors as segments
+
+`V1` carries two things at once: the cluster reads its **start** as the lattice origin and
+its direction as the first axis. So a segment is what it wants - two ends, from which both
+of those can be read. A single bare point cannot say which way the axis runs, and the first
+direction collapses, which stacks the pattern on top of itself instead of spreading it.
+
+Draw `V1` and `V2` from the **same corner**, so the two axes share an origin and the cell
+closes. Taking them off the **Domain** output's corners, as below, gets this right by
+construction.
 
 Each cluster gives you two outputs:
 
 - **Pattern**: the finished tiling.
 - **Domain**: the fundamental domain, the smallest region the group repeats from. Its corners are also where the cell vectors start and end, so if you want `V1` and `V2` drawn on the canvas, take them from the Domain.
+
+## A finite block has a straight edge
+
+Every group anchors each cell's copies so that a cell's content stays **inside** that cell.
+The consequence shows up only at the boundary of a *finite* block: it starts and stops
+cleanly instead of throwing part of each edge cell into its neighbor and leaving a sawtooth.
+
+Thirteen of the seventeen used to do exactly that. The pattern they make is unchanged - this
+is about where a finite block begins and ends, not about the symmetry.
+
+The exception is the lattice, not a defect. The three- and six-fold groups - `p3`, `p3m1`,
+`p31m`, `p6`, `p6m` - tile with a **hexagonal** cell, so the edge of a block is a zigzag of
+half hexagons. No anchoring can square that off, because a hexagon does not pack into a
+rectangle.
+
+## cm and cmm count in twos
+
+These two are **centered** rectangular: their conventional cell is a rectangle holding
+**two** primitive cells, not one. Repeat steps that rectangle, so each step of `RepeatX` or
+`RepeatY` lays **4** copies in `cm` and **8** in `cmm`.
+
+It is the same pattern either way, at twice the area per step. If you are converting a count
+from somewhere else, halve it.
 
 ## The four lattices
 

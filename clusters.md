@@ -37,11 +37,15 @@ Edits inside a cluster flow back out immediately - your pattern in the model win
 
 ## Input and Output sockets
 
-A cluster's sockets come from special **Cluster Input** and **Cluster Output** nodes that live inside it. Each Input pulls a value in from the parent; each Output pushes a result back out. Add them from the Cluster category while you're inside a cluster, and their top-to-bottom order sets the order of the sockets on the cluster's face - drag one up or down to reorder.
+A cluster's sockets come from special **Cluster Input** and **Cluster Output** nodes that live inside it. Each Input pulls a value in from the parent; each Output pushes a result back out. Add them from the Cluster category while you're inside a cluster.
+
+**The order is a number, not a position.** Each Input and Output carries an **Order** value, and that number alone decides where its socket sits on the cluster's face, counting from the top. Renumber it and the socket moves. Dragging a node around inside the cluster does not reorder anything; it works the other way round, and [Tidy Layout](organizing) restacks them to match their numbers.
 
 ### Inline-editable inputs
 
-If a cluster input feeds a plain number inside - a count, or the Upright option below - its socket becomes **inline-editable**: double-click it and type a value, no wiring required. Inputs that carry geometry stay wire-only, since there's nothing to type for a shape.
+If a cluster input feeds a plain number inside - a count, or the Deskew option below - its socket becomes **inline-editable**: double-click it and type a value, no wiring required. Inputs that carry geometry stay wire-only, since there's nothing to type for a shape.
+
+An untouched socket shows the value it is **actually running on**. It used to draw **0** while the node inside quietly used its own default, which made a socket look unset when it was not. Where you will notice: the symmetry clusters' **Repeat** sockets read **3** rather than 0. They always arrayed 3. Only the number on the socket was wrong.
 
 ## Reuse across designs
 
