@@ -60,3 +60,5 @@ zoom - which matters for any precise output.
 ## Related
 
 - [Community & support](community): ask questions, share your work, and get a license.
+
+Next: [How Locus came to be](history) >

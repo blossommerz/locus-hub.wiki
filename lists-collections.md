@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Lists & collections
 
-< Previous: [Keeping the node graph tidy](organizing) | Next: [Constants & unit conversions](constants) >
+< Previous: [View menu (Nodes)](menu-node-view) | Next: [Constants & unit conversions](constants) >
 
 # The Nodes Window
 
@@ -83,4 +83,4 @@ This matters when your members are compound shapes. With nesting, List Length co
 
 Nesting is a structure, not a cage: [Flatten](node-flatten) takes it off again. Its **Levels** input is how far down to go, counting from the outside in, and 0 means all the way. So a collection of tiles flattened one level gives you the tiles' parts as items, while the parts that were themselves groups stay grouped.
 
-< Previous: [Keeping the node graph tidy](organizing) | Next: [Constants & unit conversions](constants) >
+< Previous: [View menu (Nodes)](menu-node-view) | Next: [Constants & unit conversions](constants) >

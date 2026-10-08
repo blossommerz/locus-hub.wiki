@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > [Combine](menu-combine) > Split (Bake)
+[Home](Home) > [Combine](menu-combine) > Split Regions
 
 < Previous: [Difference](combine-difference) | Next: [Split Curves](combine-split-curves) >
 
@@ -7,11 +7,11 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-bool-split.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Split (Bake)</h1>
+<h1><img src="images/icons/cmd-bool-split.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Split Regions</h1>
 
 *Shatter overlapping regions into a group of separate, editable regions.*
 
-**Menu:** Combine > Split (Bake)  |  **In depth:** [Regions & booleans](regions-booleans)
+**Menu:** Combine > Split Regions  |  **In depth:** [Regions & booleans](regions-booleans)
 
 Select two or more overlapping regions, or click them in turn, then run Split. Every piece of overlap becomes a region of its own, and the results arrive as a group you can pull apart, restyle, or delete one piece at a time.
 

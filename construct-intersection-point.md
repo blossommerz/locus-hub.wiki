@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Points: Intersection
 
-< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Mirror](transform-mirror) >
+< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Combine](menu-combine) >
 
 # Modeling Menus
 
@@ -35,7 +35,7 @@ That is deliberate. A crossing is a fact about two directions, and being able to
 
 The node does not do it either. See below.
 
-< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Mirror](transform-mirror) >
+< Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Combine](menu-combine) >
 
 ## Related
 

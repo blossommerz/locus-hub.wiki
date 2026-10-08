@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](menu-combine) > Split Curves
 
-< Previous: [Split (Bake)](combine-split) | Next: [Transform](menu-transform) >
+< Previous: [Split Regions](combine-split) | Next: [Transform](menu-transform) >
 
 # Modeling Menus
 
@@ -30,13 +30,13 @@ A curve is cut where it crosses its own neighbor too, even when the two belong t
 
 The node of the same name does exactly this, and its page carries the picture and the full account: [Split Curves](node-split-curves).
 
-Its two near relatives are worth knowing apart. [Split (Bake)](combine-split) works on closed regions rather than curves, and shatters them into faces. [Auto Region](combine-autoregion) finds the same crossings this does, hands back the enclosed faces, and keeps none of the loose ends.
+Its two near relatives are worth knowing apart. [Split Regions](combine-split) works on closed regions rather than curves, and shatters them into faces. [Auto Region](combine-autoregion) finds the same crossings this does, hands back the enclosed faces, and keeps none of the loose ends.
 
-< Previous: [Split (Bake)](combine-split) | Next: [Transform](menu-transform) >
+< Previous: [Split Regions](combine-split) | Next: [Transform](menu-transform) >
 
 ## Related
 
 - [Split Curves](node-split-curves): the node, with the diagram
-- [Split (Bake)](combine-split): the same idea for regions
+- [Split Regions](combine-split): the same idea for regions
 - [Auto Region](combine-autoregion): the same crossings, faces instead of curves
 - [Regions & booleans](regions-booleans) | [Combine menu](menu-combine)

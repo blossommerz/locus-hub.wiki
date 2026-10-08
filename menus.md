@@ -29,7 +29,7 @@ A few things worth knowing:
 
 ## Nodes menus
 
-When the Nodes window is focused, the bar is shorter. It leads with the **View** menu, followed by eight **Add** menus that group the available nodes by category - the palette of building blocks you drop into the node graph. Each Add menu gathers a related family of nodes, so you can browse by what a node does rather than hunting through one long list.
+When the Nodes window is focused, the bar is shorter. It leads with its own **[View](menu-node-view)** menu - five commands, not the modeling window's longer one - followed by eight **Add** menus that group the available nodes by category - the palette of building blocks you drop into the node graph. Each Add menu gathers a related family of nodes, so you can browse by what a node does rather than hunting through one long list.
 
 Because there's no File menu on this side, saving and exporting stay with the Modeling window even while you're building a node graph - just click back into Modeling when you need them.
 
@@ -56,5 +56,9 @@ Every window carries a **Help** menu, always the rightmost one. **Help > Open** 
 Each Modeling menu has its own page listing every command with its icon and a link into the guide that covers it:
 
 [File](menu-file) | [Edit](menu-edit) | [View](menu-view) | [Draw](menu-draw) | [Construct](menu-construct) | [Combine](menu-combine) | [Transform](menu-transform) | [Select](menu-select) | [Nodes](menu-nodes)
+
+The Nodes window has one menu page of its own, for the View menu it carries instead of the modeling one:
+
+[View (Nodes)](menu-node-view)
 
 < Previous: [Keyboard shortcuts](shortcuts) | Next: [Data-type reference](data-types) >

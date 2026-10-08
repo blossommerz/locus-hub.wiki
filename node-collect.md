@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Collect
 
-< Previous: [Series](node-series) | Next: [Item at Index](node-item-at-index) >
+< Previous: [Series](node-series) | Next: [Flatten](node-flatten) >
 
 # Node Library
 
@@ -36,7 +36,7 @@ A collection holding a region counts as a region, even when the rest of it is op
 
 **Plain values** - colors, numbers, strings - come out as an ordinary list instead. A Collect of [Color](node-color) nodes gives you a **color list**, which [Item at Index](node-item-at-index) can index and which the [Style](node-style) node's Fill and Stroke accept directly. If both kinds are wired in, geometry wins.
 
-< Previous: [Series](node-series) | Next: [Item at Index](node-item-at-index) >
+< Previous: [Series](node-series) | Next: [Flatten](node-flatten) >
 
 ## Related
 

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Keeping the node graph tidy
 
-< Previous: [Sliders & number inputs](sliders) | Next: [Lists & collections](lists-collections) >
+< Previous: [Sliders & number inputs](sliders) | Next: [View menu (Nodes)](menu-node-view) >
 
 # The Nodes Window
 
@@ -35,6 +35,8 @@ A cluster with a dozen sockets is the case that needs it. Left alone, its wires 
 - **Bus Long Wires** takes every wire that skips a column and puts it on a lane, naming each relay after the signal it carries, so a bus reads as `V1` rather than as a row of anonymous ties.
 - **Dissolve Bus Relays** takes them back out and reconnects each consumer straight to its source.
 
+Both live on the node editor's own [View menu](menu-node-view), below Tidy, and both are also in the command palette. Neither has a keyboard shortcut.
+
 The two are a pair on purpose. Bussing **adds nodes**, which makes it unlike [Tidy](#tidy-layout): Tidy only moves what is already there, so undoing it is just a matter of moving things back, while relays once added have to be removed deliberately. Both are ordinary edits, so **⌘Z** reverses either.
 
 Dissolve also runs automatically at the start of every Bus, which is what keeps bussing repeatable: run it twice and you get one set of lanes, not two laid over each other.
@@ -49,7 +51,7 @@ Dissolve also runs automatically at the start of every Bus, which is what keeps 
 
 <p align="center"><a href="images/diagrams/organizing-after.png"><img src="images/diagrams/organizing-after.png" width="100%" alt="The same node graph after Tidy: the same cards and wires arranged in clean left-to-right layers, source nodes on the left flowing through Offset, Rotate, Segment and Array: Directed to a Preview on the right, with the wires routing cleanly between layers."></a></p>
 
-Press **⌘L** to auto-arrange the whole node graph. Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
+Press **⌘L** to auto-arrange the whole node graph, or pick **Tidy** from the node editor's [View menu](menu-node-view). Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
 
 Tidy also routes any [buses](#buses) rather than treating their relays as loose nodes. It makes those placements deliberately: buses heading for the same destination are bundled to travel together, lanes are ordered to read in socket order, a lane is kept clear of the groups it would otherwise cross, and no two buses are left sharing one lane. Relays standing in a column line up on a shared right edge, so the taps read as a column rather than a stagger.
 
@@ -106,4 +108,4 @@ Right-click a node and choose **Disable** to bypass it without deleting it. A di
 
 Unwire keeps the node - it only detaches it from the pass-through path, leaving it on the canvas to drag onto another wire rather than rebuild. A source wired into one of its *other* inputs (a Slider on an Offset's Distance, say) travels with it. And the rejoin is type-checked like a hand-drawn wire: if the node's input and output are different types - Length takes geometry and gives a number - its neighbors are left unconnected rather than mis-wired.
 
-< Previous: [Sliders & number inputs](sliders) | Next: [Lists & collections](lists-collections) >
+< Previous: [Sliders & number inputs](sliders) | Next: [View menu (Nodes)](menu-node-view) >

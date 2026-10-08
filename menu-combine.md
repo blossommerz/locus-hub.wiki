@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Combine
 
-< Previous: [Mirror](transform-mirror) | Next: [Region](combine-region) >
+< Previous: [Points: Intersection](construct-intersection-point) | Next: [Region](combine-region) >
 
 # Modeling Menus
 
@@ -27,8 +27,8 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-bool-difference.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Difference](combine-difference)** - subtract one region from another.
 
-<img src="images/icons/cmd-bool-split.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split (Bake)](combine-split)** - shatter overlapping regions into a group of separate, editable regions.
+<img src="images/icons/cmd-bool-split.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split Regions](combine-split)** - shatter overlapping regions into a group of separate, editable regions.
 
 <img src="images/icons/node-split-curves.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Split Curves](combine-split-curves)** - cut curves wherever they cross, so each piece runs from one crossing to the next; the pass a lattice needs before Weave.
 
-< Previous: [Mirror](transform-mirror) | Next: [Region](combine-region) >
+< Previous: [Points: Intersection](construct-intersection-point) | Next: [Region](combine-region) >

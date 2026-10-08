@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [View](menu-view) > Show Grid
 
-< Previous: [View](menu-view) | Next: [Show Axes](view-show-axes) >
+< Previous: [Center in View](view-center) | Next: [Show Axes](view-show-axes) >
 
 # Modeling Menus
 
@@ -19,4 +19,4 @@ The grid is drawing paper, not geometry. It is there to judge distance and keep 
 
 It is drawn in world units, so it rescales as you zoom and always reads at a usable spacing. Turn it off when a pattern gets dense enough that the grid competes with the artwork.
 
-< Previous: [View](menu-view) | Next: [Show Axes](view-show-axes) >
+< Previous: [Center in View](view-center) | Next: [Show Axes](view-show-axes) >

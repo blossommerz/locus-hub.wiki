@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Mirror
 
-< Previous: [Points: Intersection](construct-intersection-point) | Next: [Combine](menu-combine) >
+< Previous: [Scale & Rotate](transform-scale-rotate) | Next: [Select](menu-select) >
 
 # Modeling Menus
 
@@ -17,4 +17,4 @@
 
 Pick the object(s) or group to reflect - click them in the tool, or select them first - then click the **mirror axis**: a line, segment, or ray, or two points to define it. Locus reflects a copy of each target across that axis and selects the results, leaving the originals in place. The reflection is a real construction, so you can keep building on it.
 
-< Previous: [Points: Intersection](construct-intersection-point) | Next: [Combine](menu-combine) >
+< Previous: [Scale & Rotate](transform-scale-rotate) | Next: [Select](menu-select) >

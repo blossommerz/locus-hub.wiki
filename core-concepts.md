@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Core concepts
 
-< Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) >
+< Previous: [Beta License Agreement](license-agreement) | Next: [Interface tour](interface-tour) >
 
 # Getting Started
 
@@ -116,7 +116,7 @@ The two windows exchange geometry through two nodes:
 Everything you build ultimately flows across this bridge. See
 **[Bridging Modeling & Nodes](realize)**.
 
-< Previous: [Licensing & activation](licensing) | Next: [Interface tour](interface-tour) >
+< Previous: [Beta License Agreement](license-agreement) | Next: [Interface tour](interface-tour) >
 
 ## Related
 

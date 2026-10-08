@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Dimension: Angle
 
-< Previous: [Dimension](draw-dimension) | Next: [Dimension: Radial](draw-dimension-radial) >
+< Previous: [Dimension: Linear](draw-dimension) | Next: [Dimension: Radial](draw-dimension-radial) >
 
 # Modeling Menus
 
@@ -22,4 +22,4 @@ Then click once more to set the **arc radius** - how far out the dimension arc i
 
 Angular dimensions are associative like the rest: change either edge and the number re-reads itself. By default the dimension measures the **minor** angle (<= 180 degrees); **right-click it** to switch to the **reflex** angle (> 180 degrees) and back. See [Dimensions](dimensions) for the full family, styling, and export.
 
-< Previous: [Dimension](draw-dimension) | Next: [Dimension: Radial](draw-dimension-radial) >
+< Previous: [Dimension: Linear](draw-dimension) | Next: [Dimension: Radial](draw-dimension-radial) >

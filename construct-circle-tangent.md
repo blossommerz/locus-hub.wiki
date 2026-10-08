@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Circle: Apollonius
 
-< Previous: [Line: Tangent to Two Circles](construct-tangent-two-circles) | Next: [Circle Tangent to...](draw-circle-tangent-to) >
+< Previous: [Tangent to Two Circles](construct-tangent-two-circles) | Next: [Circle Tangent to...](draw-circle-tangent-to) >
 
 # Modeling Menus
 
@@ -31,7 +31,7 @@ If the chosen solution stops existing, the circle goes unresolved, the same way 
 
 Deleting any of the three objects deletes the tangent circle with it.
 
-< Previous: [Line: Tangent to Two Circles](construct-tangent-two-circles) | Next: [Circle Tangent to...](draw-circle-tangent-to) >
+< Previous: [Tangent to Two Circles](construct-tangent-two-circles) | Next: [Circle Tangent to...](draw-circle-tangent-to) >
 
 ## Related
 

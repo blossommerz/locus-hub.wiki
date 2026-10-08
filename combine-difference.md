@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](menu-combine) > Difference
 
-< Previous: [Intersect](combine-intersect) | Next: [Split (Bake)](combine-split) >
+< Previous: [Intersect](combine-intersect) | Next: [Split Regions](combine-split) >
 
 # Modeling Menus
 
@@ -21,7 +21,7 @@ Cuts one region out of another. The first region you pick is the one being cut; 
 
 Order matters here, unlike [Union](combine-union) and [Intersect](combine-intersect). Swap the two and you get the opposite piece, the part that was cut away instead of the part that survived.
 
-< Previous: [Intersect](combine-intersect) | Next: [Split (Bake)](combine-split) >
+< Previous: [Intersect](combine-intersect) | Next: [Split Regions](combine-split) >
 
 ## Related
 

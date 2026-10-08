@@ -68,3 +68,5 @@ Locus Studio is written in TypeScript and Rust, built with Vite and wasm-bindgen
 To everyone who wrote, maintains and gives away the projects above: thank you. Locus would be a much smaller program without you, and a much slower one to build.
 
 The complete inventory, every component and the full text of every license, ships with the application as `THIRD_PARTY_NOTICES.md`.
+
+< Previous: [Glossary](glossary)

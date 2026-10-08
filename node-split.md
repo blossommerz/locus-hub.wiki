@@ -31,7 +31,7 @@ Split Regions is the boolean that keeps *everything*. Where Union, Intersect, an
 
 It hands back a group of **independent regions** - each face as its own object rather than a single live boolean result - so you can style, keep, transform, or hand-edit the pieces individually. Arcs stay arcs - no sampling.
 
-Each face is its own region, so the output is a list you can act on piece by piece: wire it into a keep-family node to drop some faces, or into [Style](node-style) to color them apart. The same operation is on the drawing canvas as **Combine > Split (Bake)** (see [Regions & booleans](regions-booleans)).
+Each face is its own region, so the output is a list you can act on piece by piece: wire it into a keep-family node to drop some faces, or into [Style](node-style) to color them apart. The same operation is on the drawing canvas as **Combine > Split Regions** (see [Regions & booleans](regions-booleans)).
 
 < Previous: [Difference](node-difference) | Next: [Split Curves](node-split-curves) >
 

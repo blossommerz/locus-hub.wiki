@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Transform](menu-transform) > Scale & Rotate
 
-< Previous: [Rotate](transform-rotate) | Next: [Select](menu-select) >
+< Previous: [Rotate](transform-rotate) | Next: [Mirror](transform-mirror) >
 
 # Modeling Menus
 
@@ -43,4 +43,4 @@ You can also type a factor and an angle if you know them, which turns the same t
 
 The reference point wants to be something you can see clearly and would notice landing in the wrong place. A corner, an endpoint, a crossing. Pick something vague and the transform will be correct and still look wrong, because the part you were watching is not the part you told it to land.
 
-< Previous: [Rotate](transform-rotate) | Next: [Select](menu-select) >
+< Previous: [Rotate](transform-rotate) | Next: [Mirror](transform-mirror) >

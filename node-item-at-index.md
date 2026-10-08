@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Item at Index
 
-< Previous: [Collect](node-collect) | Next: [List Length](node-list-length) >
+< Previous: [Flatten](node-flatten) | Next: [List Length](node-list-length) >
 
 # Node Library
 
@@ -37,7 +37,7 @@ That is what makes a per-item pick possible: a [Series](node-series) of seeds th
 
 Geometry items are not the only thing it reads. A plain list of colors, numbers or strings, the kind [Collect](node-collect) produces from non-geometry inputs, indexes by position under the same contract: 0-based, negative counting from the end.
 
-< Previous: [Collect](node-collect) | Next: [List Length](node-list-length) >
+< Previous: [Flatten](node-flatten) | Next: [List Length](node-list-length) >
 
 Points inside a group are not items of their own: they travel with the member they belong to. See [Lists & collections](lists-collections#points-inside-a-group).
 

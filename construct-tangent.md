@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Construct](menu-construct) > Line: Tangent to Circle
 
-< Previous: [Line: Angle Bisector](construct-angle-bisector) | Next: [Line: Tangent to Two Circles](construct-tangent-two-circles) >
+< Previous: [Line: Angle Bisector](construct-angle-bisector) | Next: [Tangent to Two Circles](construct-tangent-two-circles) >
 
 # Modeling Menus
 
@@ -25,7 +25,7 @@ Each thing you pick lights up as you take it, the point after the first click an
 
 A point inside the circle has no tangent through it, and a point exactly on the circle has only one.
 
-< Previous: [Line: Angle Bisector](construct-angle-bisector) | Next: [Line: Tangent to Two Circles](construct-tangent-two-circles) >
+< Previous: [Line: Angle Bisector](construct-angle-bisector) | Next: [Tangent to Two Circles](construct-tangent-two-circles) >
 
 ## Related
 

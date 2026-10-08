@@ -1,6 +1,8 @@
 <!-- breadcrumb -->
 [Home](Home) > Beta License Agreement
 
+< Previous: [Licensing & activation](licensing) | Next: [Core concepts](core-concepts) >
+
 <!-- /breadcrumb -->
 
 # LOCUS STUDIO - BETA TEST LICENSE AGREEMENT (EULA)
@@ -307,3 +309,5 @@ Questions about this Agreement: **algoristanm@gmail.com**
 
 *By downloading, installing, accessing, or using Locus Studio, you acknowledge that
 you have read this Agreement, understand it, and agree to be bound by it.*
+
+< Previous: [Licensing & activation](licensing) | Next: [Core concepts](core-concepts) >

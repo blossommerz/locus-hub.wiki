@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Data
 
-< Previous: [Intersection Points](node-intersection-points) | Next: [Length](node-length) >
+< Previous: [Stability Sweep](node-stability-sweep) | Next: [Length](node-length) >
 
 # Node Library
 
@@ -96,4 +96,4 @@ Repairs for geometry that is correct and still a mess. Duplicated shapes, double
 
 <img src="images/icons/node-cleanup.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Cleanup](node-cleanup)** - remove needle/sliver artifacts: weld coincident vertices, remove spikes (the whiskers a near-tangent boolean clip leaves), and drop contours below a minimum area.
 
-< Previous: [Intersection Points](node-intersection-points) | Next: [Length](node-length) >
+< Previous: [Stability Sweep](node-stability-sweep) | Next: [Length](node-length) >

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Licensing & activation
 
-< Previous: [Installing & launching](install) | Next: [Core concepts](core-concepts) >
+< Previous: [Installing & launching](install) | Next: [Beta License Agreement](license-agreement) >
 
 # Getting Started
 
@@ -52,7 +52,7 @@ When a license reaches its expiry date, Save and Export lock again and the dialo
 > **Confirm against the build**
 > Licensing is actively evolving - trial length, the purchase flow, and the exact dialog wording may change between versions. The stable parts are the three gated actions (Save, Export SVG, Export DXF) and the machine-ID-by-email flow.
 
-< Previous: [Installing & launching](install) | Next: [Core concepts](core-concepts) >
+< Previous: [Installing & launching](install) | Next: [Beta License Agreement](license-agreement) >
 
 ## Related
 

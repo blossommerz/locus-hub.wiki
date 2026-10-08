@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > View
 
-< Previous: [Snap to Guides](edit-snap-guides) | Next: [Show Grid](view-show-grid) >
+< Previous: [Snap to Guides](edit-snap-guides) | Next: [Zoom to Fit](view-zoom-to-fit) >
 
 # Modeling Menus
 
@@ -13,9 +13,9 @@
 
 Each command links into the guide that covers it in depth.
 
-<img src="images/icons/cmd-view-extents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Zoom to Fit](canvas)** - zoom and pan so all objects fit in the window.
+<img src="images/icons/cmd-view-extents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Zoom to Fit](view-zoom-to-fit)** - zoom and pan so all objects fit in the window.
 
-<img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center in View](canvas)** - center the window on the selection without changing zoom.
+<img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center in View](view-center)** - center the window on the selection without changing zoom.
 
 <img src="images/icons/cmd-view-actual.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Actual Size](canvas#actual-size)** - zoom so one millimeter of drawing is one millimeter on screen.
 
@@ -54,4 +54,4 @@ Each command links into the guide that covers it in depth.
 > [!NOTE]
 > The model window's grid options live here too - the **lattice** choice and grid **snapping** are set from the View menu.
 
-< Previous: [Snap to Guides](edit-snap-guides) | Next: [Show Grid](view-show-grid) >
+< Previous: [Snap to Guides](edit-snap-guides) | Next: [Zoom to Fit](view-zoom-to-fit) >
