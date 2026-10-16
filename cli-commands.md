@@ -52,7 +52,7 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `hello` | **protocolVersion** [text], client [text] | Opens the conversation. `protocolVersion` is the protocol the program speaks, and a different major version is refused. `client` is a name for the program. Answers with the protocol and app version, the open document, and whether it has unsaved changes. |
+| `hello` | **protocolVersion** [text]<br>client [text] | Opens the conversation. `protocolVersion` is the protocol the program speaks, and a different major version is refused. `client` is a name for the program. Answers with the protocol and app version, the open document, and whether it has unsaved changes. |
 | `describe` | none | Lists every command with its parameters, plus the names of all node types. |
 | `describe.node` | **type** [text] | Full detail for one node type, named as `describe` lists it. |
 
@@ -76,7 +76,7 @@ Every parameter below carries its type in brackets. There are nine.
 | Command | Parameters | What it does |
 |---|---|---|
 | `model.summary` | none | A survey of the drawing. |
-| `model.find` | kind [text], name [text], in [text], style [text], visible [true or false], limit [number], fields [list of text] | Searches. Each parameter narrows the result: by kind, by name, by the group something sits in (`in`), by style, by whether it is visible. `limit` caps how many come back; `fields` names which parts of each object to return. |
+| `model.find` | kind [text]<br>name [text]<br>in [text]<br>style [text]<br>visible [true or false]<br>limit [number]<br>fields [list of text] | Searches. Each parameter narrows the result: by kind, by name, by the group something sits in (`in`), by style, by whether it is visible. `limit` caps how many come back; `fields` names which parts of each object to return. |
 | `model.get` | **ref** [object] | One object in full. |
 | `model.check` | none | A consistency check over the whole drawing. |
 
@@ -89,13 +89,13 @@ Every parameter below carries its type in brackets. There are nine.
 | `graph.summary` | none | A survey of the node graph. |
 | `graph.node` | **ref** [node] | One node in full. |
 | `graph.wires` | none | Every connection in the node graph. |
-| `graph.trace` | **ref** [node], depth [number] | Walks back from one node through everything that feeds it. `depth` limits how far back. |
+| `graph.trace` | **ref** [node]<br>depth [number] | Walks back from one node through everything that feeds it. `depth` limits how far back. |
 
 ## Transactions
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `txn.begin` | **name** [text], timeoutMs [number] | Opens a transaction. `name` is what the undo entry will be called. `timeoutMs` is the time limit: 30000 by default, 300000 at most. |
+| `txn.begin` | **name** [text]<br>timeoutMs [number] | Opens a transaction. `name` is what the undo entry will be called. `timeoutMs` is the time limit: 30000 by default, 300000 at most. |
 | `txn.commit` | **txnId** [text] | Commits everything in the transaction, as a single undo entry. |
 | `txn.abort` | **txnId** [text] | Rolls the whole transaction back. |
 
@@ -105,12 +105,12 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.point` | **at** [coordinate], name [text] | Places a free point at a position. |
-| `model.midpoint` | a [point], b [point], of [segment], name [text] | The midpoint of two points, or of a segment. Give `a` and `b`, or give `of`, never both. |
-| `model.glider` | **host** [object], **at** [coordinate], name [text] | A point pinned to a host curve and free to slide along it. `at` only says where to start: the point lands at the nearest spot on the host, not at `at` itself. |
-| `model.divide` | **parts** [number], a [point], b [point], of [segment] | Divides a segment, or the span between two points, into equal pieces. `parts` is how many pieces, so it makes one fewer points than that, and the answer lists every one. |
-| `model.intersect` | **a** [object], **b** [object], **near** [coordinate], name [text] | The crossing of two objects. `near` is a hint saying which crossing you meant; the point itself is exact and remembers its branch, so it survives a drag. |
-| `model.movePoint` | **point** [point], **to** [coordinate] | Moves a free point. It says which reason it refuses for: locked, managed by the node graph, or a point whose position is computed rather than stored. |
+| `model.point` | **at** [coordinate]<br>name [text] | Places a free point at a position. |
+| `model.midpoint` | a [point]<br>b [point]<br>of [segment]<br>name [text] | The midpoint of two points, or of a segment. Give `a` and `b`, or give `of`, never both. |
+| `model.glider` | **host** [object]<br>**at** [coordinate]<br>name [text] | A point pinned to a host curve and free to slide along it. `at` only says where to start: the point lands at the nearest spot on the host, not at `at` itself. |
+| `model.divide` | **parts** [number]<br>a [point]<br>b [point]<br>of [segment] | Divides a segment, or the span between two points, into equal pieces. `parts` is how many pieces, so it makes one fewer points than that, and the answer lists every one. |
+| `model.intersect` | **a** [object]<br>**b** [object]<br>**near** [coordinate]<br>name [text] | The crossing of two objects. `near` is a hint saying which crossing you meant; the point itself is exact and remembers its branch, so it survives a drag. |
+| `model.movePoint` | **point** [point]<br>**to** [coordinate] | Moves a free point. It says which reason it refuses for: locked, managed by the node graph, or a point whose position is computed rather than stored. |
 
 ## Lines and rays
 
@@ -118,14 +118,14 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.segment` | **from** [point], **to** [point], name [text] | A segment between two points. |
-| `model.line` | **from** [point], **to** [point], name [text] | An infinite line through two points. |
-| `model.ray` | **from** [point], **through** [point], name [text] | A ray from one point through another. |
-| `model.perpBisector` | **from** [point], **to** [point], name [text] | The perpendicular bisector of two points. |
-| `model.perpendicular` | **base** [segment, line or ray], **through** [point], name [text] | Perpendicular to `base`, through a point. |
-| `model.parallel` | **base** [segment, line or ray], **through** [point], name [text] | Parallel to `base`, through a point. |
-| `model.angleBisector` | **vertex** [point], **arm1** [point], **arm2** [point], name [text] | The bisector of the angle at `vertex`. |
-| `model.tangent` | **from** [point], **circle** [circle], near [coordinate], side [number], name [text] | A tangent from a point to a circle. Two exist, so give `near` (which one you meant) or `side` (1 or -1). With neither, it refuses rather than picking one for you. |
+| `model.segment` | **from** [point]<br>**to** [point]<br>name [text] | A segment between two points. |
+| `model.line` | **from** [point]<br>**to** [point]<br>name [text] | An infinite line through two points. |
+| `model.ray` | **from** [point]<br>**through** [point]<br>name [text] | A ray from one point through another. |
+| `model.perpBisector` | **from** [point]<br>**to** [point]<br>name [text] | The perpendicular bisector of two points. |
+| `model.perpendicular` | **base** [segment, line or ray]<br>**through** [point]<br>name [text] | Perpendicular to `base`, through a point. |
+| `model.parallel` | **base** [segment, line or ray]<br>**through** [point]<br>name [text] | Parallel to `base`, through a point. |
+| `model.angleBisector` | **vertex** [point]<br>**arm1** [point]<br>**arm2** [point]<br>name [text] | The bisector of the angle at `vertex`. |
+| `model.tangent` | **from** [point]<br>**circle** [circle]<br>near [coordinate]<br>side [number]<br>name [text] | A tangent from a point to a circle. Two exist, so give `near` (which one you meant) or `side` (1 or -1). With neither, it refuses rather than picking one for you. |
 
 ## Circles, arcs and ellipses
 
@@ -133,12 +133,12 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.circle` | **center** [point], **through** [point], name [text] | A circle on a center, through a point. |
-| `model.compassCircle` | **center** [point], **radiusOf** [object], name [text] | A circle whose radius is taken from another object, the way a compass carries a span. |
-| `model.circleTangentTo` | **center** [point], **target** [object], side [number], name [text] | A circle on a center, tangent to a target. Two satisfy it, one each side, and `side` (1 or -1) picks. A wrong value is refused rather than rounded to the nearer answer. |
-| `model.arc` | **center** [point], **start** [point], **end** [point], ccw [true or false], name [text] | `ccw` is the sweep direction, and it decides which arc you get rather than only its orientation. Counter-clockwise by default. |
-| `model.ellipse` | **center** [point], **major** [point], **minor** [point], name [text] | An ellipse from its two axis points. |
-| `model.ellipseArc` | **center** [point], **major** [point], **minor** [point], **start** [point], **end** [point], ccw [true or false], name [text] | Part of an ellipse. `ccw` works as it does for an arc. |
+| `model.circle` | **center** [point]<br>**through** [point]<br>name [text] | A circle on a center, through a point. |
+| `model.compassCircle` | **center** [point]<br>**radiusOf** [object]<br>name [text] | A circle whose radius is taken from another object, the way a compass carries a span. |
+| `model.circleTangentTo` | **center** [point]<br>**target** [object]<br>side [number]<br>name [text] | A circle on a center, tangent to a target. Two satisfy it, one each side, and `side` (1 or -1) picks. A wrong value is refused rather than rounded to the nearer answer. |
+| `model.arc` | **center** [point]<br>**start** [point]<br>**end** [point]<br>ccw [true or false]<br>name [text] | `ccw` is the sweep direction, and it decides which arc you get rather than only its orientation. Counter-clockwise by default. |
+| `model.ellipse` | **center** [point]<br>**major** [point]<br>**minor** [point]<br>name [text] | An ellipse from its two axis points. |
+| `model.ellipseArc` | **center** [point]<br>**major** [point]<br>**minor** [point]<br>**start** [point]<br>**end** [point]<br>ccw [true or false]<br>name [text] | Part of an ellipse. `ccw` works as it does for an arc. |
 
 ## Polygons and rectangles
 
@@ -146,10 +146,10 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.rectangle` | **from** [point], **to** [point], name [text] | Axis-aligned, from two opposite corners. |
-| `model.rectangleDirected` | **from** [point], **to** [point], **width** [number], name [text] | One edge from `from` to `to`, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side. |
-| `model.square` | **from** [point], **to** [point], name [text] | A square on one edge. |
-| `model.polygon` | **from** [point], **to** [point], **sides** [number], mode [text], name [text] | `mode` says what the two points mean: `edge` (they are one side), `vertex` (`from` is the center and `to` a corner), or `midpoint` (`from` is the center and `to` an edge middle). Defaults to `edge`, and any other value is refused, since the wrong reading gives a polygon of the wrong size without any error. |
+| `model.rectangle` | **from** [point]<br>**to** [point]<br>name [text] | Axis-aligned, from two opposite corners. |
+| `model.rectangleDirected` | **from** [point]<br>**to** [point]<br>**width** [number]<br>name [text] | One edge from `from` to `to`, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side. |
+| `model.square` | **from** [point]<br>**to** [point]<br>name [text] | A square on one edge. |
+| `model.polygon` | **from** [point]<br>**to** [point]<br>**sides** [number]<br>mode [text]<br>name [text] | `mode` says what the two points mean: `edge` (they are one side), `vertex` (`from` is the center and `to` a corner), or `midpoint` (`from` is the center and `to` an edge middle). Defaults to `edge`, and any other value is refused, since the wrong reading gives a polygon of the wrong size without any error. |
 
 ## Dimensions
 
@@ -157,10 +157,10 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.dimension` | **a** [point], **b** [point], **offset** [number], name [text] | Calls out the distance between two points. Nothing is built between them. `offset` is how far off that line the dimension sits, and its sign puts it on one side or the other. |
-| `model.dimensionRadiusPoints` | **center** [point], **rim** [point], **offset** [number], diameter [true or false], leaderDist [number], name [text] | A radius called out from two loose points. `diameter` shows it as a diameter instead. `leaderDist` is how far along the leader the text sits. |
-| `model.dimensionRadiusCircle` | **target** [circle or arc], **offset** [number], diameter [true or false], leaderDist [number], name [text] | Reads the radius off a circle or arc that is already there and follows it, so changing the circle changes the dimension. The two-point form cannot do that. |
-| `model.dimensionAngle` | **vertex** [point], **arm1** [point], **arm2** [point], **offset** [number], name [text] | Calls out the angle at `vertex`. |
+| `model.dimension` | **a** [point]<br>**b** [point]<br>**offset** [number]<br>name [text] | Calls out the distance between two points. Nothing is built between them. `offset` is how far off that line the dimension sits, and its sign puts it on one side or the other. |
+| `model.dimensionRadiusPoints` | **center** [point]<br>**rim** [point]<br>**offset** [number]<br>diameter [true or false]<br>leaderDist [number]<br>name [text] | A radius called out from two loose points. `diameter` shows it as a diameter instead. `leaderDist` is how far along the leader the text sits. |
+| `model.dimensionRadiusCircle` | **target** [circle or arc]<br>**offset** [number]<br>diameter [true or false]<br>leaderDist [number]<br>name [text] | Reads the radius off a circle or arc that is already there and follows it, so changing the circle changes the dimension. The two-point form cannot do that. |
+| `model.dimensionAngle` | **vertex** [point]<br>**arm1** [point]<br>**arm2** [point]<br>**offset** [number]<br>name [text] | Calls out the angle at `vertex`. |
 
 ## Changing what is there
 
@@ -168,13 +168,13 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.rename` | **ref** [object], **name** [text] | Renames one object. |
+| `model.rename` | **ref** [object]<br>**name** [text] | Renames one object. |
 | `model.hide` | **targets** [list of objects] | Hides them. |
 | `model.show` | **targets** [list of objects] | Shows them again. |
 | `model.delete` | **targets** [list of objects] | Deletes them. |
-| `model.group` | **members** [list of objects], **name** [text] | Makes a new group. If one member already sits inside another, it refuses rather than flattening the nesting that was there. |
-| `model.groupAdd` | **targets** [list of objects], **group** [group] | Moves objects into a group that already exists, taking them out of the old one on the way in. A group that is not already there is refused rather than quietly becoming a second group of that name. |
-| `model.mirror` | **targets** [list of objects], **axis** [segment, line or ray] | Reflects every target across one axis in a single call. They share one map of points, so a corner used by two targets is reflected once and reused. |
+| `model.group` | **members** [list of objects]<br>**name** [text] | Makes a new group. If one member already sits inside another, it refuses rather than flattening the nesting that was there. |
+| `model.groupAdd` | **targets** [list of objects]<br>**group** [group] | Moves objects into a group that already exists, taking them out of the old one on the way in. A group that is not already there is refused rather than quietly becoming a second group of that name. |
+| `model.mirror` | **targets** [list of objects]<br>**axis** [segment, line or ray] | Reflects every target across one axis in a single call. They share one map of points, so a corner used by two targets is reflected once and reused. |
 
 ## Driving the node graph
 
@@ -182,7 +182,7 @@ Every parameter below carries its type in brackets. There are nine.
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `graph.setParam` | **node** [node], **key** [text], **value** [whatever that parameter takes] | Sets one parameter on one node. `key` is checked against the keys that node really has, and an unknown one is refused rather than accepted and ignored. |
+| `graph.setParam` | **node** [node]<br>**key** [text]<br>**value** [whatever that parameter takes] | Sets one parameter on one node. `key` is checked against the keys that node really has, and an unknown one is refused rather than accepted and ignored. |
 | `graph.evaluate` | none | Runs the node graph, and says whether work is still pending. |
 
 ## Windows
