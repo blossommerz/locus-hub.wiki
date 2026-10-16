@@ -9,7 +9,7 @@
 
 # CLI commands
 
-*Every command a program can send to the CLI server, what it takes, and what it does.*
+*Every command a program can send to the CLI server, what each parameter takes, and what the command does.*
 
 > [!IMPORTANT]
 > **Under construction.** The CLI server is being built, and this list is being
@@ -24,11 +24,26 @@ The running app can list all of this itself. **`describe` returns the same set o
 
 See [CLI server](cli-server) for turning it on, the soft lock, and the current limits.
 
+## Parameter types
+
+Every parameter below carries its type in brackets. There are nine.
+
+| Type | What you pass |
+|---|---|
+| point | The name or id of a **point** already in the document. Not a coordinate. |
+| object | The name or id of any object. |
+| circle | The name or id of a circle; a few also accept an arc, and say so. |
+| segment, line or ray | The name or id of one of those three. Nothing else can act as a direction or an axis. |
+| group | The name or id of a group that already exists. |
+| node | The name or id of a node in the node graph. A name matching more than one node is refused as ambiguous. |
+| list | A list of names or ids. |
+| coordinate | A pair of numbers, x and y, in document units. This is the one place a raw position is taken. |
+| number / true or false / text | Plain values. |
+
 ## Reading the tables
 
 - Parameters in **bold** are required. The rest are optional.
-- `name` is optional everywhere it appears. Give one and the new object carries it in the Layers panel.
-- A parameter that names an object takes a name or an id of something already in the document, not a coordinate. `at`, `to` and `near` are the exceptions: those are coordinates.
+- `name` [text] is optional everywhere it appears. Give one and the new object carries it in the Layers panel.
 - Anything that changes the document has to go inside a transaction. Reading does not.
 
 ## Handshake and self-description
@@ -37,9 +52,9 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `hello` | **protocolVersion**, client | Opens the conversation. Answers with the protocol and app version, the open document, and whether it has unsaved changes. |
+| `hello` | **protocolVersion** [text], client [text] | Opens the conversation. `protocolVersion` is the protocol the program speaks, and a different major version is refused. `client` is a name for the program. Answers with the protocol and app version, the open document, and whether it has unsaved changes. |
 | `describe` | none | Lists every command with its parameters, plus the names of all node types. |
-| `describe.node` | **type** | Full detail for one node type. |
+| `describe.node` | **type** [text] | Full detail for one node type, named as `describe` lists it. |
 
 ## The document
 
@@ -61,8 +76,8 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 | Command | Parameters | What it does |
 |---|---|---|
 | `model.summary` | none | A survey of the drawing. |
-| `model.find` | kind, name, in, style, visible, limit, fields | Searches. Each parameter narrows the result: by kind, by name, by the group something sits in, by style, by whether it is visible. `limit` caps how many come back and `fields` picks which parts of each. |
-| `model.get` | **ref** | One object in full. |
+| `model.find` | kind [text], name [text], in [text], style [text], visible [true or false], limit [number], fields [list of text] | Searches. Each parameter narrows the result: by kind, by name, by the group something sits in (`in`), by style, by whether it is visible. `limit` caps how many come back; `fields` names which parts of each object to return. |
+| `model.get` | **ref** [object] | One object in full. |
 | `model.check` | none | A consistency check over the whole drawing. |
 
 ## Reading the node graph
@@ -72,17 +87,17 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 | Command | Parameters | What it does |
 |---|---|---|
 | `graph.summary` | none | A survey of the node graph. |
-| `graph.node` | **ref** | One node in full. |
+| `graph.node` | **ref** [node] | One node in full. |
 | `graph.wires` | none | Every connection in the node graph. |
-| `graph.trace` | **ref**, depth | Walks back from one node through everything that feeds it. `depth` limits how far back. |
+| `graph.trace` | **ref** [node], depth [number] | Walks back from one node through everything that feeds it. `depth` limits how far back. |
 
 ## Transactions
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `txn.begin` | **name**, timeoutMs | Opens a transaction. `name` is what the undo entry will be called. `timeoutMs` sets the time limit: 30 seconds by default, 5 minutes at most. |
-| `txn.commit` | **txnId** | Commits everything in the transaction, as a single undo entry. |
-| `txn.abort` | **txnId** | Rolls the whole transaction back. |
+| `txn.begin` | **name** [text], timeoutMs [number] | Opens a transaction. `name` is what the undo entry will be called. `timeoutMs` is the time limit: 30000 by default, 300000 at most. |
+| `txn.commit` | **txnId** [text] | Commits everything in the transaction, as a single undo entry. |
+| `txn.abort` | **txnId** [text] | Rolls the whole transaction back. |
 
 ## Points
 
@@ -90,12 +105,12 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.point` | **at**, name | Places a free point at a coordinate. |
-| `model.midpoint` | a, b, of, name | The midpoint of two points, or of a segment. One form or the other, never both. |
-| `model.glider` | **host**, **at**, name | A point pinned to a host and free to slide along it. `at` only says where to start; the point lands at the nearest spot on the host. |
-| `model.divide` | **parts**, a, b, of | Divides a segment, or the span between two points, into equal pieces. `parts` is how many pieces, so it makes one fewer points than that, and the answer lists every one. |
-| `model.intersect` | **a**, **b**, **near**, name | The crossing of two objects. `near` is a hint saying which crossing you meant; the point itself is exact and remembers its branch, so it survives a drag. |
-| `model.movePoint` | **point**, **to** | Moves a free point. It says which reason it refuses for: locked, managed by the node graph, or a point whose position is computed rather than stored. |
+| `model.point` | **at** [coordinate], name [text] | Places a free point at a position. |
+| `model.midpoint` | a [point], b [point], of [segment], name [text] | The midpoint of two points, or of a segment. Give `a` and `b`, or give `of`, never both. |
+| `model.glider` | **host** [object], **at** [coordinate], name [text] | A point pinned to a host curve and free to slide along it. `at` only says where to start: the point lands at the nearest spot on the host, not at `at` itself. |
+| `model.divide` | **parts** [number], a [point], b [point], of [segment] | Divides a segment, or the span between two points, into equal pieces. `parts` is how many pieces, so it makes one fewer points than that, and the answer lists every one. |
+| `model.intersect` | **a** [object], **b** [object], **near** [coordinate], name [text] | The crossing of two objects. `near` is a hint saying which crossing you meant; the point itself is exact and remembers its branch, so it survives a drag. |
+| `model.movePoint` | **point** [point], **to** [coordinate] | Moves a free point. It says which reason it refuses for: locked, managed by the node graph, or a point whose position is computed rather than stored. |
 
 ## Lines and rays
 
@@ -103,14 +118,14 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.segment` | **from**, **to**, name | A segment between two points. |
-| `model.line` | **from**, **to**, name | An infinite line through two points. |
-| `model.ray` | **from**, **through**, name | A ray from one point through another. |
-| `model.perpBisector` | **from**, **to**, name | The perpendicular bisector of two points. |
-| `model.perpendicular` | **base**, **through**, name | Perpendicular to `base`, through a point. |
-| `model.parallel` | **base**, **through**, name | Parallel to `base`, through a point. |
-| `model.angleBisector` | **vertex**, **arm1**, **arm2**, name | The bisector of the angle at `vertex`. |
-| `model.tangent` | **from**, **circle**, near, side, name | A tangent from a point to a circle. Two exist, so give `near` (a coordinate saying which) or `side` (1 or -1). With neither, it refuses rather than picking one for you. |
+| `model.segment` | **from** [point], **to** [point], name [text] | A segment between two points. |
+| `model.line` | **from** [point], **to** [point], name [text] | An infinite line through two points. |
+| `model.ray` | **from** [point], **through** [point], name [text] | A ray from one point through another. |
+| `model.perpBisector` | **from** [point], **to** [point], name [text] | The perpendicular bisector of two points. |
+| `model.perpendicular` | **base** [segment, line or ray], **through** [point], name [text] | Perpendicular to `base`, through a point. |
+| `model.parallel` | **base** [segment, line or ray], **through** [point], name [text] | Parallel to `base`, through a point. |
+| `model.angleBisector` | **vertex** [point], **arm1** [point], **arm2** [point], name [text] | The bisector of the angle at `vertex`. |
+| `model.tangent` | **from** [point], **circle** [circle], near [coordinate], side [number], name [text] | A tangent from a point to a circle. Two exist, so give `near` (which one you meant) or `side` (1 or -1). With neither, it refuses rather than picking one for you. |
 
 ## Circles, arcs and ellipses
 
@@ -118,12 +133,12 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.circle` | **center**, **through**, name | A circle through a point. |
-| `model.compassCircle` | **center**, **radiusOf**, name | A circle whose radius is taken from another object, the way a compass carries a span. |
-| `model.circleTangentTo` | **center**, **target**, side, name | A circle on a center, tangent to a target. Two satisfy it, one each side, and `side` picks. A wrong value is refused rather than rounded to the nearer answer. |
-| `model.arc` | **center**, **start**, **end**, ccw, name | `ccw` is the sweep direction, and it decides which arc you get rather than only its orientation. Counter-clockwise by default. |
-| `model.ellipse` | **center**, **major**, **minor**, name | An ellipse from its two axis points. |
-| `model.ellipseArc` | **center**, **major**, **minor**, **start**, **end**, ccw, name | Part of an ellipse. `ccw` works as it does for an arc. |
+| `model.circle` | **center** [point], **through** [point], name [text] | A circle on a center, through a point. |
+| `model.compassCircle` | **center** [point], **radiusOf** [object], name [text] | A circle whose radius is taken from another object, the way a compass carries a span. |
+| `model.circleTangentTo` | **center** [point], **target** [object], side [number], name [text] | A circle on a center, tangent to a target. Two satisfy it, one each side, and `side` (1 or -1) picks. A wrong value is refused rather than rounded to the nearer answer. |
+| `model.arc` | **center** [point], **start** [point], **end** [point], ccw [true or false], name [text] | `ccw` is the sweep direction, and it decides which arc you get rather than only its orientation. Counter-clockwise by default. |
+| `model.ellipse` | **center** [point], **major** [point], **minor** [point], name [text] | An ellipse from its two axis points. |
+| `model.ellipseArc` | **center** [point], **major** [point], **minor** [point], **start** [point], **end** [point], ccw [true or false], name [text] | Part of an ellipse. `ccw` works as it does for an arc. |
 
 ## Polygons and rectangles
 
@@ -131,10 +146,10 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.rectangle` | **from**, **to**, name | Axis-aligned, from two opposite corners. |
-| `model.rectangleDirected` | **from**, **to**, **width**, name | One edge from `from` to `to`, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side. |
-| `model.square` | **from**, **to**, name | A square on one edge. |
-| `model.polygon` | **from**, **to**, **sides**, mode, name | `mode` says what the two points mean: `edge` (they are one side), `vertex` (`from` is the center and `to` a corner), or `midpoint` (`from` is the center and `to` an edge middle). Defaults to `edge`, and a wrong value is refused, since the wrong reading gives a polygon of the wrong size without any error. |
+| `model.rectangle` | **from** [point], **to** [point], name [text] | Axis-aligned, from two opposite corners. |
+| `model.rectangleDirected` | **from** [point], **to** [point], **width** [number], name [text] | One edge from `from` to `to`, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side. |
+| `model.square` | **from** [point], **to** [point], name [text] | A square on one edge. |
+| `model.polygon` | **from** [point], **to** [point], **sides** [number], mode [text], name [text] | `mode` says what the two points mean: `edge` (they are one side), `vertex` (`from` is the center and `to` a corner), or `midpoint` (`from` is the center and `to` an edge middle). Defaults to `edge`, and any other value is refused, since the wrong reading gives a polygon of the wrong size without any error. |
 
 ## Dimensions
 
@@ -142,10 +157,10 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.dimension` | **a**, **b**, **offset**, name | Calls out the distance between two points. Nothing is built between them. `offset` is how far off that line the dimension sits, and its sign puts it on one side or the other. |
-| `model.dimensionRadiusPoints` | **center**, **rim**, **offset**, diameter, leaderDist, name | A radius called out from two loose points. `diameter` shows it as a diameter instead. |
-| `model.dimensionRadiusCircle` | **target**, **offset**, diameter, leaderDist, name | Reads the radius off a circle or arc that is already there and follows it, so changing the circle changes the dimension. The two-point form cannot do that. |
-| `model.dimensionAngle` | **vertex**, **arm1**, **arm2**, **offset**, name | Calls out the angle at `vertex`. |
+| `model.dimension` | **a** [point], **b** [point], **offset** [number], name [text] | Calls out the distance between two points. Nothing is built between them. `offset` is how far off that line the dimension sits, and its sign puts it on one side or the other. |
+| `model.dimensionRadiusPoints` | **center** [point], **rim** [point], **offset** [number], diameter [true or false], leaderDist [number], name [text] | A radius called out from two loose points. `diameter` shows it as a diameter instead. `leaderDist` is how far along the leader the text sits. |
+| `model.dimensionRadiusCircle` | **target** [circle or arc], **offset** [number], diameter [true or false], leaderDist [number], name [text] | Reads the radius off a circle or arc that is already there and follows it, so changing the circle changes the dimension. The two-point form cannot do that. |
+| `model.dimensionAngle` | **vertex** [point], **arm1** [point], **arm2** [point], **offset** [number], name [text] | Calls out the angle at `vertex`. |
 
 ## Changing what is there
 
@@ -153,13 +168,13 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `model.rename` | **ref**, **name** | Renames one object. |
-| `model.hide` | **targets** | Hides one or more objects. |
-| `model.show` | **targets** | Shows them again. |
-| `model.delete` | **targets** | Deletes one or more objects. |
-| `model.group` | **members**, **name** | Makes a new group. If one member already sits inside another, it refuses rather than flattening the nesting that was there. |
-| `model.groupAdd` | **targets**, **group** | Moves objects into a group that already exists, taking them out of the old one on the way in. A group name that is not already there is refused rather than quietly becoming a second group of that name. |
-| `model.mirror` | **targets**, **axis** | Reflects every target across one axis in a single call. They share one map of points, so a corner used by two targets is reflected once and reused. |
+| `model.rename` | **ref** [object], **name** [text] | Renames one object. |
+| `model.hide` | **targets** [list of objects] | Hides them. |
+| `model.show` | **targets** [list of objects] | Shows them again. |
+| `model.delete` | **targets** [list of objects] | Deletes them. |
+| `model.group` | **members** [list of objects], **name** [text] | Makes a new group. If one member already sits inside another, it refuses rather than flattening the nesting that was there. |
+| `model.groupAdd` | **targets** [list of objects], **group** [group] | Moves objects into a group that already exists, taking them out of the old one on the way in. A group that is not already there is refused rather than quietly becoming a second group of that name. |
+| `model.mirror` | **targets** [list of objects], **axis** [segment, line or ray] | Reflects every target across one axis in a single call. They share one map of points, so a corner used by two targets is reflected once and reused. |
 
 ## Driving the node graph
 
@@ -167,7 +182,7 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 
 | Command | Parameters | What it does |
 |---|---|---|
-| `graph.setParam` | **node**, **key**, **value** | Sets one parameter on one node. A node name that matches more than one node is reported as ambiguous rather than resolved to the first match. |
+| `graph.setParam` | **node** [node], **key** [text], **value** [whatever that parameter takes] | Sets one parameter on one node. `key` is checked against the keys that node really has, and an unknown one is refused rather than accepted and ignored. |
 | `graph.evaluate` | none | Runs the node graph, and says whether work is still pending. |
 
 ## Windows
@@ -177,7 +192,7 @@ See [CLI server](cli-server) for turning it on, the soft lock, and the current l
 | Command | Parameters | What it does |
 |---|---|---|
 | `window.state` | none | Which windows are open. It also warns when the node editor is in its own window, because changes made from outside can be lost there. |
-| `window.nodes` | **placement** | Moves the node editor: `docked` in the main window, `separate` in its own, or `closed`. |
+| `window.nodes` | **placement** [text] | Moves the node editor. `placement` is `docked` (in the main window), `separate` (its own window), or `closed`. |
 
 ## What is not here
 
