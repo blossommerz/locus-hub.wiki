@@ -60,107 +60,131 @@ Every parameter below carries its type in brackets.
 
 *None of these change anything.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model summary` | none | A survey of the drawing. |
-| `model find` | --kind [text]<br>--name [text]<br>--in [text]<br>--style [text]<br>--visible [true or false]<br>--limit [number]<br>--fields [list of text] | Searches. Each flag narrows the result: by kind, by name, by the group something sits in, by style, by whether it is visible. `--limit` caps how many come back; `--fields` names which parts of each object to return. |
-| `model get` | **--ref** [object] | One object in full. |
-| `model check` | none | A consistency check over the whole drawing. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;summary</code></td><td nowrap valign="top">none</td><td valign="top">A survey of the drawing.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;find</code></td><td nowrap valign="top">--kind&nbsp;[text]<br>--name&nbsp;[text]<br>--in&nbsp;[text]<br>--style&nbsp;[text]<br>--visible&nbsp;[true&nbsp;or&nbsp;false]<br>--limit&nbsp;[number]<br>--fields&nbsp;[list&nbsp;of&nbsp;text]</td><td valign="top">Searches. Each flag narrows the result: by kind, by name, by the group something sits in, by style, by whether it is visible. <code>--limit</code> caps how many come back; <code>--fields</code> names which parts of each object to return.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;get</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]</td><td valign="top">One object in full.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;check</code></td><td nowrap valign="top">none</td><td valign="top">A consistency check over the whole drawing.</td></tr>
+</tbody>
+</table>
 
 
 ## Points
 
 *All of these change the document.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model point` | **--at** [coordinate]<br>--name [text] | Places a free point at a position. |
-| `model midpoint` | --a [point]<br>--b [point]<br>--of [segment]<br>--name [text] | The midpoint of two points, or of a segment. Give `--a` and `--b`, or give `--of`, never both. |
-| `model glider` | **--host** [object]<br>**--at** [coordinate]<br>--name [text] | A point pinned to a host curve and free to slide along it. The coordinate only says where to start: the point lands at the nearest spot on the host. |
-| `model divide` | **--parts** [number]<br>--a [point]<br>--b [point]<br>--of [segment] | Divides a segment, or the span between two points, into equal pieces. `--parts` is how many pieces, so it makes one fewer points than that, and the answer lists every one. |
-| `model intersect` | **--a** [object]<br>**--b** [object]<br>**--near** [coordinate]<br>--name [text] | The crossing of two objects. `--near` is a hint saying which crossing you meant; the point itself is exact and remembers its branch, so it survives a drag. |
-| `model move-point` | **--point** [point]<br>**--to** [coordinate] | Moves a free point. It says which reason it refuses for: locked, managed by the node graph, or a point whose position is computed rather than stored. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;point</code></td><td nowrap valign="top"><strong>--at</strong>&nbsp;[coordinate]<br>--name&nbsp;[text]</td><td valign="top">Places a free point at a position.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;midpoint</code></td><td nowrap valign="top">--a&nbsp;[point]<br>--b&nbsp;[point]<br>--of&nbsp;[segment]<br>--name&nbsp;[text]</td><td valign="top">The midpoint of two points, or of a segment. Give <code>--a</code> and <code>--b</code>, or give <code>--of</code>, never both.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;glider</code></td><td nowrap valign="top"><strong>--host</strong>&nbsp;[object]<br><strong>--at</strong>&nbsp;[coordinate]<br>--name&nbsp;[text]</td><td valign="top">A point pinned to a host curve and free to slide along it. The coordinate only says where to start: the point lands at the nearest spot on the host.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;divide</code></td><td nowrap valign="top"><strong>--parts</strong>&nbsp;[number]<br>--a&nbsp;[point]<br>--b&nbsp;[point]<br>--of&nbsp;[segment]</td><td valign="top">Divides a segment, or the span between two points, into equal pieces. <code>--parts</code> is how many pieces, so it makes one fewer points than that, and the answer lists every one.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;intersect</code></td><td nowrap valign="top"><strong>--a</strong>&nbsp;[object]<br><strong>--b</strong>&nbsp;[object]<br><strong>--near</strong>&nbsp;[coordinate]<br>--name&nbsp;[text]</td><td valign="top">The crossing of two objects. <code>--near</code> is a hint saying which crossing you meant; the point itself is exact and remembers its branch, so it survives a drag.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;move-point</code></td><td nowrap valign="top"><strong>--point</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[coordinate]</td><td valign="top">Moves a free point. It says which reason it refuses for: locked, managed by the node graph, or a point whose position is computed rather than stored.</td></tr>
+</tbody>
+</table>
 
 
 ## Lines and rays
 
 *All of these change the document.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model segment` | **--from** [point]<br>**--to** [point]<br>--name [text] | A segment between two points. |
-| `model line-through-points` | **--from** [point]<br>**--to** [point]<br>--name [text] | An infinite line through two points. |
-| `model ray` | **--from** [point]<br>**--through** [point]<br>--name [text] | A ray from one point through another. |
-| `model bisector-two-points` | **--from** [point]<br>**--to** [point]<br>--name [text] | The perpendicular bisector of two points. |
-| `model line-perpendicular` | **--base** [segment, line or ray]<br>**--through** [point]<br>--name [text] | Perpendicular to the base, through a point. |
-| `model line-parallel` | **--base** [segment, line or ray]<br>**--through** [point]<br>--name [text] | Parallel to the base, through a point. |
-| `model bisector-angle` | **--vertex** [point]<br>**--arm1** [point]<br>**--arm2** [point]<br>--name [text] | The bisector of the angle at the vertex. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;segment</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">A segment between two points.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;line-through-points</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">An infinite line through two points.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;ray</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--through</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">A ray from one point through another.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;bisector-two-points</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">The perpendicular bisector of two points.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;line-perpendicular</code></td><td nowrap valign="top"><strong>--base</strong>&nbsp;[segment,&nbsp;line&nbsp;or&nbsp;ray]<br><strong>--through</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">Perpendicular to the base, through a point.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;line-parallel</code></td><td nowrap valign="top"><strong>--base</strong>&nbsp;[segment,&nbsp;line&nbsp;or&nbsp;ray]<br><strong>--through</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">Parallel to the base, through a point.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;bisector-angle</code></td><td nowrap valign="top"><strong>--vertex</strong>&nbsp;[point]<br><strong>--arm1</strong>&nbsp;[point]<br><strong>--arm2</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">The bisector of the angle at the vertex.</td></tr>
+</tbody>
+</table>
 
 
 ## Circles, arcs and ellipses
 
 *All of these change the document.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model circle-center-point` | **--center** [point]<br>**--through** [point]<br>--name [text] | A circle on a center, through a point. |
-| `model circle-3-points` | **--a** [point]<br>**--b** [point]<br>**--c** [point]<br>--name [text] | The circle through three points. |
-| `model circle-center-radius` | **--center** [point]<br>**--radiusOf** [object]<br>--name [text] | A circle whose radius is taken from another object and keeps tracking it: change the source and the circle follows. Only a circle, arc or segment has a size to lend. |
-| `model circle-center-tangent` | **--center** [point]<br>**--target** [object]<br>--side [1 or -1]<br>--name [text] | A circle on a center, tangent to a target. Two satisfy it, one each side, and `--side` picks. |
-| `model arc` | **--center** [point]<br>**--start** [point]<br>**--end** [point]<br>--ccw [true or false]<br>--name [text] | An arc on a center, from one point to another. `--ccw` decides which arc you get rather than only its orientation, so it is stated rather than inferred. Counter-clockwise by default. |
-| `model ellipse` | **--center** [point]<br>**--major** [point]<br>**--minor** [point]<br>--name [text] | An ellipse from its two axis points. |
-| `model ellipse-arc` | **--center** [point]<br>**--major** [point]<br>**--minor** [point]<br>**--start** [point]<br>**--end** [point]<br>--ccw [true or false]<br>--name [text] | Part of an ellipse. `--ccw` works as it does for an arc. |
-| `model tangent-point-circle` | **--from** [point]<br>**--circle** [circle]<br>--near [coordinate]<br>--side [0 or 1]<br>--name [text] | A tangent from a point to a circle. Two exist, so give `--near` (which one you meant) or `--side`. With neither, it refuses rather than picking one for you. |
-| `model tangent-circle-circle` | **--a** [circle]<br>**--b** [circle]<br>--near [coordinate]<br>--inner [true or false]<br>--side [0 or 1]<br>--name [text] | A tangent to two circles. Four exist, so pick with `--near`, or with `--inner` plus `--side`. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;circle-center-point</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--through</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">A circle on a center, through a point.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;circle-3-points</code></td><td nowrap valign="top"><strong>--a</strong>&nbsp;[point]<br><strong>--b</strong>&nbsp;[point]<br><strong>--c</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">The circle through three points.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;circle-center-radius</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--radiusOf</strong>&nbsp;[object]<br>--name&nbsp;[text]</td><td valign="top">A circle whose radius is taken from another object and keeps tracking it: change the source and the circle follows. Only a circle, arc or segment has a size to lend.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;circle-center-tangent</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--target</strong>&nbsp;[object]<br>--side&nbsp;[1&nbsp;or&nbsp;-1]<br>--name&nbsp;[text]</td><td valign="top">A circle on a center, tangent to a target. Two satisfy it, one each side, and <code>--side</code> picks.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;arc</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--start</strong>&nbsp;[point]<br><strong>--end</strong>&nbsp;[point]<br>--ccw&nbsp;[true&nbsp;or&nbsp;false]<br>--name&nbsp;[text]</td><td valign="top">An arc on a center, from one point to another. <code>--ccw</code> decides which arc you get rather than only its orientation, so it is stated rather than inferred. Counter-clockwise by default.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;ellipse</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--major</strong>&nbsp;[point]<br><strong>--minor</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">An ellipse from its two axis points.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;ellipse-arc</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--major</strong>&nbsp;[point]<br><strong>--minor</strong>&nbsp;[point]<br><strong>--start</strong>&nbsp;[point]<br><strong>--end</strong>&nbsp;[point]<br>--ccw&nbsp;[true&nbsp;or&nbsp;false]<br>--name&nbsp;[text]</td><td valign="top">Part of an ellipse. <code>--ccw</code> works as it does for an arc.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;tangent-point-circle</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--circle</strong>&nbsp;[circle]<br>--near&nbsp;[coordinate]<br>--side&nbsp;[0&nbsp;or&nbsp;1]<br>--name&nbsp;[text]</td><td valign="top">A tangent from a point to a circle. Two exist, so give <code>--near</code> (which one you meant) or <code>--side</code>. With neither, it refuses rather than picking one for you.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;tangent-circle-circle</code></td><td nowrap valign="top"><strong>--a</strong>&nbsp;[circle]<br><strong>--b</strong>&nbsp;[circle]<br>--near&nbsp;[coordinate]<br>--inner&nbsp;[true&nbsp;or&nbsp;false]<br>--side&nbsp;[0&nbsp;or&nbsp;1]<br>--name&nbsp;[text]</td><td valign="top">A tangent to two circles. Four exist, so pick with <code>--near</code>, or with <code>--inner</code> plus <code>--side</code>.</td></tr>
+</tbody>
+</table>
 
 
 ## Straightedge and compass
 
 *Both change the document.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model tick` | **--host** [object]<br>**--at** [point]<br>--len [number]<br>--name [text] | The short mark. It lies **along** its host, not across it: a short segment collinear with a line host, a short arc of a circle host, centered on the point you name. 4 mm by default, from the same preference the Straightedge and Compass tools read, and `--len` overrides it. |
-| `model strike` | **--host** [object]<br>**--from** [point]<br>**--to** [point]<br>--name [text] | The piece you keep: the part of the line or circle you actually drew. Both ends are points on the host, so it follows the construction when a parent point moves, and it remembers which host it ran along. On a circle it takes that circle's own center, so its radius is the compass opening. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;tick</code></td><td nowrap valign="top"><strong>--host</strong>&nbsp;[object]<br><strong>--at</strong>&nbsp;[point]<br>--len&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">The short mark. It lies <strong>along</strong> its host, not across it: a short segment collinear with a line host, a short arc of a circle host, centered on the point you name. 4 mm by default, from the same preference the Straightedge and Compass tools read, and <code>--len</code> overrides it.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;strike</code></td><td nowrap valign="top"><strong>--host</strong>&nbsp;[object]<br><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">The piece you keep: the part of the line or circle you actually drew. Both ends are points on the host, so it follows the construction when a parent point moves, and it remembers which host it ran along. On a circle it takes that circle's own center, so its radius is the compass opening.</td></tr>
+</tbody>
+</table>
 
 
 ## Polygons and rectangles
 
 *All of these change the document.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model rect-corner-corner` | **--from** [point]<br>**--to** [point]<br>--name [text] | From two **diagonal** corners, and it refuses two on one edge. The other two corners are derived, as the window's own tool makes them, so they cannot be moved directly. |
-| `model rect-edge-width` | **--from** [point]<br>**--to** [point]<br>**--width** [number]<br>--name [text] | One edge from the first point to the second, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side. |
-| `model square` | **--from** [point]<br>**--to** [point]<br>--name [text] | A square on one edge. |
-| `model polygon` | **--from** [point]<br>**--to** [point]<br>**--sides** [number]<br>--mode [text]<br>--name [text] | `--mode` says what the two points mean: `edge` (they are one side), `vertex` (the first is the center and the second a corner), or `midpoint` (the first is the center and the second an edge middle). Defaults to `edge`, and any other value is refused, since the wrong reading gives a polygon of the wrong size without any error. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;rect-corner-corner</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">From two <strong>diagonal</strong> corners, and it refuses two on one edge. The other two corners are derived, as the window's own tool makes them, so they cannot be moved directly.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;rect-edge-width</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br><strong>--width</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">One edge from the first point to the second, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;square</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">A square on one edge.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;polygon</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br><strong>--sides</strong>&nbsp;[number]<br>--mode&nbsp;[text]<br>--name&nbsp;[text]</td><td valign="top"><code>--mode</code> says what the two points mean: <code>edge</code> (they are one side), <code>vertex</code> (the first is the center and the second a corner), or <code>midpoint</code> (the first is the center and the second an edge middle). Defaults to <code>edge</code>, and any other value is refused, since the wrong reading gives a polygon of the wrong size without any error.</td></tr>
+</tbody>
+</table>
 
 
 ## Dimensions
 
 *All of these change the document.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model dimension-linear-points` | **--a** [point]<br>**--b** [point]<br>**--offset** [number]<br>--name [text] | Calls out the distance between two points. Nothing is built between them. `--offset` is how far off that line the dimension sits, and its sign puts it on one side or the other. |
-| `model dimension-radius-points` | **--center** [point]<br>**--rim** [point]<br>**--offset** [number]<br>--diameter [true or false]<br>--leaderDist [number]<br>--name [text] | A radius called out from two loose points. `--diameter` shows it as a diameter instead. `--leaderDist` is how far along the leader the text sits. |
-| `model dimension-radius-circle` | **--target** [circle or arc]<br>**--offset** [number]<br>--diameter [true or false]<br>--leaderDist [number]<br>--name [text] | Reads the radius off a circle or arc that is already there and follows it, so changing the circle changes the dimension. The points form cannot do that. |
-| `model dimension-angle-points` | **--vertex** [point]<br>**--arm1** [point]<br>**--arm2** [point]<br>**--offset** [number]<br>--name [text] | Calls out the angle at the vertex, between the directions of the two arms. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;dimension-linear-points</code></td><td nowrap valign="top"><strong>--a</strong>&nbsp;[point]<br><strong>--b</strong>&nbsp;[point]<br><strong>--offset</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">Calls out the distance between two points. Nothing is built between them. <code>--offset</code> is how far off that line the dimension sits, and its sign puts it on one side or the other.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;dimension-radius-points</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--rim</strong>&nbsp;[point]<br><strong>--offset</strong>&nbsp;[number]<br>--diameter&nbsp;[true&nbsp;or&nbsp;false]<br>--leaderDist&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">A radius called out from two loose points. <code>--diameter</code> shows it as a diameter instead. <code>--leaderDist</code> is how far along the leader the text sits.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;dimension-radius-circle</code></td><td nowrap valign="top"><strong>--target</strong>&nbsp;[circle&nbsp;or&nbsp;arc]<br><strong>--offset</strong>&nbsp;[number]<br>--diameter&nbsp;[true&nbsp;or&nbsp;false]<br>--leaderDist&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">Reads the radius off a circle or arc that is already there and follows it, so changing the circle changes the dimension. The points form cannot do that.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;dimension-angle-points</code></td><td nowrap valign="top"><strong>--vertex</strong>&nbsp;[point]<br><strong>--arm1</strong>&nbsp;[point]<br><strong>--arm2</strong>&nbsp;[point]<br><strong>--offset</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">Calls out the angle at the vertex, between the directions of the two arms.</td></tr>
+</tbody>
+</table>
 
 
 ## Changing what is there
 
 *All of these change the document.*
 
-| Command | Parameters | What it does |
-|---|---|---|
-| `model rename` | **--ref** [object]<br>**--name** [text] | Renames one object. |
-| `model hide` | **--targets** [list of objects] | Hides them. Hiding a group hides everything inside it, which is how a construction puts its scaffolding away. |
-| `model show` | **--targets** [list of objects] | Shows them again. |
-| `model delete` | **--targets** [list of objects] | Deletes them. Do not delete scaffolding: it is what keeps the result associative. |
-| `model group` | **--members** [list of objects]<br>**--name** [text] | Makes a new group. If one member already sits inside another, it refuses rather than flattening the nesting that was there. |
-| `model group-add` | **--group** [group]<br>**--targets** [list of objects] | Moves objects into a group that already exists, taking them out of the old one on the way in. A group that is not already there is refused rather than quietly becoming a second group of that name. |
-| `model mirror` | **--axis** [segment, line or ray]<br>**--targets** [list of objects] | Reflects every target across one axis in a single call. They share one map of points, so a corner used by two targets is reflected once and reused. |
+<table>
+<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;rename</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--name</strong>&nbsp;[text]</td><td valign="top">Renames one object.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;hide</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Hides them. Hiding a group hides everything inside it, which is how a construction puts its scaffolding away.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;show</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Shows them again.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;delete</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Deletes them. Do not delete scaffolding: it is what keeps the result associative.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;group</code></td><td nowrap valign="top"><strong>--members</strong>&nbsp;[list&nbsp;of&nbsp;objects]<br><strong>--name</strong>&nbsp;[text]</td><td valign="top">Makes a new group. If one member already sits inside another, it refuses rather than flattening the nesting that was there.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;group-add</code></td><td nowrap valign="top"><strong>--group</strong>&nbsp;[group]<br><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Moves objects into a group that already exists, taking them out of the old one on the way in. A group that is not already there is refused rather than quietly becoming a second group of that name.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;mirror</code></td><td nowrap valign="top"><strong>--axis</strong>&nbsp;[segment,&nbsp;line&nbsp;or&nbsp;ray]<br><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Reflects every target across one axis in a single call. They share one map of points, so a corner used by two targets is reflected once and reused.</td></tr>
+</tbody>
+</table>
 
 
 ## What you cannot write yet
