@@ -24,7 +24,7 @@ Locus keeps a small set of preferences that shape how the app looks and behaves 
 
 The Settings dialog groups its rows into named sections, listed down the left side - click one to see just its rows, so nothing on this page is a long scroll:
 
-- **General**: language, working units, auto-save interval
+- **General**: language, working units, auto-save interval, CLI server
 - **Interface**: cursor style, tool tips, command descriptions, selection numbers
 - **Drawing**: nudge step, command sort cap, tick lengths, auto-hide points, locked-object roots
 - **Export**: SVG/DXF hairline export, export grouping
@@ -74,6 +74,17 @@ When the modeling pane is focused and you're not typing in a field, the arrow ke
 How often Locus writes a background **recovery snapshot** of your work, in seconds - **default 120**. The snapshot is a safety net taken off to the side; it never touches your saved `.locus` file, and if the app quits unexpectedly the next launch offers to restore the recovered work. See [Saving & opening](save-open) for the full picture.
 
 Auto-save is a **licensed feature** - the interval applies when your copy of Locus is licensed.
+
+## CLI server *(General)*
+
+CLI is short for command line interface. The row turns on a local server that lets a program outside Locus read and change the document you have open, with your unsaved changes on screen.
+
+It is **off until you turn it on**, and it does not stay on by itself between runs. The row is one status line and one button: the status reads **Stopped**, **Listening**, or **Listening, one client connected**, and the button reads **Start** or **Stop** to match.
+
+> [!IMPORTANT]
+> **Under construction.** This part of Settings is being built, so the row and what the server can do are both still moving.
+
+See [CLI server](cli-server) for what a program can do with it, how the lock gives way to your first edit, and the current limits.
 
 ## Tick length *(Drawing)*
 
