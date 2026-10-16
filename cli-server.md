@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > CLI server
 
-< Previous: [Language & i18n](internationalization) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [Language & i18n](internationalization) | Next: [CLI commands](cli-commands) >
 
 # CLI
 
@@ -69,7 +69,8 @@ All of these are true today and are expected to change.
 ## Related
 
 - [Preferences](preferences): where the control lives, under General.
+- [CLI commands](cli-commands): every command a program can send.
 - [Keeping the node graph tidy](organizing): the node editor window, which the caution above is about.
 - [Undo for the node graph](organizing#undo-for-the-node-graph): the undo history a committed transaction becomes one entry in.
 
-< Previous: [Language & i18n](internationalization) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [Language & i18n](internationalization) | Next: [CLI commands](cli-commands) >
