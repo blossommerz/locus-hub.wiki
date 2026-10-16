@@ -61,7 +61,7 @@ Every parameter below carries its type in brackets.
 *None of these change anything.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;summary</code></td><td nowrap valign="top">none</td><td valign="top">A survey of the drawing.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;find</code></td><td nowrap valign="top">--kind&nbsp;[text]<br>--name&nbsp;[text]<br>--in&nbsp;[text]<br>--style&nbsp;[text]<br>--visible&nbsp;[true&nbsp;or&nbsp;false]<br>--limit&nbsp;[number]<br>--fields&nbsp;[list&nbsp;of&nbsp;text]</td><td valign="top">Searches. Each flag narrows the result: by kind, by name, by the group something sits in, by style, by whether it is visible. <code>--limit</code> caps how many come back; <code>--fields</code> names which parts of each object to return.</td></tr>
@@ -76,7 +76,7 @@ Every parameter below carries its type in brackets.
 *All of these change the document.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;point</code></td><td nowrap valign="top"><strong>--at</strong>&nbsp;[coordinate]<br>--name&nbsp;[text]</td><td valign="top">Places a free point at a position.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;midpoint</code></td><td nowrap valign="top">--a&nbsp;[point]<br>--b&nbsp;[point]<br>--of&nbsp;[segment]<br>--name&nbsp;[text]</td><td valign="top">The midpoint of two points, or of a segment. Give <code>--a</code> and <code>--b</code>, or give <code>--of</code>, never both.</td></tr>
@@ -93,7 +93,7 @@ Every parameter below carries its type in brackets.
 *All of these change the document.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;segment</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">A segment between two points.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;line-through-points</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">An infinite line through two points.</td></tr>
@@ -111,7 +111,7 @@ Every parameter below carries its type in brackets.
 *All of these change the document.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;circle-center-point</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--through</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">A circle on a center, through a point.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;circle-3-points</code></td><td nowrap valign="top"><strong>--a</strong>&nbsp;[point]<br><strong>--b</strong>&nbsp;[point]<br><strong>--c</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">The circle through three points.</td></tr>
@@ -131,7 +131,7 @@ Every parameter below carries its type in brackets.
 *Both change the document.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;tick</code></td><td nowrap valign="top"><strong>--host</strong>&nbsp;[object]<br><strong>--at</strong>&nbsp;[point]<br>--len&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">The short mark. It lies <strong>along</strong> its host, not across it: a short segment collinear with a line host, a short arc of a circle host, centered on the point you name. 4 mm by default, from the same preference the Straightedge and Compass tools read, and <code>--len</code> overrides it.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;strike</code></td><td nowrap valign="top"><strong>--host</strong>&nbsp;[object]<br><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">The piece you keep: the part of the line or circle you actually drew. Both ends are points on the host, so it follows the construction when a parent point moves, and it remembers which host it ran along. On a circle it takes that circle's own center, so its radius is the compass opening.</td></tr>
@@ -144,7 +144,7 @@ Every parameter below carries its type in brackets.
 *All of these change the document.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;rect-corner-corner</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">From two <strong>diagonal</strong> corners, and it refuses two on one edge. The other two corners are derived, as the window's own tool makes them, so they cannot be moved directly.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;rect-edge-width</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br><strong>--width</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">One edge from the first point to the second, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side.</td></tr>
@@ -159,7 +159,7 @@ Every parameter below carries its type in brackets.
 *All of these change the document.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;dimension-linear-points</code></td><td nowrap valign="top"><strong>--a</strong>&nbsp;[point]<br><strong>--b</strong>&nbsp;[point]<br><strong>--offset</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">Calls out the distance between two points. Nothing is built between them. <code>--offset</code> is how far off that line the dimension sits, and its sign puts it on one side or the other.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;dimension-radius-points</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--rim</strong>&nbsp;[point]<br><strong>--offset</strong>&nbsp;[number]<br>--diameter&nbsp;[true&nbsp;or&nbsp;false]<br>--leaderDist&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">A radius called out from two loose points. <code>--diameter</code> shows it as a diameter instead. <code>--leaderDist</code> is how far along the leader the text sits.</td></tr>
@@ -174,7 +174,7 @@ Every parameter below carries its type in brackets.
 *All of these change the document.*
 
 <table>
-<thead><tr><th align="left" width="250">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
+<thead><tr><th align="left" width="310">Command</th><th align="left" width="260">Parameters</th><th align="left">What it does</th></tr></thead>
 <tbody>
 <tr><td nowrap valign="top"><code>model&nbsp;rename</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--name</strong>&nbsp;[text]</td><td valign="top">Renames one object.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;hide</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Hides them. Hiding a group hides everything inside it, which is how a construction puts its scaffolding away.</td></tr>
