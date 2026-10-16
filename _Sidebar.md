@@ -336,7 +336,10 @@
 - [Themes](themes)
 - [Screencast mode](screencast-mode)
 - [Language & i18n](internationalization)
+
+**CLI**
 - [CLI server](cli-server)
+- [CLI commands](cli-commands)
 
 **Reference**
 - [Keyboard shortcuts](shortcuts)
