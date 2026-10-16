@@ -9,7 +9,7 @@
 
 # CLI server
 
-*Let a program outside Locus read and change the document you have open.*
+*CLI is short for command line interface. It lets a program outside Locus read and change the document you have open.*
 
 > [!IMPORTANT]
 > **Under construction.** The CLI server is being built, and this page describes
