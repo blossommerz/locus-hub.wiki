@@ -29,6 +29,7 @@ A command is a verb and its parameters. Write each parameter on its own line, na
 - **Names are double-quoted**, and a list takes commas: `--members "Bisector A","Bisector B"`.
 - **A coordinate is written `x,y`**, as one value.
 - **`#` starts a comment**, whole-line or trailing.
+- **Commands live in a plain text file** with a `.locuscli` extension, one command per line.
 - **Commands run in order, as one undo step.** A whole file commits together, and any failure rolls the whole thing back, so there is nothing to begin or commit by hand.
 
 ## Parameter types
