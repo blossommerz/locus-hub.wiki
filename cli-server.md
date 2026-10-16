@@ -26,12 +26,6 @@ It listens on a local socket on your own machine, not on a network port. A web p
 
 It is **off until you turn it on**, and it does not stay on by itself between runs. The control is in **Settings**, under **General**.
 
-> [!NOTE]
-> The control is currently labeled **Agent server** rather than CLI server, with
-> **Start** and **Stop** beside it and the state shown as Stopped, Listening, or
-> Listening with one connection. The name is being changed; the control is the
-> same one.
-
 ## Staying in control
 
 This is the part worth reading, because it is what makes the feature safe to leave on.
