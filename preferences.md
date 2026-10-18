@@ -79,7 +79,7 @@ Auto-save is a **licensed feature** - the interval applies when your copy of Loc
 
 CLI is short for command line interface. The row turns on a local server that lets a program outside Locus read and change the document you have open, with your unsaved changes on screen.
 
-It is **off until you turn it on**, and it does not stay on by itself between runs. The row is one status line and one button: the status reads **Stopped**, **Listening**, or **Listening, one client connected**, and the button reads **Start** or **Stop** to match.
+It is **off until you turn it on**, and it does not stay on by itself between runs. The row is one status line and one button: the status reads **Stopped**, **Listening**, or **Listening, one client connected**, and the button reads **Start** or **Stop** to match. The server takes **one program at a time**: while one is connected, a second does not get in until the first disconnects.
 
 > [!IMPORTANT]
 > **Under construction.** This part of Settings is being built, so the row and what the server can do are both still moving.
