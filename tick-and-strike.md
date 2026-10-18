@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Tick and strike
 
-< Previous: [Tangent circles](tangent-circles) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [Tangent circles](tangent-circles) | Next: [Making regions](making-regions) >
 
 # CLI
 
@@ -105,4 +105,4 @@ circle and the strike follows.
 - [Tangent circles](tangent-circles): a construction worked all the way through.
 - [Preferences](preferences): where the default tick lengths live.
 
-< Previous: [Tangent circles](tangent-circles) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [Tangent circles](tangent-circles) | Next: [Making regions](making-regions) >
