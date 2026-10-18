@@ -9,7 +9,7 @@
 
 # CLI commands
 
-*Every command you can write for the CLI server, what each one takes, and what it does.*
+*The commands you can write for the CLI server, what each one takes, and what it does.*
 
 > [!IMPORTANT]
 > **Under construction.** The CLI server is being built, and this list is being
