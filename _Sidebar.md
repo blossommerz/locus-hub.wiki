@@ -344,6 +344,8 @@
 - [Tangent circles](tangent-circles)
 - [Tick and strike](tick-and-strike)
 - [Making regions](making-regions)
+- [Boolean commands](boolean-commands)
+- [Reading the node graph](reading-the-node-graph)
 
 **Reference**
 - [Keyboard shortcuts](shortcuts)
