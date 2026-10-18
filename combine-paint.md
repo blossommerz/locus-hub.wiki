@@ -22,4 +22,6 @@ With a fill already selected, **Shift-drag** adds more spaces to it and **Alt-dr
 > [!TIP]
 > Reach for [Fill](combine-fill) when you want one space, Paint Region when you want a run of them, and [Auto Region](combine-autoregion) when you want every space at once.
 
+There is no command for Paint Region either, for the same reason as [Fill](combine-fill): the clicking is the task.
+
 < Previous: [Fill](combine-fill) | Next: [Auto Region](combine-autoregion) >
