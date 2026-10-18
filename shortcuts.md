@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Keyboard shortcuts
 
-< Previous: [Tick and strike](tick-and-strike) | Next: [Menu reference](menus) >
+< Previous: [Making regions](making-regions) | Next: [Menu reference](menus) >
 
 # Reference
 
@@ -79,4 +79,4 @@ Locus has two windows - Modeling (the drawing canvas) and Nodes (the node graph 
 
 Turn on **Screencast mode** in [Settings...](preferences#screencast) and Locus shows each modifier shortcut you press - key caps plus the command name - as a chip near the bottom of the window, for screencasts and tutorials. It's a pure overlay: it never intercepts the keystroke, so everything above still works exactly the same with it on. See [Preferences](preferences#screencast) for the toggle and the related mouse-button indicator.
 
-< Previous: [Tick and strike](tick-and-strike) | Next: [Menu reference](menus) >
+< Previous: [Making regions](making-regions) | Next: [Menu reference](menus) >
