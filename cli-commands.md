@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > CLI commands
 
-< Previous: [locus-cli](locus-cli) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [locus-cli](locus-cli) | Next: [Tangent circles](tangent-circles) >
 
 # CLI
 
@@ -294,4 +294,4 @@ These are settled, not pending, so there is nothing to wait for.
 > [!NOTE]
 > **What this covers.** The modeling window's tools are done: 39 of 42 have commands and 3 are out on purpose. The command palette also holds 33 entries that run a command rather than picking a tool. Of those, six have commands already and five more are worth building; thirteen are selection commands, which a script has no selection to use; and nine are window or file operations. The node graph can be read but not built.
 
-< Previous: [locus-cli](locus-cli) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [locus-cli](locus-cli) | Next: [Tangent circles](tangent-circles) >
