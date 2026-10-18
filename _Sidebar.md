@@ -341,6 +341,7 @@
 - [CLI server](cli-server)
 - [locus-cli](locus-cli)
 - [CLI commands](cli-commands)
+- [Tangent circles](tangent-circles)
 
 **Reference**
 - [Keyboard shortcuts](shortcuts)
