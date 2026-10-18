@@ -235,6 +235,18 @@ Two forms read an object instead, and follow it as it changes:
 
 *All of these change the document.*
 
+**Grouping and hiding are separate.** `model group` arranges, `model hide`
+hides, and neither implies the other: you can group without hiding and hide
+without grouping.
+
+**An object is in one group, never two.** `model group-add` moves it, so adding
+it to a group takes it out of whatever group it was in before.
+
+**Hiding a group hides what is inside it**, which is how a construction puts its
+scaffolding away. The catch is on the way back: showing one object inside a
+hidden group does not bring it back. The group is the thing that has to be
+shown.
+
 <table>
 <thead><tr><th align="left" width="33%">Command</th><th align="left" width="33%">Parameters</th><th align="left" width="34%">What it does</th></tr></thead>
 <tbody>
