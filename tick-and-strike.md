@@ -101,7 +101,7 @@ circle and the strike follows.
 ## Related
 
 - [Compass & straightedge construction](compass-straightedge): the same two marks drawn by hand, in the modeling window.
-- [CLI commands](cli-commands): every command, what it takes, and what it does.
+- [CLI commands](cli-commands): the commands, what each takes, and what it does.
 - [Tangent circles](tangent-circles): a construction worked all the way through.
 - [Preferences](preferences): where the default tick lengths live.
 
