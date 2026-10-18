@@ -33,7 +33,7 @@ The shell finds the running app by itself. The app writes a small file when it s
 
 Start it, and it prints what it connected to and which document is open. Then it waits:
 
-    locus> model point 0,0 --name "A"
+    locus> model point --at 0,0 --name "origin"
       ok
       committed, one undo step
 
@@ -53,7 +53,9 @@ This is worth knowing before you type anything that changes the drawing.
 
 A saved `.locuscli` file pastes in as it stands. The two forms both work at the prompt, so you do not have to convert anything:
 
-    model point 0,0 --name "A"
+    model point \
+      --at 0,0 \
+      --name "origin"
 
 is what a file is written in, and the lower-level form the protocol uses works too. The shell carries no list of commands of its own: it asks the app at startup and hands anything it does not recognize to the app to read. That is why a new command never needs a new download of the shell.
 
