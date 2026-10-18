@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Tangent circles
 
-< Previous: [CLI commands](cli-commands) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [CLI commands](cli-commands) | Next: [Tick and strike](tick-and-strike) >
 
 # CLI
 
@@ -148,4 +148,4 @@ it.
 - [locus-cli](locus-cli): the command line you type these at.
 - [Compass & straightedge construction](compass-straightedge): the same construction by hand, in the modeling window.
 
-< Previous: [CLI commands](cli-commands) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [CLI commands](cli-commands) | Next: [Tick and strike](tick-and-strike) >
