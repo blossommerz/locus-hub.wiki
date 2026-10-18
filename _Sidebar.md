@@ -342,6 +342,7 @@
 - [locus-cli](locus-cli)
 - [CLI commands](cli-commands)
 - [Tangent circles](tangent-circles)
+- [Tick and strike](tick-and-strike)
 
 **Reference**
 - [Keyboard shortcuts](shortcuts)
