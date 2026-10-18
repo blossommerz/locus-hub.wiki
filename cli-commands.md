@@ -33,6 +33,20 @@ A command is a verb and its parameters. Write each parameter on its own line, na
 - **Commands live in a plain text file** with a `.locuscli` extension, one command per line.
 - **Commands run in order, as one undo step.** A whole file commits together, and any failure rolls the whole thing back, so there is nothing to begin or commit by hand.
 
+## How a command is named
+
+A name states what the command takes. Where one tool can be driven more than one
+way, each way has a name of its own, so you never pass a mode to say which way
+you meant.
+
+- A tangent line is `model tangent-point-circle` from a point to a circle, or `model tangent-circle-circle` between two circles.
+- A rectangle is `model rect-corner-corner` from two opposite corners, or `model rect-edge-width` from one edge and a width.
+- A circle is `model circle-center-point` from its center and a point on it, `model circle-3-points` from three points on it, `model circle-center-radius` from its center and a radius, or `model circle-center-tangent` from its center and something for it to touch.
+
+Read the name and you know what to pass before you look the command up. It is
+also why the tables below give every form its own row: two forms of one tool are
+two commands, not one command with a switch.
+
 ## Parameter types
 
 Every parameter below carries its type in brackets.
