@@ -339,6 +339,7 @@
 
 **CLI**
 - [CLI server](cli-server)
+- [locus-cli](locus-cli)
 - [CLI commands](cli-commands)
 
 **Reference**
