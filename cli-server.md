@@ -26,6 +26,8 @@ It listens on a local socket on your own machine, not on a network port. A web p
 
 It is **off until you turn it on**, and it does not stay on by itself between runs. The control is in **Settings**, under **General**.
 
+**It takes one program at a time.** While one is connected the status in Settings reads **Listening, one client connected**, and a second program does not get in until the first disconnects. A second shell that will not connect is the server working as intended, not a fault.
+
 ## Staying in control
 
 This is the part worth reading, because it is what makes the feature safe to leave on.
