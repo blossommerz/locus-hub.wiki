@@ -38,23 +38,55 @@ straight to a side.
 
 ### 1. The triangle
 
-    model point --at 0,0 --name "cornerA"
-    model point --at 80,0 --name "cornerB"
-    model point --at 30,60 --name "cornerC"
+    model point \
+      --at 0,0 \
+      --name "cornerA"
 
-    model segment --from "cornerA" --to "cornerB" --name "sideAB"
-    model segment --from "cornerB" --to "cornerC" --name "sideBC"
-    model segment --from "cornerC" --to "cornerA" --name "sideCA"
+    model point \
+      --at 80,0 \
+      --name "cornerB"
+
+    model point \
+      --at 30,60 \
+      --name "cornerC"
+
+    model segment \
+      --from "cornerA" \
+      --to "cornerB" \
+      --name "sideAB"
+
+    model segment \
+      --from "cornerB" \
+      --to "cornerC" \
+      --name "sideBC"
+
+    model segment \
+      --from "cornerC" \
+      --to "cornerA" \
+      --name "sideCA"
 
 ### 2. Two bisectors, and where they cross
 
 Two is enough. The third passes through the same point, which is the theorem
 this construction rests on, so drawing it only confirms what you already have.
 
-    model bisector-angle --vertex "cornerA" --arm1 "cornerB" --arm2 "cornerC" --name "biA"
-    model bisector-angle --vertex "cornerB" --arm1 "cornerC" --arm2 "cornerA" --name "biB"
+    model bisector-angle \
+      --vertex "cornerA" \
+      --arm1 "cornerB" \
+      --arm2 "cornerC" \
+      --name "biA"
 
-    model intersect --a "biA" --b "biB" --near 34,21 --name "incenter"
+    model bisector-angle \
+      --vertex "cornerB" \
+      --arm1 "cornerC" \
+      --arm2 "cornerA" \
+      --name "biB"
+
+    model intersect \
+      --a "biA" \
+      --b "biB" \
+      --near 34,21 \
+      --name "incenter"
 
 `--near` is a hint saying which crossing you meant. It only has to be nearer to
 the one you want than to any other, and the point it makes is exact.
@@ -64,12 +96,23 @@ the one you want than to any other, and the point it makes is exact.
 The radius is the perpendicular distance from the center to a side, so drop a
 perpendicular onto one side and take the point where it lands.
 
-    model line-perpendicular --base "sideAB" --through "incenter" --name "perpAB"
-    model intersect --a "perpAB" --b "sideAB" --near 34,0 --name "touchAB"
+    model line-perpendicular \
+      --base "sideAB" \
+      --through "incenter" \
+      --name "perpAB"
+
+    model intersect \
+      --a "perpAB" \
+      --b "sideAB" \
+      --near 34,0 \
+      --name "touchAB"
 
 ### 4. The circle
 
-    model circle-center-point --center "incenter" --through "touchAB" --name "incircle"
+    model circle-center-point \
+      --center "incenter" \
+      --through "touchAB" \
+      --name "incircle"
 
 That is the incircle. It touches all three sides, and it keeps touching them
 when you drag a corner, because every step above is still holding.
@@ -80,8 +123,12 @@ The bisectors and the perpendicular did their job and are now in the way. Put
 them in a group, then hide the group. Two steps, not one: a group is an
 arrangement, and hiding is a separate thing you do to it.
 
-    model group --members "biA","biB","perpAB","touchAB" --name "scaffold"
-    model hide --targets "scaffold"
+    model group \
+      --members "biA","biB","perpAB","touchAB" \
+      --name "scaffold"
+
+    model hide \
+      --targets "scaffold"
 
 Nothing is thrown away. The circle still depends on all of it, so the
 construction keeps working, and showing the group again brings it all back when
