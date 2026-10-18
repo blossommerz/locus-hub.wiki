@@ -43,4 +43,6 @@ A hidden object is still **exported and still counted**, so hiding is not a way 
 
 For anything else, the eye in the Layers panel is the way back, and it reaches whichever level of the tree you hid.
 
+Show the level you hid, not the thing inside it. Showing one object that sits in a hidden group does not bring it back, because the group is what is hidden.
+
 < Previous: [Duplicate in Place](edit-duplicate-in-place) | Next: [Reverse Direction](edit-reverse-direction) >
