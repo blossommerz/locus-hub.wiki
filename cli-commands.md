@@ -200,6 +200,15 @@ Every parameter below carries its type in brackets.
 
 *All of these change the document.*
 
+**A dimension is placed on points.** The linear, radius and angle forms all take
+points, so place points where you want the measurement to start and end, then
+call the dimension out between them. Nothing is built between the points; the
+dimension only reads them.
+
+Two forms read an object instead, and follow it as it changes:
+`model dimension-radius-circle` takes a circle or arc, and
+`model dimension-angle-edges` takes two edges.
+
 <table>
 <thead><tr><th align="left" width="33%">Command</th><th align="left" width="33%">Parameters</th><th align="left" width="34%">What it does</th></tr></thead>
 <tbody>
