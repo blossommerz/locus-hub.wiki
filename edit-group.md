@@ -21,4 +21,6 @@ A group is housekeeping, not geometry. Nothing about the shapes changes and noth
 
 It is a folder, not a dependency. Grouping ties nothing together, and groups can sit inside groups.
 
+An object is in one group at a time. Adding it to another group moves it, taking it out of the group it was in before.
+
 < Previous: [Undo and Redo](edit-undo-redo) | Next: [Ungroup](edit-ungroup) >
