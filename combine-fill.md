@@ -21,4 +21,6 @@ The fastest way to turn drawn lines into something solid. Click inside any space
 
 The region stays tied to those curves. Move any of them and the fill re-solves to match, and deleting the boundary deletes the fill with it.
 
+There is no command for Fill, and that is a decision rather than a gap. Choosing a color and clicking an area is the whole task, so there is nothing for a command to add.
+
 < Previous: [Region](combine-region) | Next: [Paint Region](combine-paint) >
