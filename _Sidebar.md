@@ -343,6 +343,7 @@
 - [CLI commands](cli-commands)
 - [Tangent circles](tangent-circles)
 - [Tick and strike](tick-and-strike)
+- [Making regions](making-regions)
 
 **Reference**
 - [Keyboard shortcuts](shortcuts)
