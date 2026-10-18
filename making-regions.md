@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Making regions
 
-< Previous: [Tick and strike](tick-and-strike) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [Tick and strike](tick-and-strike) | Next: [Boolean commands](boolean-commands) >
 
 # CLI
 
@@ -73,7 +73,7 @@ filled circle has to build the boundary another way.
 ## Related
 
 - [Regions & booleans](regions-booleans): regions made and combined by hand, in the modeling window.
-- [CLI commands](cli-commands): every command, what it takes, and what it does.
+- [CLI commands](cli-commands): the commands, what each takes, and what it does.
 - [Tangent circles](tangent-circles): a construction worked all the way through.
 
-< Previous: [Tick and strike](tick-and-strike) | Next: [Keyboard shortcuts](shortcuts) >
+< Previous: [Tick and strike](tick-and-strike) | Next: [Boolean commands](boolean-commands) >
