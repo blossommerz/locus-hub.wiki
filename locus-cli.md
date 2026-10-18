@@ -93,7 +93,7 @@ Nothing in the app announces that a client is working. There is no banner, no ca
 ## Related
 
 - [CLI server](cli-server): turning it on, and what the Settings row shows.
-- [CLI commands](cli-commands): every command you can write, and what each one takes.
+- [CLI commands](cli-commands): the commands you can write, and what each one takes.
 - [Preferences](preferences): where the control lives, under General.
 
 < Previous: [CLI server](cli-server) | Next: [CLI commands](cli-commands) >
