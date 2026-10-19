@@ -29,8 +29,8 @@ Each pass toggles on/off.
 - **Spike** (number): the largest overshoot spike to retract, in **mm**.
 - **Min Area** (on/off): drop contours below a minimum area.
 - **Area** (number): the smallest contour area to keep, in **mm2**.
-- **Blunt Tips** (on/off): cap genuine sharp cusps flat.
-- **Blunt** (number): how far back each cusp tip is trimmed, in **mm**.
+- **Blunt Tips** (on/off): flatten the sharpest tips across. See [Fillet](node-fillet#blunt-tips), which carries the same operation on a socket of its own.
+- **Blunt** (number): the narrowest tip the drawing may keep, as a **width** in **mm**, not a distance back from the point.
 
 ## Outputs
 

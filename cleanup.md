@@ -30,7 +30,7 @@ Cleanup runs a series of passes over each closed contour. You can toggle each on
 - **Weld Points** snaps join vertices that sit within your tolerance onto a single shared point, dropping any edge that collapses to nothing. Arc endpoints are re-fit around their own center and radius, so an arc stays a true arc.
 - **Remove Spikes** finds a join where the two edges reverse direction: a real corner never doubles back on itself. A short whisker becomes a straight bridge; an overshoot needle is reseated onto one shared corner and the stub is dropped, squaring the corner off.
 - **Min Area** drops any closed contour whose true area (measured with its arcs accounted for, not just its corners) falls below the threshold you set: this is what clears out slivers without touching legitimate thin bands.
-- **Blunt Tips** chamfers a genuinely sharp cusp to a flat cap. It's **off by default** and rarely needed: leave it off unless you specifically want sharp points capped.
+- **Blunt Tips** flattens the sharpest tips across. The **Blunt** number is a *width*, the narrowest tip the drawing may keep, rather than a distance back from the point, and it reaches any corner under 60 degrees as well as a true cusp. It's **off by default**: leave it off unless you specifically want sharp points taken off. It is the same operation as the Blunt Tips socket on [Fillet](node-fillet#blunt-tips), where that page covers it in full.
 - A final pass **seals any residual gap** with a micro-segment, so every contour comes out watertight: which is what lets it fill solidly under any fill rule, not just simple ones.
 
 The passes run in that order, so a weld tidies the joins before spike removal reseats corners and Min Area clears what's left.

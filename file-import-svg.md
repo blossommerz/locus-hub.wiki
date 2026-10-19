@@ -15,6 +15,8 @@
 
 Brings an SVG in as baked outline paths: the real lines, arcs and Beziers, not a re-traced approximation of them.
 
+What arrives is a **path**, named `Pth`, and a path cannot be edited. [Convert to Spline](edit-convert-to-spline) makes an editable [spline](splines) from it and keeps the original, hidden.
+
 Baked means the paths arrive as finished geometry rather than as a live construction, so they have no parents to edit back through.
 
 It adds to the design you have open rather than replacing it. See [Append](file-append) for the same idea with a `.locus` file.

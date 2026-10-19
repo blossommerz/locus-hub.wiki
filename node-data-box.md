@@ -28,7 +28,7 @@ Inspect adapts its read-out to whatever kind of value arrives, single value or l
 - **Boolean**: `true` or `false`.
 - **String**: the text in quotes, or `(empty string)`.
 - **Point**: each point's `(x, y)` coordinates, one per line. A multi-point value also gets a bounding-box summary line.
-- **Curve**: each contour as `closed`/`open` | segment count | length, and each ray as its start point. An infinite construction line reads `infinite line` and is excluded from the summary's total length. The summary totals contour count, segment count, and total length.
+- **Curve**: each contour as `closed`/`open` | segment count | length, and each ray as its start point. A nested list reads as nested rather than flat, the same as a region list does - see [Nesting and names](#nesting-and-names) below. An infinite construction line reads `infinite line` and is excluded from the summary's total length. The summary totals contour count, segment count, and total length, and leads with an item count when there is structure to report.
 - **Region**: each contour as `fill`/`hole` | area | curve count, and a nested list reads as nested rather than flat - see [Nesting and names](#nesting-and-names) below. The summary totals net area, gross area and hole count, plus a count of what is in the list.
 - **Color**: hex plus `rgb(...)`, with an `α` percentage appended whenever the color isn't fully opaque.
 - **Image**: pixel dimensions and opacity percentage; the summary gives its world-space bounds.
@@ -38,7 +38,9 @@ Inspect adapts its read-out to whatever kind of value arrives, single value or l
 
 ## Nesting and names
 
-A list of regions is read out the way it is built, not flattened into one run.
+A list is read out the way it is built, not flattened into one run. This applies to **line work and regions alike**: a Reference to a model group of segments and arcs is a folder tree, and reads as one. The structure belongs to the list, not to whether its contours enclose anything.
+
+A list with no structure in it still reads flat, which is the right answer rather than a missing feature.
 
 - **A group inside a group reads as nested**, one line per level, each indented under the one above, so the read-out mirrors the Layers tree. A two-deep reference used to print exactly like a flat one, which is how structure went unnoticed.
 - **Each level carries its name in parentheses**, as the Layers panel shows it.

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Reverse Direction
 
-< Previous: [Hide](edit-hide) | Next: [Unhide All](edit-unhide-all) >
+< Previous: [Hide](edit-hide) | Next: [Convert to Spline](edit-convert-to-spline) >
 
 # Modeling Menus
 
@@ -34,6 +34,7 @@ For a region, direction is the **winding** of its boundary, and the winding is w
 - **Segment.** Its two ends swap.
 - **Arc and elliptical arc.** The ends swap *and* the sweep turns round, together. Swapping the ends on their own would send the arc the long way round instead, which is a different shape.
 - **Path.** Every contour is walked the other way.
+- **Spline.** Its anchors turn around, not its curves. The curves are worked out from the anchors, so reversing those would hold until the next anchor edit quietly put the direction back.
 - **Region and boolean.** The winding turns round.
 - **Circle and ellipse** are left alone. A closed circle stores no direction to flip, so it is skipped rather than refused.
 - **Managed and locked objects** are skipped too.
@@ -46,7 +47,7 @@ It acts on whole objects only. Reversing half of something would leave a chain d
 
 **Division points swap identity.** Divide a segment into six and reverse it, and the six points are in exactly the same places, because the set of positions is the same either way. Nothing looks different. But the first division is now the fifth, so anything you attached to division one is now attached to what used to be division five. The same goes for divisions along an arc. This one is easy to miss precisely because the picture does not change.
 
-< Previous: [Hide](edit-hide) | Next: [Unhide All](edit-unhide-all) >
+< Previous: [Hide](edit-hide) | Next: [Convert to Spline](edit-convert-to-spline) >
 
 ## Related
 

@@ -9,22 +9,17 @@
 
 <h1><img src="images/icons/cmd-view-center.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Center in View (command)</h1>
 
-*Pan so what matters sits in the middle, at the zoom you already have.*
+*Pan so your selection sits in the middle, at the zoom you already have.*
 
 **Menu:** View > Center in View  |  **In depth:** [The canvas](canvas#panning-and-zooming)
 
 Center is the quieter half of [Zoom to Fit](view-zoom-to-fit). Zoom to Fit decides a new zoom for you; Center keeps the zoom you chose and only slides the view across. Use it when you are working at a magnification you want to stay at and have simply drifted off to one side.
 
-Neither window gives it a keyboard shortcut.
+It centers on **your selection**, using the bounds of the whole selection rather than one object. With nothing selected it does nothing and says so in the status bar, which is a prompt rather than a failure: pick something first.
 
-## The two windows center on different things
+The command works the same way in both windows. The modeling window centers on the objects you have selected; the node editor, from its [own View menu](menu-node-view), centers on the nodes you have selected. Neither window gives it a keyboard shortcut.
 
-This is the one thing worth knowing about the command, because the two are easy to confuse and the menus almost agree on the name.
-
-- **Modeling window, Center in View** centers on **your selection**, using the bounds of the whole selection rather than one object. With nothing selected it does nothing and says so in the status bar, which is a prompt rather than a failure: pick something first.
-- **Node editor, Center** is on its [own View menu](menu-node-view) and centers on **every node in the node graph**, selected or not. There is nothing to select first. On an empty node graph it does nothing.
-
-So in the modeling window Center answers "bring this to me", and in the node editor it answers "bring all of it back". If you select a node and expect the pane to come to it, that is Zoom to Fit's job in that window, not Center's.
+To bring everything back into view rather than one part of it, that is [Zoom to Fit](view-zoom-to-fit), which frames the whole drawing or the whole node graph.
 
 ## In the modeling window
 

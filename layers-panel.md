@@ -31,6 +31,19 @@ When one of those child rows is a **link to an object that lives elsewhere** in 
 
 A line-type object carries a **LINE** chip near its type label. Click it to switch the line's form - for example from a full **Line** to a **Ray** - and back. The change is live, so anything built on that line updates to match.
 
+### A path and a spline are two different rows
+
+Two names turn up for curve objects, and the difference is not cosmetic:
+
+- **`Pth`** is a **path**: an import, baked, not editable.
+- **`Spl`** is a **spline**: anchors and handles, drawn with the Pen or converted.
+
+The type word beside the row says **path** or **spline** to match.
+
+They are different objects for life. [Convert to Spline](edit-convert-to-spline)
+makes a **new row** rather than changing an old one, and the path it came from
+is still listed with its eye off.
+
 ## Finding objects by name
 
 A search field sits at the top of the panel. Type into it and the list filters live to objects whose name contains what you typed - case doesn't matter. Matches are highlighted and their parent groups stay visible for context, so you can see where each result sits in the tree. Buried matches surface even if their group was collapsed, and the tree restores itself when you clear the search. A count shows how many objects matched, and an x button clears the field.

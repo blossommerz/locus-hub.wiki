@@ -15,7 +15,7 @@ This is a different menu from the modeling window's [View menu](menu-view), even
 
 <img src="images/icons/cmd-view-extents.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Zoom to Fit](view-zoom-to-fit)** - zoom and pan so the whole node graph fits in the pane (**⌘9**).
 
-<img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center](view-center)** - center the pane on the nodes, selected or not, without changing zoom.
+<img src="images/icons/cmd-view-center.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Center](view-center)** - center the pane on the nodes you have selected, without changing zoom.
 
 A separator, and then the three layout commands.
 
@@ -33,8 +33,9 @@ A separator, and then the three layout commands.
 
 > [!NOTE]
 > **Zoom to Fit** and **Center** are on the modeling window's View menu too,
-> and each does something different there. Zoom to Fit fits the drawing rather
-> than the node graph; Center centers on the **selection** rather than on
-> everything. Both pages cover the two windows side by side.
+> and both behave the same way on either side: Zoom to Fit frames everything,
+> Center brings your selection to the middle. What changes is only what they
+> act on, the drawing or the node graph, which follows whichever window you
+> are working in. Both pages cover the two windows side by side.
 
 < Previous: [Keeping the node graph tidy](organizing) | Next: [Lists & collections](lists-collections) >

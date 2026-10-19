@@ -33,6 +33,13 @@ Takes a pattern that has been tiled and puts it back together. Every place two t
 
 The tiling nodes already do this weld as they go. This is the same operation offered on its own, for when the tiling happened somewhere else or you want to control when it runs.
 
+> [!NOTE]
+> If this node finds nothing to dissolve, check what the geometry passed through on its
+> way here rather than the marks themselves. Only a marked edge can be dissolved, so a
+> step that dropped the marks leaves this with nothing to do and no complaint to make.
+> [Auto Region](node-auto-region#seam-marks-ride-through) carries them through, including
+> onto each piece when a crossing splits a marked edge.
+
 ## The pairing rule
 
 A seam is only dissolved when it has exactly one partner, and that partner is also marked as a seam. That single rule explains everything the node leaves alone:
@@ -54,6 +61,12 @@ in the input, group boundaries included. The pattern welds either way.
 
 Switch it off when the groups are meant to stay apart. A seam then pairs only inside its own
 group, so the boundary where two groups meet survives even with both sides marked.
+
+**The default changed in this release.** The behavior was previously always the off one, so a
+pattern that arrived as a list of groups welded nothing and said nothing about it. If you
+worked around that by putting a [Flatten](node-flatten) in front of the weld, you no longer
+have to: Flatten is now for when you want the list structure gone for its own sake, or when
+Across Groups is off.
 
 < Previous: [Weld Vertices](node-weld-vertices) | Next: [Mark as Seam](node-mark-as-seam) >
 

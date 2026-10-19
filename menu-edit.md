@@ -33,6 +33,12 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 <img src="images/icons/cmd-edit-reverseDirection.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reverse Direction](edit-reverse-direction)** - flip which way the selected objects run; nothing moves.
 
+**[Convert to Spline](edit-convert-to-spline)** - make an editable spline from the selection, keeping the shape and hiding the original.
+
+**[Cut Spline](edit-cut-spline)** - open a closed spline at the selected anchor, or split an open one in two.
+
+**[Close Spline](edit-close-spline)** - join the selected piece's last anchor back to its first.
+
 <img src="images/icons/cmd-edit-unhide-all.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Unhide All](edit-unhide-all)** - show everything hidden, at every level, in one undo step.
 
 <img src="images/icons/cmd-edit-detach.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Detach](edit-detach)** - copy the selection's defining points to new free points.

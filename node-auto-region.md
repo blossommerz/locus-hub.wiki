@@ -30,6 +30,17 @@ Where [Region: Curves](node-region) needs a single, tidy closed loop, **Auto Reg
 
 It's the same operation as the modeling canvas's paint-bucket [Fill](regions-booleans), except it hands back *all* the faces at once instead of just the one you click.
 
+## Seam marks ride through
+
+An edge you marked with [Mark as Seam](node-mark-as-seam) is still marked on the other side. That matters because [Weld Seams](node-weld-seams) only dissolves edges that carry the mark, so a drawing that loses its marks here has nothing left to dissolve, and two regions divided by a marked edge could never be fused.
+
+The mark survives in both of the ways it can be disturbed:
+
+- **A crossing that splits a marked edge** marks **each piece**. Auto Region nodes every crossing, so a seam that runs past another line is divided into parts, and a part that came off a seam is a seam.
+- **Where two coincident copies of an edge meet**, a mark on **either one** marks the join. Tiles abutting along a shared edge each bring their own copy, and only one of them needs the mark.
+
+Unmarked edges are left unmarked. Auto Region never adds a seam of its own.
+
 < Previous: [Region: Points](node-polygon) | Next: [Union](node-union) >
 
 ## Related

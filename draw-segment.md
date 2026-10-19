@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Draw](menu-draw) > Segment
 
-< Previous: [Point](draw-point) | Next: [Line](draw-line) >
+< Previous: [Pen](draw-pen) | Next: [Line](draw-line) >
 
 # Modeling Menus
 
@@ -29,7 +29,7 @@ A segment is also a length. Where an input wants a radius or a distance, handing
 
 Hold Shift on the second click to lock the segment to an angle. [Constraining with Shift](constrain) has the detail, including the useful part, that a locked segment still finds the crossing it runs into rather than stopping a hair short of it.
 
-< Previous: [Point](draw-point) | Next: [Line](draw-line) >
+< Previous: [Pen](draw-pen) | Next: [Line](draw-line) >
 
 ## Related
 

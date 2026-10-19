@@ -120,6 +120,27 @@ When there is nothing to find, the selection is left alone and the status line
 says so. Select Parents on a hand placed free point is the ordinary case: there is
 nothing behind it, and that is what makes it a root.
 
+## Selecting inside a spline
+
+A [spline](splines) opens for editing with a **double-click**. From then on,
+selection means **anchors** rather than objects:
+
+- **Click** an anchor to select it.
+- **Shift-click** adds one to the selection, or takes it back out.
+- **Drag a rubber-band** over several to take them all.
+- **Click a span** to select the whole piece that span belongs to.
+
+Handles select the same way, in the same selection, so a drag can start from any
+member of it.
+
+**Arrow keys nudge** whatever is selected by the nudge step from Preferences.
+**Shift** makes it ten times the step, **Option** a tenth, and **Command** a
+hundred times. Handles take the same step as anchors, and a handle whose anchor
+is moving does not travel twice.
+
+**Delete** removes the selected anchors. When a whole piece is selected, it
+removes the piece.
+
 ## Select Same
 
 Six commands that take what you have picked and extend the selection to everything

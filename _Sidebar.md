@@ -23,6 +23,7 @@
 - [Ellipses](ellipses)
 - [Compass & straightedge](compass-straightedge)
 - [Rectangles & squares](rectangles)
+- [Splines](splines)
 - [Constraining with Shift](constrain)
 
 **Modeling - Editing**
@@ -68,6 +69,9 @@
   - [Duplicate in Place](edit-duplicate-in-place)
   - [Hide](edit-hide)
   - [Reverse Direction](edit-reverse-direction)
+  - [Convert to Spline](edit-convert-to-spline)
+  - [Cut Spline](edit-cut-spline)
+  - [Close Spline](edit-close-spline)
   - [Unhide All](edit-unhide-all)
   - [Detach](edit-detach)
   - [Bake](edit-bake)
@@ -97,6 +101,7 @@
 - [Draw](menu-draw)
   - [Select](draw-select)
   - [Point](draw-point)
+  - [Pen](draw-pen)
   - [Segment](draw-segment)
   - [Line](draw-line)
   - [Ray](draw-ray)

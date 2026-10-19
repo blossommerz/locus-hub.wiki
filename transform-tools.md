@@ -25,6 +25,16 @@ Points that are not free are left alone. A midpoint, an intersection, a point ri
 > **Sharing a point? Detach first.**
 > Root points are often shared. Two objects built on the same free point both move when it moves, and no transform can take one without the other. When that is not what you want, select the object you want to free and run **Edit > Detach** before transforming. It copies the defining points to new free points of its own, so the object keeps its exact shape but stops depending on the points it was sharing. See [Duplicate, detach & ownership](duplicate-detach).
 
+**A [spline](splines) is the exception that still works.** It has no free
+points of its own, so the tools treat its **anchors** as the points they move,
+along with any handles you placed by hand.
+
+One refusal to know about: if any anchor of that spline is bound to a
+construction point, the whole transform is refused and says so. Moving the free
+anchors while the bound ones stayed where their points put them would not
+transform the shape, it would deform it, and a half-moved shape is worse than a
+refusal you can act on. Move or unbind the driving points instead.
+
 ## The Transform menu
 
 <p align="center"><a href="images/diagrams/transform-tools.png"><img src="images/diagrams/transform-tools.png" width="100%" alt="The four canvas transform tools, each on an L-shaped motif. Move: the source dragged along a vector into a moved copy. Scale: a resized copy grown from a center along projection rays. Rotate: the original at 9 o'clock swept clockwise about a center into a rotated copy. Mirror: a reflected copy across a mirror line, its handedness flipped. In each the source is neutral, the result blue, and the tool's control (vector, center, arc, axis) in grey."></a></p>

@@ -40,6 +40,12 @@ Imported paths aren't just a static backdrop - they participate in your construc
 > [!TIP]
 > Importing art doesn't reshape it - the paths come in baked. Use the reference points and intersections to construct *around* and *from* the artwork, rather than editing the artwork's own curves.
 
+An import arrives as a **path**, named `Pth` in the Layers panel, and a path is
+not editable. To change the artwork's own curves, run
+[Convert to Spline](edit-convert-to-spline): it makes an editable
+[spline](splines) from the shape and hides the original, so the exact import
+stays in the file.
+
 ## Importing DXF
 
 > [!CAUTION]

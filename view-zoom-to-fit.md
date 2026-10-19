@@ -17,6 +17,8 @@ Zoom to Fit is the way back when you have zoomed in on a detail and lost your be
 
 The same command sits on the View menu of both windows, and **Cmd-9** works in both. Which one it acts on is whichever window you are working in: the modeling window fits the drawing, the node editor fits the [node graph](menu-node-view). There is nothing to switch.
 
+To bring one part of the drawing to the middle without changing the zoom, use [Center in View](view-center) instead.
+
 ## In the modeling window
 
 It fits **all visible geometry**. Anything hidden is left out of the reckoning, so hiding a stray far-off point is enough to stop it dragging the fit wide.

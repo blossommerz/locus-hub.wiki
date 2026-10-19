@@ -17,6 +17,8 @@ Each command has its own page - the tool in depth, its diagram, and links to the
 
 <img src="images/icons/cmd-tool-point.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Point](draw-point)** - place a point.
 
+**[Pen](draw-pen)** - draw a spline, or insert an anchor into one.
+
 <img src="images/icons/cmd-tool-segment.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Segment](draw-segment)** - a finite edge between two points.
 
 <img src="images/icons/cmd-tool-lineThrough.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Line](draw-line)** - the infinite line through two points.
