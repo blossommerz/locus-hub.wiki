@@ -40,11 +40,47 @@ Hover an existing spline with the Pen and a dot appears on the curve, with the
 span under it picked out. That is where the anchor would go.
 
 - **Click the span** to insert an anchor there. **The curve does not move.** The new anchor is selected and the spline is left open for editing.
-- **Shift-click the span** inserts at the nearest **X or Y maximum** of that span instead. An anchor there is what makes a
-  shape's bounding box tight and its outline predictable under offset and export. On a straight span, or a curve with no interior extreme, it falls back to the cursor.
+- **Shift-click the span** inserts at the nearest place the curve **turns around in x or y, or changes which way it bends**, instead. An anchor at either is what makes a
+  shape's bounding box tight and its outline predictable under offset and export. On a straight span, or a curve with neither, it falls back to the cursor.
+
+**The Pen will not place an anchor on top of one that is already there.** Every
+span ends at an anchor, so the ends of one are always within reach of the cursor,
+and a click there used to leave two anchors a fraction of a millimeter apart. The
+drawing looks right and the duplicate surfaces later as a kink that will not
+smooth. Inside grabbing distance of an anchor, the anchor wins and no insertion is
+offered.
+
+**Click a loose end and the spline carries on from there**, rather than starting a
+new one on top of it. The bar across an open end is what tells you where that is:
+see [What each end tells you](splines#what-each-end-tells-you).
 
 The hint only lights up on a spline the Pen can actually insert into, so a
 locked object, or an import that has not been converted, will not offer one.
+A spline left out by [focus](path-menu#focus-which-is-stronger-than-hiding) will
+not offer one either.
+
+### What the cursor tells you
+
+<p align="center"><a href="images/diagrams/pen-badges.png"><img src="images/diagrams/pen-badges.png" width="100%" alt="Three panels, each a single arch of curve between a square anchor and a circular anchor, with a pointer arrow on it and a small slate glyph just above and to the right of the pointer. First, the pointer partway along the curve beside a plus, labeled insert. Second, the pointer at the top of the arch beside a caret, labeled insert at the extreme. Third, the pointer on the square anchor beside a hollow ring, with a dashed line running back to it from the far anchor, labeled close."></a></p>
+
+The Pen raises a small mark beside the cursor saying what a click would do:
+
+- a **plus** to insert an anchor on the curve under the cursor
+- a **caret** when Shift is held, so the insertion will jump to the turn
+- a **hollow ring** over the first anchor, when the click will close the path
+
+They are bare glyphs in the interface slate. There is nothing behind them, and
+they are not drawn in the selection color, which means something else on this
+canvas.
+
+There is **no badge** for starting a path, for extending one, or for grabbing an
+anchor. A mark that appears every time the pointer crosses a node is noise, and
+the anchor already lights up under the cursor on its own. Nothing is drawn
+mid-gesture either: the badge answers what a click would do, and once the press
+is down that question is settled.
+
+The status bar says the same thing in words, which is where the case people get
+wrong lives: closing a path by clicking back on its first anchor.
 
 ## Snapping
 
@@ -55,9 +91,10 @@ hovered.
 
 ## Related
 
-- [Splines](splines): anchors, handles, corner and smooth.
+- [Splines](splines): anchors, handles, corner and smooth, and what the marks on each end mean.
+- [The path menu](path-menu): editing a spline once it is drawn.
 - [Convert to Spline](edit-convert-to-spline): where a spline comes from when it was not drawn.
-- [Selecting objects](selection): editing a spline once it is drawn.
+- [Selecting objects](selection): picking anchors and handles, and walking them with Tab.
 - [Constraining with Shift](constrain): what Shift does across the other tools.
 
 < Previous: [Point](draw-point) | Next: [Segment](draw-segment) >

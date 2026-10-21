@@ -31,10 +31,19 @@ that anchor's handles where they already resolve. Without that the two spans
 either side of the cut would change shape on a click that promised to move
 nothing.
 
+## The right-click form
+
+**Cut Spline** is also on the anchor menu you get by right-clicking a spline.
+There it cuts at the **anchor under the cursor**, where this form needs exactly
+one anchor selected. Both arrive in the undo history under the same name, so
+using one after the other does not read as two different changes. See
+[the path menu](path-menu) for the rest of that menu.
+
 ## What it turns down
 
 Cutting at an **end** of an open spline is refused: there is nothing on one side
-of it to separate.
+of it to separate. A closed outline offers it at every anchor, the first one
+included.
 
 ## Cutting in the middle of a span
 
@@ -48,5 +57,6 @@ then cut at it.
 - [Close Spline](edit-close-spline): the other direction.
 - [The Pen](draw-pen): inserting the anchor you want to cut at.
 - [Selecting objects](selection): selecting one anchor, and deleting a whole piece.
+- [The path menu](path-menu): the right-click form, and everything beside it.
 
 < Previous: [Convert to Spline](edit-convert-to-spline) | Next: [Close Spline](edit-close-spline) >

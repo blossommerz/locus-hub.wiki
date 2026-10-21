@@ -24,6 +24,7 @@
 - [Compass & straightedge](compass-straightedge)
 - [Rectangles & squares](rectangles)
 - [Splines](splines)
+- [The path menu](path-menu)
 - [Constraining with Shift](constrain)
 
 **Modeling - Editing**

@@ -120,10 +120,10 @@ When there is nothing to find, the selection is left alone and the status line
 says so. Select Parents on a hand placed free point is the ordinary case: there is
 nothing behind it, and that is what makes it a root.
 
-## Selecting inside a spline
+## Selecting anchors and handles
 
-A [spline](splines) opens for editing with a **double-click**. From then on,
-selection means **anchors** rather than objects:
+Select a [spline](splines) and its **anchors appear**. From there, selection means
+anchors and handles rather than objects:
 
 - **Click** an anchor to select it.
 - **Shift-click** adds one to the selection, or takes it back out.
@@ -133,13 +133,41 @@ selection means **anchors** rather than objects:
 Handles select the same way, in the same selection, so a drag can start from any
 member of it.
 
+**A selection can hold anchors from more than one spline.** Shift-click reaches
+across splines and a rubber band collects across all of them, and every command
+below acts on the whole selection wherever its members sit. The selection color
+moves down to what you picked as soon as you pick it, which is covered under
+[Selection goes down a level](splines#selection-goes-down-a-level).
+
+**Double-click** is still how you make a spline the one the Pen draws into, and
+how you flip a single anchor between corner and smooth.
+
 **Arrow keys nudge** whatever is selected by the nudge step from Preferences.
 **Shift** makes it ten times the step, **Option** a tenth, and **Command** a
 hundred times. Handles take the same step as anchors, and a handle whose anchor
 is moving does not travel twice.
 
-**Delete** removes the selected anchors. When a whole piece is selected, it
-removes the piece.
+**Tab** selects the next point along the spline and **Shift-Tab** the previous
+one. It walks **points**, so each anchor's handles are steps of their own, which
+is how you reach a handle without hunting for a three pixel target: Tab onto it,
+then nudge with the arrows. It needs **exactly one** point selected, since with
+several there is no current point to step from, and it wraps round at the ends
+rather than stopping.
+
+**Return** flips every selected anchor between corner and smooth, each one
+individually, so a second Return puts a mixed selection back as it was. With no
+anchor selected, Return still repeats your last command.
+
+**Delete** removes the selected anchors and lets the span close over the gap.
+When a whole piece is selected, it removes the piece.
+
+**Shift-Delete** breaks the spline instead: the anchor goes and so do both spans
+that met there, leaving an open end on each side. It takes exactly one selected
+anchor, not a handle.
+
+A **locked** spline shows no anchors at all, so none of this reaches one. Nor does
+it reach a spline left out while
+[focus](path-menu#focus-which-is-stronger-than-hiding) is on.
 
 ## Select Same
 
@@ -193,5 +221,7 @@ hidden construction, and these six deliberately do not.
 
 ## Related
 
+- [Splines](splines): what the marks and colors on the overlay mean.
+- [The path menu](path-menu): the commands that act on a selected anchor.
 - **In the node graph:** [Select Outer Edges](node-select-outer-edges) finds the perimeter of a tiled or arrayed field, ignoring every shared interior edge.
 - [Mark as Seam](weld-seams): what that perimeter is usually fed into.

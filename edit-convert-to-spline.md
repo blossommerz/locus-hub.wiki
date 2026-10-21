@@ -29,6 +29,31 @@ leaves the other alone.
 It runs over the whole selection in one undo step, and the new splines become
 the selection, so whatever you converted for is the next thing you act on.
 
+## The right-click form
+
+**Convert to Spline** is also the one row you get by right-clicking an
+**imported or baked path**. The two forms differ in reach:
+
+- This form, from the menu bar or the palette, converts **everything in the
+  selection** in one undo step and reports what it would not take.
+- The right-click form converts the **one object under the cursor**, then selects
+  the new spline and opens it for editing, so you can start editing where you
+  clicked.
+
+A **locked** import offers Unlock instead, since a locked object takes no edits at
+all. Other kinds convert only from the palette: a circle, an ellipse, a segment,
+an arc, a region and a boolean have no right-click menu of their own, so
+right-clicking one does not offer this.
+
+## Importing does not make something editable
+
+An import arrives as a **path**, and a path has no anchors. Nothing you click
+quietly changes that. Try to edit one and the app says so and names the gesture:
+that it is an imported path rather than a spline, and to right-click it and choose
+Convert to Spline, with the original kept, hidden.
+
+Converting makes an editable **copy**. The original stays exactly as it arrived.
+
 ## The original is hidden, not deleted
 
 **The original is hidden, not deleted.** It is still in the
@@ -67,5 +92,6 @@ commonest reason named.
 - [The Pen](draw-pen): drawing one from scratch.
 - [Importing SVG](file-import-svg): where an imported path comes from.
 - [The Layers panel](layers-panel): the hidden original, and how a path and a spline are told apart.
+- [The path menu](path-menu): the right-click form in context.
 
 < Previous: [Reverse Direction](edit-reverse-direction) | Next: [Cut Spline](edit-cut-spline) >
