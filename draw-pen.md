@@ -61,12 +61,13 @@ not offer one either.
 
 ### What the cursor tells you
 
-<p align="center"><a href="images/diagrams/pen-badges.png"><img src="images/diagrams/pen-badges.png" width="100%" alt="Three panels, each a single arch of curve between a square anchor and a circular anchor, with a pointer arrow on it and a small slate glyph just above and to the right of the pointer. First, the pointer partway along the curve beside a plus, labeled insert. Second, the pointer at the top of the arch beside a caret, labeled insert at the extreme. Third, the pointer on the square anchor beside a hollow ring, with a dashed line running back to it from the far anchor, labeled close."></a></p>
+<p align="center"><a href="images/diagrams/pen-badges.png"><img src="images/diagrams/pen-badges.png" width="100%" alt="Four panels, each a curve with a pointer arrow on it and a small slate glyph just above and to the right of the pointer. First, an arch between a square anchor and a circular anchor, the pointer partway along it beside a plus, labeled insert. Second, the same arch with the pointer at its top beside a caret, labeled insert at an extreme. Third, an S curve with the pointer where it changes which way it bends, beside a caret, labeled insert at an inflection. Fourth, the arch again with the pointer on the square anchor beside a hollow ring and a dashed line running back to it from the far anchor, labeled close."></a></p>
 
 The Pen raises a small mark beside the cursor saying what a click would do:
 
 - a **plus** to insert an anchor on the curve under the cursor
-- a **caret** when Shift is held, so the insertion will jump to the turn
+- a **caret** when Shift is held, so the insertion will jump to the nearest
+  extreme or inflection
 - a **hollow ring** over the first anchor, when the click will close the path
 
 They are bare glyphs in the interface slate. There is nothing behind them, and
