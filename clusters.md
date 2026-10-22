@@ -41,6 +41,10 @@ A cluster's sockets come from special **Cluster Input** and **Cluster Output** n
 
 **The order is a number, not a position.** Each Input and Output carries an **Order** value, and that number alone decides where its socket sits on the cluster's face, counting from the top. Renumber it and the socket moves. Dragging a node around inside the cluster does not reorder anything; it works the other way round, and [Tidy Layout](organizing) restacks them to match their numbers.
 
+**Inputs and outputs are numbered separately**, so each face starts at 1.
+
+A proxy carrying no number at all sorts to the **end** of its face. That is what you see in a drawing made before the numbers existed: opening one keeps every number the file already had and gives the rest a number each, counting on from the highest in use, in the top-to-bottom order they were already drawn in. So the face does not move when an older drawing opens; it just stops depending on the layout.
+
 ### Inline-editable inputs
 
 If a cluster input feeds a plain number inside - a count, or the Deskew option below - its socket becomes **inline-editable**: double-click it and type a value, no wiring required. Inputs that carry geometry stay wire-only, since there's nothing to type for a shape.
