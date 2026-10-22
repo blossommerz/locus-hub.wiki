@@ -23,13 +23,33 @@ It is on by default, and it applies while you **drag**. Placing a new point has 
 
 When several things are within reach of the cursor, the order is fixed, and points come first.
 
-1. An existing **point**.
-2. An **intersection** of two objects.
-3. A **guide crossing** an object.
-4. An **alignment** with other points.
-5. A **guide** on its own.
+1. An existing **point**, or a spline **anchor**.
+2. A spline **handle** that is on screen.
+3. An **intersection** of two objects.
+4. A **guide crossing** an object.
+5. An **alignment** with other points.
+6. A **guide** on its own.
 
 So a point wins over a crossing even when the crossing is nearer, which is deliberate: an existing point is a thing somebody put there, and landing exactly on it is almost always what was meant.
+
+## A spline's handles are targets too
+
+A drag also lands on the **handles** of a spline, not only on points and
+anchors. When you are shaping a curve against its neighbor, the length and
+direction of a handle are the design, and lining two of them up by eye is the
+thing a snap exists to prevent.
+
+Three limits keep it honest:
+
+- **Only handles that are on screen.** A handle is drawn for a spline that is
+  selected or open for editing, and nothing snaps to a control point nobody can
+  see. An anchor carries no such limit, since an anchor is a real point on the
+  outline whether its marker is drawn or not.
+- **An anchor within reach wins.** Where both are near the cursor, the anchor
+  takes it, because the outline passes through the anchor and merely leans
+  toward the handle.
+- **The handle you are dragging is left out**, along with any others traveling
+  with it, or a handle would pin itself where it already was.
 
 ## Two details that save time
 
