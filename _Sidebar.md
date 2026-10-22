@@ -25,6 +25,8 @@
 - [Rectangles & squares](rectangles)
 - [Splines](splines)
 - [The path menu](path-menu)
+- [Add Extremes](add-extremes)
+- [Correct Path Direction](correct-path-direction)
 - [Constraining with Shift](constrain)
 
 **Modeling - Editing**
@@ -351,7 +353,7 @@
 - [Tick and strike](tick-and-strike)
 - [Making regions](making-regions)
 - [Boolean commands](boolean-commands)
-- [Reading the node graph](reading-the-node-graph)
+- [The node graph from the command line](reading-the-node-graph)
 
 **Reference**
 - [Keyboard shortcuts](shortcuts)
