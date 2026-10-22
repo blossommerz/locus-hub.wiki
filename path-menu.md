@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > The path menu
 
-< Previous: [Splines](splines) | Next: [Constraining with Shift](constrain) >
+< Previous: [Splines](splines) | Next: [Add Extremes](add-extremes) >
 
 # Modeling - Drawing
 
@@ -25,6 +25,10 @@ anchors** give different lists.
 
 Those whole-spline commands sit on both menus on purpose. Aiming at a stroke is
 easier than aiming at a five pixel anchor.
+
+Where two splines overlap, the **topmost** one answers the right-click. An anchor
+or a handle beats a span, even one belonging to another spline, since five pixels
+is what the hand was aiming at and a span is a whole curve's worth of target.
 
 ## When the menu appears at all
 
@@ -86,15 +90,40 @@ decided by its two ends.
 
 <p align="center"><a href="images/diagrams/connect-across-splines.png"><img src="images/diagrams/connect-across-splines.png" width="100%" alt="Two panels. In the first, two separate splines with a gap between them, each carrying a start arrowhead at one end and a loose-end bar at the other; the anchor nearest the gap on each is a square filled gold, labeled two splines, one end picked on each. In the second, a single spline running through where the gap was, a straight span bridging it, with one start arrowhead at one end and one loose-end bar at the other, labeled one spline."></a></p>
 
-**Connect Anchors** joins two **different** splines into one. It is the one
-command here that reads the selection rather than the anchor under the cursor:
-select a loose end on each of two splines, then right-click either. The spline
-you right-clicked survives, keeping its name and its style, and the other is
-absorbed and leaves the Layers panel.
+**Connect Anchors** and **Merge Anchors** both join two loose ends, and the
+difference between them is a segment. Connect **bridges** the gap by adding a
+span between the two ends. Merge **welds** them into a single anchor.
 
-Close and Connect are easy to mix up, because the result looks the same
-afterward. Close joins one spline to itself. Connect joins two splines to each
-other.
+Both read the selection rather than the anchor under the cursor, which no other
+row here does: select a loose end on each of two splines, then right-click
+either one. The spline you right-clicked is the one that survives, keeping its
+name and its style, and the other is absorbed and leaves the Layers panel.
+
+**With no gap to bridge, Connect is not offered and Merge is the row that
+answers.** Two ends sitting in the same place are exactly what cutting a closed
+outline leaves behind, and a span between them would be zero length: the drawing
+would look right while carrying a doubled anchor for every later command to trip
+over.
+
+A weld lands at the **midpoint** of the two ends, taking its incoming handle
+from the end that arrives and its outgoing handle from the end that leaves. Each
+handle travels with its own anchor, so the curvature comes with it. A pair
+already in one place therefore does not move at all, and a separated pair meets
+where dragging one onto the other would have put it.
+
+Merge also works on the **two ends of one spline**, which closes it, one anchor
+shorter than it was. Three anchors is the floor: a run that short would double
+back on itself rather than enclose anything, so it is refused.
+
+One refusal you cannot see coming. Two ends driven by **different construction
+points** cannot be welded, because the one anchor it would make can only carry
+one of the two bindings. The status bar says so rather than dropping one.
+
+Three rows look alike once they have run, and they are not the same thing.
+**Close Path** joins a spline to itself and seals an outline, welding the two
+ends when they are already in one place. **Connect Anchors** joins two splines
+with a new span. **Merge Anchors** joins two ends into one anchor, on a single
+spline or across two.
 
 ## On both menus
 
@@ -105,8 +134,9 @@ the same as the command of that name elsewhere. See
 **Lock Path** locks the spline you clicked, or every spline the selection
 touches.
 
-**Focus on Selected Path** restricts editing to that spline, or to the selection.
-**Clear Focus on Paths** ends it. Only one of the two is ever in the menu.
+**Focus on Selected Path** restricts editing to that spline, or to the selection;
+the label counts them, so it reads *Focus on 2 Paths* for two. **Clear Focus on
+Paths** ends it. Only one of the two is ever in the menu.
 
 ## Unlock Path, and the one greyed row
 
@@ -124,8 +154,8 @@ For the second and third the row is shown greyed, and it says where the lock
 actually lives. This is the one place in these menus where a row appears that
 cannot act, and the reason is that the menu would otherwise be empty.
 
-Locking a spline you were editing closes it for editing and drops any anchors
-you had selected.
+Locking a spline you were editing closes it for editing, drops any anchors you
+had selected, and takes that spline out of the focused set if it was in one.
 
 ## Focus, which is stronger than hiding
 
@@ -137,6 +167,17 @@ They are still on screen; they are simply out of reach until you clear focus.
 - With a selection, it focuses the selection.
 - Neither row appears when focusing would cover every editable spline, since that is focusing nothing.
 - The menu pair is the only way in and the only way out. There is no double-click shortcut and no Done button.
+- Turning focus on **drops any anchors you had selected on a spline outside the new set**, so the keyboard cannot go on editing what the canvas has stopped drawing.
+
+### What joins the focus, and what leaves it
+
+The set is not fixed once you turn it on.
+
+- A spline you **start with the Pen** while focus is on joins the set. Otherwise it would be born out of reach, with no anchors drawn and nothing to click.
+- A spline made by **Convert to Spline** joins it too, for the same reason: the command exists to hand you something to edit.
+- A spline that is **deleted** leaves, and so does one that **stops being editable**. Locking it does that, whether from the path menu, from the Layers panel, or by locking a group it sits in.
+- That last rule is what keeps you from getting stuck. A focused set holding nothing but locked splines would leave focus on, with nothing editable and no path menu to reach Clear Focus from.
+- **The focus set goes with the document.** Opening another drawing or starting a new one clears it, so focus is never on in a drawing you did not turn it on in.
 
 ## Converting an import
 
@@ -161,4 +202,4 @@ their own.
 - [Convert to Spline](edit-convert-to-spline): the palette form, which takes a whole selection.
 - [The Layers panel](layers-panel): where a group's lock lives.
 
-< Previous: [Splines](splines) | Next: [Constraining with Shift](constrain) >
+< Previous: [Splines](splines) | Next: [Add Extremes](add-extremes) >
