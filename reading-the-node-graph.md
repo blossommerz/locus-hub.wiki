@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > Reading the node graph
+[Home](Home) > The node graph from the command line
 
 < Previous: [Boolean commands](boolean-commands) | Next: [Keyboard shortcuts](shortcuts) >
 
@@ -7,16 +7,16 @@
 
 <!-- /breadcrumb -->
 
-# Reading the node graph
+# The node graph from the command line
 
-*Six commands reach the node editor rather than the drawing. They let you read a node graph, change one parameter, and re-run it. They do not let you build one.*
+*Sixteen commands reach the node editor rather than the drawing. They let you read a node graph, build one, rewire it, tidy it, and re-run it.*
 
 > [!IMPORTANT]
 > **Under construction.** The CLI is being built, and this page describes work
 > in progress. What it is called, what it can do, and how it behaves are all
 > still moving. Nothing here is a promise about the finished feature.
 
-## What these six can do
+## The six that read and drive
 
 Four of them only look:
 
@@ -55,15 +55,87 @@ ignored.
 
 Runs the node graph and says whether work is still pending.
 
-## What they cannot do
+## The ten that build
 
-There is **no command to add a node, wire two together, unwire them, or delete
-one**. A node graph has to be built in the node editor, by hand. This is not a
-case of waiting for a release: those commands are not there, and whether they
-ever arrive has not been decided.
+A node graph can be built from the command line now. Each of these changes the
+document, so each is one undo step.
 
-So the shape of what you can do from the command line is: build the graph
-yourself, then drive it.
+    graph add-node \
+      --type "polygon" \
+      --at 240,120
+
+Adds a node of that type. `--at` is optional; left out, the node is placed for
+you.
+
+    graph remove-node \
+      --node "Polygon 1"
+
+Takes a node out, along with the wires that ran to it.
+
+    graph move-node \
+      --node "Polygon 1" \
+      --to 320,200
+
+Moves a node. Positions are saved with the document, so this is a real edit
+rather than a change of view.
+
+    graph wire \
+      --from "Polygon 1" \
+      --from-port "curve" \
+      --to "Region 1" \
+      --to-port "edges"
+
+Wires one output to one input. All four are required: a wire has two ends and
+each end has a port.
+
+**Ports are named by key, not by the label the editor draws.** Ask
+`describe node` for a type's keys rather than reading them off the canvas.
+
+An input holds **one wire at a time**, so wiring into an input that already has
+one replaces it. That is an edit to a part of the graph you did not name, so the
+reply reports what it replaced rather than letting it pass unseen.
+
+    graph unwire \
+      --to "Region 1" \
+      --to-port "edges"
+
+Unwires by naming the **destination only**. One wire per input is what makes
+that enough. Naming an input that is not wired, or not an input at all, is
+refused and says which.
+
+    graph group \
+      --members "Polygon 1,Region 1" \
+      --label "outline"
+
+Gathers nodes into a backdrop group. `--label` is optional, and the group is a
+**label, not a box**: it names a set of nodes rather than enclosing them.
+
+    graph ungroup \
+      --group "outline"
+
+Dissolves one group, leaving its members where they are.
+
+    graph tidy
+
+Lays the whole node graph out: moves every node and reroutes every wire.
+
+    graph bus
+
+**Bus Long Wires.** A wire that runs a long way is rerouted through a relay
+node, so the graph reads without wires crossing half of it. Which wires qualify
+depends on measured node sizes, so the app decides.
+
+    graph unbus
+
+The reverse: relays come out and each consumer is reconnected to its source.
+
+With `--relays` naming relays, those are removed whoever placed them. **With
+none named it sweeps only the relays Bus added**, so a blanket call cannot eat a
+relay you placed by hand. That is the same guarantee the window gives, where the
+command reads your selection instead.
+
+A document that **already contains a cycle** refuses the whole sweep and changes
+nothing, since the cycle is not something the call did wrong.
 
 ## Naming a node
 
@@ -90,7 +162,7 @@ them exactly.
     graph evaluate
 
 Each of those two is **one undo step**, because each changes the document. The
-four reading commands make no undo step at all.
+four reading commands make no undo step at all, and so does `describe node`.
 
 > [!CAUTION]
 > **Read the caution on the [CLI server](cli-server) page first.** With both the
