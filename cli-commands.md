@@ -175,9 +175,24 @@ Every parameter below carries its type in brackets.
 <tr><td nowrap valign="top"><code>model&nbsp;rect-corner-corner</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">From two <strong>diagonal</strong> corners, and it refuses two on one edge. The other two corners are derived, as the window's own tool makes them, so they cannot be moved directly.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;rect-edge-width</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br><strong>--width</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">One edge from the first point to the second, then a width square to it, so this one is not axis-aligned. A negative width puts it on the other side.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;square</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br>--name&nbsp;[text]</td><td valign="top">A square on one edge.</td></tr>
-<tr><td nowrap valign="top"><code>model&nbsp;polygon</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br><strong>--sides</strong>&nbsp;[number]<br>--mode&nbsp;[text]<br>--name&nbsp;[text]</td><td valign="top"><code>--mode</code> says what the two points mean: <code>edge</code> (they are one side), <code>vertex</code> (the first is the center and the second a corner), or <code>midpoint</code> (the first is the center and the second an edge middle). Defaults to <code>edge</code>, and any other value is refused.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;polygon-edge</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br><strong>--sides</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">The two points are one <strong>side</strong> of the polygon.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;polygon-center-vertex</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--vertex</strong>&nbsp;[point]<br><strong>--sides</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">Center, and a <strong>corner</strong> to reach.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;polygon-center-midpoint</code></td><td nowrap valign="top"><strong>--center</strong>&nbsp;[point]<br><strong>--midpoint</strong>&nbsp;[point]<br><strong>--sides</strong>&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">Center, and the <strong>middle of an edge</strong> to reach.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;ungroup</code></td><td nowrap valign="top"><strong>--target</strong>&nbsp;[text]</td><td valign="top">Dissolves one group, leaving its members in the drawing.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;clean-up</code></td><td nowrap valign="top"><strong>--within</strong>&nbsp;[number]</td><td valign="top">Merges points closer together than the distance given. See <a href="cleanup">Cleanup</a>.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;detach</code></td><td nowrap valign="top"><strong>--target</strong>&nbsp;[text]</td><td valign="top">Cuts an object loose from what it was built on. See <a href="duplicate-detach">Duplicate, detach &amp; ownership</a>.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;rename-to-scheme</code></td><td nowrap valign="top">(none)</td><td valign="top">Renames every object to the standard scheme, the same as Update Object Names in the window.</td></tr>
 </tbody>
 </table>
+
+> [!NOTE]
+> **`model polygon` is a retired name.** It used to take a `--mode` saying what
+> the two points meant. Send it now and it is refused with the three names above,
+> so an old file tells you what to write instead of failing quietly. `model
+> divide` went the same way.
+>
+> **`--sides` runs from 3 to 1000**, and a value outside that is refused with the
+> range in the message rather than quietly clamped to the nearest end.
 
 ## Regions and booleans
 
@@ -294,16 +309,28 @@ shown.
 ## What you cannot write yet
 
 - **Making a document.** Use New in the window.
-- **Building a node graph.** A script can read one and set a parameter, but adding nodes and wiring them has no commands and is not started.
+
+## Two things that hold everywhere
+
+**Hyphenated parameter names work on every command.** `--from-port` and
+`--to-port` are written the way they read, and any parameter with two words in
+it takes the hyphen.
+
+**A refused command comes back in the same words wherever it was sent from.** The
+shell, a piped file and a program on the socket all get one wording for one
+mistake, so a message you learn once is a message you can recognize again.
 
 ## What is not coming
 
 These are settled, not pending, so there is nothing to wait for.
 
 - **Fill** and **Paint** are window features. Choosing a color and clicking an area is the whole task.
-- **Tangent Circle** stays out: one set of references can have up to six answers, and two of them can share a contact signature, so there is no way to name which one you meant. Build it the Euclidean way and hide the scaffolding.
+- **A bend point on a wire.** There is no command to place one. A wire's shape is
+  layout rather than meaning, and the two commands that tidy layout, `graph tidy`
+  and `graph bus`, do the job a hand-placed bend was reaching for.
+- **Tangent Circle** stays out: one set of references can have up to six answers, and two of them can share a contact signature, so there is no way to name which one you meant. Build it the Euclidean way and hide the scaffolding, which [Tangent circles](tangent-circles) works through step by step.
 
 > [!NOTE]
-> **What this covers.** The modeling window's tools are done: 39 of 42 have commands and 3 are out on purpose. The command palette also holds 33 entries that run a command rather than picking a tool. Of those, six have commands already and five more are worth building; thirteen are selection commands, which a script has no selection to use; and nine are window or file operations. The node graph can be read but not built.
+> **What this covers.** The modeling window's tools are done: 39 of 42 have commands and 3 are out on purpose. The command palette also holds 33 entries that run a command rather than picking a tool. Of those, six have commands already and five more are worth building; thirteen are selection commands, which a script has no selection to use; and nine are window or file operations. The node graph can be read, built, rewired and re-run; see [The node graph from the command line](reading-the-node-graph).
 
 < Previous: [locus-cli](locus-cli) | Next: [Tangent circles](tangent-circles) >
