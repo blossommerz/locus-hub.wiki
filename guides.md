@@ -38,6 +38,18 @@ You don't have to place a guide by eye. When you create one, you can **type an e
 
 "Locked" is a persistent setting, not just a one-off toggle on the guides you have now: **⌘⇧;** also flips whether *new* guides come out locked. So once you've locked your guides to freeze them in place, the next guide you pull off a ruler locks itself the moment you finish placing it - whether you drop it by eye or type its exact coordinate - instead of landing unlocked and waiting to be swept up by the next ⌘⇧;. Unlock, and new guides go back to landing free. Either way it's still just the one shortcut.
 
+### Guides land on a spline's handles
+
+A guide you drag out can land on a **handle** of a spline, as well as on its
+anchors. Handles were left out of every target set at first, on the reasoning
+that a handle sits off the curve, so a guide laid against one would align the
+drawing to something the drawing does not contain. That holds for a handle you
+cannot see and not for one you are looking at: the tangent you are shaping is
+part of the design.
+
+So only handles that are **on screen** are targets, and an anchor within reach
+still wins. See [Snap to Points](edit-snap-points).
+
 ### Snapping to guides
 
 Turn on Edit > Snap to Guides (it sits alongside Snap to Points and Snap to Intersections) and new points will latch onto nearby guides as you place or drag them - the x pulls onto the nearest vertical guide, the y onto the nearest horizontal one, each independently. It works both while placing an object and while dragging a free point. Point and intersection snaps take priority over guide snaps when several are in range. Show Guides has to be on for guide-snapping to apply, and the toggle resets each session.
