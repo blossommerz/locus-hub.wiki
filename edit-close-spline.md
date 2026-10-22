@@ -23,17 +23,35 @@ Open the spline for editing and select an anchor on the piece you want closed.
 The piece that anchor belongs to is the one that closes, so you do not have to
 select the two ends.
 
+## Two ends in the same place are welded
+
+Closing normally seals the run by adding a span from its last anchor to its
+first. **When the two ends already sit in the same place, they are welded into
+one anchor instead.**
+
+That is the case [Cut Spline](edit-cut-spline) leaves behind: cutting a closed
+outline opens it at the clicked anchor and leaves a copy of that anchor at the
+far end. Closing over the pair with a span would make it zero length, so the
+drawing would look right while carrying a doubled anchor. Welding is what
+closing means there, and it is what makes cut and close an exact round trip.
+
+The welded anchor takes its incoming handle from the end that arrives and its
+outgoing handle from the end that leaves. **Merge Anchors** on
+[the path menu](path-menu) is the same operation reached by right-clicking.
+
 ## What it turns down
 
 It is refused below **three anchors**. A run of two, closed, would double back
-along itself and enclose nothing.
+along itself and enclose nothing. A weld needs **four**, since the weld spends
+one anchor and a ring still needs three.
 
 It is also refused on a piece that is already closed.
 
 ## Related
 
 - [Splines](splines): anchors, handles, spans and pieces.
-- [Cut Spline](edit-cut-spline): the other direction.
+- [Cut Spline](edit-cut-spline): the other direction, and the round trip back.
+- [The path menu](path-menu): Merge Anchors, the right-click form of the weld.
 - [The Pen](draw-pen): closing a spline as you draw it, by clicking the first anchor.
 
 < Previous: [Cut Spline](edit-cut-spline) | Next: [Unhide All](edit-unhide-all) >
