@@ -39,11 +39,35 @@ one anchor selected. Both arrive in the undo history under the same name, so
 using one after the other does not read as two different changes. See
 [the path menu](path-menu) for the rest of that menu.
 
+## The right-click form
+
+**Cut Spline** is also on the anchor menu you get by right-clicking a spline.
+There it cuts at the **anchor under the cursor**, where this form needs exactly
+one anchor selected. Both arrive in the undo history under the same name, so
+using one after the other does not read as two different changes. See
+[the path menu](path-menu) for the rest of that menu.
+
 ## What it turns down
 
 Cutting at an **end** of an open spline is refused: there is nothing on one side
 of it to separate. A closed outline offers it at every anchor, the first one
+included. A closed outline offers it at every anchor, the first one
 included.
+
+## Putting it back
+
+A cut is reversible by hand, exactly. On a closed outline it rotates the ring so
+the anchor you clicked leads, then leaves a copy of that anchor as the trailing
+end, which is why the two ends sit in the same place afterward.
+
+Weld them and you get the ring back: every anchor, every handle and every kind
+returns, equal to what you started with up to **where the ring begins**. The
+start moves to where you cut, which is what the arrowhead reports and what
+[Make Anchor First](path-menu) exists to change.
+
+Either row does the weld. **Merge Anchors** welds two selected ends, and
+[Close Spline](edit-close-spline) welds them too when they are already in one
+place.
 
 ## Cutting in the middle of a span
 
@@ -57,6 +81,7 @@ then cut at it.
 - [Close Spline](edit-close-spline): the other direction.
 - [The Pen](draw-pen): inserting the anchor you want to cut at.
 - [Selecting objects](selection): selecting one anchor, and deleting a whole piece.
+- [The path menu](path-menu): the right-click form, and everything beside it.
 - [The path menu](path-menu): the right-click form, and everything beside it.
 
 < Previous: [Convert to Spline](edit-convert-to-spline) | Next: [Close Spline](edit-close-spline) >
