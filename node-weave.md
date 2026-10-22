@@ -41,7 +41,7 @@ Two things follow from the result being parked rather than computed. It is **not
 - **Tol** (number, 0.01): how close two ends have to be to count as the same meeting point. Do not guess this one. [Stability Sweep](node-stability-sweep) exists to find it for you.
 - **Inset** (1.0): how wide a band the strand on top claims across itself. This is what opens the gap in the strand beneath.
 - **Shadow Width** (0.8): how far the shadow runs along the strand underneath.
-- **Overshoot TL, TR, BL, BR** (0.5 each): how far each of the shadow's four corners reaches past the crossing. At 0 they stop dead at the inset and the shadow reads as a stubby bar; pushed out a little, the strand beneath looks properly tucked under.
+- **Overshoot TL, TR, BL, BR** (0.5 each on the node, **0 in the Weave cluster**): how far each of the shadow's four corners reaches past the crossing. At 0 they stop dead at the inset and the shadow reads as a stubby bar; pushed out a little, the strand beneath looks properly tucked under. The two figures are both true of different things: the bare node still starts at 0.5, and the Weave cluster you drop on a canvas starts every corner at 0, so a cluster shows you the stubby version until you push one out.
 - **Tangent Tol** (25 degrees): how tight a tangency has to be to be read as one. Explained below.
 - **Edge Cleanup** (0): a margin inside the Boundary. A shadow whose middle lands within it is dropped too, which is what clears the half-formed shadows along a border.
 - **Flip** (on/off): swap over and under everywhere at once.
