@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Boolean commands
 
-< Previous: [Making regions](making-regions) | Next: [Reading the node graph](reading-the-node-graph) >
+< Previous: [Making regions](making-regions) | Next: [The node graph from the command line](reading-the-node-graph) >
 
 # CLI
 
@@ -90,4 +90,4 @@ circle or ellipse you already drew.
 - [Regions & booleans](regions-booleans): the same four operations by hand, in the modeling window.
 - [CLI commands](cli-commands): the commands, what each takes, and what it does.
 
-< Previous: [Making regions](making-regions) | Next: [Reading the node graph](reading-the-node-graph) >
+< Previous: [Making regions](making-regions) | Next: [The node graph from the command line](reading-the-node-graph) >
