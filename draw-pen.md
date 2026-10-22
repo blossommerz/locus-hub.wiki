@@ -52,7 +52,9 @@ offered.
 
 **Click a loose end and the spline carries on from there**, rather than starting a
 new one on top of it. The bar across an open end is what tells you where that is:
-see [What each end tells you](splines#what-each-end-tells-you).
+see [What each end tells you](splines#what-each-end-tells-you). A loose end on a
+spline that [focus](path-menu#focus-which-is-stronger-than-hiding) has left out
+is not offered, the same as an insertion is not.
 
 The hint only lights up on a spline the Pen can actually insert into, so a
 locked object, or an import that has not been converted, will not offer one.
@@ -86,9 +88,10 @@ wrong lives: closing a path by clicking back on its first anchor.
 ## Snapping
 
 Anchors snap to the same things everything else does: construction points,
-crossings, guides, alignment lines, and the anchors of other splines. The
-position is worked out from where you clicked rather than from where you
-hovered.
+crossings, guides, alignment lines, and the anchors of other splines. They also
+land on the **handles** of a spline whose overlay is on screen, where an anchor
+within reach still wins. See [Snap to Points](edit-snap-points). The position is
+worked out from where you clicked rather than from where you hovered.
 
 ## Related
 
