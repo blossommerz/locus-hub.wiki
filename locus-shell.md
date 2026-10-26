@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > locus-cli
+[Home](Home) > Locus Shell
 
 < Previous: [CLI server](cli-server) | Next: [CLI commands](cli-commands) >
 
@@ -7,27 +7,56 @@
 
 <!-- /breadcrumb -->
 
-# locus-cli
+# Locus Shell
 
 *A command line into a running Locus Studio. You get a `locus>` prompt and type commands at the document you have open.*
 
 > [!IMPORTANT]
-> **Under construction.** The CLI is being built, and this page describes work
-> in progress. What it is called, what it can do, and how it behaves are all
-> still moving. Nothing here is a promise about the finished feature.
+> **Under construction.** This page describes work in progress. What the shell
+> can do and how it behaves are still moving, and nothing here is a promise
+> about the finished feature.
 
-> [!WARNING]
-> **macOS and Linux only for now.** The Windows side exists in the code but is
-> not offered yet, and there is nothing to install. Two things are open against
-> it, so do not treat the Windows path as available.
+**Locus Shell** is the program you install. **Locus CLI** is the command
+language you type at its prompt, which [CLI commands](cli-commands) documents.
+The program is one client of that language; the language is not renamed.
+
+> [!NOTE]
+> **macOS and Windows.** Linux is not offered as a download; the source route is
+> in the repository. The installers appear on the
+> [Releases](https://github.com/blossommerz/locus-hub/releases) page as each
+> release is published.
 
 ## What you need first
 
 - **Locus Studio running**, with a document open.
 - **The CLI server started**, from Settings, under General. See [CLI server](cli-server).
-- **`locus-cli` itself**, which is a separate download per platform rather than something inside the app, because the app and the command line are signed separately.
+- **Locus Shell installed**, which is a separate download from the app rather than something inside it, because the app and the shell are signed separately. See [Installing Locus Shell](#installing-locus-shell).
 
 The shell finds the running app by itself. The app writes a small file when it starts and removes it when it exits, and the shell reads that; there is no address to configure and nothing to pass on the command line.
+
+## Installing Locus Shell
+
+Locus Shell installs separately from Locus Studio, and it is a command rather
+than an app: no icon, no window of its own, nothing to double-click. You install
+it once, then type `locus-shell` in a terminal you already use.
+
+**macOS.** Run `Locus Shell_<version>_<arch>.pkg` from the
+[Releases](https://github.com/blossommerz/locus-hub/releases) page. The
+installer is signed and notarized in the same pass as the app, so there is no
+extra step to allow it, and it puts the command at `/usr/local/bin/locus-shell`.
+
+**Windows.** Run `Locus Shell_<version>_x64-setup.exe` from the same page. The
+installer is signed. It installs into your own user folder and adds that folder
+to your PATH, so a terminal opened afterward finds `locus-shell` with nothing
+further to set up. Early in a signing certificate's life, Windows may still show
+a SmartScreen prompt on a signed download; that eases as the certificate builds
+reputation.
+
+**Linux** is not offered as a download. The source route is in the repository.
+
+There is nothing to unpack and no permissions to change on either platform, and
+neither needs a first-run step. Open a terminal, type `locus-shell`, and it
+finds the running app by itself.
 
 ## A first run
 
