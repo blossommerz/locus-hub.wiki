@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > CLI server
 
-< Previous: [Language & i18n](internationalization) | Next: [locus-cli](locus-cli) >
+< Previous: [Language & i18n](internationalization) | Next: [Locus Shell](locus-shell) >
 
 # CLI
 
@@ -71,9 +71,9 @@ All of these are true today and are expected to change.
 ## Related
 
 - [Preferences](preferences): where the control lives, under General.
-- [locus-cli](locus-cli): the command line you type at a running app.
+- [Locus Shell](locus-shell): the command line you type at a running app.
 - [CLI commands](cli-commands): the commands a program can send.
 - [Keeping the node graph tidy](organizing): the node editor window, which the caution above is about.
 - [Undo for the node graph](organizing#undo-for-the-node-graph): the undo history a committed transaction becomes one entry in.
 
-< Previous: [Language & i18n](internationalization) | Next: [locus-cli](locus-cli) >
+< Previous: [Language & i18n](internationalization) | Next: [Locus Shell](locus-shell) >
