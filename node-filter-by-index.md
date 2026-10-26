@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Select Every Nth
 
-< Previous: [Select by Area](node-filter-by-area) | Next: [Select by Pattern](node-keep-by-pattern) >
+< Previous: [Select by Boundary](node-select-by-boundary) | Next: [Select by Pattern](node-keep-by-pattern) >
 
 # Node Library
 
@@ -43,4 +43,4 @@ The point is usually two treatments rather than one selection. Feed Selected and
 Offset is how you line that up: same step, different phase, so two of these on the same list can divide it between them.
 
 
-< Previous: [Select by Area](node-filter-by-area) | Next: [Select by Pattern](node-keep-by-pattern) >
+< Previous: [Select by Boundary](node-select-by-boundary) | Next: [Select by Pattern](node-keep-by-pattern) >

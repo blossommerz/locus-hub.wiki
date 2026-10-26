@@ -120,6 +120,47 @@ When there is nothing to find, the selection is left alone and the status line
 says so. Select Parents on a hand placed free point is the ordinary case: there is
 nothing behind it, and that is what makes it a root.
 
+### Select by Boundary
+
+Two rows, **Select by Boundary: Enclosed** and **Select by Boundary: Crossing**.
+Both select by position rather than by kind: you give the command a closed loop,
+and it keeps the objects that loop surrounds. Enclosed keeps only what lies
+wholly inside. Crossing keeps everything the loop touches as well.
+
+It runs in two phases, and the status bar carries you through them.
+
+1. **The candidates.** Whatever is selected when you run the command becomes the
+   set to be tested. With nothing selected it asks: *Nothing is selected yet.
+   Select the objects to test, then press Return.*
+2. **The loop.** *Now select the closed loop, with any selection tool. Return
+   accepts it, Escape cancels.* Once what you have picked closes, it says so and
+   tells you what Return will do: *The loop is closed. Return selects what it
+   encloses*, or *touches* for Crossing.
+
+Return finishes and reports the count. If the loop surrounds nothing you get
+*Nothing was inside that loop* rather than an empty selection with no
+explanation, and Escape at any point says *Select by Boundary canceled*.
+
+**The candidates are locked out of the loop pick.** While you are choosing the
+loop, the objects being tested cannot be selected by any tool, so the loop is
+always made of other geometry and can never be part of its own answer. The trade
+is worth knowing: a ring that is itself one of the candidates cannot be picked as
+the loop, so Select All and then clicking a ring you drew is not a way to run
+this. Cancel, select the candidates without that ring, and run it again.
+
+Three things it refuses, each naming the reason rather than doing nothing:
+*Nothing is selected to make a loop from*, *Those pieces do not close: there is a
+gap between two ends*, and *That loop closes but encloses nothing*.
+
+If a click during either phase could mean more than one object, the usual
+**Select which** chooser opens. Escape closes the chooser and leaves the command
+armed, so you can pick again; a second Escape cancels the command itself. Return
+does nothing while that chooser is open, since there is no pick to accept yet.
+
+The same test is in the node graph as [Select by
+Boundary](node-select-by-boundary), where the two rows become one node with an
+Enclosed switch, and where a boundary may be several separate shapes at once.
+
 ## Selecting anchors and handles
 
 Select a [spline](splines) and its **anchors appear**. From there, selection means

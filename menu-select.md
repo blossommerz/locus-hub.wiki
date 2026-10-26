@@ -31,6 +31,10 @@ Each command links into the guide that covers it in depth.
 
 <p align="center"><a href="images/diagrams/node-select-same-radius-effect.png"><img src="images/diagrams/node-select-same-radius-effect.png" width="380" alt="Six circles; the three sharing one radius are highlighted in selection red as selected, the other three greyed out, an example of a Same-property selector."></a></p>
 
+<img src="images/icons/cmd-select-boundary-enclosed.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select by Boundary: Enclosed](selection)** - keep the selected objects that lie wholly inside a closed loop you then pick.
+
+<img src="images/icons/cmd-select-boundary-crossing.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select by Boundary: Crossing](selection)** - as Enclosed, and keeps what the loop touches as well.
+
 <img src="images/icons/cmd-select-same-type.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Type](selection)** - select all objects of the same type as the selection.
 
 <img src="images/icons/cmd-select-same-fill.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Same Fill](selection)** - select all objects with the same fill color.

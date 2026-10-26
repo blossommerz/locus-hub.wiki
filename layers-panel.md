@@ -92,7 +92,7 @@ Strokes can be dashed. The **Dashes** control offers presets - Solid, Dashed, Do
 
 ## Renaming
 
-Double-click a row to rename it. If that object is referenced elsewhere - for instance by a node that points back at it - the name updates there too.
+Double-click a row to rename it. If that object is referenced elsewhere - for instance by a node that points back at it - the name updates there too. A name another object already holds is refused and nothing changes: two objects answering to one name would make every reference to that name ambiguous, including a reference in a saved script that worked yesterday.
 
 ### How new objects are named
 
@@ -120,6 +120,13 @@ names stay put so that anything referring to them keeps working.
 A prefix also means **one kind of object across every language**. `Cer` is the
 circle in French and Italian and is nothing else anywhere, so a file drawn in one
 language and opened in another can never be handed a name it is already using.
+
+**A name is never handed out twice, and never reused.** The running number steps
+over any name the drawing already holds, so renaming an object to a name the count
+has not reached yet cannot leave you with two objects answering to it later. The
+counts only go forward, too: deleting `C` does not free the letter, and the next
+point is `D`. A freed name handed out again would quietly point anything that
+refers to it, a saved script included, at a different object than it did before.
 
 ### Bringing an older file across
 

@@ -265,7 +265,7 @@ shown.
 <table>
 <thead><tr><th align="left" width="33%">Command</th><th align="left" width="33%">Parameters</th><th align="left" width="34%">What it does</th></tr></thead>
 <tbody>
-<tr><td nowrap valign="top"><code>model&nbsp;rename</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--name</strong>&nbsp;[text]</td><td valign="top">Renames one object.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;rename</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--name</strong>&nbsp;[text]</td><td valign="top">Renames one object. A name another object already holds is refused, and the refusal says which name is taken rather than blaming the object. Nothing is renamed: two objects answering to one name make every later reference to it ambiguous.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;hide</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Hides them. Hiding a group hides everything inside it, which is how a construction puts its scaffolding away. Showing one member of a hidden group does not reveal it, and the answer says so.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;show</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Shows them again.</td></tr>
 <tr><td nowrap valign="top"><code>model&nbsp;delete</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]</td><td valign="top">Deletes them, and reports every cascaded dependent by name rather than a count. Every target is resolved before anything is removed, so a bad name halfway down a list leaves the drawing whole.</td></tr>

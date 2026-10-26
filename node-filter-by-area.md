@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Select by Area
 
-< Previous: [Separate by Type](node-separate-by-type) | Next: [Select Every Nth](node-filter-by-index) >
+< Previous: [Separate by Type](node-separate-by-type) | Next: [Select by Boundary](node-select-by-boundary) >
 
 # Node Library
 
@@ -40,4 +40,4 @@ Sorts a pile of regions into the ones worth keeping and the ones that are not, u
 Both outputs are live, so nothing is thrown away. Wire Unselected up as well to see exactly what the threshold is catching before you commit to a number.
 
 
-< Previous: [Separate by Type](node-separate-by-type) | Next: [Select Every Nth](node-filter-by-index) >
+< Previous: [Separate by Type](node-separate-by-type) | Next: [Select by Boundary](node-select-by-boundary) >

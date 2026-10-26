@@ -72,6 +72,8 @@ Picking a subset out of what is flowing through. Each keeps some items and passe
 
 <img src="images/icons/node-filter-by-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select by Area](node-filter-by-area)** - keep or reject closed regions by area (Min/Max; Max 0 = no upper bound); points and open curves pass through to Selected.
 
+<img src="images/icons/node-select-by-boundary.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select by Boundary](node-select-by-boundary)** - keep the items a closed loop encloses (Enclosed keeps only what is wholly inside; off keeps what the loop touches); a boundary may be several shapes, and one it cannot use selects nothing.
+
 <img src="images/icons/node-filter-by-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select Every Nth](node-filter-by-index)** - keep every Nth item and reject the rest (Every sets the step, Offset the phase); both outputs live.
 
 <img src="images/icons/node-keep-by-pattern.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Select by Pattern](node-keep-by-pattern)** - keep items by a text mask (0/1 or T/F) or an index list, wired from a Text node; the rest go to Unselected.
