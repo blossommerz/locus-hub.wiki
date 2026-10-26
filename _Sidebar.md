@@ -347,7 +347,7 @@
 
 **CLI**
 - [CLI server](cli-server)
-- [locus-cli](locus-cli)
+- [Locus Shell](locus-shell)
 - [CLI commands](cli-commands)
 - [Tangent circles](tangent-circles)
 - [Tick and strike](tick-and-strike)
