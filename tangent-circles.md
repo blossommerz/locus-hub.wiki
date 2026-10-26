@@ -145,7 +145,7 @@ it.
 ## Related
 
 - [CLI commands](cli-commands): the commands, what each takes, and what it does.
-- [locus-cli](locus-cli): the command line you type these at.
+- [Locus Shell](locus-shell): the command line you type these at.
 - [Compass & straightedge construction](compass-straightedge): the same construction by hand, in the modeling window.
 
 < Previous: [CLI commands](cli-commands) | Next: [Tick and strike](tick-and-strike) >
