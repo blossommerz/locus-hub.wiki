@@ -21,6 +21,8 @@ Numbers pulled out of geometry you have already drawn. Length, distance, area, a
 
 <img src="images/icons/node-distance.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Distance](node-distance)** - the straight-line distance between two points, as a number; measure a span instead of deriving it (a hexagon's second-vertex-over, say).
 
+<img src="images/icons/node-closest-points.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Closest Points](node-closest-points)** - where two things come nearest: a point on each and the distance between them; a region measures to its outline, including from inside it.
+
 <img src="images/icons/node-area.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Area](node-area)** - the total enclosed area of the input regions as a number (holes subtracted, arcs exact); the area twin of Length.
 
 <img src="images/icons/node-angle.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Angle](node-angle)** - the interior angle at a vertex between two arms (Vertex->A, Vertex->B), in degrees 0-180; same units as Rotate's Angle.
@@ -54,6 +56,8 @@ Handling several items at once. A node graph carries collections rather than sin
 <img src="images/icons/node-item-at-index.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Item at Index](node-item-at-index)** - pull one item out of a list by its position (0-based; negative counts from the end).
 
 <img src="images/icons/node-list-length.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[List Length](node-list-length)** - how many items a list/collection holds (each region, curve, point, or ray is one item, the same split Item at Index uses); feed it into a Random Max or an Array count.
+
+<img src="images/icons/node-normalize.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Normalize](node-normalize)** - scale a list of values into 0 to 1 from the list's own range; a list with no spread comes out all zeros.
 
 <img src="images/icons/node-reverse.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Reverse](node-reverse)** - reverse the order of the items in a list.
 

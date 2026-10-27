@@ -26,7 +26,6 @@
 - [Splines](splines)
 - [The path menu](path-menu)
 - [Add Extremes](add-extremes)
-- [Correct Path Direction](correct-path-direction)
 - [Constraining with Shift](constrain)
 
 **Modeling - Editing**
@@ -75,6 +74,7 @@
   - [Convert to Spline](edit-convert-to-spline)
   - [Cut Spline](edit-cut-spline)
   - [Close Spline](edit-close-spline)
+  - [Compound paths](edit-compound-paths)
   - [Unhide All](edit-unhide-all)
   - [Detach](edit-detach)
   - [Bake](edit-bake)
@@ -264,6 +264,7 @@
   - **Measure**
     - [Length](node-length)
     - [Distance](node-distance)
+    - [Closest Points](node-closest-points)
     - [Area](node-area)
     - [Angle](node-angle)
     - [Radius](node-radius)
@@ -279,6 +280,7 @@
     - [Flatten](node-flatten)
     - [Item at Index](node-item-at-index)
     - [List Length](node-list-length)
+    - [Normalize](node-normalize)
     - [Reverse](node-reverse)
     - [Shift](node-shift)
     - [Sort](node-sort)

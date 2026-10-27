@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Constraining with Shift
 
-< Previous: [Correct Path Direction](correct-path-direction) | Next: [Selecting objects](selection) >
+< Previous: [Add Extremes](add-extremes) | Next: [Selecting objects](selection) >
 
 # Modeling - Drawing
 
@@ -40,4 +40,4 @@ The **directed rectangle** is a partial case: Shift locks only its **second corn
 
 For the related square shortcut and the tools it ties into, see [Rectangles & squares](rectangles).
 
-< Previous: [Correct Path Direction](correct-path-direction) | Next: [Selecting objects](selection) >
+< Previous: [Add Extremes](add-extremes) | Next: [Selecting objects](selection) >

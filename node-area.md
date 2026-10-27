@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Area
 
-< Previous: [Distance](node-distance) | Next: [Angle](node-angle) >
+< Previous: [Closest Points](node-closest-points) | Next: [Angle](node-angle) >
 
 # Node Library
 
@@ -35,4 +35,4 @@
 - **Arcs are exact.** Arc-edged regions use real arc area, not a polygon approximation.
 - **Open contours and loose points contribute nothing**: only closed regions have an area.
 
-< Previous: [Distance](node-distance) | Next: [Angle](node-angle) >
+< Previous: [Closest Points](node-closest-points) | Next: [Angle](node-angle) >

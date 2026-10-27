@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Add Extremes
 
-< Previous: [The path menu](path-menu) | Next: [Correct Path Direction](correct-path-direction) >
+< Previous: [The path menu](path-menu) | Next: [Constraining with Shift](constrain) >
 
 # Modeling - Editing
 
@@ -64,6 +64,5 @@ Locked and managed splines are skipped.
 - [Splines](splines): anchors, handles and what the marks mean.
 - [the path menu](path-menu): Slide to Extreme, the one-anchor version.
 - [The Pen](draw-pen): Shift-click, which inserts at the nearest extreme or inflection.
-- [Correct Path Direction](correct-path-direction): the other pre-export pass.
 
-< Previous: [The path menu](path-menu) | Next: [Correct Path Direction](correct-path-direction) >
+< Previous: [The path menu](path-menu) | Next: [Constraining with Shift](constrain) >

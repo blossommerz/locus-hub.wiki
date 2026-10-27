@@ -57,6 +57,11 @@ The first four are vector answers, so Vector and Tip carry the result and Value 
 
 **Dot** and **Cross** are number answers. There is no vector to draw, so Vector and Tip come back empty and Value is the whole result.
 
+> [!NOTE]
+> **This is not the Normalize node.** The operation here scales one vector to
+> length 1 and keeps its direction. [Normalize](node-normalize), under Lists,
+> scales a whole list of numbers into 0 to 1. They share nothing but the word.
+
 **Two of them work on one vector.** Scale and Normalize read Vector 1 alone and ignore Vector 2 entirely, so leaving it unwired changes nothing about what they give back. Scale is also the only operation that reads Scalar; the other five ignore it. Base is read by all six, because it is what a bare point input gets measured against, and it is where the four vector answers start from.
 
 ## One diagram per operation

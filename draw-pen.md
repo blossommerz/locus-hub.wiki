@@ -23,8 +23,8 @@
 
 - **Click** places a **corner** anchor.
 - **Click and drag** pulls out a **smooth** anchor, its two handles opening symmetrically as you drag.
-- **Click the first anchor** to close the spline. It takes more than two anchors to close, since two would double back on themselves.
-- **Escape** finishes the spline open.
+- **Click the first anchor** to close the shape. It takes more than two anchors to close, since two would double back on themselves. Closing no longer finishes the spline: see below.
+- **Escape** finishes the spline, open or closed.
 
 A spline of one anchor is not kept. If you place a single anchor and finish, the
 click is treated as one you changed your mind about and nothing is left behind.
@@ -33,6 +33,28 @@ click is treated as one you changed your mind about and nothing is left behind.
 same as it does everywhere else in Locus. The anchor also lands on geometry that
 the locked direction runs into near the cursor, so a constrained span ends on
 the line it meets rather than a hair off it.
+
+## The Pen keeps its spline after a shape closes
+
+Closing a shape used to finish it, so the next click always started a separate
+spline and every closed figure was necessarily its own object. It does not work
+that way now.
+
+After a shape closes, the Pen stays on that spline, and the status bar says so:
+
+> Sub-spline closed. Click to start another, or press Escape to finish this spline.
+
+- **A click in open space starts another sub-spline of the same spline.** That is
+  how you draw a hole with the Pen alone: the outer ring, then the inner one,
+  without either command on the [compound paths](edit-compound-paths) page.
+- **Escape finishes the spline.** The click after that starts a new one.
+- **Two gestures still win over this.** Clicking an existing spline inserts an
+  anchor on it, and clicking a loose end carries that spline on. The new behavior
+  is what a click in **open space** means while the Pen is still holding a
+  spline.
+- **Three things let the spline go:** Escape, clicking another spline to insert
+  an anchor on it, and Undo or Redo. The held spline never survives you moving on
+  to something else.
 
 ## Inserting into a spline that exists
 
@@ -70,20 +92,20 @@ The Pen raises a small mark beside the cursor saying what a click would do:
 - a **plus** to insert an anchor on the curve under the cursor
 - a **caret** when Shift is held, so the insertion will jump to the nearest
   extreme or inflection
-- a **hollow ring** over the first anchor, when the click will close the path
+- a **hollow ring** over the first anchor, when the click will close the shape
 
 They are bare glyphs in the interface slate. There is nothing behind them, and
 they are not drawn in the selection color, which means something else on this
 canvas.
 
-There is **no badge** for starting a path, for extending one, or for grabbing an
+There is **no badge** for starting a spline, for extending one, or for grabbing an
 anchor. A mark that appears every time the pointer crosses a node is noise, and
 the anchor already lights up under the cursor on its own. Nothing is drawn
 mid-gesture either: the badge answers what a click would do, and once the press
 is down that question is settled.
 
 The status bar says the same thing in words, which is where the case people get
-wrong lives: closing a path by clicking back on its first anchor.
+wrong lives: closing a shape by clicking back on its first anchor.
 
 ## Snapping
 

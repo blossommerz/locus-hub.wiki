@@ -39,6 +39,19 @@ Edits inside a cluster flow back out immediately - your pattern in the model win
 
 A cluster's sockets come from special **Cluster Input** and **Cluster Output** nodes that live inside it. Each Input pulls a value in from the parent; each Output pushes a result back out. Add them from the Cluster category while you're inside a cluster.
 
+**A socket is named after what feeds it.** Making a cluster used to leave its
+sockets reading `in1`, `in2`, `out1`. They now read like the thing on the other end
+of the wire, **Series Values** or **Geometry**, the same labels a long wire gets
+when it is sent down a relay bus. Both sides are named from the port the wire
+leaves: an input's source sits outside the cluster, an output's sits inside it.
+Two sockets that would end up with the same name are numbered, **Geometry 2**, and
+a socket with nothing resolvable to name it after keeps the old `in1` or `out1`.
+
+> [!NOTE]
+> Working in a language other than English, a socket name can read half
+> translated: the node half of the name comes through and the port half does not.
+> It is filed.
+
 **The order is a number, not a position.** Each Input and Output carries an **Order** value, and that number alone decides where its socket sits on the cluster's face, counting from the top. Renumber it and the socket moves. Dragging a node around inside the cluster does not reorder anything; it works the other way round, and [Tidy Layout](organizing) restacks them to match their numbers.
 
 **Inputs and outputs are numbered separately**, so each face starts at 1.

@@ -37,8 +37,14 @@ The result is measured in **millimeters**, so it drops into any workflow at real
 
 Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or region exports with its fill color, and its opacity comes along as an `fill-opacity` attribute (written only when it's below full). Open shapes have nothing to fill and export as strokes only.
 
-> [!NOTE]
-> Each region contour exports as its own path, so a **boolean-difference hole** would fill solid rather than punching through. For a single filled circle or a simple region - the common case - the fill comes out exactly as you see it.
+**A hole punches through.** The outlines of one shape are written as a single path with its fill rule declared, so a hole made with Difference comes out as a hole rather than filling solid. It holds even when the outlines of one shape carry **different colors or widths**: they still cut one hole, and each outline keeps its own stroke.
+
+### Splines and compound paths
+
+A **spline** or a [compound path](edit-compound-paths) reaches the file too. Until recently neither did: the shape was counted as skipped and no outline was written at all.
+
+- **Fill follows what the canvas does.** Only closed sub-splines fill, nesting cuts the hole, and an open sub-spline is stroked and never filled. A drawing does not change shape on the way out.
+- **A compound set to union exports as the merged outline**, because that is what it is.
 
 ## Line weights export per shape
 

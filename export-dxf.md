@@ -39,6 +39,10 @@ A color written with an alpha channel keeps its color. The transparency itself i
 
 **Dimensions** export as baked geometry - extension lines, dimension line, value text, and filled arrowheads - all placed on a dedicated **`Annotations`** layer, so whatever reads the file next can ignore that layer. Arrowheads are real filled shapes (not markers), matching the SVG export; a dashed dimension line collapses to solid in DXF (the form Illustrator and most DXF readers expect), so keep dashes for SVG if you need them.
 
+## Splines and compound paths
+
+A **spline** or a [compound path](edit-compound-paths) exports to DXF as well. Neither used to: the shape was counted as skipped and nothing was written for it. Only closed sub-splines fill, nesting cuts the hole, an open sub-spline is stroked and never filled, and a compound set to union comes across as the merged outline. Grouping is unaffected: blocks still carry the hierarchy you built.
+
 ## When to choose DXF over SVG
 
 - Your CAD or CAM software expects DXF (many do).

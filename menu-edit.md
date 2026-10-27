@@ -37,7 +37,11 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 **[Cut Spline](edit-cut-spline)** - open a closed spline at the selected anchor, or split an open one in two.
 
-**[Close Spline](edit-close-spline)** - join the selected piece's last anchor back to its first.
+**[Close Spline](edit-close-spline)** - close the sub-spline holding the selected anchor, joining its last anchor back to its first.
+
+**[Make Compound Path](edit-compound-paths)** - combine the selected splines into one, each becoming a sub-spline of it, so a ring drawn inside another ring reads as a hole.
+
+**[Release Compound Path](edit-compound-paths)** - split the selected compound back into separate splines, each getting back the style it was combined with.
 
 <img src="images/icons/cmd-edit-unhide-all.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Unhide All](edit-unhide-all)** - show everything hidden, at every level, in one undo step.
 

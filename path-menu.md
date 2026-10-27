@@ -60,9 +60,21 @@ never have to guess how far a command will reach.
 
 ## The anchor menu
 
-**Make Corner** and **Make Smooth** change the kind of anchor. Only the one that
+**Make Corner** and **Make Smooth** change the kind of anchor, and they reshape it
+to match. Asking for smooth hands the anchor's handles back to the program, which
+takes them from the curve through its neighbors, so the outline runs through it
+without a kink. Asking for corner leaves the spans straight. Only the one that
 would change something is offered. See [Splines](splines) for what the two kinds
 mean.
+
+**Dragging a handle does the opposite, deliberately.** Pull a handle out of line
+and the anchor's kind changes to match the geometry, rather than the handle
+snapping back to the kind. The command moves the geometry to match the name; the
+drag moves the name to match the geometry.
+
+Asking for the kind an anchor already claims still works, which is what rescues a
+drawing saved while the two commands only relabeled an anchor and left its handles
+where they were.
 
 **Slide to Extreme** moves the anchor along its own curve to where the outline
 reaches furthest. **Slide to Inflection** moves it to where the curve changes

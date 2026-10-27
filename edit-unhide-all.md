@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Unhide All
 
-< Previous: [Close Spline](edit-close-spline) | Next: [Detach](edit-detach) >
+< Previous: [Compound paths](edit-compound-paths) | Next: [Detach](edit-detach) >
 
 # Modeling Menus
 
@@ -25,7 +25,7 @@ Hiding is inherited. Hide a folder and everything in it goes too, and an object 
 
 Scaffold points are left alone for the same reason.
 
-< Previous: [Close Spline](edit-close-spline) | Next: [Detach](edit-detach) >
+< Previous: [Compound paths](edit-compound-paths) | Next: [Detach](edit-detach) >
 
 ## Related
 

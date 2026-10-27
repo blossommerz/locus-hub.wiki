@@ -29,7 +29,7 @@ Inspect adapts its read-out to whatever kind of value arrives, single value or l
 - **String**: the text in quotes, or `(empty string)`.
 - **Point**: each point's `(x, y)` coordinates, one per line. A multi-point value also gets a bounding-box summary line.
 - **Curve**: each contour as `closed`/`open` | segment count | length, and each ray as its start point. A nested list reads as nested rather than flat, the same as a region list does - see [Nesting and names](#nesting-and-names) below. An infinite construction line reads `infinite line` and is excluded from the summary's total length. The summary totals contour count, segment count, and total length, and leads with an item count when there is structure to report.
-- **Region**: each contour as `fill`/`hole` | area | curve count, and a nested list reads as nested rather than flat - see [Nesting and names](#nesting-and-names) below. The summary totals net area, gross area and hole count, plus a count of what is in the list.
+- **Region**: each contour as `fill`/`hole`, read from how it nests, | area | curve count, and a nested list reads as nested rather than flat - see [Nesting and names](#nesting-and-names) below. The summary totals net area, gross area and hole count, plus a count of what is in the list.
 - **Color**: hex plus `rgb(...)`, with an `α` percentage appended whenever the color isn't fully opaque.
 - **Image**: pixel dimensions and opacity percentage; the summary gives its world-space bounds.
 - **Dimension**: each dimension's type and measured value (a length, an angle in degrees, or a radius/diameter). A multi-dimension value gets a count in its summary.
@@ -62,6 +62,12 @@ When something is nested, the summary reads **items, then regions**. The first i
 When nothing is nested there is no distinction to draw, and the summary gives a single group count instead.
 
 Either way it then gives net area, gross area and hole count.
+
+**Fill or hole is read from nesting**, the same rule the canvas fills by: a contour
+inside another is a hole, and the direction it runs makes no difference. So a ring
+drawn inside a ring reports one hole, and the net area is the area the canvas
+actually fills. Earlier it read the direction each contour ran, which nothing else
+used, and that same ring reported no holes at all.
 
 ## Lists
 

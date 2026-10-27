@@ -163,12 +163,19 @@ Enclosed switch, and where a boundary may be several separate shapes at once.
 
 ## Selecting anchors and handles
 
-Select a [spline](splines) and its **anchors appear**. From there, selection means
-anchors and handles rather than objects:
+Select a [spline](splines) and **every one of its anchors fills in**, so the whole
+outline can be picked up by any one of them and carried somewhere new. From there,
+selection means anchors and handles rather than objects:
 
-- **Click** an anchor to select it.
+- **Click** an anchor and only that anchor stays selected. The click narrows the
+  set, the way a click selects everywhere else in Locus.
+- **Drag** and the whole set moves, and stays selected when you let go.
 - **Shift-click** adds one to the selection, or takes it back out.
-- **Drag a rubber-band** over several to take them all.
+- **Drag a rubber-band** over several to take them all. The band takes handles
+  too, which it could not do before. Inside one band **points win**: a band that
+  catches any anchor contributes only anchors, and one that catches only handles
+  contributes those. So Shift-banding a stretch of handles onto an anchor
+  selection keeps both, while a band that clips one anchor adds just that anchor.
 - **Click a span** to select the whole piece that span belongs to.
 
 Handles select the same way, in the same selection, so a drag can start from any
@@ -179,6 +186,12 @@ across splines and a rubber band collects across all of them, and every command
 below acts on the whole selection wherever its members sit. The selection color
 moves down to what you picked as soon as you pick it, which is covered under
 [Selection goes down a level](splines#selection-goes-down-a-level).
+
+**With a spline selected, a drag on empty canvas is the anchor band**, not the
+object marquee, so it takes two clicks on empty canvas to get back to selecting
+objects: one to drop the anchor selection, one to leave spline editing. A press on
+**another object** selects that object straight away, and a drag that starts **on
+the curve** still reshapes it.
 
 **Double-click** is still how you make a spline the one the Pen draws into, and
 how you flip a single anchor between corner and smooth.
@@ -199,8 +212,12 @@ rather than stopping.
 individually, so a second Return puts a mixed selection back as it was. With no
 anchor selected, Return still repeats your last command.
 
-**Delete** removes the selected anchors and lets the span close over the gap.
-When a whole piece is selected, it removes the piece.
+**Delete** reads what is selected, in three cases:
+
+- **Some anchors selected:** those anchors go and the span closes over the gap.
+- **A whole spline selected:** the spline goes, however many outlines it has.
+- **One piece selected after a cut:** that piece goes, and taking the last piece
+  takes the object with it.
 
 **Shift-Delete** breaks the spline instead: the anchor goes and so do both spans
 that met there, leaving an open end on each side. It takes exactly one selected

@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Close Spline
 
-< Previous: [Cut Spline](edit-cut-spline) | Next: [Unhide All](edit-unhide-all) >
+< Previous: [Cut Spline](edit-cut-spline) | Next: [Compound paths](edit-compound-paths) >
 
 # Modeling Menus
 
@@ -9,7 +9,7 @@
 
 # Close Spline (command)
 
-*Join the selected piece's last anchor back to its first.*
+*Close the sub-spline holding the selected anchor, joining its last anchor back to its first.*
 
 **Menu:** Edit > Close Spline  |  **In depth:** [Splines](splines)
 
@@ -19,9 +19,10 @@
 
 ## How to use it
 
-Open the spline for editing and select an anchor on the piece you want closed.
-The piece that anchor belongs to is the one that closes, so you do not have to
-select the two ends.
+Open the spline for editing and select an anchor on the sub-spline you want
+closed. The sub-spline that anchor belongs to is the one that closes, so you do
+not have to select the two ends, and an anchor has to be selected for the
+command to have anything to work on.
 
 ## Two ends in the same place are welded
 
@@ -45,13 +46,13 @@ It is refused below **three anchors**. A run of two, closed, would double back
 along itself and enclose nothing. A weld needs **four**, since the weld spends
 one anchor and a ring still needs three.
 
-It is also refused on a piece that is already closed.
+It is also refused on a sub-spline that is already closed.
 
 ## Related
 
-- [Splines](splines): anchors, handles, spans and pieces.
+- [Splines](splines): anchors, handles, spans and sub-splines.
 - [Cut Spline](edit-cut-spline): the other direction, and the round trip back.
 - [The path menu](path-menu): Merge Anchors, the right-click form of the weld.
 - [The Pen](draw-pen): closing a spline as you draw it, by clicking the first anchor.
 
-< Previous: [Cut Spline](edit-cut-spline) | Next: [Unhide All](edit-unhide-all) >
+< Previous: [Cut Spline](edit-cut-spline) | Next: [Compound paths](edit-compound-paths) >
