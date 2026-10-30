@@ -18,9 +18,7 @@
 > [!NOTE]
 > **These rows read Spline, not Path.** A path is its own thing in Locus: an
 > imported or baked outline with no anchors. What this menu acts on is a spline,
-> so the rows are named for it. In Beta 3, the build that ships today, five of
-> them still read Path on screen: Close, Lock, Unlock, Focus on Selected and
-> Clear Focus. A later beta brings the labels in line.
+> so the rows are named for it.
 
 ## Two menus, not one
 
