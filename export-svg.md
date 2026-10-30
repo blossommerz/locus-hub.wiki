@@ -46,6 +46,11 @@ A **spline** or a [compound path](edit-compound-paths) reaches the file too. Unt
 - **Fill follows what the canvas does.** Only closed sub-splines fill, nesting cuts the hole, and an open sub-spline is stroked and never filled. A drawing does not change shape on the way out.
 - **A compound set to union exports as the merged outline**, because that is what it is.
 
+**Curves come out as curves.** A shape that has been through Auto Region or
+Split Regions keeps its curves on the way out, rather than arriving as a long
+run of short straight segments. Offset, Fillet, Chamfer, Cleanup and the
+booleans join it in a later beta.
+
 ## Line weights export per shape
 
 Each shape keeps its **own stroke width** in the file, in millimeters, so a drawing whose line weights vary comes out looking the way it does on screen - a heavy outline stays heavy next to a fine one. This holds for the model window, where each object's stroke width is its own, and for a [single node's export](#exporting-a-single-nodes-output), where the widths a [Style](node-style) node sets per object - including widths driven by a field - travel with each shape. A shape that has no width of its own takes the export's default width.
