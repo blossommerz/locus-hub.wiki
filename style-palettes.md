@@ -52,8 +52,7 @@ The sticky swatch starts as **Graphite 4H**, the lightest pencil grade. That is 
 
 The style controls sit in a block of the right-hand panel headed **Style**,
 which carried no visible label before. It folds like the others; see
-[the Layers panel](layers-panel). *Not in Beta 3; the heading and the folding
-arrive in a later beta.*
+[the Layers panel](layers-panel). *Coming in Beta 5.*
 
 ## Copy Style - the eyedropper
 
