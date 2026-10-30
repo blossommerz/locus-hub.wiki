@@ -47,13 +47,13 @@ The two sides are not symmetrical, and it is worth knowing which is which.
 
 Lines and arcs are answered exactly. Splines are converged, and every projection goes through the same function the Pen uses to insert an anchor on a spline, so this node and the Pen can never disagree about where a curve passes closest to a point.
 
-> [!NOTE]
-> Where two curves genuinely do not cross, the distance is very close rather
-> than exact to the last decimal. Straight edges and arcs are exact.
->
-> **A later beta measures that case exactly.** Beta 3 is what ships today. The
-> change is contained to this node: dragging an anchor, inserting with the Pen
-> and Slide to Extreme are untouched.
+**Two curves that do not cross are measured exactly.** The distance used to be
+approximate there; on one measured pair it read 74.376 where the answer is
+63.285. Where they do cross it reads zero exactly, and straight edges and arcs
+were always exact.
+
+This is contained to this node on purpose. Dragging an anchor, inserting with
+the Pen and Slide to Extreme are untouched.
 
 ## Related
 
