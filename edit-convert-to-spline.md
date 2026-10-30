@@ -107,6 +107,6 @@ commonest reason named.
 - [The Pen](draw-pen): drawing one from scratch.
 - [Importing SVG](file-import-svg): where an imported path comes from.
 - [The Layers panel](layers-panel): the hidden original, and how a path and a spline are told apart.
-- [The path menu](path-menu): the right-click form in context.
+- [The spline menu](spline-menu): the right-click form in context.
 
 < Previous: [Reverse Direction](edit-reverse-direction) | Next: [Cut Spline](edit-cut-spline) >
