@@ -11,10 +11,6 @@
 
 *Keep the shape being drawn, and let go of whatever was producing it.*
 
-> [!NOTE]
-> **Not in the current build.** Beta 3 is what ships today; this arrives in a
-> later beta.
-
 **Menu:** Edit > Flatten  |  **In depth:** [Compound paths](edit-compound-paths)
 
 > [!NOTE]
