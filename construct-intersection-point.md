@@ -37,6 +37,13 @@ The node does not do it either. See below.
 
 < Previous: [Circle Tangent to...](draw-circle-tangent-to) | Next: [Combine](menu-combine) >
 
+## A touch counts, and a shared stretch does not
+
+- **A line exactly tangent to a curve reports the single touch it has.** It used
+  to report no intersection at all.
+- **Two curves that share a stretch report no crossing**, which is the right
+  answer. They used to report thousands.
+
 ## Related
 
 - **In the node graph:** [Intersection Points](node-intersection-points) - the same idea as a node, but **not the same answers**: the node reads only what is drawn, so two segments that miss each other give it nothing.
