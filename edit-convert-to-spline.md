@@ -29,6 +29,21 @@ leaves the other alone.
 It runs over the whole selection in one undo step, and the new splines become
 the selection, so whatever you converted for is the next thing you act on.
 
+## Pieces that meet end to end come out as one spline
+
+Where pieces meet end to end they **join**, across objects and within one. A
+square drawn as four separate segments converts into **one closed spline**, not
+four that merely share their endpoints.
+
+- It does not care which order the sides were drawn in, or which way round.
+- The anchors join up, so the result can be closed, filled and offset as one
+  contour. It is a join, not a grouping.
+- A chain spanning several objects merges them, and anything else those objects
+  held lands in the same spline.
+- **A run that comes back on itself closes too**, with four anchors rather than
+  five, and nothing needs closing afterward. *Not in Beta 3; that part arrives
+  in a later beta.*
+
 ## The right-click form
 
 **Convert to Spline** is also the one row you get by right-clicking an
