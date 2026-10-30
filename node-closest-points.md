@@ -49,8 +49,11 @@ Lines and arcs are answered exactly. Splines are converged, and every projection
 
 > [!NOTE]
 > Where two curves genuinely do not cross, the distance is very close rather
-> than exact to the last decimal. Straight edges and arcs are exact. It is
-> filed.
+> than exact to the last decimal. Straight edges and arcs are exact.
+>
+> **A later beta measures that case exactly.** Beta 3 is what ships today. The
+> change is contained to this node: dragging an anchor, inserting with the Pen
+> and Slide to Extreme are untouched.
 
 ## Related
 
