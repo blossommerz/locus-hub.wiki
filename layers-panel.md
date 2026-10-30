@@ -180,8 +180,7 @@ A few objects are "dual-form" - they can be defined more than one way and switch
 ## The panel folds into four blocks
 
 > [!NOTE]
-> **Not in the current build.** Beta 3 is what ships today; this arrives in a
-> later beta.
+> **Coming in Beta 5.** This is not in the current build.
 
 The right-hand panel is four blocks: **Layers**, **Fit curve**, **Style** and
 **Style palette**. Clicking a block's header folds it.
