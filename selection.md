@@ -231,7 +231,7 @@ anchor, not a handle.
 
 A **locked** spline shows no anchors at all, so none of this reaches one. Nor does
 it reach a spline left out while
-[focus](path-menu#focus-which-is-stronger-than-hiding) is on.
+[focus](spline-menu#focus-which-is-stronger-than-hiding) is on.
 
 ## Select Same
 
@@ -286,6 +286,6 @@ hidden construction, and these six deliberately do not.
 ## Related
 
 - [Splines](splines): what the marks and colors on the overlay mean.
-- [The path menu](path-menu): the commands that act on a selected anchor.
+- [The spline menu](spline-menu): the commands that act on a selected anchor.
 - **In the node graph:** [Select Outer Edges](node-select-outer-edges) finds the perimeter of a tiled or arrayed field, ignoring every shared interior edge.
 - [Mark as Seam](weld-seams): what that perimeter is usually fed into.
