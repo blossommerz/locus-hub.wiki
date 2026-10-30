@@ -11,10 +11,6 @@
 
 *Build the shape a stroke draws, at its own width, as geometry you can work on.*
 
-> [!NOTE]
-> **Not in the current build.** Beta 3 is what ships today; this arrives in a
-> later beta.
-
 **Command palette:** Expand Strokes  |  **In depth:** [Style palettes & Re-ink](style-palettes)
 
 ## It lives in the command palette
