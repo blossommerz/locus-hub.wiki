@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > File
 
-< Previous: [The Layers panel](layers-panel) | Next: [New](file-new) >
+< Previous: [Fit Curve](fit-curve) | Next: [New](file-new) >
 
 # Modeling Menus
 
@@ -35,4 +35,4 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-file-open-recent.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Open Recent](file-open-recent)** - reopen a recently-used design.
 
-< Previous: [The Layers panel](layers-panel) | Next: [New](file-new) >
+< Previous: [Fit Curve](fit-curve) | Next: [New](file-new) >
