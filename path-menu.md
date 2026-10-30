@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > The path menu
 
-< Previous: [Splines](splines) | Next: [Add Extremes](add-extremes) >
+< Previous: [Splines](splines) | Next: [Segments](segments) >
 
 # Modeling - Drawing
 
@@ -117,6 +117,19 @@ outline leaves behind, and a span between them would be zero length: the drawing
 would look right while carrying a doubled anchor for every later command to trip
 over.
 
+**Merge takes the whole selection.** Every loose end you have selected is
+grouped by position and each group is welded in one step, so several cuts
+through the same place no longer mean selecting and merging two at a time.
+
+- **The row counts the welds, not the anchors**, and says Pairs: six ends in
+  three coincident pairs reads *Merge 3 Pairs*.
+- **Three ends meeting at one point weld once, not twice.** An anchor has at
+  most two neighbors, so the first weld leaves the survivor interior and the
+  third arm has nothing left to weld to. That is the behavior, not a fault.
+- **When nothing can weld the row is still there, disabled, with the reason.**
+  It does not vanish, because the rules behind a refusal are not guessable from
+  the drawing.
+
 A weld lands at the **midpoint** of the two ends, taking its incoming handle
 from the end that arrives and its outgoing handle from the end that leaves. Each
 handle travels with its own anchor, so the curvature comes with it. A pair
@@ -214,4 +227,4 @@ their own.
 - [Convert to Spline](edit-convert-to-spline): the palette form, which takes a whole selection.
 - [The Layers panel](layers-panel): where a group's lock lives.
 
-< Previous: [Splines](splines) | Next: [Add Extremes](add-extremes) >
+< Previous: [Splines](splines) | Next: [Segments](segments) >
