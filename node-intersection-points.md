@@ -41,6 +41,13 @@ That is where this node and the modeling window part company. [Points: Intersect
 
 < Previous: [Split Curves](node-split-curves) | Next: [Weave](node-weave) >
 
+## A touch counts, and a shared stretch does not
+
+- **A line exactly tangent to a curve reports the single touch it has.** It used
+  to report no intersection at all.
+- **Two curves that share a stretch report no crossing**, which is the right
+  answer. They used to report thousands.
+
 ## Related
 
 - **In the modeling view:** [Points: Intersection](construct-intersection-point) - the same crossings on the canvas, except that it extends segments and rays to their carrier lines and this node does not.
