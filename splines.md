@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Splines
 
-< Previous: [Rectangles & squares](rectangles) | Next: [The path menu](path-menu) >
+< Previous: [Rectangles & squares](rectangles) | Next: [The spline menu](spline-menu) >
 
 # Modeling - Drawing
 
@@ -60,7 +60,7 @@ The two ends of a spline are not interchangeable, and each one says which it is.
 
 Closing a spline takes the bar away and leaves the arrowhead. Which anchor the
 arrowhead sits on is what an export writes first, and on a closed outline you can
-move it with **Make Anchor First** from [the path menu](path-menu).
+move it with **Make Anchor First** from [the spline menu](spline-menu).
 
 Both marks are drawn in the interface slate, never in the selection color.
 Neither of them means selected.
@@ -131,9 +131,9 @@ not a direct boolean input.
 ## Related
 
 - [The Pen](draw-pen): how a spline gets drawn.
-- [The path menu](path-menu): the commands that edit one, and where to find them.
+- [The spline menu](spline-menu): the commands that edit one, and where to find them.
 - [Convert to Spline](edit-convert-to-spline): making an editable spline from an import, a circle, a region or an arc.
 - [Selecting objects](selection): selecting anchors and handles, across one spline or several.
 - [The Layers panel](layers-panel): how a spline and a path are told apart in the list.
 
-< Previous: [Rectangles & squares](rectangles) | Next: [The path menu](path-menu) >
+< Previous: [Rectangles & squares](rectangles) | Next: [The spline menu](spline-menu) >
