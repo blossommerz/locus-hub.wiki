@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Regions & booleans
 
-< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) >
+< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Flatten](flatten) >
 
 # Modeling - Editing
 
@@ -53,10 +53,20 @@ So to trim a full field of motifs down to a border, feed the field into A and th
 > [!TIP]
 > Difference depends on order - it's always the first shape minus the rest. If a subtraction comes out inverted or empty, swap which shape is the subject.
 
+## A circle comes back a circle
+
+> [!NOTE]
+> **Not in the current build.** Beta 3 is what ships today; this arrives in a
+> later beta.
+
+After a boolean, the runs lying on a circle are read back as arcs, so a circle
+that took part in a union comes out as a circle rather than as the pieces the
+cut left behind. What you drew stays editable as the curves you drew.
+
 ## Offsetting a region
 
 **Offset** grows or shrinks a region's boundary by a distance you set, reconciling the corners as sharp, rounded, chamfered, or left open. An offset of zero passes the shape through unchanged. Offset is how you turn a pattern outline into a finished band, and it pairs naturally with the boolean workflow above.
 
 For rounding and bevelling corners, see the [Fillet](node-fillet) and [Chamfer](node-chamfer) nodes.
 
-< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Cleanup](cleanup) >
+< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Flatten](flatten) >
