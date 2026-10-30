@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > The Layers panel
 
-< Previous: [Reference images](reference-images) | Next: [File](menu-file) >
+< Previous: [Reference images](reference-images) | Next: [Fit Curve](fit-curve) >
 
 # Layers
 
@@ -177,4 +177,4 @@ A few objects are "dual-form" - they can be defined more than one way and switch
 > **Confirm against the build**
 > Which reference rows are editable depends on the object and how it was made. Objects owned by the node graph don't expose editable references here.
 
-< Previous: [Reference images](reference-images) | Next: [File](menu-file) >
+< Previous: [Reference images](reference-images) | Next: [Fit Curve](fit-curve) >
