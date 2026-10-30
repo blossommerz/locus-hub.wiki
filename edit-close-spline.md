@@ -38,7 +38,7 @@ closing means there, and it is what makes cut and close an exact round trip.
 
 The welded anchor takes its incoming handle from the end that arrives and its
 outgoing handle from the end that leaves. **Merge Anchors** on
-[the path menu](path-menu) is the same operation reached by right-clicking.
+[the spline menu](spline-menu) is the same operation reached by right-clicking.
 
 ## What it turns down
 
@@ -52,7 +52,7 @@ It is also refused on a sub-spline that is already closed.
 
 - [Splines](splines): anchors, handles, spans and sub-splines.
 - [Cut Spline](edit-cut-spline): the other direction, and the round trip back.
-- [The path menu](path-menu): Merge Anchors, the right-click form of the weld.
+- [The spline menu](spline-menu): Merge Anchors, the right-click form of the weld.
 - [The Pen](draw-pen): closing a spline as you draw it, by clicking the first anchor.
 
 < Previous: [Cut Spline](edit-cut-spline) | Next: [Compound paths](edit-compound-paths) >
