@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Segments
 
-< Previous: [The path menu](path-menu) | Next: [Add Extremes](add-extremes) >
+< Previous: [The spline menu](spline-menu) | Next: [Add Extremes](add-extremes) >
 
 # Modeling - Drawing
 
@@ -108,9 +108,9 @@ way.
 ## Related
 
 - [Splines](splines): anchors, handles, spans and sub-splines.
-- [The path menu](path-menu): the right-click commands, including Insert Anchor.
+- [The spline menu](spline-menu): the right-click commands, including Insert Anchor.
 - [The Pen](draw-pen): drawing a spline, and pulling handles as you go.
 - [Add Extremes](add-extremes): putting an anchor where the outline reaches furthest.
 - [Selecting objects](selection): how anchors and handles are selected in the first place.
 
-< Previous: [The path menu](path-menu) | Next: [Add Extremes](add-extremes) >
+< Previous: [The spline menu](spline-menu) | Next: [Add Extremes](add-extremes) >
