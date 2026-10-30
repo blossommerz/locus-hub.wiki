@@ -128,6 +128,21 @@ unfilled shape takes a fill; press it again and the fill goes.
   brings your color back rather than the default.
 - The same thing sits in the command palette as **Toggle Fill**.
 
+**Drop a loose end onto another and they join.** Drag the loose end of an open
+spline onto another loose end and the two become **one anchor**, with no
+modifier held.
+
+- **End anchors only.** Dropping onto an anchor in the middle of a run does
+  nothing, because joining there would mean cutting the run first.
+- **Both ends must sit on the same construction point, or on none.** Two ends
+  driven by different points cannot become one anchor, since the joined anchor
+  can carry only one binding.
+- **The move and the join are one undo step**, and history names it Join Ends.
+- It is the **Merge** that [the spline menu](spline-menu) offers, not the
+  Connect: the ends become one anchor rather than being bridged by a segment.
+- Glyphs closes a spline the same way. Illustrator does not, so arriving from
+  there you may expect to have to run a Join command first.
+
 **Undo leaves the anchors and handles on screen.** Undoing a step that involved
 them no longer clears the selection and hides them, so the next step carries on
 where you were.
