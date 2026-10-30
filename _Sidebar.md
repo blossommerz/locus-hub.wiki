@@ -24,7 +24,7 @@
 - [Compass & straightedge](compass-straightedge)
 - [Rectangles & squares](rectangles)
 - [Splines](splines)
-- [The path menu](path-menu)
+- [The spline menu](spline-menu)
 - [Segments](segments)
 - [Add Extremes](add-extremes)
 - [Constraining with Shift](constrain)
