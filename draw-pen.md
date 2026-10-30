@@ -109,10 +109,6 @@ wrong lives: closing a shape by clicking back on its first anchor.
 
 ## Editing with the Pen in hand
 
-> [!NOTE]
-> **Not in the current build.** Beta 3 is what ships today; these four arrive
-> in a later beta.
-
 **Option-drag an anchor and its handles stay where they are.** The anchor moves
 and the curve either side reshapes around it, instead of the handles traveling
 along with it. A plain drag still carries them.
