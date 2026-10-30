@@ -48,7 +48,9 @@ The two sides are not symmetrical, and it is worth knowing which is which.
 Lines and arcs are answered exactly. Splines are converged, and every projection goes through the same function the Pen uses to insert an anchor on a spline, so this node and the Pen can never disagree about where a curve passes closest to a point.
 
 > [!NOTE]
-> Two **curved** shapes that come within a few thousandths of a unit of each other can read zero rather than that tiny gap. Straight edges and arcs are exact and unaffected. It is filed.
+> Where two curves genuinely do not cross, the distance is very close rather
+> than exact to the last decimal. Straight edges and arcs are exact. It is
+> filed.
 
 ## Related
 
