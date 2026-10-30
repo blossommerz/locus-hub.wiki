@@ -37,4 +37,11 @@ It is not limited to corners between two straight edges. A corner where an arc m
 A path that comes back on itself gets its closing joint bevelled too. Weld a run of open strokes into a loop and the point where it meets itself is a corner like any other, not the one sharp spot left over.
 
 
+> [!NOTE]
+> **With the corner style set to Miter or Bevel, the result comes back as short
+> straight runs rather than as curves**, and every joint in that run then reads
+> as a real corner of the drawing. **Round** is the default, and it keeps the
+> curves. It is filed.
+
+
 < Previous: [Fillet](node-fillet) | Next: [Array](node-array) >
