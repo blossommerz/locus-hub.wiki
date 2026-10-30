@@ -39,6 +39,25 @@ A compound's row in the Layers panel carries a small control left of the eye, re
 - **An open sub-spline joins in** by being closed with a straight line between its two ends, for the merge only. It stays open in the editor, and that straight run is not an anchor, is not selectable and is never drawn as a stroke. So the same open sub-spline can union to one shape and [Close Spline](edit-close-spline) to a slightly different one: Close Spline curves its closing span when the end anchors have handles pointing into it, and the merge does not.
 - **The row's type label follows the object.** A compound reads `compound` rather than `spline`, and goes back to `spline` when it is released. Both toggles on that row, this one and the line-or-ray one, can be undone.
 
+## A sub-spline is editable in place
+
+> [!NOTE]
+> **Not in the current build.** Beta 3 is what ships today; this arrives in a
+> later beta.
+
+A compound's row in the [Layers panel](layers-panel) **expands**, and each
+sub-spline is a row beneath it. Selecting one narrows the selection to that run,
+so it can be edited where it is: no release, no remake.
+
+- **No eye and no padlock on a child row.** A sub-spline has no visibility or
+  lock of its own, and a control that silently acted on the whole compound would
+  be worse than none. The compound's own row still carries both.
+- **Sub-spline rows keep their names.** Each one carries the name it answered to
+  as an object of its own, so a saved drawing reads back with the names its
+  pieces had, and Release hands those names back rather than minting new ones.
+- **One drawn straight in with the Pen is numbered by its position**, having
+  never had a name of its own.
+
 ## What a compound is, and what it is not
 
 - **Splines only.** Make refuses anything else by name rather than converting it quietly. An imported outline goes through [Convert to Spline](edit-convert-to-spline) first.
