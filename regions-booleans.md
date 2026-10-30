@@ -55,10 +55,6 @@ So to trim a full field of motifs down to a border, feed the field into A and th
 
 ## A circle comes back a circle
 
-> [!NOTE]
-> **Not in the current build.** Beta 3 is what ships today; this arrives in a
-> later beta.
-
 After a boolean, the runs lying on a circle are read back as arcs, so a circle
 that took part in a union comes out as a circle rather than as the pieces the
 cut left behind. What you drew stays editable as the curves you drew.
