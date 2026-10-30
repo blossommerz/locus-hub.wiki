@@ -75,12 +75,12 @@ offered.
 **Click a loose end and the spline carries on from there**, rather than starting a
 new one on top of it. The bar across an open end is what tells you where that is:
 see [What each end tells you](splines#what-each-end-tells-you). A loose end on a
-spline that [focus](path-menu#focus-which-is-stronger-than-hiding) has left out
+spline that [focus](spline-menu#focus-which-is-stronger-than-hiding) has left out
 is not offered, the same as an insertion is not.
 
 The hint only lights up on a spline the Pen can actually insert into, so a
 locked object, or an import that has not been converted, will not offer one.
-A spline left out by [focus](path-menu#focus-which-is-stronger-than-hiding) will
+A spline left out by [focus](spline-menu#focus-which-is-stronger-than-hiding) will
 not offer one either.
 
 ### What the cursor tells you
@@ -143,7 +143,7 @@ worked out from where you clicked rather than from where you hovered.
 ## Related
 
 - [Splines](splines): anchors, handles, corner and smooth, and what the marks on each end mean.
-- [The path menu](path-menu): editing a spline once it is drawn.
+- [The spline menu](spline-menu): editing a spline once it is drawn.
 - [Convert to Spline](edit-convert-to-spline): where a spline comes from when it was not drawn.
 - [Selecting objects](selection): picking anchors and handles, and walking them with Tab.
 - [Constraining with Shift](constrain): what Shift does across the other tools.
