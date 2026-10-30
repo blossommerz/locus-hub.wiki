@@ -67,7 +67,7 @@ Divide is the midpoint's bigger sibling. Pick two points - or a single segment -
 
 <p align="center"><a href="images/diagrams/points-nudge.png"><img src="images/diagrams/points-nudge.png" width="100%" alt="Arrow-key nudging. A free point moves in free X and Y - the four arrow keys step it up, down, left, or right. A glider moves along its host curve instead: the keypress drives it along the curve, following the tangent, rather than in free X/Y."></a></p>
 
-With the modeling pane focused (and not typing in a field), the arrow keys nudge the selected point by a small step. Up moves it up, and the four keys map to the obvious directions. Hold Shift to move ten times as far for a coarse jump, or Option for a tenth of the step for fine adjustment. Nudging several selected points at once is a single undo step.
+With the modeling pane focused (and not typing in a field), the arrow keys nudge the selected point by a small step. Up moves it up, and the four keys map to the obvious directions. Hold Shift to move ten times as far for a coarse jump, or Shift plus Option for a tenth of the step for fine adjustment. Nudging several selected points at once is a single undo step.
 
 The step size is set in Settings and is expressed in your current working unit, so the default is a tenth of a millimeter and scales sensibly if you switch units.
 
