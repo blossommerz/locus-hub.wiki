@@ -41,10 +41,6 @@ A compound's row in the Layers panel carries a small control left of the eye, re
 
 ## A sub-spline is editable in place
 
-> [!NOTE]
-> **Not in the current build.** Beta 3 is what ships today; this arrives in a
-> later beta.
-
 A compound's row in the [Layers panel](layers-panel) **expands**, and each
 sub-spline is a row beneath it. Selecting one narrows the selection to that run,
 so it can be edited where it is: no release, no remake.
