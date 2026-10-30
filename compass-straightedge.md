@@ -81,7 +81,7 @@ Even after the host is hidden, it stays a **live snap target** - you can still s
 
 ## Adjusting ticks afterward
 
-- **Resize:** select one or more ticks and press **Up / Down** to grow or shrink them. **Shift** moves ten times as far, **Option** a tenth. It's one undo step.
+- **Resize:** select one or more ticks and press **Up / Down** to grow or shrink them. **Shift** moves ten times as far, **Shift plus Option** a tenth. It's one undo step.
 - **Add more ticks:** with any part of a tick system selected, invoke the matching tool again (Straightedge for a line system, Compass for a circle) - Locus reveals the retired host and drops you back into ticking mode instead of starting fresh.
 - **Selecting a tick isolates its system:** click a tick and everything related - its anchor, its sibling ticks, the host and the host's points - fades back so you see just that construction, with the selected tick drawn opaque on top.
 
