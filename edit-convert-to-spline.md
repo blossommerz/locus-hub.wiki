@@ -41,8 +41,7 @@ four that merely share their endpoints.
 - A chain spanning several objects merges them, and anything else those objects
   held lands in the same spline.
 - **A run that comes back on itself closes too**, with four anchors rather than
-  five, and nothing needs closing afterward. *Not in Beta 3; that part arrives
-  in a later beta.*
+  five, and nothing needs closing afterward.
 
 ## The right-click form
 
