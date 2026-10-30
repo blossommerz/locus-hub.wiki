@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Add Extremes
 
-< Previous: [The path menu](path-menu) | Next: [Constraining with Shift](constrain) >
+< Previous: [Segments](segments) | Next: [Constraining with Shift](constrain) >
 
 # Modeling - Editing
 
@@ -65,4 +65,4 @@ Locked and managed splines are skipped.
 - [the path menu](path-menu): Slide to Extreme, the one-anchor version.
 - [The Pen](draw-pen): Shift-click, which inserts at the nearest extreme or inflection.
 
-< Previous: [The path menu](path-menu) | Next: [Constraining with Shift](constrain) >
+< Previous: [Segments](segments) | Next: [Constraining with Shift](constrain) >
