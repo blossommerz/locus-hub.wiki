@@ -48,7 +48,7 @@ is served.
 
 This is the one to run before a drawing leaves Locus. The per-anchor commands
 are for the turn you are looking at: **Shift-click** with the Pen, or **Slide to
-Extreme** on [the path menu](path-menu). Add Extremes is for the question you
+Extreme** on [the spline menu](spline-menu). Add Extremes is for the question you
 cannot answer by looking, which is whether any are missing at all.
 
 ## What it turns down
@@ -62,7 +62,7 @@ Locked and managed splines are skipped.
 ## Related
 
 - [Splines](splines): anchors, handles and what the marks mean.
-- [the path menu](path-menu): Slide to Extreme, the one-anchor version.
+- [the spline menu](spline-menu): Slide to Extreme, the one-anchor version.
 - [The Pen](draw-pen): Shift-click, which inserts at the nearest extreme or inflection.
 
 < Previous: [Segments](segments) | Next: [Constraining with Shift](constrain) >
