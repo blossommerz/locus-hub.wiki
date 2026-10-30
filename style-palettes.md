@@ -48,6 +48,13 @@ Click a swatch to ink the current selection. With **nothing** stylable selected,
 
 The sticky swatch starts as **Graphite 4H**, the lightest pencil grade. That is what a fresh install draws with, and File > New puts it back every time - a new design always begins on Graphite 4H no matter which palette or swatch you were using before.
 
+## The block is headed Style
+
+The style controls sit in a block of the right-hand panel headed **Style**,
+which carried no visible label before. It folds like the others; see
+[the Layers panel](layers-panel). *Not in Beta 3; the heading and the folding
+arrive in a later beta.*
+
 ## Copy Style - the eyedropper
 
 To make one object look like another, use **Copy Style** (the eyedropper - Edit > Copy Style, or the command palette). Select the object or objects you want to change first, run Copy Style, then click the object whose look you want: its whole style - **fill, stroke color, width, and dash** - is handed to your selection in one step. A field the source doesn't carry (say it has no fill) is *cleared* on the targets rather than left behind, so the result really matches the source. It lands as a single undo, and **Esc** cancels the pick.
