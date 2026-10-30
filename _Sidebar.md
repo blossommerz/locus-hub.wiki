@@ -25,6 +25,7 @@
 - [Rectangles & squares](rectangles)
 - [Splines](splines)
 - [The path menu](path-menu)
+- [Segments](segments)
 - [Add Extremes](add-extremes)
 - [Constraining with Shift](constrain)
 
