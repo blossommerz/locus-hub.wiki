@@ -14,8 +14,7 @@
 **Panel:** the sidebar, above the style strip  |  **In depth:** [Segments](segments)
 
 > [!NOTE]
-> **Beta 5.** This panel arrives in Beta 5, so it is not in Beta 3, the build
-> that ships today.
+> **Coming in Beta 5.** This panel is not in the current build.
 
 Fit Curve works on a **span**: the piece of a [spline](splines) between two
 anchors. Rather than dragging two handles until the curve looks right, it sets
