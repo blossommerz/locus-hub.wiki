@@ -93,6 +93,12 @@ Here is that behavior on a four-pointed star whose spikes are 28 degrees:
 
 The last row is identical to the one above it: the limit has been reached, and 45 does exactly what 25 did.
 
+> [!NOTE]
+> **With the corner style set to Miter or Bevel, the result comes back as short
+> straight runs rather than as curves**, and every joint in that run then reads
+> as a real corner of the drawing. **Round** is the default, and it keeps the
+> curves. It is filed.
+
 ## Related
 
 - [Cleanup](node-cleanup): carries a **Blunt Tips** checkbox and a **Blunt** number. They are the same operation as the socket here, sharing one implementation, and Cleanup's Blunt number is a tip width too. Reach for Cleanup's when you are already tidying a drawing, and for Fillet's when blunting is the point.
