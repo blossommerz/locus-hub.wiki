@@ -107,6 +107,31 @@ is down that question is settled.
 The status bar says the same thing in words, which is where the case people get
 wrong lives: closing a shape by clicking back on its first anchor.
 
+## Editing with the Pen in hand
+
+> [!NOTE]
+> **Not in the current build.** Beta 3 is what ships today; these four arrive
+> in a later beta.
+
+**Option-drag an anchor and its handles stay where they are.** The anchor moves
+and the curve either side reshapes around it, instead of the handles traveling
+along with it. A plain drag still carries them.
+
+**Option plus an arrow key does the same from the keyboard**, one nudge step at
+a time, handles staying put.
+
+**Space fills the shape, and fills it back out.** Press it in edit mode and an
+unfilled shape takes a fill; press it again and the fill goes.
+
+- The default is **black in light mode and white in dark mode**.
+- **A color you chose yourself is remembered**, so unfilling and refilling
+  brings your color back rather than the default.
+- The same thing sits in the command palette as **Toggle Fill**.
+
+**Undo leaves the anchors and handles on screen.** Undoing a step that involved
+them no longer clears the selection and hides them, so the next step carries on
+where you were.
+
 ## Snapping
 
 Anchors snap to the same things everything else does: construction points,
