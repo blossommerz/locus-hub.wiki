@@ -52,8 +52,10 @@ between them.
 
 ## Where the panel sits
 
-Directly above the style strip in the sidebar, **for now**. Making the sidebar
-blocks collapsible is separate work.
+In the right-hand panel, above the style blocks, and **it folds**: click the Fit
+curve header to collapse it. The block also appears only when the selection
+gives it something to show. See [the Layers panel](layers-panel) for how the
+four blocks behave.
 
 ## Related
 
