@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > The path menu
+[Home](Home) > The spline menu
 
 < Previous: [Splines](splines) | Next: [Segments](segments) >
 
@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# The path menu
+# The spline menu
 
 *Right-click a spline and you get the commands that edit it. This is the main way to work on a spline once it is drawn.*
 
@@ -207,8 +207,8 @@ The set is not fixed once you turn it on.
 
 - A spline you **start with the Pen** while focus is on joins the set. Otherwise it would be born out of reach, with no anchors drawn and nothing to click.
 - A spline made by **Convert to Spline** joins it too, for the same reason: the command exists to hand you something to edit.
-- A spline that is **deleted** leaves, and so does one that **stops being editable**. Locking it does that, whether from the path menu, from the Layers panel, or by locking a group it sits in.
-- That last rule is what keeps you from getting stuck. A focused set holding nothing but locked splines would leave focus on, with nothing editable and no path menu to reach Clear Focus from.
+- A spline that is **deleted** leaves, and so does one that **stops being editable**. Locking it does that, whether from the spline menu, from the Layers panel, or by locking a group it sits in.
+- That last rule is what keeps you from getting stuck. A focused set holding nothing but locked splines would leave focus on, with nothing editable and no spline menu to reach Clear Focus from.
 - **The focus set goes with the document.** Opening another drawing or starting a new one clears it, so focus is never on in a drawing you did not turn it on in.
 
 ## Converting an import
