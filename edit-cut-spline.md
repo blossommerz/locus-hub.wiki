@@ -37,7 +37,7 @@ nothing.
 There it cuts at the **anchor under the cursor**, where this form needs exactly
 one anchor selected. Both arrive in the undo history under the same name, so
 using one after the other does not read as two different changes. See
-[the path menu](path-menu) for the rest of that menu.
+[the spline menu](spline-menu) for the rest of that menu.
 
 ## What it turns down
 
@@ -54,7 +54,7 @@ end, which is why the two ends sit in the same place afterward.
 Weld them and you get the ring back: every anchor, every handle and every kind
 returns, equal to what you started with up to **where the ring begins**. The
 start moves to where you cut, which is what the arrowhead reports and what
-[Make Anchor First](path-menu) exists to change.
+[Make Anchor First](spline-menu) exists to change.
 
 Either row does the weld. **Merge Anchors** welds two selected ends, and
 [Close Spline](edit-close-spline) welds them too when they are already in one
@@ -72,6 +72,6 @@ then cut at it.
 - [Close Spline](edit-close-spline): the other direction.
 - [The Pen](draw-pen): inserting the anchor you want to cut at.
 - [Selecting objects](selection): selecting one anchor, and deleting a whole piece.
-- [The path menu](path-menu): the right-click form, and everything beside it.
+- [The spline menu](spline-menu): the right-click form, and everything beside it.
 
 < Previous: [Convert to Spline](edit-convert-to-spline) | Next: [Close Spline](edit-close-spline) >
