@@ -197,8 +197,14 @@ the curve** still reshapes it.
 how you flip a single anchor between corner and smooth.
 
 **Arrow keys nudge** whatever is selected by the nudge step from Preferences.
-**Shift** makes it ten times the step, **Option** a tenth, and **Command** a
-hundred times. Handles take the same step as anchors, and a handle whose anchor
+The whole ladder, in one place: a plain arrow is one step, **Shift** is ten,
+**Command** is a hundred, and **Option** is a tenth, the fine one.
+
+> [!NOTE]
+> **The fine step moves in a later beta.** It becomes **Shift plus Option**,
+> because Option on its own will then move an anchor and leave its handles where
+> they are. Beta 3 is what ships today, and in it Option alone is still the fine
+> step. Handles take the same step as anchors, and a handle whose anchor
 is moving does not travel twice.
 
 **Tab** selects the next point along the spline and **Shift-Tab** the previous
