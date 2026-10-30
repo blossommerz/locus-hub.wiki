@@ -35,6 +35,8 @@
 - [Align & distribute](align-distribute)
 - [Duplicate, detach & ownership](duplicate-detach)
 - [Regions & booleans](regions-booleans)
+- [Flatten](flatten)
+- [Expand Strokes](expand-strokes)
 - [Cleanup](cleanup)
 - [Weld & seams](weld-seams)
 - [Style palettes & Re-ink](style-palettes)
@@ -47,6 +49,7 @@
 
 **Layers**
 - [The Layers panel](layers-panel)
+- [Fit Curve](fit-curve)
 
 **Modeling Menus**
 - [File](menu-file)
