@@ -32,7 +32,19 @@ The program is one client of that language; the language is not renamed.
 - **The CLI server started**, from Settings, under General. See [CLI server](cli-server).
 - **Locus Shell installed**, which is a separate download from the app rather than something inside it, because the app and the shell are signed separately. See [Installing Locus Shell](#installing-locus-shell).
 
-The shell finds the running app by itself. The app writes a small file when it starts and removes it when it exits, and the shell reads that; there is no address to configure and nothing to pass on the command line.
+The shell finds the running app by itself, and there is no address to configure
+and nothing to pass on the command line. What it reads is a small descriptor the
+app writes, and three things about it are worth knowing:
+
+- **The server does not start with the app.** It starts when you press Start in
+  Settings, and nothing is listening until you do. That is deliberate: a socket
+  that is always up is a surface that is always up.
+- **The descriptor is removed when the server stops**, by pressing Stop as much
+  as by quitting the app, so it never points at something nothing is listening
+  on.
+- **It is not a path on both platforms.** On macOS it is a socket path; on
+  Windows the endpoint is a named pipe, which is not a path at all. That is why
+  the descriptor exists rather than a location you could write down and keep.
 
 ## Installing Locus Shell
 
