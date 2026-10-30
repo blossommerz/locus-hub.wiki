@@ -43,7 +43,7 @@ Each command has its own page - the command in depth, its diagram, and a link to
 
 **[Release Compound Path](edit-compound-paths)** - split the selected compound back into separate splines, each getting back the style it was combined with.
 
-**[Flatten](flatten)** - commit what a union compound or a boolean draws to the outline it draws, or union several selected splines into one. The result comes back as an editable spline. **Not in Beta 3; it arrives in a later beta.**
+**[Flatten](flatten)** - commit what a union compound or a boolean draws to the outline it draws, or union several selected splines into one. The result comes back as an editable spline.
 
 <img src="images/icons/cmd-edit-unhide-all.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Unhide All](edit-unhide-all)** - show everything hidden, at every level, in one undo step.
 
