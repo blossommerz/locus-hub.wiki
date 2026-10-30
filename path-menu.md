@@ -15,6 +15,13 @@
 > **Under construction.** Splines are new and this page describes work in
 > progress. Nothing here is a promise about the finished feature.
 
+> [!NOTE]
+> **These rows read Spline, not Path.** A path is its own thing in Locus: an
+> imported or baked outline with no anchors. What this menu acts on is a spline,
+> so the rows are named for it. In Beta 3, the build that ships today, five of
+> them still read Path on screen: Close, Lock, Unlock, Focus on Selected and
+> Clear Focus. A later beta brings the labels in line.
+
 ## Two menus, not one
 
 Right-clicking an **anchor** and right-clicking the **curve between two
@@ -38,7 +45,7 @@ either, and a menu for controls you cannot see would be a menu you cannot use.
 
 Two other cases open a menu of their own, each a single row:
 
-- A **locked** spline offers **Unlock Path** and nothing else.
+- A **locked** spline offers **Unlock Spline** and nothing else.
 - An **imported or baked path** offers **Convert to Spline** and nothing else.
 
 ## A row appears only when it would do something
@@ -47,7 +54,7 @@ There are no greyed-out rows to work around. If **Make Smooth** is missing, that
 anchor is already smooth. If **Slide to Inflection** is missing, there is no
 inflection on that span to slide to.
 
-There is exactly one exception, under Unlock Path below.
+There is exactly one exception, under Unlock Spline below.
 
 ## What a command acts on
 
@@ -55,7 +62,7 @@ The anchor you right-clicked, unless that anchor is part of a larger selection,
 in which case the whole selection.
 
 **The label tells you which.** It reads *Delete Anchor* for one and *Delete 3
-Anchors* for three, *Lock Path* for one spline and *Lock 2 Paths* for two. You
+Anchors* for three, *Lock Spline* for one spline and *Lock 2 Splines* for two. You
 never have to guess how far a command will reach.
 
 ## The anchor menu
@@ -98,7 +105,7 @@ canvas; what changes is which anchor the start arrowhead sits on, and what an
 export writes first. Closed splines only, since an open one's start is already
 decided by its two ends.
 
-**Close Path** joins the spline's own two ends, sealing it into an outline.
+**Close Spline** joins the spline's own two ends, sealing it into an outline.
 
 <p align="center"><a href="images/diagrams/connect-across-splines.png"><img src="images/diagrams/connect-across-splines.png" width="100%" alt="Two panels. In the first, two separate splines with a gap between them, each carrying a start arrowhead at one end and a loose-end bar at the other; the anchor nearest the gap on each is a square filled gold, labeled two splines, one end picked on each. In the second, a single spline running through where the gap was, a straight span bridging it, with one start arrowhead at one end and one loose-end bar at the other, labeled one spline."></a></p>
 
@@ -145,7 +152,7 @@ points** cannot be welded, because the one anchor it would make can only carry
 one of the two bindings. The status bar says so rather than dropping one.
 
 Three rows look alike once they have run, and they are not the same thing.
-**Close Path** joins a spline to itself and seals an outline, welding the two
+**Close Spline** joins a spline to itself and seals an outline, welding the two
 ends when they are already in one place. **Connect Anchors** joins two splines
 with a new span. **Merge Anchors** joins two ends into one anchor, on a single
 spline or across two.
@@ -156,18 +163,18 @@ spline or across two.
 the same as the command of that name elsewhere. See
 [Reverse Direction](edit-reverse-direction).
 
-**Lock Path** locks the spline you clicked, or every spline the selection
+**Lock Spline** locks the spline you clicked, or every spline the selection
 touches.
 
-**Focus on Selected Path** restricts editing to that spline, or to the selection;
-the label counts them, so it reads *Focus on 2 Paths* for two. **Clear Focus on
-Paths** ends it. Only one of the two is ever in the menu.
+**Focus on Selected Spline** restricts editing to that spline, or to the selection;
+the label counts them, so it reads *Focus on 2 Splines* for two. **Clear Focus on
+Splines** ends it. Only one of the two is ever in the menu.
 
-## Unlock Path, and the one greyed row
+## Unlock Spline, and the one greyed row
 
 A locked spline **shows no anchors at all**, so neither of the two menus above
 can open on it. That is why Unlock is a menu of its own: right-click a locked
-spline anywhere along it and the only row is **Unlock Path**.
+spline anywhere along it and the only row is **Unlock Spline**.
 
 A spline can be locked three ways, and Unlock clears only the first:
 
@@ -223,7 +230,7 @@ their own.
 - [Splines](splines): anchors, handles, and what the marks on a spline mean.
 - [The Pen](draw-pen): drawing a spline, and inserting anchors with the cursor.
 - [Cut Spline](edit-cut-spline): the palette form, and what cutting does to open and closed splines.
-- [Close Spline](edit-close-spline): the palette form of Close Path.
+- [Close Spline](edit-close-spline): the palette form, which takes the selected anchor.
 - [Convert to Spline](edit-convert-to-spline): the palette form, which takes a whole selection.
 - [The Layers panel](layers-panel): where a group's lock lives.
 
