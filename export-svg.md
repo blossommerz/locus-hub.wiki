@@ -46,10 +46,9 @@ A **spline** or a [compound path](edit-compound-paths) reaches the file too. Unt
 - **Fill follows what the canvas does.** Only closed sub-splines fill, nesting cuts the hole, and an open sub-spline is stroked and never filled. A drawing does not change shape on the way out.
 - **A compound set to union exports as the merged outline**, because that is what it is.
 
-**Curves come out as curves.** A shape that has been through Auto Region or
-Split Regions keeps its curves on the way out, rather than arriving as a long
-run of short straight segments. Offset, Fillet, Chamfer, Cleanup and the
-booleans join it in a later beta.
+**Curves come out as curves.** A shape that has been through Offset, Fillet,
+Chamfer, Cleanup, Auto Region, Split Regions or a boolean keeps its curves on
+the way out, rather than arriving as a long run of short straight segments.
 
 ## Line weights export per shape
 
