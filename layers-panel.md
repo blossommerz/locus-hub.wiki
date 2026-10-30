@@ -177,4 +177,23 @@ A few objects are "dual-form" - they can be defined more than one way and switch
 > **Confirm against the build**
 > Which reference rows are editable depends on the object and how it was made. Objects owned by the node graph don't expose editable references here.
 
+## The panel folds into four blocks
+
+> [!NOTE]
+> **Not in the current build.** Beta 3 is what ships today; this arrives in a
+> later beta.
+
+The right-hand panel is four blocks: **Layers**, **Fit curve**, **Style** and
+**Style palette**. Clicking a block's header folds it.
+
+- **Layers folds whole**, both of its sections, Nodes and Model, and the search
+  row with them. There is no per-section control.
+- **Each block remembers whether it was folded**, on its own, across restarts.
+- **Folding is not the same as a block being there at all.** Fit curve and Style
+  appear only when the selection gives them something to show, and a block you
+  left folded comes back folded rather than springing open.
+- **A folded header keeps only its own title.** Fit curve's readout, and the
+  palette's library selector and Re-ink button, fold away with the rest.
+
+
 < Previous: [Reference images](reference-images) | Next: [Fit Curve](fit-curve) >
