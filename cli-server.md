@@ -26,6 +26,15 @@ It listens on a local socket on your own machine, not on a network port. A web p
 
 It is **off until you turn it on**, and it does not stay on by itself between runs. The control is in **Settings**, under **General**.
 
+**Nothing is listening until you press Start.** The server does not come up with
+the app. The descriptor a client reads is written then and **removed when the
+server stops**, by Stop as much as by quitting the app, so it never points at
+something nothing is listening on.
+
+**The endpoint is not a path on both platforms.** On macOS it is a socket path;
+on Windows it is a named pipe, which is not a path at all. That is why a client
+reads the descriptor rather than a location you could write down.
+
 **It takes one program at a time.** While one is connected the status in Settings reads **Listening, one client connected**, and a second program does not get in until the first disconnects. A second shell that will not connect is the server working as intended, not a fault.
 
 ## Staying in control
