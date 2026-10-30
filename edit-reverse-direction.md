@@ -18,7 +18,7 @@
 Select whatever you want turned round and run it. One undo step covers the lot.
 
 On a spline you can also reach it by **right-clicking**, on both of
-[the path menus](path-menu): the one you get on an anchor and the one you get on
+[the spline menus](spline-menu): the one you get on an anchor and the one you get on
 the curve between two anchors. It reverses whole paths either way, so what it
 does is unchanged; only how you get to it.
 
@@ -60,4 +60,4 @@ It acts on whole objects only. Reversing half of something would leave a chain d
 - [Reverse](node-reverse): a different thing entirely, which reorders a list rather than turning geometry round.
 - [Show Curve Direction](view-show-curve-direction): see which way things run before and after.
 - [Offset](node-offset): the clearest case of direction changing a result.
-- [The path menu](path-menu): the other way to reach this on a spline.
+- [The spline menu](spline-menu): the other way to reach this on a spline.
