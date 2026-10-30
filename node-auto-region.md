@@ -43,6 +43,16 @@ Unmarked edges are left unmarked. Auto Region never adds a seam of its own.
 
 < Previous: [Region: Points](node-polygon) | Next: [Union](node-union) >
 
+## A spline comes back as a curve
+
+A spline that goes through this comes back as **the curve it is**, not as a long
+run of tiny straight pieces. On the canvas the difference was hard to see; in an
+export one curve was dozens of segments. A shape of one curve and three straight
+edges comes back as three edges and one curve.
+
+Where a curve cannot be recovered the straight pieces are kept, so the worst
+case is the old result and never a wrong curve.
+
 ## Related
 
 - [Region: Curves](node-region): the manual sibling: one closed loop of edges -> one region.
