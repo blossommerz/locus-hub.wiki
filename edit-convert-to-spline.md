@@ -40,8 +40,10 @@ four that merely share their endpoints.
   contour. It is a join, not a grouping.
 - A chain spanning several objects merges them, and anything else those objects
   held lands in the same spline.
-- **A run that comes back on itself closes too**, with four anchors rather than
-  five, and nothing needs closing afterward.
+- **A run that comes back on itself closes too.** A square drawn as one
+  continuous stroke whose last point lands on its first converts to the same
+  closed spline, with four anchors rather than five. Nothing needs closing
+  afterward.
 
 ## The right-click form
 
