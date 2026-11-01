@@ -143,6 +143,56 @@ modifier held.
 them no longer clears the selection and hides them, so the next step carries on
 where you were.
 
+## Every gesture in edit mode
+
+Keys are written **Control** and **Option**, which is what a Windows keyboard
+shows as **Ctrl** and **Alt**. On a Mac, **Command** works wherever Control is
+listed below.
+
+**Dragging an anchor**
+
+| Gesture | What it does |
+|---|---|
+| drag | Moves it, handles carried rigidly |
+| Shift-drag | Axis-locks to the larger of the two components |
+| Option-drag | Moves it and leaves the handles where they are |
+| drop a loose end on another | Welds the two into one anchor, no modifier held |
+
+**Dragging a handle**
+
+| Gesture | What it does |
+|---|---|
+| drag | Moves it; on a smooth anchor the far handle swings to stay opposite, keeping its own length |
+
+**Dragging a span**, the curve between two anchors. [Segments](segments) covers
+these three in full.
+
+| Gesture | What it does |
+|---|---|
+| drag | Moves the segment; both bounding anchors travel with it |
+| Option-drag | Tension: the curve follows the cursor, the anchors stay put, the handle angles are held and only their reach changes |
+| Control-drag | Bend: a free reshape, angles and lengths both, anchors staying put. This one is ours rather than a Glyphs gesture |
+
+**Arrow keys, with anchors selected.** The first match down the list wins.
+
+| Keys | Step | Handles |
+|---|---|---|
+| arrow | 1x | carried |
+| Shift | 10x | carried |
+| Shift plus Option | 0.1x | carried |
+| Control | 100x | carried |
+| Option | 1x | left behind |
+
+**Selecting, and the other keys**
+
+| Gesture | What it does |
+|---|---|
+| click an anchor or handle | Selects just it |
+| Shift-click | Toggles it in or out of the selection |
+| Shift-click on a curve | Snaps the new point to a feature on it |
+| drag on empty canvas | Marquee; Shift adds to the selection rather than replacing it |
+| Space | Fills or unfills the spline being edited, and falls back to the Select tool when there is no spline to fill |
+
 ## Snapping
 
 Anchors snap to the same things everything else does: construction points,
