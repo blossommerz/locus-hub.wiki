@@ -156,6 +156,7 @@ listed below.
 | drag | Moves it, handles carried rigidly |
 | Shift-drag | Axis-locks to the larger of the two components |
 | Option-drag | Moves it and leaves the handles where they are |
+| Control plus Option-drag | Moves it and **scales the handles around it** by the chord ratio, so the curve keeps its shape |
 | drop a loose end on another | Welds the two into one anchor, no modifier held |
 
 **Dragging a handle**
@@ -163,6 +164,7 @@ listed below.
 | Gesture | What it does |
 |---|---|
 | drag | Moves it; on a smooth anchor the far handle swings to stay opposite, keeping its own length |
+| Control plus Option-drag | The far handle also takes the dragged handle's length |
 
 **Dragging a span**, the curve between two anchors. [Segments](segments) covers
 these three in full.
@@ -182,6 +184,8 @@ these three in full.
 | Shift plus Option | 0.1x | carried |
 | Control | 100x | carried |
 | Option | 1x | left behind |
+| Control plus Option | 1x | scaled |
+| Control plus Option plus Shift | 10x | scaled |
 
 **Selecting, and the other keys**
 
@@ -192,6 +196,8 @@ these three in full.
 | Shift-click on a curve | Snaps the new point to a feature on it |
 | drag on empty canvas | Marquee; Shift adds to the selection rather than replacing it |
 | Space | Fills or unfills the spline being edited, and falls back to the Select tool when there is no spline to fill |
+
+One thing that looks like a fault and is not: on a Mac, **Control-click still opens the context menu, but Control plus Option does not**. That whole chord is reserved for the handle-scaling gestures above.
 
 ## Snapping
 
