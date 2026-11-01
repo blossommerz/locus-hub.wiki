@@ -56,11 +56,12 @@ Control or Command is not sloppiness. Control-click is a right-click on a Mac,
 so Control-drag never reaches the canvas there.
 
 > [!NOTE]
-> **This one is not Glyphs.** Glyphs gives a segment three behaviors, the three
-> above, and you bend by dragging a **handle** there. Locus had a free bend on
-> the plain drag; matching Glyphs took it away and left no way to reshape a
-> segment by dragging it, so the bend came back on its own modifier. It is a
-> real difference, and worth knowing if you arrived from there.
+> **This one is ours.** A type editor gives a segment the three behaviors
+> above and nothing more, because you bend by dragging a **handle** there.
+> Locus had a free bend on the plain drag; matching those three took it away
+> and left no way to reshape a segment by dragging it, so the bend came back
+> on its own modifier. It is a real difference, and worth knowing if you
+> arrived from one of those.
 
 **Curved segments only**, for the same reason as Option-drag: a straight segment
 has nothing to bend until Option-click has given it handles.
