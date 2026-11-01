@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Compound paths (commands)
+<h1><img src="images/icons/cmd-edit-make-compound.png" width="60" alt="">&nbsp;<img src="images/icons/cmd-edit-release-compound.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Compound paths (commands)</h1>
 
 *Make two closed splines into one shape with a hole, or into one merged outline. **Make Compound Path** and **Release Compound Path**, both in the Edit menu.*
 
