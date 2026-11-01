@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Flatten (command)
+<h1><img src="images/icons/cmd-edit-flatten.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Flatten (command)</h1>
 
 *Keep the shape being drawn, and let go of whatever was producing it.*
 
