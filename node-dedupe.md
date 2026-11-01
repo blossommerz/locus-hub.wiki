@@ -38,8 +38,6 @@ Dedupe matches **shapes**, not the pieces an outline is made of. Two copies of t
 
 The tolerance is the only knob: how far apart two copies can sit and still count as the same one.
 
-< Previous: [Group by Shape](node-group-by-shape) | Next: [Weld Vertices](node-weld-vertices) >
-
 ## Matching on the rubberband instead
 
 Dedupe normally asks whether two items have **the same outline, piece for
@@ -53,3 +51,5 @@ default is 16.
 
 It is off unless you ask for it, so a drawing made before this existed behaves
 as it did.
+
+< Previous: [Group by Shape](node-group-by-shape) | Next: [Weld Vertices](node-weld-vertices) >
