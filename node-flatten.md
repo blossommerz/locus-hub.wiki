@@ -17,6 +17,11 @@
 
 **Category:** [Data](nodes-data) | **Add menu:** Data > Lists > Flatten
 
+> [!NOTE]
+> **This is not the Flatten command.** [Flatten](flatten), in the command
+> palette, commits a union compound or a boolean to the outline it draws. This
+> node leaves the geometry alone and drops the list structure around it.
+
 A [Collect](node-collect) wraps what you give it into a list. Flatten takes that wrapping
 back off. **Nothing about the geometry changes:** the same contours, the same curves, the same
 styles and the same groups come out the other side. Only the list goes.
