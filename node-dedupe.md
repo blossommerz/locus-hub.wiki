@@ -24,6 +24,9 @@ the coincident copies a Rotate leaves at a pattern's symmetry
 
 - **Geometry** (any): the stream to drop duplicate shapes from.
 - **Tolerance** (number): how close two shapes count as identical, in **mm**.
+- **Outline** (boolean, default off): compare the shape a rubberband would take
+  around each item rather than the outline itself.
+- **Vertices** (number, default 16): the resolution of that rubberband.
 
 ## Outputs
 
@@ -36,3 +39,17 @@ Dedupe matches **shapes**, not the pieces an outline is made of. Two copies of t
 The tolerance is the only knob: how far apart two copies can sit and still count as the same one.
 
 < Previous: [Group by Shape](node-group-by-shape) | Next: [Weld Vertices](node-weld-vertices) >
+
+## Matching on the rubberband instead
+
+Dedupe normally asks whether two items have **the same outline, piece for
+piece**. That is the right question for a copy of a shape and the wrong one for a
+shape turned about a point it is not centered on: a complicated figure cut out of
+a circle, rotated, is a different outline sitting inside the very same circle.
+
+Turn **Outline** on and the comparison is the shape a rubberband would take
+around each item. **Vertices** sets how finely that rubberband is sampled; the
+default is 16.
+
+It is off unless you ask for it, so a drawing made before this existed behaves
+as it did.
