@@ -18,7 +18,7 @@
 ## Inputs
 
 - **Geometry** (any): the curves to close into regions. They needn't meet end to end: a realized tiling, a net of crossing lines, overlapping shapes - anything with enclosed areas.
-- **Tolerance** (number, editable): endpoints closer together than this are welded before the faces are found (default 0.001).
+- **Tolerance** (number, editable): endpoints closer together than this are welded before the faces are found, and a face thinner than it is not kept (default 0.001).
 
 ## Outputs
 
@@ -29,6 +29,14 @@
 Where [Region: Curves](node-region) needs a single, tidy closed loop, **Auto Region** takes a messy pile of curves and finds *all* the regions in it automatically. It **nodes every crossing** (splitting curves where they meet), **welds** endpoints within Tolerance, and returns **every enclosed face** as its own filled region. Curves that dangle and bound nothing are ignored, and **arcs stay arcs** - no sampling.
 
 It's the same operation as the modeling canvas's paint-bucket [Fill](regions-booleans), except it hands back *all* the faces at once instead of just the one you click.
+
+## The tolerance works both ways
+
+Welding cannot reach two curves whose ends already sit together while the curves wander apart in between, so a pair running closer than the tolerance used to leave a long hairline face along them: present at a thousandth, at three tenths, and at one alike. A face thinner than the tolerance is dropped now, as well as the ends being welded.
+
+Thinness is the face's **mean width**, twice its area over its perimeter, rather than its narrowest point. The narrowest point would throw away a large triangle, which is thinner than any tolerance at its tip. On two curves nine units long that never sit more than 0.23 apart, the hairline between them has a mean width of 0.153, so any tolerance above that discards it.
+
+Only the node filters. The region shatter the booleans run through keeps every face it finds, because a boolean wants all of them.
 
 ## Seam marks ride through
 
