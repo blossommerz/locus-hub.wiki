@@ -136,8 +136,8 @@ modifier held.
 - **The move and the join are one undo step**, and history names it Join Ends.
 - It is the **Merge** that [the spline menu](spline-menu) offers, not the
   Connect: the ends become one anchor rather than being bridged by a segment.
-- Glyphs closes a spline the same way. Illustrator does not, so arriving from
-  there you may expect to have to run a Join command first.
+- Illustrator does not close a spline this way, so arriving from there you may
+  expect to have to run a Join command first.
 
 **Undo leaves the anchors and handles on screen.** Undoing a step that involved
 them no longer clears the selection and hides them, so the next step carries on
@@ -173,7 +173,7 @@ these three in full.
 |---|---|
 | drag | Moves the segment; both bounding anchors travel with it |
 | Option-drag | Tension: the curve follows the cursor, the anchors stay put, the handle angles are held and only their reach changes |
-| Control-drag | Bend: a free reshape, angles and lengths both, anchors staying put. This one is ours rather than a Glyphs gesture |
+| Control-drag | Bend: a free reshape, angles and lengths both, anchors staying put. This one is ours rather than a borrowed gesture |
 
 **Arrow keys, with anchors selected.** The first match down the list wins.
 
