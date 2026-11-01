@@ -22,7 +22,7 @@
 ## Where it is
 
 **Edit > Flatten**, just after Release Compound Path, or by name in the command
-palette. There is no right-click row and no icon.
+palette. It has an icon in that menu's grid now, beside Make Compound Path and Release Compound Path. There is no right-click row.
 
 ## Three jobs that look like one command
 
