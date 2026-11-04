@@ -9,7 +9,7 @@
 
 <h1><img src="images/icons/cmd-edit-make-compound.png" width="60" alt="">&nbsp;<img src="images/icons/cmd-edit-release-compound.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Compound paths (commands)</h1>
 
-*Make two closed splines into one shape with a hole, or into one merged outline. **Make Compound Path** and **Release Compound Path**, both in the Edit menu.*
+*Make two or more closed splines into one shape whose pieces add up, or take counters out of each other. **Make Compound Path** and **Release Compound Path**, both in the Edit menu.*
 
 **Menu:** Edit > Make Compound Path, Edit > Release Compound Path  |  **In depth:** [Splines](splines)
 
@@ -17,33 +17,47 @@ Drawing a closed spline inside another gives you two shapes, both solid. **Make 
 
 Neither command has a keyboard shortcut.
 
-## Nesting decides a hole. Winding does not.
+## Direction decides. Nesting is what reads it.
 
 This is the rule, and it is worth knowing before anything else on this page.
 
-A ring is a hole because it sits **inside** another ring. The direction it runs makes no difference at all. Nest a third ring inside the hole and it fills again, and so on alternating inward, which is what a pierced design with islands inside its holes needs.
+Each piece of a compound has a **direction**: the order of its anchors, the way it runs. Pieces that run the **same way** add up into one shape. A piece that runs **against** the one it sits inside takes a counter out of it.
 
-If you have come from another outline tool, this is where Locus parts company with it. There, direction makes a counter: two rings wound opposite ways give a hole. Here it cannot be gotten wrong, because direction is not what is being read.
+So a ring inside a ring is a hole when the two run opposite ways, and solid when they run the same way. Nesting decides nothing by itself. It is what [Correct Path Direction](correct-path-direction) reads when it sets the directions for you, alternating level by level, so a third ring inside the hole fills again.
 
-**[View > Show Curve Direction](view-show-curve-direction) is honest about this.** It reports the direction a path was drawn in, which is a real fact that the Pen and anchor editing both use. It simply does not decide fills. Show Region Direction never draws on splines at all.
+What this buys is that one spline can do both at once. A letter can be a bowl merged with a stem, with a counter taken out of the result. No single setting on the object could express that shape.
 
-## Cut holes, or merge them
+**[View > Show Curve Direction](view-show-curve-direction) is how you see it.** It draws the way each piece runs, which is the thing deciding what fills and what does not. Show Region Direction never draws on splines at all.
 
-A compound does not have to cut a hole. It can **merge** its sub-splines into one outline instead, and the choice is a switch on the object rather than a command.
+The rule reaches further than the canvas. The fill you see while drawing, the preview you get by holding Space, regions, both exports and the boolean commands all read it.
 
-A compound's row in the Layers panel carries a small control left of the eye, reading **compound** or **union**, built the way a line row's line-or-ray control is built. Hovering it says which way round it is: *Cutting a hole where sub-splines nest - click to union them instead*, or *Unioning its sub-splines into one outline - click to cut holes instead*.
+## Drawings made before this
 
-- **Two overlapping rings become one shape** with no seam through the overlap, and a ring inside a ring merges away rather than becoming a hole.
-- **It is reversible and nothing is baked.** The sub-splines stay exactly as drawn and the merged outline is worked out from them, so switching back hands the parts straight back.
-- **It is a real union, not a fill trick.** The merged outline is curve exact: no faint seam where two sub-splines overlapped, and no curve flattened into short straight runs.
-- **An open sub-spline joins in** by being closed with a straight line between its two ends, for the merge only. It stays open in the editor, and that straight run is not an anchor, is not selectable and is never drawn as a stroke. So the same open sub-spline can union to one shape and [Close Spline](edit-close-spline) to a slightly different one: Close Spline curves its closing span when the end anchors have handles pointing into it, and the merge does not.
-- **The row's type label follows the object.** A compound reads `compound` rather than `spline`, and goes back to `spline` when it is released. Both toggles on that row, this one and the line-or-ray one, can be undone.
+A drawing saved under the older rule is converted as it opens, once, so nothing you have saved needs your attention.
+
+Two shapes cannot be carried across, and the app says so on opening rather than changing them quietly:
+
+- **A piece that crosses itself** so as to enclose an area twice.
+- **Two pieces that merely overlap.** Their shared area was empty under the older rule and fills under this one.
+
+A drawing that opens with a warning is telling you one of those two is in it.
+
+## Pieces that run the same way merge
+
+There is no mode to set and no switch on the row. Two overlapping rings that run the same way read as one shape, and a ring inside another merges away instead of becoming a counter.
+
+- **Nothing is baked.** The pieces stay exactly as drawn and what you see is worked out from them, so turning one piece around with [Reverse Direction](edit-reverse-direction) changes the result and nothing else.
+- **A counter that has filled solid** is a piece running the same way as the one around it. [Correct Path Direction](correct-path-direction) is the one-command fix, and Reverse Direction is the way to do it piece by piece.
+- **The row's type label follows the object.** A compound reads `compound` rather than `spline`, and goes back to `spline` when it is released.
 
 ## A sub-spline is editable in place
 
 A compound's row in the [Layers panel](layers-panel) **expands**, and each
 sub-spline is a row beneath it. Selecting one narrows the selection to that run,
 so it can be edited where it is: no release, no remake.
+
+**Double-clicking a piece on the canvas** takes that piece directly, without
+going to the panel and without picking its anchors first.
 
 - **No eye and no padlock on a child row.** A sub-spline has no visibility or
   lock of its own, and a control that silently acted on the whole compound would
@@ -82,13 +96,13 @@ Both refuse the whole command rather than doing part of it.
 
 A spline or a compound reaches the file now, in SVG and in DXF alike.
 
-- **Fill follows what the canvas does.** Only closed sub-splines fill, nesting cuts the hole, and an open sub-spline is stroked and never filled. A drawing does not change shape on the way out.
-- **A union compound exports as the merged outline**, because that is what it is.
+- **Fill follows what the canvas does.** Only closed sub-splines fill, direction is what takes the counter out, and an open sub-spline is stroked and never filled. A drawing does not change shape on the way out.
 
 ## Related
 
 - [Splines](splines): what a spline is and how it is edited.
-- [Close Spline](edit-close-spline): closing one sub-spline, and how its closing span differs from a union's.
+- [Correct Path Direction](correct-path-direction): setting every piece to the direction its nesting calls for.
+- [Close Spline](edit-close-spline): closing one sub-spline.
 - [Convert to Spline](edit-convert-to-spline): the way in for an imported outline.
 - [The Pen](draw-pen): drawing a hole in one gesture, without either command.
 - [Regions & booleans](regions-booleans): the other way to take one shape out of another.

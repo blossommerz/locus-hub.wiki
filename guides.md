@@ -50,6 +50,12 @@ part of the design.
 So only handles that are **on screen** are targets, and an anchor within reach
 still wins. See [Snap to Points](edit-snap-points).
 
+### Guides and the grid are independent
+
+Dragging a guide out does nothing to the grid. A horizontal guide leaves the
+vertical grid lines exactly as they were, and the same the other way round, so
+the two can be read against each other.
+
 ### Snapping to guides
 
 Turn on Edit > Snap to Guides (it sits alongside Snap to Points and Snap to Intersections) and new points will latch onto nearby guides as you place or drag them - the x pulls onto the nearest vertical guide, the y onto the nearest horizontal one, each independently. It works both while placing an object and while dragging a free point. Point and intersection snaps take priority over guide snaps when several are in range. Show Guides has to be on for guide-snapping to apply, and the toggle resets each session.

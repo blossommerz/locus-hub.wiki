@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Transform tools
 
-< Previous: [Selecting objects](selection) | Next: [Align & distribute](align-distribute) >
+< Previous: [Selecting objects](selection) | Next: [The Transformations panel](transformations-panel) >
 
 # Modeling - Editing
 
@@ -64,6 +64,14 @@ That is what keeps a whole motif intact while you drag a single point, and why t
 > [!TIP]
 > Rough a motif in, then keep refining it by dragging its root points. Everything built on them follows along, however deep the construction goes.
 
+## Picked anchors are what it acts on
+
+A spline is the exception to everything above, because its anchors are not construction points and can be picked one at a time.
+
+**With anchors picked, a transform acts on those anchors**, not on the whole object. That is the difference between scaling a letter and scaling its terminal. With nothing picked within the spline it acts on the object, exactly as it always did.
+
+[The Transformations panel](transformations-panel) types the same transforms as numbers, and [Show Bounding Box](view-show-bounding-box) gives a picked set of anchors handles to drag.
+
 ## Mirror is different
 
 **Mirror** lives in the **Construct** menu, not here, and it is the one command in this family that really does act on an object rather than on points. Select the objects to reflect plus a line, segment or ray to use as the axis, then run Mirror. If a single infinite line is selected that is the axis; otherwise the last line you selected is used.
@@ -79,4 +87,4 @@ Don't confuse these with the array nodes in the node graph, which stamp out many
 
 Reach for the Transform menu when you want to shift the points a drawing rests on and have everything follow; reach for the array nodes when you want a field of repeats. See the [node graph](node-library) for arrays.
 
-< Previous: [Selecting objects](selection) | Next: [Align & distribute](align-distribute) >
+< Previous: [Selecting objects](selection) | Next: [The Transformations panel](transformations-panel) >

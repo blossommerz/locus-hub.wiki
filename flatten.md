@@ -26,12 +26,12 @@ palette. It has an icon in that menu's grid now, beside Make Compound Path and R
 
 ## Three jobs that look like one command
 
-**A compound set to union becomes its merged outline.** The union a compound
-draws was reachable by nothing before: it is stored and recomputed on every
-change, but the sub-splines underneath stay as you drew them, and
+**A compound becomes the one outline its pieces draw.** That outline was
+reachable by nothing before: it is worked out again on every change, while the
+pieces underneath stay as you drew them, and
 [Convert to Spline](edit-convert-to-spline) refuses a compound outright. Two
-overlapping squares stop being two sub-splines and become the one rectangle they
-were drawing all along.
+overlapping squares that run the same way stop being two sub-splines and become
+the one rectangle they were drawing all along.
 
 **A boolean becomes its result.** The same answer Convert to Spline already
 gives for a boolean, reached from this name as well.
@@ -46,8 +46,8 @@ The merged shape comes back as a **spline, with anchors**, so it can be edited
 straight away. It used to come back as a baked path that had to go through
 [Convert to Spline](edit-convert-to-spline) first.
 
-**When the union leaves a hole, or leaves two pieces that do not touch, the
-result is a compound** rather than a single spline, and the
+**When the result leaves a counter, or leaves two pieces that do not touch, it
+comes back as a compound** rather than a single spline, and the
 [Layers panel](layers-panel) row says so.
 
 ## Several splines are one question
@@ -66,7 +66,7 @@ open the group first.
   [Unhide All](edit-unhide-all) brings them back.
 - **The style comes from the backmost spline** in a multi-spline union, the rule
   Make Compound already uses.
-- **A locked spline stops the whole union** rather than being quietly left out,
+- **A locked spline stops the whole command** rather than being quietly left out,
   the answer Make Compound and Release both give.
 - **It is one way.** A compound's sub-splines lose the names and styles Release
   would have handed back, because the merged outline corresponds to no one
@@ -75,18 +75,13 @@ open the group first.
 
 ## What it turns down
 
-Two refusals, and the difference between them is the useful part.
-
-- A compound **cutting holes** is refused with *"Switch that compound to union
-  mode before flattening."* A compound in compound mode has nothing computed to
-  commit: its sub-splines already describe exactly what is drawn.
-- A **plain spline** is refused with *"only a union compound or a boolean can be
-  flattened"*, because it has no mode to switch and the first message would send
-  you somewhere that is not there.
+A **plain spline** is refused by name. It has one outline and that outline is
+already exactly what is drawn, so there is nothing worked out for the command to
+commit.
 
 ## Related
 
-- [Compound paths](edit-compound-paths): the union switch this reads, and Release, which is the other direction.
+- [Compound paths](edit-compound-paths): what a compound's pieces draw, and Release, which is the other direction.
 - [Convert to Spline](edit-convert-to-spline): the same answer for a boolean, and the way to make a circle or a region editable.
 - [Regions & booleans](regions-booleans): where a boolean comes from.
 - [Unhide All](edit-unhide-all): how the sources come back.

@@ -103,7 +103,9 @@ canvas; what changes is which anchor the start arrowhead sits on, and what an
 export writes first. Closed splines only, since an open one's start is already
 decided by its two ends.
 
-**Close Spline** joins the spline's own two ends, sealing it into an outline.
+**Close Spline** joins the spline's own two ends, sealing it into an outline. It
+is on the curve menu as well, so you can reach it by right-clicking the stroke
+rather than hunting for an end anchor.
 
 <p align="center"><a href="images/diagrams/connect-across-splines.png"><img src="images/diagrams/connect-across-splines.png" width="100%" alt="Two panels. In the first, two separate splines with a gap between them, each carrying a start arrowhead at one end and a loose-end bar at the other; the anchor nearest the gap on each is a square filled gold, labeled two splines, one end picked on each. In the second, a single spline running through where the gap was, a straight span bridging it, with one start arrowhead at one end and one loose-end bar at the other, labeled one spline."></a></p>
 
@@ -160,6 +162,9 @@ spline or across two.
 **Reverse Direction** flips which way the spline runs. It acts on whole paths,
 the same as the command of that name elsewhere. See
 [Reverse Direction](edit-reverse-direction).
+
+**Close Spline** seals the spline into an outline. It is described under the
+anchor menu above; it sits on both.
 
 **Lock Spline** locks the spline you clicked, or every spline the selection
 touches.

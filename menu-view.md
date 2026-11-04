@@ -37,6 +37,8 @@ Each command links into the guide that covers it in depth.
 
 <img src="images/icons/cmd-view-align-snaps.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Alignment Snaps](view-alignment-snaps)** - dotted snap lines that line the cursor up with points already on the canvas.
 
+**[Show Bounding Box](view-show-bounding-box)** - eight handles around a selection of anchors, to scale or turn them together.
+
 <img src="images/icons/cmd-view-show-seams.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[View Seams](view-seams)** - highlight every segment marked as a seam.
 
 <img src="images/icons/cmd-view-show-region-direction.png" width="44" align="middle" alt="">&nbsp;&nbsp;**[Show Region Direction](view-show-region-direction)** - chevrons along each region boundary showing which way it winds; a three-state toggle, off / selected / all.

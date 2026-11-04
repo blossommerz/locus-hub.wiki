@@ -108,6 +108,14 @@ A selection can hold anchors from **more than one spline**. Shift-click adds
 across splines, a rubber band collects across all of them, and dragging, nudging
 and Delete act on every member wherever it sits.
 
+**A run of anchors can be cut, copied and pasted.** Pick a run and cut or copy
+it; the handles come across as they were, so what you paste has the shape it had
+rather than a straightened version of it.
+
+**Delete says what it will refit.** Taking an anchor out leaves its neighbors to
+carry the curve between them, and the window names the spans that will be
+refitted before the key does anything.
+
 **The moment an anchor or a handle is selected, no spline is drawn selected.**
 Gold moves down with the selection, onto the anchors, handles and pieces you
 picked, and both splines go back to their ordinary stroke. Select a spline and
@@ -125,8 +133,8 @@ A spline has **no construction points of its own**. It adds nothing to Select
 Free Points, and nothing else in the drawing can attach to it: no crossing with
 a spline, no point riding along one, no tangent at a point on one.
 
-Align and Distribute refuse a selection that contains a spline, and a spline is
-not a direct boolean input.
+A spline is not a direct boolean input. [Align and Distribute](align-distribute)
+do reach it, working within one spline on its pieces.
 
 ## Related
 

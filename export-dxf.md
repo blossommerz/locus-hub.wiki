@@ -41,7 +41,7 @@ A color written with an alpha channel keeps its color. The transparency itself i
 
 ## Splines and compound paths
 
-A **spline** or a [compound path](edit-compound-paths) exports to DXF as well. Neither used to: the shape was counted as skipped and nothing was written for it. Only closed sub-splines fill, nesting cuts the hole, an open sub-spline is stroked and never filled, and a compound set to union comes across as the merged outline. Grouping is unaffected: blocks still carry the hierarchy you built.
+A **spline** or a [compound path](edit-compound-paths) exports to DXF as well. Neither used to: the shape was counted as skipped and nothing was written for it. Only closed sub-splines fill, direction is what takes the counter out, and an open sub-spline is stroked and never filled. Grouping is unaffected: blocks still carry the hierarchy you built.
 
 **Curves come out as curves.** A shape that has been through Offset, Fillet,
 Chamfer, Cleanup, Auto Region, Split Regions or a boolean keeps its curves in

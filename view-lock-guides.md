@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [View](menu-view) > Lock Guides
 
-< Previous: [Show Guides](view-show-guides) | Next: [View Seams](view-seams) >
+< Previous: [Show Guides](view-show-guides) | Next: [Show Bounding Box](view-show-bounding-box) >
 
 # Modeling Menus
 
@@ -23,4 +23,4 @@ It is remembered between sessions.
 
 Three independent switches govern guides, and this is the third. [Show Guides](view-show-guides) decides whether they are drawn, [Snap to Guides](edit-snap-guides) in the Edit menu decides whether the cursor snaps to them, and this one decides whether they move.
 
-< Previous: [Show Guides](view-show-guides) | Next: [View Seams](view-seams) >
+< Previous: [Show Guides](view-show-guides) | Next: [Show Bounding Box](view-show-bounding-box) >

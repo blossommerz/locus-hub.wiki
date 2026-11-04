@@ -126,7 +126,13 @@ This works alongside **Hairline black**: the colors are read before they are str
 
 ## Grid and axis display
 
-Locus remembers your view settings - such as whether the grid and axes are shownsuch as whether the grid, axes, and point labels are shown - so your workspace comes back the way you left it between sessions.
+Locus remembers your view settings - whether the grid, the axes and the point labels are shown - so your workspace comes back the way you left it between sessions.
+
+**All five snap settings are remembered too.** Snap to Grid is the one that made this worth doing: it is off by default, so every session used to start by turning it back on.
+
+## Grid darkness *(Interface)*
+
+One number, setting how dark the grid lines are drawn. The default reproduces every theme exactly as it was, so the setting ships changing nothing: it is there for a drawing whose own lines are faint against the grid, or for a screen in a bright room.
 
 ## Screencast
 

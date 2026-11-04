@@ -22,12 +22,13 @@ On a spline you can also reach it by **right-clicking**, on both of
 the curve between two anchors. It reverses whole paths either way, so what it
 does is unchanged; only how you get to it.
 
-Reversing changes no shape. The same geometry is simply traveled the other way, so the drawing looks identical before and after. Turn on [Show Curve Direction](view-show-curve-direction) if you want to watch it happen.
+Reversing changes no geometry: the same curve is simply traveled the other way. In a [compound](edit-compound-paths) it changes what you see, because a piece running against the one it sits inside takes a counter out of it, and a piece running with it fills. Turn on [Show Curve Direction](view-show-curve-direction) if you want to watch it happen.
 
 ## Why direction is worth changing
 
-It is not decoration. Three things read it:
+It is not decoration. These read it:
 
+- **A compound's fill**, before anything else. Turn one piece around and a counter becomes solid, or solid becomes a counter. That is the shaping use of this command rather than a side effect of it, and [Correct Path Direction](correct-path-direction) is the way to set every piece at once instead.
 - **Offset** uses it to tell one side of a curve from the other, so which side an offset falls on follows which way the curve runs.
 - **Weave** reads it the same way when working out an over and under.
 - **A segment used as a displacement** means the opposite thing reversed. Wire one into a Vector input and the result goes the other way.
@@ -44,7 +45,7 @@ For a region, direction is the **winding** of its boundary, and the winding is w
 - **Circle and ellipse** are left alone. A closed circle stores no direction to flip, so it is skipped rather than refused.
 - **Managed and locked objects** are skipped too.
 
-It acts on whole objects only. Reversing half of something would leave a chain disagreeing with itself about which way it runs.
+It acts on a whole piece, never half of one. Reversing part of a run would leave a chain disagreeing with itself about which way it runs. In a compound the piece is the unit: select a sub-spline's row in the [Layers panel](layers-panel) to turn that one around.
 
 ## Two things that catch people
 

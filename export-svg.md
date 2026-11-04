@@ -43,8 +43,7 @@ Closed shapes carry their **fill** into the SVG. A filled circle, ellipse, or re
 
 A **spline** or a [compound path](edit-compound-paths) reaches the file too. Until recently neither did: the shape was counted as skipped and no outline was written at all.
 
-- **Fill follows what the canvas does.** Only closed sub-splines fill, nesting cuts the hole, and an open sub-spline is stroked and never filled. A drawing does not change shape on the way out.
-- **A compound set to union exports as the merged outline**, because that is what it is.
+- **Fill follows what the canvas does.** Only closed sub-splines fill, direction is what takes the counter out, and an open sub-spline is stroked and never filled. A drawing does not change shape on the way out.
 
 **Curves come out as curves.** A shape that has been through Offset, Fillet,
 Chamfer, Cleanup, Auto Region, Split Regions or a boolean keeps its curves on

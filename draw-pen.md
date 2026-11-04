@@ -116,13 +116,15 @@ along with it. A plain drag still carries them.
 **Option plus an arrow key does the same from the keyboard**, one nudge step at
 a time, handles staying put.
 
-**Space fills the shape, and fills it back out.** Press it in edit mode and an
-unfilled shape takes a fill; press it again and the fill goes.
+**Hold Space to see the drawing without the editor.** For as long as the key is
+held, the whole editor goes away: anchors, handles, piece outlines, direction
+marks, the selection color, the guides and the grid. What is closed is filled.
+Let go and all of it comes back, with nothing selected or deselected by the trip.
 
-- The default is **black in light mode and white in dark mode**.
-- **A color you chose yourself is remembered**, so unfilling and refilling
-  brings your color back rather than the default.
-- The same thing sits in the command palette as **Toggle Fill**.
+It fills what is closed **whether or not the drawing carries a fill**, and that
+is the point rather than an oversight. A fill is the thing you switch off in
+order to see the anchors, so a preview that showed only what is already filled
+would show least on the very shapes you are working on.
 
 **Drop a loose end onto another and they join.** Drag the loose end of an open
 spline onto another loose end and the two become **one anchor**, with no
@@ -195,7 +197,9 @@ these three in full.
 | Shift-click | Toggles it in or out of the selection |
 | Shift-click on a curve | Snaps the new point to a feature on it |
 | drag on empty canvas | Marquee; Shift adds to the selection rather than replacing it |
-| Space | Fills or unfills the spline being edited, and falls back to the Select tool when there is no spline to fill |
+| Space, held | Hides the whole editor and fills what is closed, until you let go |
+
+**One limit on the nudge.** If a nudge brings two anchors onto the same point, the handles between them scale to nothing and do not come back when the anchors are moved apart again. Undo recovers it.
 
 One thing that looks like a fault and is not: on a Mac, **Control-click still opens the context menu, but Control plus Option does not**. That whole chord is reserved for the handle-scaling gestures above.
 

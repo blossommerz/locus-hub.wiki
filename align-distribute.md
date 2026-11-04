@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Align & distribute
 
-< Previous: [Transform tools](transform-tools) | Next: [Duplicate, detach & ownership](duplicate-detach) >
+< Previous: [The Transformations panel](transformations-panel) | Next: [Duplicate, detach & ownership](duplicate-detach) >
 
 # Modeling - Editing
 
@@ -44,6 +44,14 @@ Align anchors on the **selection's own extreme**. Align Left moves everything to
 
 Distribute and spacing both pin the **two outermost objects**, so the selection's overall extent never changes. There is one honest exception: if the objects are together wider than the span they have to sit in, the gaps go negative and an oversized interior object can still poke past the end. Nothing is clamped, because clamping would quietly stack objects on top of each other and hide the real problem, which is that they do not fit.
 
+## Inside one spline
+
+The same ten commands work **within a single spline**, on its pieces, so the counters of a letter or the holes in a plate can be lined up with each other.
+
+Which pieces take part follows the rule the commands already use: the picked ones if any are picked, and otherwise all of them. A piece is reached from its row in the [Layers panel](layers-panel), or by double-clicking it on the canvas.
+
+See [Compound paths](edit-compound-paths) for what the pieces of a spline are.
+
 ## When it refuses
 
 The commands are all or nothing. If any selected object cannot move as a unit, nothing moves at all and Locus names the objects that blocked it. A half-applied align is worse than none, because it re-spaces the row against an object that never moved.
@@ -57,7 +65,7 @@ Two things cause a refusal:
 > **Sharing a point? Detach first.**
 > That second refusal is the one you can do something about. Select the object you want to free and run **Edit > Detach** before aligning. It copies the defining points to new free points of its own, so the object keeps its exact shape but stops depending on the points it was sharing, and the two can then be moved independently. See [Duplicate, detach & ownership](duplicate-detach).
 
-< Previous: [Transform tools](transform-tools) | Next: [Duplicate, detach & ownership](duplicate-detach) >
+< Previous: [The Transformations panel](transformations-panel) | Next: [Duplicate, detach & ownership](duplicate-detach) >
 
 ## Related
 

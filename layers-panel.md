@@ -94,6 +94,19 @@ Strokes can be dashed. The **Dashes** control offers presets - Solid, Dashed, Do
 
 Double-click a row to rename it. If that object is referenced elsewhere - for instance by a node that points back at it - the name updates there too. A name another object already holds is refused and nothing changes: two objects answering to one name would make every reference to that name ambiguous, including a reference in a saved script that worked yesterday.
 
+### A spline's pieces have names of their own
+
+A spline made of several pieces **expands** in the panel, and each piece is a row
+beneath it. Those rows rename the same way, by double-clicking.
+
+A piece's name is its own, not a position in the list. It survives
+[Release Compound Path](edit-compound-paths), which hands each name to the object
+it separates out, so a drawing read back after a release still answers to the
+names its pieces had.
+
+A piece drawn straight into the spline with [the Pen](draw-pen), having never
+been an object of its own, is numbered by its position until you give it a name.
+
 ### How new objects are named
 
 A new object is named from a **three-letter prefix and a running number**: `Seg1`

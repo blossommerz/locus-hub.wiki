@@ -22,4 +22,7 @@ The appended design's filename becomes the group's name, so you can tell afterwa
 
 It is the `.locus` counterpart of [Import SVG](file-import-svg): both add to the drawing rather than opening a new one.
 
+> [!WARNING]
+> **A design saved before direction decided a counter does not convert on the way in.** Opening that file directly converts it; appending it does not, so a [compound](edit-compound-paths) can arrive solid, or with its pieces canceling each other out. Open the file on its own first, save it, and append the saved copy. [Correct Path Direction](correct-path-direction) repairs one that has already come across.
+
 < Previous: [Open Recent](file-open-recent) | Next: [Save](file-save) >

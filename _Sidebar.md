@@ -27,11 +27,13 @@
 - [The spline menu](spline-menu)
 - [Segments](segments)
 - [Add Extremes](add-extremes)
+- [Correct Path Direction](correct-path-direction)
 - [Constraining with Shift](constrain)
 
 **Modeling - Editing**
 - [Selecting objects](selection)
 - [Transform tools](transform-tools)
+- [The Transformations panel](transformations-panel)
 - [Align & distribute](align-distribute)
 - [Duplicate, detach & ownership](duplicate-detach)
 - [Regions & booleans](regions-booleans)
@@ -99,6 +101,7 @@
   - [Show Rulers](view-show-rulers)
   - [Show Guides](view-show-guides)
   - [Lock Guides](view-lock-guides)
+  - [Show Bounding Box](view-show-bounding-box)
   - [View Seams](view-seams)
   - [Show Region Direction](view-show-region-direction)
   - [Show Curve Direction](view-show-curve-direction)
