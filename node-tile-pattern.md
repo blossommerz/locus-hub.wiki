@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Tile Pattern (node)
+<h1><img src="images/icons/node-tile-pattern.png" width="60" alt="Tile Pattern node icon">&nbsp;&nbsp;&nbsp;Tile Pattern (node)</h1>
 
 *Write a pattern out as text and get back the index list that places it.*
 
