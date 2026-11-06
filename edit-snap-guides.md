@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Snap to Guides
 
-< Previous: [Snap to Intersections](edit-snap-intersections) | Next: [View](menu-view) >
+< Previous: [Snap to Intersections](edit-snap-intersections) | Next: [Snap to Grid](edit-snap-grid) >
 
 # Modeling Menus
 
@@ -21,4 +21,4 @@ A toggle, not a one-off. Turn it on and it stays on for every draw and every dra
 
 Guides are the scaffolding you lay down before you draw: a center line, an axis, a spacing to repeat against. Snapping is what makes them worth laying down, because a point that lands on a guide really is on it, not near it.
 
-< Previous: [Snap to Intersections](edit-snap-intersections) | Next: [View](menu-view) >
+< Previous: [Snap to Intersections](edit-snap-intersections) | Next: [Snap to Grid](edit-snap-grid) >
