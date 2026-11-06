@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Ungroup
 
-< Previous: [Group](edit-group) | Next: [Copy](edit-copy) >
+< Previous: [Group](edit-group) | Next: [Cut](edit-cut) >
 
 # Modeling Menus
 
@@ -39,4 +39,4 @@ Worth saying on this page because ungrouping is when people discover it. A group
 
 So ungrouping cannot break a construction. Whatever was built on the members is still built on the members, and it does not notice that the folder around them is gone.
 
-< Previous: [Group](edit-group) | Next: [Copy](edit-copy) >
+< Previous: [Group](edit-group) | Next: [Cut](edit-cut) >
