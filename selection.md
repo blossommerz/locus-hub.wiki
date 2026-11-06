@@ -43,6 +43,17 @@ across it, and Select All all pass it by, so a locked background or reference
 shape never gets swept into a selection you didn't mean. To get it back, unlock
 it from its row in the [Layers panel](layers-panel#locking-objects).
 
+### Selecting a group takes what is inside it
+
+Select a group and you get **what the [Layers panel](layers-panel) draws inside
+it**, points included. If the panel shows points as children of a group, clicking
+the group selects those points along with everything else, so a group comes away
+as the whole thing the list shows.
+
+This is not the same as Select Children, below, which follows dependency rather
+than the list. A group is a folder, so Select Children on one still gives you
+nothing.
+
 ## Smart selection commands
 
 Beyond clicking, Locus can work out a meaningful selection for you. These live in
