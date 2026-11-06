@@ -66,8 +66,9 @@ open the group first.
   [Unhide All](edit-unhide-all) brings them back.
 - **The style comes from the backmost spline** in a multi-spline union, the rule
   Make Compound already uses.
-- **A locked spline stops the whole command** rather than being quietly left out,
-  the answer Make Compound and Release both give.
+- **A locked spline stops the whole command**, *"that spline is locked"*,
+  rather than being quietly left out, the answer Make Compound and Release
+  both give.
 - **It is one way.** A compound's sub-splines lose the names and styles Release
   would have handed back, because the merged outline corresponds to no one
   sub-spline. Undo is the way back, and the only way back. The command says so
@@ -75,9 +76,11 @@ open the group first.
 
 ## What it turns down
 
-A **plain spline** is refused by name. It has one outline and that outline is
-already exactly what is drawn, so there is nothing worked out for the command to
-commit.
+- **A plain spline** is refused by name: *"only a compound spline or a boolean
+  can be flattened"*. It has one outline, and that outline is already exactly
+  what is drawn, so there is nothing worked out for the command to commit.
+- **Nothing selected** is told what to pick: *"Select a compound spline or a
+  boolean to flatten."*
 
 ## Related
 
