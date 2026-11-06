@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Series
 
-< Previous: [Switch](node-switch) | Next: [Collect](node-collect) >
+< Previous: [Switch](node-switch) | Next: [Nearest Value](node-nearest-value) >
 
 # Node Library
 
@@ -32,7 +32,7 @@
 
 A list travels on a **thick wire**. That's what makes index-driven, parametric-count patterns possible - change **Count** and the whole pattern scales.
 
-< Previous: [Switch](node-switch) | Next: [Collect](node-collect) >
+< Previous: [Switch](node-switch) | Next: [Nearest Value](node-nearest-value) >
 
 ## Related
 
