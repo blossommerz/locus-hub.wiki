@@ -53,6 +53,8 @@ the way out, rather than arriving as a long run of short straight segments.
 
 Each shape keeps its **own stroke width** in the file, in millimeters, so a drawing whose line weights vary comes out looking the way it does on screen - a heavy outline stays heavy next to a fine one. This holds for the model window, where each object's stroke width is its own, and for a [single node's export](#exporting-a-single-nodes-output), where the widths a [Style](node-style) node sets per object - including widths driven by a field - travel with each shape. A shape that has no width of its own takes the export's default width.
 
+**A width of zero is a different request.** Zero switches the stroke off, so a filled shape carrying a width of zero exports as its fill alone. Absent and zero do not mean the same thing: absent takes the export's default width, and zero says there is no stroke to write.
+
 ## Groups and layers in the file
 
 Your structure carries into the export: a group becomes a nested `<g>` in the SVG, tucked inside its layer, so the file opens with the same hierarchy you built rather than a flat pile of paths. And it isn't only closed shapes - **points** come across as small circle marks, and **dimensions export too** (see below).
@@ -79,7 +81,7 @@ You don't have to realize a node onto the drawing first to export it. Right-clic
 
 ## Hairline-black export
 
-For a purely vector destination, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke color, and stroke weight and comes out as a single thin **black hairline** - the form a downstream vector toolchain expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike.
+For a purely vector destination, turn on **Hairline-black export** in Settings - it covers both **SVG and DXF**. With it on, every exported path drops its fill, stroke color, and stroke weight and comes out as a single thin **black hairline** - the form a downstream vector toolchain expects, rather than your on-screen inks. It applies to the whole-model export and a [single node's export](#exporting-a-single-nodes-output) alike. A contour whose stroke is switched off comes through as a hairline too, since the setting supplies the ink rather than reading what each shape carries.
 
 < Previous: [Saving & opening](save-open) | Next: [Exporting DXF](export-dxf) >
 
