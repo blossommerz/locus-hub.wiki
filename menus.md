@@ -17,7 +17,7 @@ Locus uses a standard **native menu bar** - at the top of the screen on macOS, o
 
 When the Modeling window is focused, the menu bar reads:
 
-**App | File | Edit | View | Draw | Construct | Combine | Transform | Select | Window**
+**App | File | Edit | View | Draw | Construct | Combine | Transform | Select | Nodes | Help**
 
 A few things worth knowing:
 
@@ -26,6 +26,7 @@ A few things worth knowing:
 - **Open Recent** under File lets you jump back into designs you've worked on lately.
 - **Draw, Construct, and Combine** hold the drawing and geometry tools (points, lines, circles, arcs, rectangles; perpendiculars, midpoints, intersections; regions, fills, and booleans). Draw also holds the [compass & straightedge](compass-straightedge) construction tools.
 - **Select** gathers the selection commands: Select All, Deselect, Inverse, and the "Same" submenu for picking everything that shares a type, color, source, or radius.
+- **Nodes is not a list of nodes.** It holds the node editor's **placement** - Docked, Separate Window or Closed - with one of the three always checked. See [the Nodes menu](menu-nodes).
 
 ## Nodes menus
 
