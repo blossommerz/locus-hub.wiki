@@ -235,6 +235,7 @@ their own.
 - [Cut Spline](edit-cut-spline): the palette form, and what cutting does to open and closed splines.
 - [Close Spline](edit-close-spline): the palette form, which takes the selected anchor.
 - [Convert to Spline](edit-convert-to-spline): the palette form, which takes a whole selection.
+- [Booleans on splines](splines#booleans-on-splines): the four buttons in the tool sidebar, and which of them stay live.
 - [The Layers panel](layers-panel): where a group's lock lives.
 
 < Previous: [Splines](splines) | Next: [Segments](segments) >
