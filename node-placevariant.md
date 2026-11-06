@@ -26,6 +26,7 @@ Wire a Random Per-Point field into Index for a different variant per site (a til
 - **Points** (point): the target sites; one member lands on each.
 - **Index** (any): which member to stamp (0-based, wraps); a number, a field for a per-site draw, or a **list** (one index per site).
 - **Base Point** (point): the spot on the chosen member that lands on each site; defaults to its centroid.
+- **Register** (any): what each placed member lines up by. By default a member is registered from the collection as a whole, so an arrangement of several pieces keeps that arrangement when it is placed. The other mode registers each member by **the center of its own bounding box**, which is what you want when each member should sit centered on its own cell. That center is the middle of the box, not a centroid; for anything but a symmetric shape the two are different points.
 - **Rotation** (any): spin about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
 - **Scale** (any): resize about the base before the move; a number, a value field sampled where the copy lands, or a **list** (one per copy).
 
