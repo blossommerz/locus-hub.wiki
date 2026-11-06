@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Cut (command)
+<h1><img src="images/icons/cmd-edit-cut.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Cut (command)</h1>
 
 *Take the selected stretch of a spline out, and hold it for Paste.*
 
