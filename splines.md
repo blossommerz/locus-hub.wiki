@@ -97,6 +97,15 @@ One more case where the app corrects itself. Move both handles of a smooth
 anchor so they are no longer in line through it, and the anchor becomes a
 corner. The label never sits over a visible kink.
 
+**An anchor that arrives out of line is brought into line instead.** Where a
+spline comes in as stored data rather than from a drag, a smooth anchor whose
+handles are not in line is made collinear: the handles move and the label
+stays. It is the same rule reached from the other side, since smooth means in
+line through the anchor. A drawing made before this has it applied the first
+time it goes through [Mirror](transform-mirror), or a compound in it is
+[released](edit-compound-paths), so a shape whose stored kink was wide enough
+to see will visibly settle at that moment.
+
 ## Selection goes down a level
 
 <p align="center"><a href="images/diagrams/spline-selection-states.png"><img src="images/diagrams/spline-selection-states.png" width="100%" alt="Three panels showing the same two splines, each spline three anchors with a pair of handles on its middle anchor. In the first both curves are drawn gold and every anchor is hollow, labeled two splines selected. In the second both curves are dark and the middle anchor of the upper spline is filled gold, labeled one anchor selected. In the third both curves are dark and the middle anchor of each spline is filled gold, labeled anchors on both."></a></p>
@@ -127,14 +136,50 @@ Two things sit outside this. An imported path has no anchors and cannot take par
 in any of it, so it keeps its selection color throughout. A **locked** spline
 shows no anchors at all, selected or not.
 
+## Booleans on splines
+
+**Select two or more closed splines and the Booleans panel in the tool sidebar
+has four buttons.** With anything else selected it says so rather than offering
+them: *"Select two or more closed splines to use the booleans."*
+
+- **Union** is one spline covering everything the selected splines cover.
+- **Intersect** is one spline covering only what all of them share.
+- **Difference** is the first spline you selected with the others taken out of it.
+- **Split** divides the selected splines against each other into every face they
+  make, and hands them back as a group of separate splines.
+
+**Three of the four stay live.** Union, Intersect and Difference are results that
+track what they were built from, so editing an input changes the result, and
+[Flatten](flatten) is what commits one when you want it fixed. **Split is a
+one-shot**: it bakes, and the way to redo it is to run it again. Either way the
+splines you started with are hidden rather than deleted.
+
+**Difference is the one that reads your selection order.** It takes the spline
+you selected first as the base and removes the rest from it. Nothing else in the
+set cares which you picked first.
+
+**Shapes meant to touch are welded before a boolean reads them.** Two shapes
+drawn to share an edge, whose shared points sit a hair apart, used to come back
+from a union as one shape with a seam down the middle. They come back as one
+shape now. The tolerance scales with the size of what is being combined, so a
+small piece and a large panel are both read sensibly.
+
+**A result keeps the ink of whatever was in front.** Difference keeps the base
+spline's style, Union and Intersect keep the topmost, and Split gives every face
+the style of whatever was in front of it.
+
+**These are not the region booleans.** [Regions and booleans](regions-booleans)
+has a set of its own that works on regions. Any object can be converted to a
+spline, so the spline set is the general one.
+
 ## What a spline is not, yet
 
 A spline has **no construction points of its own**. It adds nothing to Select
 Free Points, and nothing else in the drawing can attach to it: no crossing with
 a spline, no point riding along one, no tangent at a point on one.
 
-A spline is not a direct boolean input. [Align and Distribute](align-distribute)
-do reach it, working within one spline on its pieces.
+[Align and Distribute](align-distribute) do reach a spline, working within one
+spline on its pieces.
 
 ## Related
 
@@ -142,6 +187,7 @@ do reach it, working within one spline on its pieces.
 - [The spline menu](spline-menu): the commands that edit one, and where to find them.
 - [Convert to Spline](edit-convert-to-spline): making an editable spline from an import, a circle, a region or an arc.
 - [Selecting objects](selection): selecting anchors and handles, across one spline or several.
+- [Regions and booleans](regions-booleans): the other boolean set, the one that works on regions.
 - [The Layers panel](layers-panel): how a spline and a path are told apart in the list.
 
 < Previous: [Rectangles & squares](rectangles) | Next: [The spline menu](spline-menu) >
