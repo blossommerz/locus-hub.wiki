@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Measure Each (node)
+<h1><img src="images/icons/node-measure-each.png" width="60" alt="Measure Each node icon">&nbsp;&nbsp;&nbsp;Measure Each (node)</h1>
 
 *One number per item, with the total, the smallest and the largest alongside.*
 
