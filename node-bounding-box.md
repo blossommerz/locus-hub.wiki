@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Bounding Box
 
-< Previous: [Radius](node-radius) | Next: [Math](node-math) >
+< Previous: [Radius](node-radius) | Next: [Measure Each](node-measure-each) >
 
 # Node Library
 
@@ -50,7 +50,7 @@ Each edge segment has a direction, and it is always the way you would read it: *
 - **Find the middle.** Center gives you a rotation pivot or a place to put a label without drawing any construction for it.
 - **Read the size.** Width and Height are plain numbers, so they can drive a [Slider](node-slider) range, feed [Math](node-math), or just be read off in [Inspect](node-data-box).
 
-< Previous: [Radius](node-radius) | Next: [Math](node-math) >
+< Previous: [Radius](node-radius) | Next: [Measure Each](node-measure-each) >
 
 ## Related
 
