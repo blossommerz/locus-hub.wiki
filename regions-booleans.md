@@ -41,6 +41,16 @@ The three boolean operations combine regions, and every result comes back as **e
 - **Intersect** keeps only the area two shapes share.
 - **Difference** subtracts: it returns the first shape minus the rest.
 
+**A result keeps the ink of whatever was in front.** Difference keeps the base
+shape's style and the others keep the topmost. A boolean used to be able to come
+back unstyled, leaving you to re-ink it.
+
+**There are two boolean sets, and this is the one for regions.** A second set
+lives in the tool sidebar and works on splines, and since any object can be
+converted to a spline, that is the general one. See
+[Booleans on splines](splines#booleans-on-splines) for what it offers and which
+of its results stay live.
+
 ### Working across a list
 
 Intersect and Difference are **list-aware**, which makes clipping a whole pattern to one shape a single step.
