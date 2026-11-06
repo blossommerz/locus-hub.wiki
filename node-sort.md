@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Sort
 
-< Previous: [Shift](node-shift) | Next: [Select Range](node-keep-range) >
+< Previous: [Shift](node-shift) | Next: [Reorder by Location](node-reorder-by-location) >
 
 # Node Library
 
@@ -54,7 +54,7 @@ X, Y, Radius and Angle do not use a bounding box, and not a true area centroid e
 
 That is usually what you expect, and once it is not: a **full circle** is one closed arc whose start and end sit at the same place on the rim, so it reduces to a point on its rim rather than its center. Two concentric circles therefore do not tie, and a ring of circles sorts by where each one's rim point falls, not by where its center is.
 
-< Previous: [Shift](node-shift) | Next: [Select Range](node-keep-range) >
+< Previous: [Shift](node-shift) | Next: [Reorder by Location](node-reorder-by-location) >
 
 ## Related
 
