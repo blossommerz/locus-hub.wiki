@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Normalize (node)</h1>
+<h1><img src="images/icons/node-normalize.png" width="60" alt="Normalize node icon">&nbsp;&nbsp;&nbsp;Normalize (node)</h1>
 
 *Scale a list of values into 0 to 1 - the smallest becomes 0, the largest becomes 1. A list with no spread comes out all zeros.*
 
