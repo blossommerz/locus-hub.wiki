@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Show Bounding Box (command)
+<h1><img src="images/icons/cmd-view-show-bounding-box.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Show Bounding Box (command)</h1>
 
 *Transform handles around a selection of anchors.*
 
