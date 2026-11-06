@@ -58,6 +58,10 @@ node graph**, the **model window owns the construction**, and each only broadcas
 side. Add a slider in the node window and watch the model react; draw a point in the
 model window and the node graph sees it.
 
+**Every preference reaches the other window, both ways.** Set one in either window
+and both follow, so a setting changed in the node window takes hold in the model
+window without being set twice. See [Preferences](preferences).
+
 ## Good to know
 
 - The **File** menu lives only on the model window: it owns the document, so there's
