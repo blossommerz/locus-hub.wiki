@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Reorder by Location (node)
+<h1><img src="images/icons/node-reorder-by-location.png" width="60" alt="Reorder by Location node icon">&nbsp;&nbsp;&nbsp;Reorder by Location (node)</h1>
 
 *Put points into reading order, so a pattern written out by hand lands where it was written.*
 
