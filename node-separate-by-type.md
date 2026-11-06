@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Separate by Type (node)</h1>
+<h1><img src="images/icons/node-separate-by-type.png" width="60" alt="Separate by Type node icon">&nbsp;&nbsp;&nbsp;Separate by Type (node)</h1>
 
 *Split geometry into its loose points, open curves, and closed regions.*
 
