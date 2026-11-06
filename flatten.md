@@ -82,12 +82,28 @@ open the group first.
 - **Nothing selected** is told what to pick: *"Select a compound spline or a
   boolean to flatten."*
 
+## Flatten as Drawn, a different command
+
+**Flatten as Drawn reduces a selection to the shapes the canvas actually shows.**
+Every fill and every stroke becomes a filled shape, what an upper shape covers is
+taken out of the ones beneath it, and where a see-through ink lies over another
+the blend you can see becomes a shape of its own. The originals are hidden rather
+than deleted, as they are for Flatten itself.
+
+**Nothing in the result overlaps anything else**, and that is the point of it.
+Two filled shapes that share an edge carry that edge twice over, once for each
+shape. After this pass every boundary in the drawing is there exactly once.
+
+It is in the command palette. [Expand](expand-strokes) also turns ink into
+shapes, but it does not take away what one shape covers in another. That
+removal is what this command adds.
+
 ## Related
 
 - [Compound paths](edit-compound-paths): what a compound's pieces draw, and Release, which is the other direction.
 - [Convert to Spline](edit-convert-to-spline): the same answer for a boolean, and the way to make a circle or a region editable.
 - [Regions & booleans](regions-booleans): where a boolean comes from.
 - [Unhide All](edit-unhide-all): how the sources come back.
-- [Expand Strokes](expand-strokes): the other command that makes a drawn shape into geometry.
+- [Expand](expand-strokes): the other command that makes a drawn shape into geometry, one object at a time.
 
 < Previous: [Regions & booleans](regions-booleans) | Next: [Expand Strokes](expand-strokes) >
