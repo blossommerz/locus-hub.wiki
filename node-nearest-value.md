@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Nearest Value (node)
+<h1><img src="images/icons/node-nearest-value.png" width="60" alt="Nearest Value node icon">&nbsp;&nbsp;&nbsp;Nearest Value (node)</h1>
 
 *Snap a number to the closest entry in a list, and report which entry it was.*
 
