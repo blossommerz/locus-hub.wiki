@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Closest Points (node)</h1>
+<h1><img src="images/icons/node-closest-points.png" width="60" alt="Closest Points node icon">&nbsp;&nbsp;&nbsp;Closest Points (node)</h1>
 
 *Where two things come nearest: a point on each, and the distance between them. A region measures to its outline, including from inside it.*
 
