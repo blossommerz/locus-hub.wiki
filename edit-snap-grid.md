@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Snap to Grid (command)
+<h1><img src="images/icons/cmd-edit-snap-grid.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Snap to Grid (command)</h1>
 
 *Snap points onto the grid lattice while drawing and dragging.*
 
