@@ -29,6 +29,8 @@ leaves the other alone.
 It runs over the whole selection in one undo step, and the new splines become
 the selection, so whatever you converted for is the next thing you act on.
 
+**The new splines arrive named and numbered**, in the standard scheme, rather than as unnamed objects to find and label yourself.
+
 ## Pieces that meet end to end come out as one spline
 
 Where pieces meet end to end they **join**, across objects and within one. A
