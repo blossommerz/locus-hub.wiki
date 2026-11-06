@@ -26,6 +26,10 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 
 - **Region** (region): A and B merged into one region.
 
+**A list in is one shape out.** Given a list of shapes rather than two wired
+sockets, the node folds the whole list into a single union rather than handing
+back the first item.
+
 ## What it is for
 
 Fuses overlapping regions into one. Where they overlap the shared boundary disappears, so what comes out has a single outline rather than two stacked shapes.
