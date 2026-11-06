@@ -46,7 +46,9 @@ The palettes are authored **twice** - once for a light ground, once for a dark o
 
 Click a swatch to ink the current selection. With **nothing** stylable selected, the swatch you pick becomes **sticky** - new geometry takes it. But when you *do* have something selected and its objects agree on one style, new geometry inherits **that** instead, so what you draw matches what's already there. Clearing the selection reverts to the sticky swatch.
 
-The sticky swatch starts as **Graphite 4H**, the lightest pencil grade. That is what a fresh install draws with, and File > New puts it back every time - a new design always begins on Graphite 4H no matter which palette or swatch you were using before.
+**Nothing is sticky until you pick something.** A fresh install has no swatch selected at all. The panel still opens on the Graphite palette, so there is something to look at, but no slot in it is active and nothing is waiting to ink what you draw. **File > New clears the sticky swatch** rather than setting it back to a grade, and a stored choice the app cannot read leaves you with none rather than falling back to one.
+
+The reason is worth saying, because the old behavior looks like the safer one: a swatch you did not choose silently decides what your first stroke looks like, and on a dark ground it decided wrong.
 
 ## The block is headed Style
 
