@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Group by Shape
 
-< Previous: [Select by Condition](node-select-by-condition) | Next: [Dedupe](node-dedupe) >
+< Previous: [Select by Condition](node-select-by-condition) | Next: [Group by Style](node-group-by-style) >
 
 # Node Library
 
@@ -33,7 +33,7 @@ Two regions are the same shape when their boundaries are **congruent** - the sam
 - **Mirror** on -> left- and right-handed versions group together.
 - **Angle** on -> every rotation of a shape groups together; off -> each orientation is its own group.
 
-< Previous: [Select by Condition](node-select-by-condition) | Next: [Dedupe](node-dedupe) >
+< Previous: [Select by Condition](node-select-by-condition) | Next: [Group by Style](node-group-by-style) >
 
 ## Related
 
