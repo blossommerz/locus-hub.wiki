@@ -84,7 +84,9 @@ Type `help` for the shell's own commands, `describe` for the list of what the ap
 
 This is worth knowing before you type anything that changes the drawing.
 
-- **One typed line is one undo step.**
+- **One typed line is one undo step**, however much that line makes. A single
+  `model spline` places a whole spline, and one undo takes the whole spline
+  back rather than an anchor at a time.
 - **A whole pasted block is one undo step**, not one per line.
 - **If any line in a paste fails, nothing in the paste is kept.** The whole block rolls back.
 - **A command that only reads makes no undo step at all.**
