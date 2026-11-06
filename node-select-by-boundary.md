@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Select by Boundary (node)</h1>
+<h1><img src="images/icons/node-select-by-boundary.png" width="60" alt="Select by Boundary node icon">&nbsp;&nbsp;&nbsp;Select by Boundary (node)</h1>
 
 *Keep the items a closed loop encloses. Enclosed keeps only what is wholly inside; turn it off to keep what the loop touches as well.*
 
