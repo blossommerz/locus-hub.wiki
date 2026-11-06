@@ -19,6 +19,8 @@ Select segments, arcs, circles, lines and rays that cross each other, and Locus 
 
 Adjacent faces **share their points and edges**, so the result is a proper subdivision rather than a stack of separate shapes that happen to touch. Move one of the original curves and every face that touches it updates together, with no gap opening along the shared edge.
 
+**Every face arrives named and numbered.** The regions come back carrying names in the standard scheme rather than as unnamed shapes, so they can be found in the [Layers panel](layers-panel) and referred to afterward without being labeled by hand first.
+
 < Previous: [Paint Region](combine-paint) | Next: [Union](combine-union) >
 
 ## Related
