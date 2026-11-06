@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-# Group by Style (node)
+<h1><img src="images/icons/node-group-by-style.png" width="60" alt="Group by Style node icon">&nbsp;&nbsp;&nbsp;Group by Style (node)</h1>
 
 *Sort geometry into groups that are inked the same - each group its own list branch.*
 
