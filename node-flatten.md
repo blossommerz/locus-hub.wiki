@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Flatten (node)</h1>
+<h1><img src="images/icons/node-flatten.png" width="60" alt="Flatten node icon">&nbsp;&nbsp;&nbsp;Flatten (node)</h1>
 
 *Drop the list structure, and leave the geometry alone. The inverse of [Collect](node-collect).*
 
