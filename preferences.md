@@ -20,6 +20,10 @@ Locus keeps a small set of preferences that shape how the app looks and behaves 
 > **Confirm against the build**
 > The preferences system is still being built out. Expect the list of settings to grow, and confirm the exact options against the version you're running.
 
+**A preference set in either window reaches the other.** The model window and the
+node window share every setting, both ways, so there is no need to set one twice.
+See [Two-window mode](two-window).
+
 ## Settings is organized into sections
 
 The Settings dialog groups its rows into named sections, listed down the left side - click one to see just its rows, so nothing on this page is a long scroll:
