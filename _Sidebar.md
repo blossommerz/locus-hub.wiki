@@ -300,6 +300,7 @@
     - [Select Alternating](node-select-alternating)
     - [Select by Condition](node-select-by-condition)
     - [Group by Shape](node-group-by-shape)
+    - [Group by Style](node-group-by-style)
   - **Clean up**
     - [Dedupe](node-dedupe)
     - [Weld Vertices](node-weld-vertices)
