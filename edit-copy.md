@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Edit](menu-edit) > Copy
 
-< Previous: [Ungroup](edit-ungroup) | Next: [Paste](edit-paste) >
+< Previous: [Cut](edit-cut) | Next: [Paste](edit-paste) >
 
 # Modeling Menus
 
@@ -23,7 +23,7 @@ This is the Modeling window's clipboard. The Nodes window has its own, so copyin
 
 **Shortcut:** Cmd-C, or Ctrl-C on Windows.
 
-< Previous: [Ungroup](edit-ungroup) | Next: [Paste](edit-paste) >
+< Previous: [Cut](edit-cut) | Next: [Paste](edit-paste) >
 
 ## Related
 
