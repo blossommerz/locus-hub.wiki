@@ -194,6 +194,60 @@ Every parameter below carries its type in brackets.
 > **`--sides` runs from 3 to 1000**, and a value outside that is refused with the
 > range in the message rather than quietly clamped to the nearest end.
 
+## Splines and anchors
+
+*All of these change the document.*
+
+**A handle can be written as a percentage of its span.** That percentage is the
+same number the [Fit Curve](fit-curve) panel shows, so a script can type what
+the panel just told you, and `55%` comes out a circular arc. The other two
+forms are an angle with a length, `135,5`, and a plain length, `5`.
+
+**An anchor is named by its number along the spline.** `--index` is that number.
+`--sub` says which piece of a compound spline to count along, and defaults to
+the first piece, so a spline of one piece never needs it. Every one of the
+anchor commands takes it.
+
+**Holding the curve and letting it move are separate names**, as they are
+everywhere else on this page. `model remove-anchor` takes an anchor out and lets
+the curve move. `model dissolve-anchor` takes the same anchor out and holds the
+curve, refitting its neighbors around the gap, and reports how far the curve
+moved in spite of that.
+
+**An end anchor has one neighbor rather than two**, so the commands that work
+from both sides of an anchor refuse it and say which anchor they mean. An end
+anchor cannot be dissolved, and it cannot be slid, because there is no span on
+one side to look along.
+
+<table>
+<thead><tr><th align="left" width="33%">Command</th><th align="left" width="33%">Parameters</th><th align="left" width="34%">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;spline</code></td><td nowrap valign="top"><strong>--anchor</strong>&nbsp;[text,&nbsp;one&nbsp;per&nbsp;anchor]<br>--closed&nbsp;[true&nbsp;or&nbsp;false]<br>--name&nbsp;[text]</td><td valign="top">Places a whole spline in one line. Each <code>--anchor</code> is a coordinate, and may carry <code>smooth</code> or <code>corner</code> and an <code>in:</code> or <code>out:</code> handle with it. Repeat it once per anchor. A closed spline needs three anchors at least: two would double back along themselves.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;convert-to-spline</code></td><td nowrap valign="top"><strong>--members</strong>&nbsp;[list&nbsp;of&nbsp;objects]<br>--name&nbsp;[text]</td><td valign="top">Turns curves that are already in the drawing into splines, and names and numbers what it makes. See <a href="edit-convert-to-spline">Convert to Spline</a>.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;insert-anchor</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--span</strong>&nbsp;[text]<br><strong>--at</strong>&nbsp;[text]<br>--sub&nbsp;[number]</td><td valign="top">Adds an anchor partway along a span and <strong>leaves the curve exactly as it was</strong>, refitting the handles around the new anchor rather than reshaping the spline under it.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;remove-anchor</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--index</strong>&nbsp;[number]<br>--sub&nbsp;[number]</td><td valign="top">Takes an anchor out and lets the curve move to suit what is left.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;dissolve-anchor</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--index</strong>&nbsp;[number]<br>--sub&nbsp;[number]<br>--max-deviation&nbsp;[number]</td><td valign="top">Takes an anchor out and <strong>holds the curve</strong>, refitting its two neighbors. It reports how far the curve changed, and <code>--max-deviation</code> refuses a refit worse than a limit you set rather than accepting it quietly. An end anchor cannot be dissolved.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;anchor-kind</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--index</strong>&nbsp;[number]<br><strong>--kind</strong>&nbsp;[corner&nbsp;or&nbsp;smooth]<br>--sub&nbsp;[number]</td><td valign="top">Makes an anchor a corner or a smooth one. Smooth is a shape rather than a label, so asking for it brings the two handles into line instead of only recording the word.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;anchor-handle</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--index</strong>&nbsp;[number]<br><strong>--side</strong>&nbsp;[text]<br><strong>--handle</strong>&nbsp;[text]<br>--sub&nbsp;[number]<br>--mirror-length&nbsp;[true&nbsp;or&nbsp;false]</td><td valign="top">Sets one handle long after the spline was drawn, in any of the three forms above, or <code>clear</code> to hand that handle back to the solver. On a smooth anchor the far handle swings to match, as it does under the cursor.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;nudge-anchor</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--index</strong>&nbsp;[number,&nbsp;repeatable]<br><strong>--by</strong>&nbsp;[text]<br>--sub&nbsp;[number]</td><td valign="top">Shifts an anchor by a step, with the handles around it scaling, so the curve keeps its shape rather than being dragged out of it. Several <code>--index</code> values move together in one call.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;move-anchor</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--index</strong>&nbsp;[number]<br><strong>--to</strong>&nbsp;[coordinate]<br>--sub&nbsp;[number]<br>--keep-handles&nbsp;[true&nbsp;or&nbsp;false]</td><td valign="top">Sends an anchor straight to a position.</td></tr>
+<tr><td nowrap valign="top"><code>model&nbsp;slide-anchor</code></td><td nowrap valign="top"><strong>--ref</strong>&nbsp;[object]<br><strong>--index</strong>&nbsp;[number]<br><strong>--to</strong>&nbsp;[text]<br>--sub&nbsp;[number]</td><td valign="top">Slides an anchor onto the nearest <strong>extreme</strong> or <strong>inflection</strong> of a span it sits on, and <code>--to</code> names which of the two to look for. It refuses when neither span has one and when the anchor is already there: a straight span has neither, and a span bending one way only has no inflection. See <a href="add-extremes">Add Extremes</a>.</td></tr>
+</tbody>
+</table>
+
+> [!WARNING]
+> **A handle with a number missing is read as a zero**, rather than refused, and
+> the command reports success. `135,` gives a length of 0, `,5` an angle of 0,
+> and a handle of a single space gives a length of 0. `135,5,9` keeps the first
+> two numbers and drops the third. Write each handle out in full rather than
+> leaving the command to catch a typo.
+
+> [!NOTE]
+> **A lock holds against a script.** An anchor edit sent from a script is
+> refused on a locked spline, and a lock on a group the spline belongs to counts
+> as well, so a lock protects a drawing from both directions rather than from
+> the window alone.
+
 ## Regions and booleans
 
 *All of these change the document.*
@@ -235,6 +289,12 @@ Two forms read an object instead, and follow it as it changes:
 </tbody>
 </table>
 
+> [!NOTE]
+> **The arrowheads are set in the window, not from a script.** A dimension's
+> **Heads** - the style, whether each end carries one, and the size - cannot be
+> written by a command, though a dimension's other properties can. See
+> [Dimensions](dimensions).
+
 ## Labels
 
 *Changes the document.*
@@ -245,6 +305,44 @@ Two forms read an object instead, and follow it as it changes:
 <tr><td nowrap valign="top"><code>model&nbsp;label</code></td><td nowrap valign="top"><strong>--from</strong>&nbsp;[point]<br><strong>--to</strong>&nbsp;[point]<br><strong>--text</strong>&nbsp;[text]<br>--size&nbsp;[number]<br>--name&nbsp;[text]</td><td valign="top">A text box on two corner points. The corners are borrowed, not owned, so deleting the label leaves them and anything built on them. Two points in line are refused by name, since a box with no width or height could not be seen or picked. Empty text is allowed, as it is in the window.</td></tr>
 </tbody>
 </table>
+
+## Fill and stroke
+
+*Changes the document.*
+
+**A script can finish a drawing rather than leave it in outline.** `model style`
+inks objects you name, and it reads the same properties the
+[Style node](node-style) does, so a drawing inked from a script and one inked in
+the node graph come out the same.
+
+<table>
+<thead><tr><th align="left" width="33%">Command</th><th align="left" width="33%">Parameters</th><th align="left" width="34%">What it does</th></tr></thead>
+<tbody>
+<tr><td nowrap valign="top"><code>model&nbsp;style</code></td><td nowrap valign="top"><strong>--targets</strong>&nbsp;[list&nbsp;of&nbsp;objects]<br>--fill&nbsp;[text]<br>--stroke&nbsp;[text]<br>--stroke-width&nbsp;[number]<br>--dash&nbsp;[text]<br>--placement&nbsp;[text]<br>--cap&nbsp;[text]<br>--join&nbsp;[text]<br>--miter-limit&nbsp;[number]<br>--clear&nbsp;[text]</td><td valign="top">Inks the objects named in <code>--targets</code>. A color may carry an alpha, so <code>#cc222280</code> is a translucent red, and <code>none</code> clears a fill or a stroke. <code>--placement</code>, <code>--cap</code>, <code>--join</code> and <code>--miter-limit</code> take the choices the Style node offers.</td></tr>
+</tbody>
+</table>
+
+**A dash is one list rather than two numbers.** `--dash` takes millimeter
+lengths alternating dash and gap, so `2,1` is a 2 mm dash with a 1 mm gap
+between, and `none` is solid. The Style node asks for the dash and the gap
+separately; this is the same setting written as one value.
+
+> [!IMPORTANT]
+> **A width of zero means no stroke.** It does not mean fall back to a default,
+> so a filled shape given a width of zero carries its fill and nothing else.
+> That is the same rule an export follows, which
+> [Export SVG](export-svg) sets out from the file's side.
+
+> [!NOTE]
+> **A style can be set but not read back.** The command writes; there is no
+> command that answers with the fill and stroke an object is carrying. Reading
+> the drawing back is otherwise something a script is good at, so this one is
+> worth knowing before you plan around it.
+>
+> **Choosing a color and clicking an area is still a window task.** The
+> [Fill](combine-fill) and [Paint](combine-paint) tools pick what to ink by where
+> you click, which a script has no pointer to do. `model style` goes the other
+> way: name the objects, and it inks those.
 
 ## Changing what is there
 
@@ -324,7 +422,7 @@ mistake, so a message you learn once is a message you can recognize again.
 
 These are settled, not pending, so there is nothing to wait for.
 
-- **Fill** and **Paint** are window features. Choosing a color and clicking an area is the whole task.
+- **Fill** and **Paint** are window features. Choosing a color and clicking an area is the whole task. `model style` goes the other way and inks objects you can name.
 - **A bend point on a wire.** There is no command to place one. A wire's shape is
   layout rather than meaning, and the two commands that tidy layout, `graph tidy`
   and `graph bus`, do the job a hand-placed bend was reaching for.
