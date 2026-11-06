@@ -7,11 +7,11 @@
 
 <!-- /breadcrumb -->
 
-# Expand Strokes (command)
+# Expand... (command)
 
 *Build the shape a stroke draws, at its own width, as geometry you can work on.*
 
-**Command palette:** Expand Strokes  |  **In depth:** [Style palettes & Re-ink](style-palettes)
+**Command palette:** Expand...  |  **In depth:** [Style palettes & Re-ink](style-palettes)
 
 ## It lives in the command palette
 
@@ -22,8 +22,20 @@ No menu row and no icon, the same as [Flatten](flatten).
 A stroke's **width, placement, joins and caps are drawn and never stored**. The
 band you see on the screen existed nowhere as geometry, so it could not be
 combined with a boolean, offset, measured as an area, or written into an export.
-Expand Strokes builds it: both sides of the stroke at its own width, turned the
+Expand builds it: both sides of the stroke at its own width, turned the
 way its joins turn and ended the way its caps end.
+
+## What the dialog asks
+
+**Expand opens a dialog** rather than running straight away, which is what the
+dots in its name are telling you. It asks three things:
+
+- **Fill** turns each filled area into a filled shape.
+- **Stroke** turns each stroke into the shape it draws, at its own width, with
+  its own joins and caps.
+- **Use Transparency** reads what you can actually see. Where a see-through ink
+  lies over another, the blended color becomes a shape of its own. Leave it off
+  and the overlap stays an overlap.
 
 ## What comes out
 
@@ -40,6 +52,12 @@ way its joins turn and ended the way its caps end.
   each crossing, and a stroke that crosses its own path resolves too.
 - **The original is hidden, not deleted**, the same as
   [Convert to Spline](edit-convert-to-spline).
+- **Everything arrives as one group**, so the pieces of one expansion stay
+  together.
+- **A join that cannot be met is closed with a line.** Where two offset edges
+  did not quite reach each other, the gap between them used to stay open as a
+  hairline. It is closed now, which matters because an open contour is not a
+  boundary.
 
 ## What it turns down
 
