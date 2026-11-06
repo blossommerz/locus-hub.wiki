@@ -7,7 +7,7 @@
 
 <!-- /breadcrumb -->
 
-<h1>Select by Area (node)</h1>
+<h1><img src="images/icons/node-filter-by-area.png" width="60" alt="Select by Area node icon">&nbsp;&nbsp;&nbsp;Select by Area (node)</h1>
 
 *Keep or reject closed regions by area. Points and open curves always pass through to Selected.*
 
