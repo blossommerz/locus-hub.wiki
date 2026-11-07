@@ -47,10 +47,7 @@ leaves: an input's source sits outside the cluster, an output's sits inside it.
 Two sockets that would end up with the same name are numbered, **Geometry 2**, and
 a socket with nothing resolvable to name it after keeps the old `in1` or `out1`.
 
-> [!NOTE]
-> Working in a language other than English, a socket name can read half
-> translated: the node half of the name comes through and the port half does not.
-> It is filed.
+A socket name follows the interface language throughout, so both halves of the name come through in the language you are working in.
 
 **The order is a number, not a position.** Each Input and Output carries an **Order** value, and that number alone decides where its socket sits on the cluster's face, counting from the top. Renumber it and the socket moves. Dragging a node around inside the cluster does not reorder anything; it works the other way round, and [Tidy Layout](organizing) restacks them to match their numbers.
 
