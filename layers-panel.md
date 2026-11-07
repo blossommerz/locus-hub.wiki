@@ -92,7 +92,7 @@ Strokes can be dashed. The **Dashes** control offers presets - Solid, Dashed, Do
 
 ## Renaming
 
-Double-click a row to rename it. If that object is referenced elsewhere - for instance by a node that points back at it - the name updates there too. A name another object already holds is refused and nothing changes: two objects answering to one name would make every reference to that name ambiguous, including a reference in a saved script that worked yesterday.
+Double-click a row to rename it. If that object is referenced elsewhere - for instance by a node that points back at it - the name updates there too. A name another object already holds is refused out loud: the refusal names the object that already answers to it, and what kind of object it is, and the row goes back to the name it had. Two objects answering to one name would make every reference to that name ambiguous, including a reference in a saved script that worked yesterday.
 
 ### A spline's pieces have names of their own
 
