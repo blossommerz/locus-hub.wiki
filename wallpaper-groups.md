@@ -26,13 +26,6 @@ To use one:
 3. Give it its cell vectors, `V1` and `V2`, as **segments** drawn from one shared corner.
 4. Set how many times it repeats across and down.
 
-> [!CAUTION]
-> **The presets named `p3m1` and `p31m` are swapped.** Each one builds the
-> pattern the other is named for. Until that is corrected, a drawing that needs
-> `p3m1` has to be started from the preset labeled `p31m`, and the other way
-> round. Compare a repeat against the figures on
-> [Hexagonal lattice](hexagonal-lattice) before you build on it.
-
 ### Draw the cell vectors as segments
 
 `V1` carries two things at once: the cluster reads its **start** as the lattice origin and
