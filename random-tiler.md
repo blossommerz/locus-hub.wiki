@@ -46,13 +46,6 @@ A tile is often more than one shape - several regions that together make one uni
 
 Just as every wallpaper group ships as a cluster preset, **every one of the 17 groups also ships a `_rand` twin** - `p1_rand`, `pm_rand`, `pgg_rand`, all the way through the hexagonal family `p3m1`, `p31m`, `p6`, and `p6m`. Each twin reuses its group's domain and guides exactly, and swaps only the pattern step: instead of arraying one motif, it scatters a random tile per cell. You drop it in and feed it a **collection** of tiles plus a **seed** instead of a single motif. Each `_rand` cluster comes with its own sample file so you can see it working.
 
-> [!CAUTION]
-> **The presets named `p3m1` and `p31m` are swapped.** Each one builds the
-> pattern the other is named for. Until that is corrected, a drawing that needs
-> `p3m1` has to be started from the preset labeled `p31m`, and the other way
-> round. This reaches the `_rand` twins as well, since each twin
-> reuses its group's domain and guides.
-
 ## Per-copy randomization
 
 Within a single cell, some groups make several copies of a tile - a `p6` cell spins six copies around a point, for instance. By default the whole rosette of six shows the *same* randomly chosen tile. If you'd rather each of the six be chosen independently - six different tiles in one rosette - the **symmetry-variant** nodes handle that: they stamp the group's full set of rotations or mirrors at each site and take a fresh random draw for **every copy**, not just every cell. That moves the variety from per-cell to per-copy, for a richer mix.
