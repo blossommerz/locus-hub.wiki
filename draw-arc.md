@@ -21,6 +21,8 @@ Three clicks: the center, then where the arc starts, then where it ends. Your fi
 
 Which side you come around from decides which of the two arcs you get, the short way or the long way. Swing the other side and you get the rest of the circle instead.
 
+Wind the whole way around and you get a closed circle. A sweep of a full turn is allowed rather than refused, and it comes out as the complete circle in the direction you wound.
+
 The arc stays tied to those points. Move the center and the arc moves with it, and move the start point and the radius changes.
 
 < Previous: [Circle: Through 3 Points](draw-circle-3) | Next: [Straightedge](draw-straightedge) >
