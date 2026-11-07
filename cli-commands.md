@@ -60,7 +60,7 @@ Every parameter below carries its type in brackets.
 | group | The name of a group that already exists. |
 | node | A node in the node graph, by id, label or type. |
 | list of objects | Names separated by commas. |
-| coordinate | A pair of numbers written `x,y`, in document units. This is the one place a raw position is passed. |
+| coordinate | A pair of numbers written `x,y`, in document units, **both written out**. This is the one place a raw position is passed. |
 | number / true or false / text | Plain values. |
 
 > [!WARNING]
@@ -235,12 +235,13 @@ one side to look along.
 </tbody>
 </table>
 
-> [!WARNING]
-> **A handle with a number missing is read as a zero**, rather than refused, and
-> the command reports success. `135,` gives a length of 0, `,5` an angle of 0,
-> and a handle of a single space gives a length of 0. `135,5,9` keeps the first
-> two numbers and drops the third. Write each handle out in full rather than
-> leaving the command to catch a typo.
+> [!NOTE]
+> **Every number in a comma pair has to be written out.** There is no implied
+> zero: `--at 12,` and `--at ,5` are both refused, with a message saying both
+> numbers are needed, and the same holds for `--to`, `--by` and `--from`
+> anywhere in the CLI, and for a handle, so `135,` is refused rather than read
+> as a length of 0. A dash pattern is the exception and still takes any number
+> of values.
 
 > [!NOTE]
 > **A lock holds against a script.** An anchor edit sent from a script is
