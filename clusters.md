@@ -83,14 +83,6 @@ A section is only shown when it has something in it. Saving your own cluster und
 
 The wallpaper-group clusters whose lattice is slanted - p1, p2, cm, cmm, p3, p6, p3m1, p31m, and p6m - expose a **Deskew** input. Set it to **1** or **2** to straighten the repeat block so it sits square to the page rather than following the oblique or hexagonal lattice angle: 1 squares up `V1` (the columns), 2 squares up `V2` (the rows), and 0 leaves the block as the lattice makes it - the same three values as the Deskew pulldown on [Array: Directed](node-array-directed). The eight always-rectangular groups don't offer it, because their block is already square.
 
-> [!CAUTION]
-> **The presets named `p3m1` and `p31m` are swapped.** Each one builds the
-> pattern the other is named for. Until that is corrected, a drawing that needs
-> `p3m1` has to be started from the preset labeled `p31m`, and the other way
-> round. What the two groups are is set out correctly in
-> [Wallpaper groups](wallpaper-groups); it is the pair of labels on the presets
-> that is the wrong way round.
-
 ## Symmetry-group clusters weld their tile edges
 
 Every wallpaper-group cluster (all 17 groups, plain and `rand`) **welds coincident tile edges by default** - the seams where one repeated copy meets the next are dissolved into a single edge rather than left as two overlapping edges sitting on top of each other. That's what keeps a line-based export clean: no doubled lines to trace twice, no gap where floating-point rounding leaves a hairline crack between tiles.
