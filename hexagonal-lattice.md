@@ -23,13 +23,6 @@ Each group is shown as three figures - the **tiling** view (the motif repeated, 
 
 <a href="symmetry-notation"><img src="images/wallpaper-groups/p3_notation.png" width="100%" alt="p3 symmetry elements - 3-fold rotations only: mirror lines, glide lines and rotation centers in international notation"></a>
 
-> [!CAUTION]
-> **The presets named `p3m1` and `p31m` are swapped.** Each one builds the
-> pattern the other is named for. Until that is corrected, a drawing that needs
-> `p3m1` has to be started from the preset labeled `p31m`, and the other way
-> round. The descriptions and figures below are right, so compare a
-> repeat against them before you build on it.
-
 **`p3m1`** - every 3-fold on a mirror line
 
 <a href="images/wallpaper-groups/p3m1_clean.png"><img src="images/wallpaper-groups/p3m1_clean.png" width="100%" alt="p3m1 tiling - every 3-fold on a mirror line: the motif repeated with the fundamental-domain tile tinted and the V1/V2 cell vectors marked"></a>
