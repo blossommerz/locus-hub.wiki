@@ -28,13 +28,6 @@ So the symbol names, in order, the cell type, the strongest rotation, and then t
 - **`pgg`**: primitive, 2-fold, **g**lides both ways and no mirrors at all. Full form `p2gg`.
 - **`p3m1` vs `p31m`**: both are primitive with 3-fold rotation and mirrors, but the *position* of the `m` and the `1` records where those mirrors sit relative to the lattice. In `p3m1` every 3-fold center lies **on** a mirror line; in `p31m` the mirrors run along the cell edges and some 3-fold centers sit **off** them. Same ingredients, different arrangement - and the notation is the only part of the name that tells them apart.
 
-> [!CAUTION]
-> **The presets named `p3m1` and `p31m` are swapped.** Each one builds the
-> pattern the other is named for. Until that is corrected, a drawing that needs
-> `p3m1` has to be started from the preset labeled `p31m`, and the other way
-> round. Nothing here is affected: the notation is what the two groups
-> are, and the swap is in the two labels the app puts on its presets.
-
 That last pair is exactly why the direction *positions* matter: `m1` and `1m` are not the same group.
 
 ## Short form vs full form
