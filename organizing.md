@@ -22,9 +22,24 @@ Wrap a set of nodes in a **Group**: a colored, labeled box drawn behind them tha
 
 ## Relays
 
-A **Relay** is a small pass-through capsule that reroutes and labels a wire without changing its value. Double-click a wire to splice one in, then right-click it to Insert, Rename, or Delete. Use relays to give a long connection a name, or to bend it cleanly around other nodes. A new relay arrives already named after the node feeding it, so splicing one into a long wire labels that connection without you typing anything; rename it when the upstream name is not what you want the wire called.
+A **Relay** is a small pass-through capsule that reroutes and labels a wire without changing its value. Double-click a wire to splice one in, then right-click it to Insert, Rename, Unwire Relay, or Delete Relay. Use relays to give a long connection a name, or to bend it cleanly around other nodes. A new relay arrives already named after the node feeding it, so splicing one into a long wire labels that connection without you typing anything; rename it when the upstream name is not what you want the wire called.
 
 A relay is the one node you cannot add from the node menu - splicing a wire is the only way to make one - which is why it lives here rather than in the [node library](node-library). It carries whatever the wire carries and passes it through unchanged, so adding or removing one never alters a result.
+
+**Unwire Relay and Delete Relay are not the same, on purpose.** Unwire Relay takes
+the relay out of the run and joins what it was carrying straight back together,
+leaving the relay on the canvas to drop onto another wire; it is the relay-sized
+twin of [Unwire a node](#unwire-a-node). Delete Relay removes the relay and the
+wires touching it, so whatever it fed is left unwired. A tie taken out of a run of
+wire not closing the gap is the distinction rather than a fault: both behaviors
+exist because both are wanted.
+
+Unwire Relay refuses in two cases. **It will not cut a run it cannot put back
+together:** a relay carries anything, so it can sit between a source and an input
+that would refuse each other directly, and unwiring it there would leave the
+consumer unwired, which is Delete Relay's job. Nothing happens instead. **A lock
+refuses it** as well, on the relay itself or on either end of a wire it would cut,
+the same rule that stops a delete.
 
 ## Buses
 
@@ -115,5 +130,7 @@ Right-click a node and choose **Disable** to bypass it without deleting it. A di
 **Unwire** pulls a node out of a wire without deleting it: whatever feeds the node's first input is joined straight to its first output's destinations, so the flow closes up as if the node had stepped aside. It's the exact inverse of dropping a node onto a wire. You'll find it on a node's right-click menu, next to Disable.
 
 Unwire keeps the node - it only detaches it from the pass-through path, leaving it on the canvas to drag onto another wire rather than rebuild. A source wired into one of its *other* inputs (a Slider on an Offset's Distance, say) travels with it. And the rejoin is type-checked like a hand-drawn wire: if the node's input and output are different types - Length takes geometry and gives a number - its neighbors are left unconnected rather than mis-wired.
+
+A relay has its own version of this, **Unwire Relay**, which rejoins the wire the same way. See [Relays](#relays).
 
 < Previous: [Sliders & number inputs](sliders) | Next: [View menu (Nodes)](menu-node-view) >
