@@ -37,6 +37,12 @@ dots in its name are telling you. It asks three things:
   lies over another, the blended color becomes a shape of its own. Leave it off
   and the overlap stays an overlap.
 
+**Fill and Stroke decide what is handed back, never what takes part.** Resolving an
+item reads the whole of it either way, so a stroke hides what sits under it whether
+or not you asked for the stroke itself. Expanding **the fill alone** gives you the
+fill as you see it, cut back under its own band, rather than the whole disc that was
+never visible.
+
 ## What comes out
 
 - **A closed stroke gives a ring.** An outer boundary and an inner one, and the
@@ -59,6 +65,11 @@ dots in its name are telling you. It asks three things:
   hairline. It is closed now, which matters because an open contour is not a
   boundary.
 
+**The result goes back where its sources were** - the same place in the stack, and
+the same folder they were in. It does not arrive on top of the drawing, so expanding
+the lower of two overlapping shapes leaves the result still underneath the upper
+one.
+
 ## What it turns down
 
 - **A dashed stroke** is refused by name: *"a dashed stroke cannot be expanded
@@ -70,6 +81,10 @@ dots in its name are telling you. It asks three things:
 - **A stroke too wide for its own curve** is refused. Past a certain width a
   side breaks into several pieces, and there is no honest way to pair the halves
   back into one boundary.
+- **A locked object** says it is locked. Each reason carries its own message now
+  rather than all of them reading as nothing to expand.
+- **A selection it can do nothing with** says so rather than going quiet: nothing
+  showing at all, or choices that would keep none of what it made.
 
 ## It is not Illustrator's Expand
 
