@@ -30,6 +30,10 @@ _Inputs grow as you wire them in - this node adds sockets as you connect._
 sockets, the node folds the whole list into a single union rather than handing
 back the first item.
 
+The list is folded **one shape at a time**, which shows up in one case worth knowing:
+a shape that has been reversed now merges with the shapes it overlaps instead of
+canceling against them, so a union no longer comes back with a hole in it.
+
 ## What it is for
 
 Fuses overlapping regions into one. Where they overlap the shared boundary disappears, so what comes out has a single outline rather than two stacked shapes.
