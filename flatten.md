@@ -94,6 +94,20 @@ than deleted, as they are for Flatten itself.
 Two filled shapes that share an edge carry that edge twice over, once for each
 shape. After this pass every boundary in the drawing is there exactly once.
 
+**A hidden shape is not ink.** The command is defined by what the canvas shows, so a
+hidden shape is not taken out of the shapes beneath it and does not come back as a
+tile of its own. Two overlapping squares with the upper one hidden give **one**
+shape, which is what you were looking at. [Expand](expand-strokes) differs here on
+purpose: it resolves each item you **named**, shown or not, because naming a hidden
+object is still naming it.
+
+**The result goes back where its sources were** - the same place in the stack, and
+the same folder they were in, rather than on top of the drawing.
+
+**It says why it refused.** A locked object says it is locked and a dashed stroke
+says dashed, each reason carrying its own message, and a selection it can do nothing
+with says so rather than going quiet.
+
 It is in the command palette. [Expand](expand-strokes) also turns ink into
 shapes, but it does not take away what one shape covers in another. That
 removal is what this command adds.
