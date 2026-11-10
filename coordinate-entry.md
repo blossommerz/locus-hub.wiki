@@ -23,6 +23,20 @@ With the modeling window focused, open the command palette and type a pair of nu
 
 Locus offers a **New Point (40, 25)** command; press **Enter** and it drops a free point there and selects it - one undo step.
 
+## A typed coordinate is exact
+
+A point typed into the palette is created at exactly the numbers you entered. It
+consults nothing nearby and nothing about the zoom, so the same entry lands in the
+same spot whatever the view is doing.
+
+- **It snaps to nothing**, including a point already sitting at those exact
+  numbers. Type a coordinate you have used before and you get a second point
+  there. That is the rule rather than an oversight.
+- **A tool that draws by dragging gets a standalone point instead.** Spline
+  Rectangle, Spline Ellipse and Knife need a press and a release, and a typed
+  coordinate has no release to give. Rotate and Scale still take one for their
+  origin.
+
 ## Your units, not millimeters
 
 The numbers are read in your **current display unit** (set in [Preferences](preferences)) and converted for you. Locus stores all geometry in **millimeters** under the hood, but you never have to think in mm unless that's your working unit - type `1, 0.5` in inches and you get a point one inch over, half an inch up. The preview shows the unit so you can confirm.
