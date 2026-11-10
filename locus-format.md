@@ -29,6 +29,23 @@ Anything your nodes generate is recomputed when you open the file. The stored re
 
 This is why a generated pattern comes back correct even after edits elsewhere in the node graph: the file remembers the recipe, not just the picture.
 
+## A file carries the version that wrote it
+
+**A newer build reads every older drawing. An older build will not read a newer
+one.** Open a drawing saved by a later version and the older app refuses it and
+says so by name: it reports that the file was written by a newer version, and which
+version it reads up to. It does not open it halfway or drop anything quietly.
+
+Going the other way has always been fine. The current build opens every older
+drawing and converts what needs converting on the way in, so a file only ever moves
+forward. Worth knowing if you keep two machines on different builds: save on the
+newer one and the older one will turn the file down.
+
+One visible side effect of the current format: a **node output** holding overlapping
+filled shapes may stack the opposite way round to an older build, because a node
+output follows the stacking of the document now rather than the order the graph
+happened to build it in.
+
 ## The file extension
 
 New designs save with the **`.locus`** extension.
