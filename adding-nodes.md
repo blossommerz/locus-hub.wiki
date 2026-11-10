@@ -45,13 +45,15 @@ For speed, open the command palette and start typing. It searches **everything**
 
 ## Coordinate shorthand: x, y
 
-Type a pair of numbers separated by a comma into the node search and Locus offers a **Point** node at those coordinates. It is the node-graph twin of the modeling palette's [Typing coordinates](coordinate-entry), with three things worth knowing.
+Type a pair of numbers separated by a comma into the node search and Locus offers a **Point** node at those coordinates. It is the node-graph twin of the modeling palette's [Typing coordinates](coordinate-entry), with four things worth knowing.
 
 **Each half is an expression.** The two sides are evaluated, not just parsed, so `+.1, 3/2` is a valid entry and lands a point at (0.1, 1.5). The same arithmetic works here as in a node's number inputs: `+`, `-`, `*`, `/`, with normal precedence.
 
 **Relative mode.** Lead the pair with `+` or `-` while **exactly one Point node is selected** and Locus reads the pair as an offset from that node rather than as world coordinates. Select a Point at (10, 10), type `+5, 0`, and the new Point lands at (15, 10). With nothing selected, or with more than one node selected, a leading sign is simply a negative coordinate and the point is absolute.
 
 **The numbers are millimeters.** This is the one place the node shorthand and the modeling shorthand deliberately differ. The modeling palette reads coordinates in your working unit and converts them; node search does not, because [the node graph is always millimeters](preferences#the-node-graph-is-always-millimeters). Type `25, 0` here and you get 25 mm across, even if you are drawing in inches.
+
+**The point lands exactly where you typed it.** The numbers are taken as stated: the node is created at them and consults nothing nearby, so it does not snap to an existing point at those same coordinates, and the zoom makes no difference. Type a coordinate you have used before and you get a second point there.
 
 > [!TIP]
 > The node search **opens on `+`** as well as on letters and digits, so you can start a relative offset without opening the search first. This matches the modeling palette, which opens on `.`, `+`, and `-`.
