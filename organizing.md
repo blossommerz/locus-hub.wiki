@@ -75,6 +75,14 @@ You can shape a wire by hand:
 - **Drag** a waypoint to reshape the curve; the wire flows smoothly through it.
 - Select a waypoint and press **Delete** to remove it.
 
+> [!WARNING]
+> **A box drawn around waypoints catches the nodes too, and Delete takes the
+> nodes first.** Removing one waypoint at a time is safe, and a marquee that
+> catches no node selects wires instead, but a box dragged over a whole region
+> selects every node inside it, so Delete there removes the graph rather than the
+> routing. No command strips a wire's routing, so clear waypoints a few at a
+> time with no node inside the box.
+
 Move a single node and its waypoints stay put while the ends follow the sockets. Move a whole group or multi-selection and the interior hand-routed wires travel along with the nodes.
 
 ## Select upstream and downstream
