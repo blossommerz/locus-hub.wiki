@@ -25,7 +25,7 @@ The **last number** counts releases. Each new one bumps it by one, so `0.3.51` b
 
 The **middle number** names the beta stage. Beta 1 was `0.2.x` and Beta 2 was `0.3.x`. A new stage is a deliberate decision, not something that happens on its own.
 
-**Beta 3 is the one exception:** it is `0.3.51`, not `0.4.0`. It sits at the top of the `0.3.x` range instead of opening a range of its own, and releases within it count up from there. Beta 4 will be `0.4.0`, and the middle number goes back to naming the stage.
+**Beta 3 is the one exception:** it is `0.3.51`, not `0.4.0`. It sits at the top of the `0.3.x` range instead of opening a range of its own, and releases within it count up from there. Beta 4 is the `0.4.x` range, opened by `0.4.0`, and the middle number goes back to naming the stage.
 
 That also means `0.3.15` through `0.3.50` are numbers that never existed. Beta 2 ended at `0.3.14`, and the jump to `0.3.51` is what marks the new stage, so the gap is not a run of releases you missed.
 
