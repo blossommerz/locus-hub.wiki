@@ -167,6 +167,15 @@ listed below.
 |---|---|
 | drag | Moves it; on a smooth anchor the far handle swings to stay opposite, keeping its own length |
 | Control plus Option-drag | The far handle also takes the dragged handle's length |
+| Control plus Option plus Shift-drag | Tension only: the handle slides along the line it is already on, both sides growing and shrinking together, and the curve never changes which way it leaves the anchor |
+
+**Shift locks a handle to its own tangent.** Holding Shift with Control and Option
+on a handle is the tension gesture for a handle rather than a span: the angle is held
+for you, which is the part that is awkward by hand, since any wobble of the cursor
+turns it. Two behaviors to know. Dragging back **through** the anchor carries the pair
+through to the other side rather than stopping dead, so the bulge of the curve
+reverses. And a **corner anchor**, which has no shared tangent, locks to the direction
+the dragged handle already has.
 
 **Dragging a span**, the curve between two anchors. [Segments](segments) covers
 these three in full.
