@@ -293,6 +293,7 @@
     - [List Length](node-list-length)
     - [Normalize](node-normalize)
     - [Reverse](node-reverse)
+    - [Shuffle](node-shuffle)
     - [Shift](node-shift)
     - [Sort](node-sort)
     - [Reorder by Location](node-reorder-by-location)
