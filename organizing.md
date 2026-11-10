@@ -22,7 +22,7 @@ Wrap a set of nodes in a **Group**: a colored, labeled box drawn behind them tha
 
 ## Relays
 
-A **Relay** is a small pass-through capsule that reroutes and labels a wire without changing its value. Double-click a wire to splice one in, then right-click it to Insert, Rename, Unwire Relay, or Delete Relay. Use relays to give a long connection a name, or to bend it cleanly around other nodes. A new relay arrives already named after the node feeding it, so splicing one into a long wire labels that connection without you typing anything; rename it when the upstream name is not what you want the wire called.
+A **Relay** is a small pass-through capsule that reroutes and labels a wire without changing its value. Double-click a wire to splice one in, then right-click it to Insert, Rename, Unwire Relay, or Delete Relay. Use relays to give a long connection a name, or to bend it cleanly around other nodes. A new relay arrives already named after the node feeding it, so splicing one into a long wire labels that connection without you typing anything; rename it when the upstream name is not what you want the wire called. Renaming one relay on a bus renames **every relay carrying that same signal**, so a lane reads as one name end to end rather than as a row of capsules to rename one at a time. A name you typed survives the round trip: dissolve the bus and run Bus Long Wires again, with a Tidy in between, and your name comes back rather than being overwritten with the upstream name.
 
 A relay is the one node you cannot add from the node menu - splicing a wire is the only way to make one - which is why it lives here rather than in the [node library](node-library). It carries whatever the wire carries and passes it through unchanged, so adding or removing one never alters a result.
 
@@ -56,6 +56,11 @@ The two are a pair on purpose. Bussing **adds nodes**, which makes it unlike [Ti
 
 Dissolve also runs automatically at the start of every Bus, which is what keeps bussing repeatable: run it twice and you get one set of lanes, not two laid over each other.
 
+**A bus that never leaves a group belongs to that group.** When every consumer on a
+relay chain sits inside one group, the chain is added to that group, so it moves,
+collapses and reads with the group rather than floating beside it. A bus that does
+leave the group is held out of the group box instead of crossing it.
+
 **A relay you placed by hand is never touched.** Bus marks the relays it creates, and Dissolve removes only those. Splice in your own relay anywhere and it survives both commands.
 
 ## Tidy Layout
@@ -69,6 +74,14 @@ Dissolve also runs automatically at the start of every Bus, which is what keeps 
 Press **⌘L** to auto-arrange the whole node graph, or pick **Tidy** from the node editor's [View menu](menu-node-view). Locus lays the nodes out in clean left-to-right layers with generous spacing so the wires have room to breathe and route around each other. It's one step, so a single **⌘Z** reverts it if you don't like the result.
 
 Tidy also routes any [buses](#buses) rather than treating their relays as loose nodes. It makes those placements deliberately: buses heading for the same destination are bundled to travel together, lanes are ordered to read in socket order, a lane is kept clear of the groups it would otherwise cross, and no two buses are left sharing one lane. Relays standing in a column line up on a shared right edge, so the taps read as a column rather than a stagger.
+
+Tidy also gathers a graph's **parameters into the first column**: sliders, numbers,
+toggles, colors, text, and now **References**, since a Reference computes nothing
+and is where something already drawn enters the graph. Two things stay where they
+are rather than being moved: a parameter or Reference inside a group, and one that
+something feeds. The cost is vertical, and a reader will see it - a graph with many
+References gets a taller first column, while one with a single stray Reference comes
+out shorter, since that Reference had been holding a column open for itself.
 
 Here's what that's worth on a real recipe. The node graph below builds an *asanoha* (hemp-leaf) pattern - one triangle, offset into a thin rib, rotated into a six-fold rosette, then tiled across the plane:
 
