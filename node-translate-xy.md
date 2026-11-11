@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Transform](nodes-transform) > Translate XY
 
-< Previous: [Reverse Direction](node-reverse-direction) | Next: [Rotate](node-rotate) >
+< Previous: [Correct Path Direction](node-correct-path-direction) | Next: [Rotate](node-rotate) >
 
 # Node Library
 
@@ -37,4 +37,4 @@ Steps geometry into a row of copies by a typed offset. X and Y set how far each 
 The same job as [Move](node-move), with numbers instead of two points. Reach for this when you know the spacing, and for Move when the step should be measured off geometry you have already drawn. Add OG keeps the original in place alongside the copies.
 
 
-< Previous: [Reverse Direction](node-reverse-direction) | Next: [Rotate](node-rotate) >
+< Previous: [Correct Path Direction](node-correct-path-direction) | Next: [Rotate](node-rotate) >
