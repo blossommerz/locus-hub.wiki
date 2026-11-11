@@ -11,6 +11,8 @@
 
 *Keep the shape being drawn, and let go of whatever was producing it.*
 
+**Not the [Flatten node](node-flatten)**, which does something unrelated: it drops list structure in the node graph and leaves the geometry alone. Two unrelated things carrying one name is how a reader ends up on the wrong page, so the two pages point at each other.
+
 **Menu:** Edit > Flatten  |  **In depth:** [Compound paths](edit-compound-paths)
 
 > [!NOTE]
