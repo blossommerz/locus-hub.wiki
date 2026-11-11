@@ -25,6 +25,17 @@
 
 - **Geometry** (any): the same items, reordered by the key.
 
+## A plain list of values sorts too
+
+Sort takes a **list of values** as well as geometry, which is the thing most people try
+first.
+
+- Numbers sort **numerically**; anything else sorts **by its text**.
+- **Descending flips it**, exactly as it flips geometry.
+- **By is ignored on that path.** The value is the key, so there is nothing to choose.
+- [Item at Index](node-item-at-index) **0** and **-1** then hand you the smallest and
+  the largest.
+
 ## What Sort is for
 
 Reorders a list by a **measured property** rather than by position - area, position (X or Y), distance from the origin, angle around it - or by **name**. Type the key's number into **By**; flip **Descending** to reverse the direction.
