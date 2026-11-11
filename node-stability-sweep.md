@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Combine](nodes-combine) > Stability Sweep
 
-< Previous: [Crossing Census](node-crossing-census) | Next: [Data](nodes-data) >
+< Previous: [Crossing Census](node-crossing-census) | Next: [Compound Path](node-compound-path) >
 
 # Node Library
 
@@ -51,7 +51,7 @@ The Report calls the meeting points **nodes**, which is the solver's own word fo
 
 Worth repeating, because it saves the most time: a weave that comes back with a run of parallelogram fallbacks instead of curve-true shadows is nearly always a Tol problem, and this is the node that settles it.
 
-< Previous: [Crossing Census](node-crossing-census) | Next: [Data](nodes-data) >
+< Previous: [Crossing Census](node-crossing-census) | Next: [Compound Path](node-compound-path) >
 
 ## Related
 
