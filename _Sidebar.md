@@ -236,6 +236,7 @@
 - [Transform](nodes-transform)
   - [Move](node-move)
   - [Reverse Direction](node-reverse-direction)
+  - [Correct Path Direction](node-correct-path-direction)
   - [Translate XY](node-translate-xy)
   - [Rotate](node-rotate)
   - [Scale](node-scale)
@@ -269,6 +270,8 @@
   - [Weave](node-weave)
   - [Crossing Census](node-crossing-census)
   - [Stability Sweep](node-stability-sweep)
+  - [Compound Path](node-compound-path)
+  - [Flatten Splines](node-flatten-splines)
 - [Data](nodes-data)
   - **Measure**
     - [Length](node-length)
@@ -279,6 +282,7 @@
     - [Radius](node-radius)
     - [Bounding Box](node-bounding-box)
     - [Measure Each](node-measure-each)
+    - [Style Info](node-style-info)
   - **Numbers**
     - [Math](node-math)
     - [Vector Math](node-vector-math)
