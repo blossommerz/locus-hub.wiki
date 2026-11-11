@@ -23,12 +23,12 @@
 - **Fill** (color): tints the region's interior. A color with less than full opacity (its Alpha in the [Color](node-color) node's picker) renders translucent. Accepts a **list** of colors, see below.
 - **Stroke** (color): colors the outline or open curve. Same alpha behavior as Fill: a translucent stroke color renders translucent. Accepts a **list** of colors too.
 - **Stroke W** (any): the stroke width in mm; 0 = no stroke. A number for every object, a value field to set each object's width by where it sits, or a **list** (one width per object), see below.
-- **Placement** (number): which side of the path the stroke falls on. A pulldown on the node: **On**, **Inner**, **Outer**. Default On.
-- **Cap** (number): how an open end is drawn. **Round**, **Butt**, **Projecting**. Default Round.
-- **Join** (number): how a corner turns. **Round**, **Miter**, **Bevel**. Default Round.
-- **Miter Limit** (number, editable): how far a miter is allowed to run before it gives up and bevels. Default 10, and only a miter join reads it.
-- **Dash** (number): the dash length in mm; 0 leaves it undashed.
-- **Gap** (number): the gap length in mm between dashes.
+- **Placement** (number): which side of the path the stroke falls on. A pulldown on the node: **On**, **Inner**, **Outer**. Default On. Accepts a **list** as well, one entry per item, see below.
+- **Cap** (number): how an open end is drawn. **Round**, **Butt**, **Projecting**. Default Round. Accepts a **list** as well, one entry per item, see below.
+- **Join** (number): how a corner turns. **Round**, **Miter**, **Bevel**. Default Round. Accepts a **list** as well, one entry per item, see below.
+- **Miter Limit** (number, editable): how far a miter is allowed to run before it gives up and bevels. Default 10, and only a miter join reads it. Accepts a **list** as well, one entry per item, see below.
+- **Dash** (number): the dash length in mm; 0 leaves it undashed. Accepts a **list** as well, one entry per item, see below.
+- **Gap** (number): the gap length in mm between dashes. Accepts a **list** as well, one entry per item, see below.
 
 ## Outputs
 
@@ -47,6 +47,35 @@ Build the list with [Collect](node-collect): wire several [Color](node-color) no
 - **A number**: one stroke width for every object, as before.
 - **A value field**: each object gets its own width, read from the field once at the object's center - so a tiling under an [Image Sample](node-image-sample) field (through a [Graph Mapper](node-graph-mapper) if you want to shape the response) draws each tile with a line weight that follows the image's tone at that spot. A region with holes is one object and gets one width. A ray reads the field at its start point; a dimension at its first point. A negative field value gives width 0, never a negative stroke.
 - **A list**: each object takes the width at its own index. Unlike a color list, a width list does not cycle: objects past the end of a short list get width 0 (no stroke), and extra values are ignored.
+
+## The six per-item inputs
+
+**Placement, Cap, Join, Miter Limit, Dash and Gap each take a list** as well as a single
+value, sampled per item. That is what lets [Style Info](node-style-info) read the ink off
+one set of shapes and write it onto another.
+
+- **A short list cycles**, the same as a color list: three placements cover nine shapes in
+  a repeating run of three.
+- **A default in the list leaves what the shape already had.** On, Round and 0 are the
+  absent values, so a list of Inner, On, Outer sets inner on the first shape and outer on
+  the third and leaves the middle one alone rather than forcing it to On. That is how you
+  style some shapes and not others from one list.
+- **Miter Limit only rides with a Miter join**, per item. Hand it a list of joins and a
+  list of limits together and each shape takes its limit only where that shape joins with
+  a miter.
+- **Dash and Gap travel together.** Either one being a list makes the pair per-item, and a
+  Gap of 0 still means an even dash.
+
+**What counts as one item.** For a **region**, an item is a shape: an outer loop and its
+holes are one item, so a hole does not take its own entry from the list. For anything
+else, open curves, segments and points, an item is one contour. That is the same grouping
+[Style Info](node-style-info) emits, which is why a read and a write line up index for
+index.
+
+**Fill, Stroke and Stroke W count differently, and deliberately so.** Those three keep the
+branch-based indexing they have always used, because drawings rely on how they paint and
+changing it would repaint them without being asked. A list on Fill and a list on Placement
+can therefore land differently on the same geometry.
 
 ## Placement, cap and join
 
