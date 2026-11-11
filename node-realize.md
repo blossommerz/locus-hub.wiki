@@ -19,6 +19,21 @@
 ## Inputs
 
 - **Geometry** (any): the procedural geometry to bake into real, editable objects.
+- **As** (number): what Realize builds. A pulldown on the node: **Construction**,
+  **Spline**, **Auto**. Default Auto.
+
+### The As pulldown
+
+| As | What it builds |
+|---|---|
+| Construction | points, segments, arcs and the regions their edges close: snappable and buildable on, which is how Realize has always worked |
+| Spline | one editable spline per shape, which keeps curves as curves |
+| Auto | Spline when the geometry carries any curve, Construction otherwise |
+
+The numbers are the argument for it. **A curved shape realized as construction edges is
+chorded into straight pieces** - one real drawing came out at 31,410 objects where the
+spline route gives 72 - and a straight shape realized as a spline loses its exact arcs.
+Auto decides per shape, so neither happens by accident.
 
 ## What it is for
 
