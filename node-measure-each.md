@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Measure Each
 
-< Previous: [Bounding Box](node-bounding-box) | Next: [Math](node-math) >
+< Previous: [Bounding Box](node-bounding-box) | Next: [Style Info](node-style-info) >
 
 # Node Library
 
@@ -36,7 +36,7 @@ lined up with the geometry it describes.
 Total, Min and Max come out of the same pass, so there is no need to wire the
 list back into a second node to learn the range of what you just measured.
 
-< Previous: [Bounding Box](node-bounding-box) | Next: [Math](node-math) >
+< Previous: [Bounding Box](node-bounding-box) | Next: [Style Info](node-style-info) >
 
 ## Related
 
