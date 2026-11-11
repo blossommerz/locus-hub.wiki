@@ -41,6 +41,16 @@ The three boolean operations combine regions, and every result comes back as **e
 - **Intersect** keeps only the area two shapes share.
 - **Difference** subtracts: it returns the first shape minus the rest.
 
+**Shapes meant to share an edge are welded before a boolean reads them.** Two regions
+drawn to meet, whose shared points sit a hair apart, used to come back from a union as
+one shape with a seam down the middle. They come back as one shape now. The tolerance
+scales with the size of what is being combined, so a small piece and a large panel are
+both read sensibly. This is a different weld from the two others on this page: a region
+traced from enclosing edges welds nearly-touching endpoints as it closes the loop, and
+Union welds its inputs into one region once it has them. This one happens first, on the
+operands, before the operation reads either of them. The same holds for the boolean
+buttons on a [spline](splines).
+
 **A result keeps the ink of whatever was in front.** Difference keeps the base
 shape's style and the others keep the topmost. A boolean used to be able to come
 back unstyled, leaving you to re-ink it.
