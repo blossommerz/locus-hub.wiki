@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Regions & booleans
 
-< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Flatten](flatten) >
+< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Flatten Splines](flatten) >
 
 # Modeling - Editing
 
@@ -75,4 +75,4 @@ cut left behind. What you drew stays editable as the curves you drew.
 
 For rounding and bevelling corners, see the [Fillet](node-fillet) and [Chamfer](node-chamfer) nodes.
 
-< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Flatten](flatten) >
+< Previous: [Duplicate, detach & ownership](duplicate-detach) | Next: [Flatten Splines](flatten) >
