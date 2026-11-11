@@ -1,5 +1,5 @@
 <!-- breadcrumb -->
-[Home](Home) > Flatten
+[Home](Home) > Flatten Splines
 
 < Previous: [Regions & booleans](regions-booleans) | Next: [Expand Strokes](expand-strokes) >
 
@@ -7,13 +7,13 @@
 
 <!-- /breadcrumb -->
 
-<h1><img src="images/icons/cmd-edit-flatten.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Flatten (command)</h1>
+<h1><img src="images/icons/cmd-edit-flatten.png" width="60" alt="">&nbsp;&nbsp;&nbsp;Flatten Splines (command)</h1>
 
 *Keep the shape being drawn, and let go of whatever was producing it.*
 
 **Not the [Flatten node](node-flatten)**, which does something unrelated: it drops list structure in the node graph and leaves the geometry alone. Two unrelated things carrying one name is how a reader ends up on the wrong page, so the two pages point at each other.
 
-**Menu:** Edit > Flatten  |  **In depth:** [Compound paths](edit-compound-paths)
+**Menu:** Edit > Flatten Splines  |  **In depth:** [Compound paths](edit-compound-paths)
 
 > [!NOTE]
 > **This is not the Flatten node.** [Flatten](node-flatten), in the node graph,
@@ -23,7 +23,7 @@
 
 ## Where it is
 
-**Edit > Flatten**, just after Release Compound Path, or by name in the command
+**Edit > Flatten Splines**, just after Release Compound Path, or by name in the command
 palette. It has an icon in that menu's grid now, beside Make Compound Path and Release Compound Path. There is no right-click row.
 
 ## Three jobs that look like one command
@@ -90,7 +90,7 @@ open the group first.
 Every fill and every stroke becomes a filled shape, what an upper shape covers is
 taken out of the ones beneath it, and where a see-through ink lies over another
 the blend you can see becomes a shape of its own. The originals are hidden rather
-than deleted, as they are for Flatten itself.
+than deleted, as they are for Flatten Splines itself.
 
 **Nothing in the result overlaps anything else**, and that is the point of it.
 Two filled shapes that share an edge carry that edge twice over, once for each
