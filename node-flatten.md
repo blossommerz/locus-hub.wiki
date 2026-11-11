@@ -11,6 +11,8 @@
 
 *Drop the list structure, and leave the geometry alone. The inverse of [Collect](node-collect).*
 
+**Not the Flatten command on the modeling side**, which keeps the shape being drawn and lets go of what was producing it. This node touches no geometry at all: it drops list structure. See [Flatten](flatten).
+
 <p align="center"><a href="images/diagrams/node-flatten-effect.png"><img src="images/diagrams/node-flatten-effect.png" width="700" alt="One row per Levels value, in numeric order. Levels -1: nine numbered items loose in a row, no containers. Levels 0: the same nine items inside three group boxes, the second of which holds an inner box of items 4 and 5 alongside item 6. Levels 1: the three outer boxes are gone and their contents sit in one row, with the inner box of 4 and 5 still standing."></a></p>
 
 <p align="center"><a href="images/diagrams/node-flatten.png"><img src="images/diagrams/node-flatten.png" width="334" alt="Flatten node diagram"></a></p>
