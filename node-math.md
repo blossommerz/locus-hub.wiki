@@ -43,6 +43,18 @@ Pick one from the pulldown on the node body. **Add**, **Subtract**, **Multiply**
 
 ## List-aware
 
-A and B don't have to be single numbers. Feed a **list** into either and Math maps the operation over it: a list against a scalar **broadcasts** (the scalar applies to every element), and two lists **pair index-for-index** (to the shorter one). That's what turns a [Series](node-series) of indices into a whole list of angles or radii in one node. See [Lists & collections](lists-collections).
+A and B don't have to be single numbers. Feed a **list** into either and Math maps the operation over it: a list against a single number **broadcasts** (the number applies to every element), and two lists of the same length **pair index for index**. That's what turns a [Series](node-series) of indices into a whole list of angles or radii in one node. See [Lists & collections](lists-collections).
+
+**A shorter list cycles across the longer one.** One value covers every item, two
+alternate, three repeat in a run of three. That is the same rule a color list on
+[Style](node-style) has always followed, so the two pages say the same thing.
+Broadcasting a single number is the one-entry case of it.
+
+**An empty list is the exception.** It has nothing to cycle, so an empty side gives an
+empty result rather than letting the longer side win.
+
+**The one-sided operations ignore B.** Round, Floor, Ceiling, Square Root, Sine, Cosine
+and Absolute Value read A alone, so the result is as long as A whatever is wired into
+B.
 
 < Previous: [Measure Each](node-measure-each) | Next: [Vector Math](node-vector-math) >
