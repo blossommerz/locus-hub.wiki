@@ -16,6 +16,11 @@
 **Category:** [Display](nodes-display) | **Add menu:** Display > Preview
 
 
+**Overlapping pieces cancel in a preview.** A preview fills by parity, so a motif drawn
+as two overlapping sub-splines shows notches where they cross, which the shape itself
+does not have. Run [Flatten Splines](node-flatten-splines) first and the preview matches
+the shape.
+
 ## Inputs
 
 - **Geometry** (any): the shape to show as a ghost.
