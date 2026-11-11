@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Transform](nodes-transform) > Reverse Direction
 
-< Previous: [Move](node-move) | Next: [Translate XY](node-translate-xy) >
+< Previous: [Move](node-move) | Next: [Correct Path Direction](node-correct-path-direction) >
 
 # Node Library
 
@@ -44,7 +44,7 @@ Turning a closed shape around is two things at once: every curve in it flips, **
 
 **Points pass through untouched.** A point has no direction, and inventing one for it would be a guess. A list of points comes back as the same list, in the same order.
 
-< Previous: [Move](node-move) | Next: [Translate XY](node-translate-xy) >
+< Previous: [Move](node-move) | Next: [Correct Path Direction](node-correct-path-direction) >
 
 ## Related
 
