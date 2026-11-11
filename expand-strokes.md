@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > Expand Strokes
 
-< Previous: [Flatten](flatten) | Next: [Cleanup](cleanup) >
+< Previous: [Flatten Splines](flatten) | Next: [Cleanup](cleanup) >
 
 # Modeling - Editing
 
@@ -15,7 +15,7 @@
 
 ## It lives in the command palette
 
-No menu row and no icon, the same as [Flatten](flatten).
+No menu row and no icon, the same as [Flatten Splines](flatten).
 
 ## Why it exists
 
@@ -107,9 +107,9 @@ Two differences, and both catch people arriving from there.
 ## Related
 
 - [Style palettes & Re-ink](style-palettes): where a stroke's width, color, joins and caps are set.
-- [Flatten](flatten): the other command that turns what is drawn into geometry.
+- [Flatten Splines](flatten): the other command that turns what is drawn into geometry.
 - [Convert to Spline](edit-convert-to-spline): a circle, an arc or a region made editable.
 - [Regions & booleans](regions-booleans): what an expanded outline can then be combined with.
 - [Unhide All](edit-unhide-all): how the original comes back.
 
-< Previous: [Flatten](flatten) | Next: [Cleanup](cleanup) >
+< Previous: [Flatten Splines](flatten) | Next: [Cleanup](cleanup) >
