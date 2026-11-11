@@ -306,6 +306,7 @@
   - **Select**
     - [Separate by Type](node-separate-by-type)
     - [Select by Area](node-filter-by-area)
+    - [Select by Boundary](node-select-by-boundary)
     - [Select Every Nth](node-filter-by-index)
     - [Select by Pattern](node-keep-by-pattern)
     - [Select Alternating](node-select-alternating)
