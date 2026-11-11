@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Math
 
-< Previous: [Measure Each](node-measure-each) | Next: [Vector Math](node-vector-math) >
+< Previous: [Style Info](node-style-info) | Next: [Vector Math](node-vector-math) >
 
 # Node Library
 
@@ -57,4 +57,4 @@ empty result rather than letting the longer side win.
 and Absolute Value read A alone, so the result is as long as A whatever is wired into
 B.
 
-< Previous: [Measure Each](node-measure-each) | Next: [Vector Math](node-vector-math) >
+< Previous: [Style Info](node-style-info) | Next: [Vector Math](node-vector-math) >
