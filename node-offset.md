@@ -38,6 +38,18 @@ Corner decides what happens where the offset outline turns: Sharp carries the ed
 
 Sharp has a limit worth knowing: on a very tight corner the point would run away to infinity, so beyond a certain sharpness it falls back to a chamfer.
 
+**A curved boundary stays curved.** A face the offsetter will not grow is offset a
+second way that works in curves the whole way through, so an eight-curve face comes
+back as 28 curves rather than as thousands of straight pieces. Corner styles still
+apply to it.
+
+**An inset no longer drops curved faces.** An empty answer used to mean two things that
+could not be told apart: a region the inset genuinely consumed, and a shape the
+offsetter refuses to grow. The second was read as the first, so a face silently
+vanished. A region too wide to have been consumed now comes back, and one that really
+was consumed still disappears, which is correct. At an inset that used to lose faces, a
+56-face pattern now returns all 56.
+
 
 ## The Distance input - number vs field
 
