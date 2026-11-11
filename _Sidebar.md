@@ -37,7 +37,7 @@
 - [Align & distribute](align-distribute)
 - [Duplicate, detach & ownership](duplicate-detach)
 - [Regions & booleans](regions-booleans)
-- [Flatten](flatten)
+- [Flatten Splines](flatten)
 - [Expand Strokes](expand-strokes)
 - [Cleanup](cleanup)
 - [Weld & seams](weld-seams)
