@@ -34,7 +34,7 @@ Endpoints move, lines stay straight. Power eases the radial spacing.
 - **Clockwise** (on/off): sweeps clockwise when on.
 - **Weld Seams** (on/off): dissolves shared edges between copies.
 - **Weld Tol** (number): the distance tolerance for welding seams.
-- **Radial** (any): reserved for shaping the radial spacing by hand; it has no effect at present.
+- **Radial** (any): a Graph Mapper curve shaping radial spacing; it overrides **Power** when wired
 
 ## Outputs
 
@@ -53,4 +53,5 @@ Straight edges stay straight chords unless you turn on Bend Edges, which refits 
 
 ## Related
 
+- [Graph Mapper](node-graph-mapper): the curve source for the Radial input
 - [Field-aware nodes](field-nodes): which inputs can read a field

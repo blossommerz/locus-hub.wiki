@@ -28,6 +28,11 @@
 ## Outputs
 
 - **Out** (any): the remapped value or field.
+- **Preview** (any): for fields, a field with the curve applied; if the input had no image preview (e.g. Noise Field, Random's Per-Point field), the output carries a synthetic LUT marked `lutOnly: true` so downstream nodes like Polar Warp can use the curve without inventing a fake sampling window.
+
+## LUT-only output
+
+When the input is a field without a real image preview (e.g. a Noise Field, which previews only through a sampling window), the Graph Mapper still carries the curve as a 256-entry LUT. This LUT is marked `lutOnly: true` in the output field's preview, meaning it exists only to carry the curve value and is not treated as a real image window. Downstream nodes like [Polar Warp](node-polar-warp) can read the LUT and apply the curve, while nodes that derive sampling windows from `ll`/`lr`/`naturalW`/`naturalH` are unaffected by the `lutOnly` flag, so no fake window is invented.
 
 ## The In input - a value or a field
 

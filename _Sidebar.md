@@ -315,6 +315,7 @@
     - [Group by Style](node-group-by-style)
   - **Clean up**
     - [Dedupe](node-dedupe)
+    - [Dedupe Curves](node-dedupe-curves)
     - [Weld Vertices](node-weld-vertices)
     - [Weld Seams](node-weld-seams)
     - [Mark as Seam](node-mark-as-seam)

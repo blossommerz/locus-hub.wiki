@@ -1,7 +1,7 @@
 <!-- breadcrumb -->
 [Home](Home) > [Data](nodes-data) > Dedupe
 
-< Previous: [Group by Style](node-group-by-style) | Next: [Weld Vertices](node-weld-vertices) >
+< Previous: [Group by Style](node-group-by-style) | Next: [Dedupe Curves](node-dedupe-curves) >
 
 # Node Library
 
@@ -52,4 +52,4 @@ default is 16.
 It is off unless you ask for it, so a drawing made before this existed behaves
 as it did.
 
-< Previous: [Group by Style](node-group-by-style) | Next: [Weld Vertices](node-weld-vertices) >
+< Previous: [Group by Style](node-group-by-style) | Next: [Dedupe Curves](node-dedupe-curves) >
